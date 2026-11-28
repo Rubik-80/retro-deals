@@ -1,9 +1,9 @@
 # Coin Hound 2.63 refresh report
-Written 2026-11-28T17:59:09Z (29 Nov, 4:59 am Sydney) · refresh slice started 2026-11-28T17:50:48Z, took 502 s
-Totals: {"ebay_sold":109,"ebay_active":187,"gumtree":3,"facebook":0,"shops":2025,"cashconverters":196,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":0,"claude_removed":0,"alerts":7}
-Time taken (seconds): searching 477 · pricing 3 · reading pages 2 · checks and alerts 19
-Last problem: gumtree (2024 5c): Error: 403 from https://www.gumtree.com.au/s-2024+5c/k0?sort=date (the site asked for a bot check – try again later)
-Stored: 15882 live · 26355 sold
+Written 2026-11-28T19:02:21Z (29 Nov, 6:02 am Sydney) · refresh slice started 2026-11-28T18:53:47Z, took 515 s
+Totals: {"ebay_sold":26,"ebay_active":59,"gumtree":0,"facebook":0,"shops":7,"cashconverters":141,"auction_houses":0,"lloyds":0,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":0,"claude_removed":0,"alerts":7}
+Time taken (seconds): searching 490 · pricing 3 · reading pages 3 · checks and alerts 19
+Last problem: gumtree (1985 10c): Error: 403 from https://www.gumtree.com.au/s-1985+10c/k0?sort=date (the site asked for a bot check – try again later)
+Stored: 15926 live · 26351 sold
 Sources on: ebay_sold, ebay_active, ebay_auctions, gumtree, facebook, cashconverters, shops, auction_houses, lloyds
 eBay: not paused
 eBay developer keys: none (reading eBay's pages)
@@ -13,7 +13,7 @@ Past-sales scan (gap-filler: coins with under 3 sales after the sold sweep): 385
 Linked collection: 1981 wanted, 642 owned, catalogue 2978
 Sold prices shared with the collection app: 790 coins, 3275 matched sales (375 coins with a confident price), last checked 2026-11-28T17:02:37.853Z
 eBay sales from the collection app: 1041 sales in its file (saved 2026-11-23T06:01:05.000Z), 1011 added
-Claude's checks: last applied 2026-11-28T17:58:57Z (file from 2026-11-27T19:39:16Z) – 0 applied, 0 removed, 0 corrected, 0 verified
+Claude's checks: last applied 2026-11-28T19:02:09Z (file from 2026-11-27T19:39:16Z) – 0 applied, 0 removed, 0 corrected, 0 verified
 
 ## Sold sweep
 Sold sweep (eBay sold listings, 240 a page): backfill finished 2026-11-22T01:05:21Z; pass 5 finished 2026-11-28T15:53:09Z · 278 pages read · 31,869 sales found, 13,264 new, 1,919 matched a catalogue coin · last error 2026-11-27T06:50:20Z: Australian decimal coins $30–$50 · page 2: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
@@ -40,17 +40,19 @@ Sales matched to catalogue coins (all sold prices, last 365 days): 790 of 2623 c
 - Coins, notes & bullion “australian bullion”: ? results · 1 pages · 214 sales, 17 new, 6 matched (3%) · reached sales already stored (before 2026-11-26) · newest sale 2026-11-29
 Categories eBay offered on these pages: Cointraderjem (3372)
 
-## This refresh: 16 steps, 2 with problems
-shops: 3/3 worked, 2025 kept
-cashconverters: 1/1 worked, 196 kept
+## This refresh: 18 steps, 2 with problems
+lloyds: 1/1 worked, 0 kept
+shops: 3/3 worked, 7 kept
+auction:noble: 1/1 worked, 0 kept
+cashconverters: 1/1 worked, 141 kept
 facebook: 3/3 worked, 0 kept
-gumtree: 1/3 worked, 3 kept
-ebay_active: 3/3 worked, 187 kept
-ebay_sold: 3/3 worked, 109 kept
+gumtree: 1/3 worked, 0 kept
+ebay_active: 3/3 worked, 59 kept
+ebay_sold: 3/3 worked, 26 kept
 
 ### Problems this refresh
-- gumtree | 2024 5c | Error: 403 from https://www.gumtree.com.au/s-2024+5c/k0?sort=date (the site asked for a bot check – try again later)
-- gumtree | 2021 5c | Error: 403 from https://www.gumtree.com.au/s-2021+5c/k0?sort=date (the site asked for a bot check – try again later)
+- gumtree | 1985 10c | Error: 403 from https://www.gumtree.com.au/s-1985+10c/k0?sort=date (the site asked for a bot check – try again later)
+- gumtree | 1966 10c Canberra | Error: 403 from https://www.gumtree.com.au/s-1966+10c+Canberra/k0?sort=date (the site asked for a bot check – try again later)
 
 ## Shops: 66 on · 40 working · 6 read but nothing found · 0 no online shop · 0 failing · 0 website gone · 20 not read yet
 - Edlins (edlins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages (15 pages) · read 15 pages but found no priced products
@@ -65,7 +67,7 @@ ebay_sold: 3/3 worked, 109 kept
       page: /?page_id=42 34180ch · h1 “Location” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 menu-item-623×1 menu-item-home×1
       page: /?page_id=686 32703ch · h1 “Contact Information” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 menu-item-623×1 menu-item-home×1 · last tried 2026-11-27T22:27:54Z · last worked 2026-11-27T22:27:54Z
 - Cockatoo Coins (cockatoocoins.com.au): not read yet
-- Coins Australia (coinsaustralia.com.au): ok – 9 kept of 27 found, read through its site map, page by page (77 pages) · moved to https://www.coinsaustralia.com.au · last tried 2026-11-27T22:33:15Z · last worked 2026-11-27T22:33:15Z
+- Coins Australia (coinsaustralia.com.au): ok – 2 kept of 6 found, read through its site map, page by page (6 pages) · moved to https://www.coinsaustralia.com.au · last tried 2026-11-28T18:58:54Z · last worked 2026-11-28T18:58:54Z
 - Guardian Gold (guardian-gold.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages in the hidden browser (3 pages) · read 3 pages but found no priced products · read in the hidden browser
       page: / 215847ch · h1 “Gold & Silver Bullion Dealers Australia” · $ amounts 2 · price elements 17 · buy buttons 0 · cards read 0 · classes menu-item×51 menu-item-type-post_type×28 menu-item-object-page×28 menu-item-type-custom×23 menu-item-object-custom×23 menu-item-has-children×8
       page: /shop/ 345480ch · h1 “” · $ amounts 73 · price elements 108 · buy buttons 49 · cards read 0 · classes menu-item×51 product×50 type-product×50 has-post-thumbnail×50 product-type-simple×50 product-wrap×50
@@ -77,7 +79,7 @@ ebay_sold: 3/3 worked, 109 kept
       page: /product-category/silver/silver-buy-silver-bars/: hidden browser: this refresh's pages are used up – more next refresh
       page: /product-category/silver/buy-silver-coins/: hidden browser: this refresh's pages are used up – more next refresh
       page: /product-category/platinum/: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-11-28T17:52:35Z · last worked 2026-11-28T17:52:35Z
-- Guy Stuff (guystuff.com.au): ok – 6 kept of 72 found, read through browsing its pages in the hidden browser (4 pages) · read in the hidden browser · last tried 2026-11-28T17:52:46Z · last worked 2026-11-28T17:52:46Z
+- Guy Stuff (guystuff.com.au): ok – 5 kept of 48 found, read through browsing its pages in the hidden browser (3 pages) · read in the hidden browser · last tried 2026-11-28T18:55:21Z · last worked 2026-11-28T18:55:21Z
 - Heritage Numismatics (heritagenumismatics.com.au): ok – 27 kept of 58 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · last tried 2026-11-28T14:56:41Z · last worked 2026-11-28T14:56:41Z
 - I.S. Wright (iswright.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages (3 pages) · read 3 pages but found no priced products · moved to https://www.iswright.com.au
       page: / 16412ch · h1 “” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0
@@ -85,17 +87,17 @@ ebay_sold: 3/3 worked, 109 kept
       page: /?s=coin&post_type=product 16412ch · h1 “” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · last tried 2026-11-18T08:21:57Z · last worked 2026-11-18T08:21:57Z
 - Newcastle Coins (newcastlecoins.com.au): ok – 0 kept of 43 found, read through browsing its pages (40 pages) · 43 priced products found, none kept (not Australian coins, or filtered out) · last tried 2026-11-27T22:31:00Z · last worked 2026-11-27T22:31:00Z
 - Online Coins & Collectables (onlinecoinsandcollectables.com.au): ok – 377 kept of 4489 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · moved to https://www.onlinecoinsandcollectables.com.au · last tried 2026-11-28T14:57:50Z · last worked 2026-11-28T14:57:50Z
-- Prospect Stamps & Coins (prospectstampsandcoins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages in the hidden browser (3 pages) · read 3 pages but found no priced products · read in the hidden browser
-      page: / 283957ch · h1 “Categories” · $ amounts 46 · price elements 164 · buy buttons 0 · cards read 0 · classes ty-menu__item×138 ty-menu__item-link×138 cm-menu-item-responsive×136 ty-menu__submenu-item-header×128 ty-menu__item-link--vertical×128 ty-price-num×56
+- Prospect Stamps & Coins (prospectstampsandcoins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages in the hidden browser (4 pages) · read 4 pages but found no priced products · read in the hidden browser
+      page: / 283083ch · h1 “Categories” · $ amounts 46 · price elements 164 · buy buttons 0 · cards read 0 · classes ty-menu__item×138 ty-menu__item-link×138 cm-menu-item-responsive×136 ty-menu__submenu-item-header×128 ty-menu__item-link--vertical×128 ty-price-num×56
       page: /top-menu/help/product-limits.html 70195ch · h1 “Product Limits” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
       page: /top-menu/shop-location.html 69476ch · h1 “Shop Location” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
-      page: /index.php?dispatch=product_features.compare: hidden browser: this refresh's pages are used up – more next refresh
+      page: /index.php?dispatch=product_features.compare 67602ch · h1 “Compare” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-cs-controller-product_features×27 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8
+      page: /index.php?dispatch=auth.login_form&return_url=index.php%3Fdispatch%3Dproduct_features.compare: hidden browser: this refresh's pages are used up – more next refresh
       page: /coin-accessories-and-catalogues/album-and-binder-pages/renniks-premier-australia-two-dollar-2-coin-album.html: hidden browser: this refresh's pages are used up – more next refresh
       page: /stamp-accessories-and-catalogues/stamp-catalogues/renniks-stamps-of-australia-18th-edition-the-stamp-collector-reference-stamp-catalogue.html: hidden browser: this refresh's pages are used up – more next refresh
       page: /the-perth-mint/2012-products/: hidden browser: this refresh's pages are used up – more next refresh
       page: /coin-accessories-and-catalogues/: hidden browser: this refresh's pages are used up – more next refresh
-      page: /coin-accessories-and-catalogues/australian-coin-size-guide/: hidden browser: this refresh's pages are used up – more next refresh
-      page: /coin-accessories-and-catalogues/album-and-binder-pages/: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-11-28T14:53:15Z · last worked 2026-11-28T14:53:15Z
+      page: /coin-accessories-and-catalogues/australian-coin-size-guide/: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-11-28T18:55:26Z · last worked 2026-11-28T18:55:26Z
 - Sydney Coins & Jewellery (sydneycoins.com.au): ok – 128 kept of 164 found, read through its Shopify product feed · last tried 2026-11-28T15:56:07Z · last worked 2026-11-28T15:56:07Z
 - Town Hall Coins (townhallcoins.com): ok – 1568 kept of 2126 found, read through its Shopify product feed · last tried 2026-11-28T16:59:21Z · last worked 2026-11-28T16:59:21Z
 - Wynyard Coin Centre (wynyardcoins.com.au): ok – 2019 kept of 4572 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 5 left out until their page is read · last tried 2026-11-28T17:56:55Z · last worked 2026-11-28T17:56:55Z
@@ -577,27 +579,45 @@ ebay_sold: 3/3 worked, 109 kept
     id: shop:qmint.com:46b3f745c69551cc · key: 13iq4u6
     description read: Product Description Specifications Discover more treasure Buy the 2021 1/2oz Lunar Series III Year of the Ox Silver Coin, struck from 99.99% pure silver by The Perth Mint. Australian legal tender with a stunning zodiac Ox design. Buy the 2021 1/2oz Lunar Series III Year of the Ox Silver Coin, struck from 99.99% pure silver by The Perth Mint. Australian legal tender with a stunning zodiac Ox design. Category: Home / Shop / Elements / Silver / 2021 1/2oz Lunar Series III Year of the Ox Silver Coin.
 
-## Last 3 days by source (761 steps)
-- 44 shops: every step worked, 30970 kept
+## Last 3 days by source (779 steps)
+- 44 shops: every step worked, 30977 kept
 - auction:downies: 0/4 worked, 0 kept
     4× Error: page took too long to load
-- gumtree: 19/89 worked, 18 kept
+- gumtree: 20/92 worked, 18 kept
     2× Error: 403 from https://www.gumtree.com.au/s-1983+2c/k0?sort=date (the site asked for a bot check – try again later)
     2× Error: 403 from https://www.gumtree.com.au/s-1975+2c/k0?sort=date (the site asked for a bot check – try again later)
     2× Error: 403 from https://www.gumtree.com.au/s-1969+2c/k0?sort=date (the site asked for a bot check – try again later)
 - ebay_sold_sweep: 81/85 worked, 6771 kept
     4× eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-- ebay_active: 104/105 worked, 5000 kept
+- ebay_active: 107/108 worked, 5059 kept
     1× Error: eBay keeps sending its error page (it limits how fast one visitor can search) – pausing eBay for 30 minutes, until <time>
-- ebay_sold: 138/139 worked, 5077 kept
+- ebay_sold: 141/142 worked, 5103 kept
     1× Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-- cashconverters: 33/33 worked, 4425 kept
-- facebook: 95/95 worked, 19 kept
+- lloyds: 5/5 worked, 0 kept
+- auction:noble: 5/5 worked, 0 kept
+- cashconverters: 34/34 worked, 4566 kept
+- facebook: 98/98 worked, 19 kept
 - auction:leski: 4/4 worked, 83 kept
-- lloyds: 4/4 worked, 0 kept
-- auction:noble: 4/4 worked, 0 kept
 
 ## Log, newest first (last 150 steps)
+2026-11-28T18:58:40Z | lloyds | coin lots | 0 | no coin lots – page “Lloyds Auctioneers and Valuers - Auction Lots”, 746k characters, 110 lot links
+2026-11-28T18:58:30Z | shop | Coins Australia | 2
+2026-11-28T18:58:28Z | auction:noble | Noble Numismatics | 0 | 2 found, none kept (not coins, or no price)
+2026-11-28T18:56:58Z | cashconverters | coin categories | 141
+2026-11-28T18:56:32Z | facebook | 1985 10c | 0 | 2 found, none kept (not coins, or no price)
+2026-11-28T18:56:30Z | gumtree | 1985 10c | 0 | Error: 403 from https://www.gumtree.com.au/s-1985+10c/k0?sort=date (the site asked for a bot check – try again later)
+2026-11-28T18:56:16Z | ebay_active | 1985 10c | 49
+2026-11-28T18:55:55Z | ebay_sold | 1985 10c | 22
+2026-11-28T18:55:27Z | facebook | 1966 10c London | 0 | 6 found, none kept (not coins, or no price)
+2026-11-28T18:55:25Z | gumtree | 1966 10c London | 0
+2026-11-28T18:55:11Z | ebay_active | 1966 10c London | 5
+2026-11-28T18:54:56Z | ebay_sold | 1966 10c London | 2
+2026-11-28T18:54:28Z | facebook | 1966 10c Canberra | 0 | nothing found – page “(4) Facebook”, 3255k characters, 0 listing links, 0 listings in its data, 0 prices in its text – starts “2 unread chats 2 Number of unread notifications 2 Marketplace Search results Notify Me Create new listing Filters Kialla” – says “groups Kialla · 38 km Filters Notify Me No 
+2026-11-28T18:54:26Z | gumtree | 1966 10c Canberra | 0 | Error: 403 from https://www.gumtree.com.au/s-1966+10c+Canberra/k0?sort=date (the site asked for a bot check – try again later)
+2026-11-28T18:54:12Z | ebay_active | 1966 10c Canberra | 5
+2026-11-28T18:53:55Z | ebay_sold | 1966 10c Canberra | 2
+2026-11-28T18:53:51Z | shop | Prospect Stamps & Coins | 0
+2026-11-28T18:53:51Z | shop | Guy Stuff | 5
 2026-11-28T17:55:42Z | shop | Wynyard Coin Centre | 2019
 2026-11-28T17:54:07Z | cashconverters | coin categories | 196
 2026-11-28T17:53:41Z | facebook | 2024 5c | 0 | nothing found – page “(4) Facebook”, 3396k characters, 0 listing links, 0 listings in its data, 0 prices in its text – starts “2 unread chats 2 Number of unread notifications 2 Marketplace Search results Notify Me Create new listing Filters Kialla” – says “groups Kialla · 38 km Filters Notify Me No 
@@ -730,21 +750,3 @@ ebay_sold: 3/3 worked, 109 kept
 2026-11-28T08:02:08Z | ebay_sold_sweep | Australian decimal coins $10–$15 · page 3 | 56 | 60 on the page, 0 new, 4 matched a catalogue coin · eBay repeated the last page (end of results)
 2026-11-28T08:01:12Z | shop | Guy Stuff | 6
 2026-11-28T08:01:12Z | shop | Guardian Gold | 0
-2026-11-28T08:01:12Z | ebay_sold_sweep | Australian decimal coins $10–$15 · page 2 | 56 | 60 on the page, 4 new, 4 matched a catalogue coin
-2026-11-28T06:57:40Z | facebook | 2004 5c | 0 | 1 found, none kept (not coins, or no price)
-2026-11-28T06:57:38Z | gumtree | 2004 5c | 0 | Error: 403 from https://www.gumtree.com.au/s-2004+5c/k0?sort=date (the site asked for a bot check – try again later)
-2026-11-28T06:57:16Z | ebay_active | 2004 5c | 61
-2026-11-28T06:55:44Z | ebay_sold | 2004 5c | 19
-2026-11-28T06:54:38Z | ebay_sold_sweep | Australian decimal coins $10–$15 · page 1 | 56 | 60 on the page, 1 new, 6 matched a catalogue coin
-2026-11-28T06:53:43Z | ebay_sold_sweep | Australian decimal coins $7.50–$10 · page 2 | 56 | 60 on the page, 0 new, 6 matched a catalogue coin · eBay repeated the last page (end of results)
-2026-11-28T06:52:47Z | shop | Guardian Gold | 0
-2026-11-28T06:52:47Z | shop | Guy Stuff | 5
-2026-11-28T06:52:47Z | ebay_sold_sweep | Australian decimal coins $7.50–$10 · page 1 | 56 | 60 on the page, 8 new, 6 matched a catalogue coin
-2026-11-28T05:54:11Z | cashconverters | coin categories | 70
-2026-11-28T05:53:44Z | facebook | 2003 5c | 0 | 2 found, none kept (not coins, or no price)
-2026-11-28T05:53:42Z | gumtree | 2003 5c | 0 | Error: 403 from https://www.gumtree.com.au/s-2003+5c/k0?sort=date (the site asked for a bot check – try again later)
-2026-11-28T05:53:22Z | ebay_active | 2003 5c | 64
-2026-11-28T05:52:52Z | ebay_sold | 2003 5c | 7
-2026-11-28T05:51:43Z | ebay_sold_sweep | Australian decimal coins $5–$7.50 · page 2 | 57 | 60 on the page, 0 new, 5 matched a catalogue coin · eBay repeated the last page (end of results)
-2026-11-28T05:50:49Z | ebay_sold_sweep | Australian decimal coins $5–$7.50 · page 1 | 57 | 60 on the page, 0 new, 6 matched a catalogue coin
-2026-11-28T05:49:54Z | shop | Guy Stuff | 6
