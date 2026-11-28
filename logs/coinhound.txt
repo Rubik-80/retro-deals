@@ -1,9 +1,9 @@
 # Coin Hound 2.63 refresh report
-Written 2026-11-28T17:02:37Z (29 Nov, 4:02 am Sydney) · refresh slice started 2026-11-28T16:53:36Z, took 542 s
-Totals: {"ebay_sold":85,"ebay_active":191,"gumtree":2,"facebook":0,"shops":1574,"cashconverters":141,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":0,"claude_removed":0,"alerts":7,"sold_prices":"790 coins, 3275 sales"}
-Time taken (seconds): searching 509 · pricing 3 · reading pages 3 · checks and alerts 19
-Last problem: gumtree (2020 5c): Error: 403 from https://www.gumtree.com.au/s-2020+5c/k0?sort=date (the site asked for a bot check – try again later)
-Stored: 15734 live · 26357 sold
+Written 2026-11-28T17:59:09Z (29 Nov, 4:59 am Sydney) · refresh slice started 2026-11-28T17:50:48Z, took 502 s
+Totals: {"ebay_sold":109,"ebay_active":187,"gumtree":3,"facebook":0,"shops":2025,"cashconverters":196,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":0,"claude_removed":0,"alerts":7}
+Time taken (seconds): searching 477 · pricing 3 · reading pages 2 · checks and alerts 19
+Last problem: gumtree (2024 5c): Error: 403 from https://www.gumtree.com.au/s-2024+5c/k0?sort=date (the site asked for a bot check – try again later)
+Stored: 15882 live · 26355 sold
 Sources on: ebay_sold, ebay_active, ebay_auctions, gumtree, facebook, cashconverters, shops, auction_houses, lloyds
 eBay: not paused
 eBay developer keys: none (reading eBay's pages)
@@ -13,7 +13,7 @@ Past-sales scan (gap-filler: coins with under 3 sales after the sold sweep): 385
 Linked collection: 1981 wanted, 642 owned, catalogue 2978
 Sold prices shared with the collection app: 790 coins, 3275 matched sales (375 coins with a confident price), last checked 2026-11-28T17:02:37.853Z
 eBay sales from the collection app: 1041 sales in its file (saved 2026-11-23T06:01:05.000Z), 1011 added
-Claude's checks: last applied 2026-11-28T17:02:16Z (file from 2026-11-27T19:39:16Z) – 0 applied, 0 removed, 0 corrected, 0 verified
+Claude's checks: last applied 2026-11-28T17:58:57Z (file from 2026-11-27T19:39:16Z) – 0 applied, 0 removed, 0 corrected, 0 verified
 
 ## Sold sweep
 Sold sweep (eBay sold listings, 240 a page): backfill finished 2026-11-22T01:05:21Z; pass 5 finished 2026-11-28T15:53:09Z · 278 pages read · 31,869 sales found, 13,264 new, 1,919 matched a catalogue coin · last error 2026-11-27T06:50:20Z: Australian decimal coins $30–$50 · page 2: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
@@ -41,16 +41,16 @@ Sales matched to catalogue coins (all sold prices, last 365 days): 790 of 2623 c
 Categories eBay offered on these pages: Cointraderjem (3372)
 
 ## This refresh: 16 steps, 2 with problems
-shops: 3/3 worked, 1574 kept
-cashconverters: 1/1 worked, 141 kept
+shops: 3/3 worked, 2025 kept
+cashconverters: 1/1 worked, 196 kept
 facebook: 3/3 worked, 0 kept
-gumtree: 1/3 worked, 2 kept
-ebay_active: 3/3 worked, 191 kept
-ebay_sold: 3/3 worked, 85 kept
+gumtree: 1/3 worked, 3 kept
+ebay_active: 3/3 worked, 187 kept
+ebay_sold: 3/3 worked, 109 kept
 
 ### Problems this refresh
-- gumtree | 2020 5c | Error: 403 from https://www.gumtree.com.au/s-2020+5c/k0?sort=date (the site asked for a bot check – try again later)
-- gumtree | 2018 5c | Error: 403 from https://www.gumtree.com.au/s-2018+5c/k0?sort=date (the site asked for a bot check – try again later)
+- gumtree | 2024 5c | Error: 403 from https://www.gumtree.com.au/s-2024+5c/k0?sort=date (the site asked for a bot check – try again later)
+- gumtree | 2021 5c | Error: 403 from https://www.gumtree.com.au/s-2021+5c/k0?sort=date (the site asked for a bot check – try again later)
 
 ## Shops: 66 on · 40 working · 6 read but nothing found · 0 no online shop · 0 failing · 0 website gone · 20 not read yet
 - Edlins (edlins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages (15 pages) · read 15 pages but found no priced products
@@ -67,17 +67,17 @@ ebay_sold: 3/3 worked, 85 kept
 - Cockatoo Coins (cockatoocoins.com.au): not read yet
 - Coins Australia (coinsaustralia.com.au): ok – 9 kept of 27 found, read through its site map, page by page (77 pages) · moved to https://www.coinsaustralia.com.au · last tried 2026-11-27T22:33:15Z · last worked 2026-11-27T22:33:15Z
 - Guardian Gold (guardian-gold.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages in the hidden browser (3 pages) · read 3 pages but found no priced products · read in the hidden browser
-      page: / 216294ch · h1 “Gold & Silver Bullion Dealers Australia” · $ amounts 2 · price elements 17 · buy buttons 0 · cards read 0 · classes menu-item×51 menu-item-type-post_type×28 menu-item-object-page×28 menu-item-type-custom×23 menu-item-object-custom×23 menu-item-has-children×8
-      page: /shop/ 346175ch · h1 “” · $ amounts 73 · price elements 108 · buy buttons 49 · cards read 0 · classes menu-item×51 product×50 type-product×50 has-post-thumbnail×50 product-type-simple×50 product-wrap×50
-      page: /product-category/gold/ 353350ch · h1 “Buy Gold Bullion Online in Australia” · $ amounts 66 · price elements 94 · buy buttons 50 · cards read 0 · classes menu-item×51 product×50 type-product×50 product_cat-gold×50 has-post-thumbnail×50 product-type-simple×50
+      page: / 215847ch · h1 “Gold & Silver Bullion Dealers Australia” · $ amounts 2 · price elements 17 · buy buttons 0 · cards read 0 · classes menu-item×51 menu-item-type-post_type×28 menu-item-object-page×28 menu-item-type-custom×23 menu-item-object-custom×23 menu-item-has-children×8
+      page: /shop/ 345480ch · h1 “” · $ amounts 73 · price elements 108 · buy buttons 49 · cards read 0 · classes menu-item×51 product×50 type-product×50 has-post-thumbnail×50 product-type-simple×50 product-wrap×50
+      page: /product-category/gold/ 352896ch · h1 “Buy Gold Bullion Online in Australia” · $ amounts 66 · price elements 94 · buy buttons 50 · cards read 0 · classes menu-item×51 product×50 type-product×50 product_cat-gold×50 has-post-thumbnail×50 product-type-simple×50
       page: /product-category/gold/buy-gold-cast-bars/: hidden browser: this refresh's pages are used up – more next refresh
       page: /product-category/gold/gold-coins/: hidden browser: this refresh's pages are used up – more next refresh
       page: /product-category/gold/buy-gold-minted-bars/: hidden browser: this refresh's pages are used up – more next refresh
       page: /product-category/silver/: hidden browser: this refresh's pages are used up – more next refresh
       page: /product-category/silver/silver-buy-silver-bars/: hidden browser: this refresh's pages are used up – more next refresh
       page: /product-category/silver/buy-silver-coins/: hidden browser: this refresh's pages are used up – more next refresh
-      page: /product-category/platinum/: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-11-28T16:55:21Z · last worked 2026-11-28T16:55:21Z
-- Guy Stuff (guystuff.com.au): ok – 6 kept of 72 found, read through browsing its pages in the hidden browser (4 pages) · read in the hidden browser · last tried 2026-11-28T16:55:36Z · last worked 2026-11-28T16:55:36Z
+      page: /product-category/platinum/: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-11-28T17:52:35Z · last worked 2026-11-28T17:52:35Z
+- Guy Stuff (guystuff.com.au): ok – 6 kept of 72 found, read through browsing its pages in the hidden browser (4 pages) · read in the hidden browser · last tried 2026-11-28T17:52:46Z · last worked 2026-11-28T17:52:46Z
 - Heritage Numismatics (heritagenumismatics.com.au): ok – 27 kept of 58 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · last tried 2026-11-28T14:56:41Z · last worked 2026-11-28T14:56:41Z
 - I.S. Wright (iswright.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages (3 pages) · read 3 pages but found no priced products · moved to https://www.iswright.com.au
       page: / 16412ch · h1 “” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0
@@ -98,7 +98,7 @@ ebay_sold: 3/3 worked, 85 kept
       page: /coin-accessories-and-catalogues/album-and-binder-pages/: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-11-28T14:53:15Z · last worked 2026-11-28T14:53:15Z
 - Sydney Coins & Jewellery (sydneycoins.com.au): ok – 128 kept of 164 found, read through its Shopify product feed · last tried 2026-11-28T15:56:07Z · last worked 2026-11-28T15:56:07Z
 - Town Hall Coins (townhallcoins.com): ok – 1568 kept of 2126 found, read through its Shopify product feed · last tried 2026-11-28T16:59:21Z · last worked 2026-11-28T16:59:21Z
-- Wynyard Coin Centre (wynyardcoins.com.au): ok – 2019 kept of 4575 found, read through its Shopify product feed · 1 stand-in price replaced from the product page, 4 left out until their page is read · last tried 2026-11-27T22:32:33Z · last worked 2026-11-27T22:32:33Z
+- Wynyard Coin Centre (wynyardcoins.com.au): ok – 2019 kept of 4572 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 5 left out until their page is read · last tried 2026-11-28T17:56:55Z · last worked 2026-11-28T17:56:55Z
 - John Platts Stamps & Coins (jpsnc.com.au): not read yet
 - Loose Change Coins (loosechangecoins.com.au): ok – 476 kept of 1043 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 28 left out until their page is read · last tried 2026-11-27T22:34:11Z · last worked 2026-11-27T22:34:11Z
 - Peter Strich Stamps & Coins (peterstrich.com.au): not read yet
@@ -577,27 +577,43 @@ ebay_sold: 3/3 worked, 85 kept
     id: shop:qmint.com:46b3f745c69551cc · key: 13iq4u6
     description read: Product Description Specifications Discover more treasure Buy the 2021 1/2oz Lunar Series III Year of the Ox Silver Coin, struck from 99.99% pure silver by The Perth Mint. Australian legal tender with a stunning zodiac Ox design. Buy the 2021 1/2oz Lunar Series III Year of the Ox Silver Coin, struck from 99.99% pure silver by The Perth Mint. Australian legal tender with a stunning zodiac Ox design. Category: Home / Shop / Elements / Silver / 2021 1/2oz Lunar Series III Year of the Ox Silver Coin.
 
-## Last 3 days by source (745 steps)
-- 44 shops: every step worked, 28945 kept
+## Last 3 days by source (761 steps)
+- 44 shops: every step worked, 30970 kept
 - auction:downies: 0/4 worked, 0 kept
     4× Error: page took too long to load
-- gumtree: 18/86 worked, 15 kept
+- gumtree: 19/89 worked, 18 kept
     2× Error: 403 from https://www.gumtree.com.au/s-1983+2c/k0?sort=date (the site asked for a bot check – try again later)
     2× Error: 403 from https://www.gumtree.com.au/s-1975+2c/k0?sort=date (the site asked for a bot check – try again later)
     2× Error: 403 from https://www.gumtree.com.au/s-1969+2c/k0?sort=date (the site asked for a bot check – try again later)
 - ebay_sold_sweep: 81/85 worked, 6771 kept
     4× eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-- ebay_active: 101/102 worked, 4813 kept
+- ebay_active: 104/105 worked, 5000 kept
     1× Error: eBay keeps sending its error page (it limits how fast one visitor can search) – pausing eBay for 30 minutes, until <time>
-- ebay_sold: 135/136 worked, 4968 kept
+- ebay_sold: 138/139 worked, 5077 kept
     1× Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-- cashconverters: 32/32 worked, 4229 kept
-- facebook: 92/92 worked, 19 kept
+- cashconverters: 33/33 worked, 4425 kept
+- facebook: 95/95 worked, 19 kept
 - auction:leski: 4/4 worked, 83 kept
 - lloyds: 4/4 worked, 0 kept
 - auction:noble: 4/4 worked, 0 kept
 
 ## Log, newest first (last 150 steps)
+2026-11-28T17:55:42Z | shop | Wynyard Coin Centre | 2019
+2026-11-28T17:54:07Z | cashconverters | coin categories | 196
+2026-11-28T17:53:41Z | facebook | 2024 5c | 0 | nothing found – page “(4) Facebook”, 3396k characters, 0 listing links, 0 listings in its data, 0 prices in its text – starts “2 unread chats 2 Number of unread notifications 2 Marketplace Search results Notify Me Create new listing Filters Kialla” – says “groups Kialla · 38 km Filters Notify Me No 
+2026-11-28T17:53:38Z | gumtree | 2024 5c | 0 | Error: 403 from https://www.gumtree.com.au/s-2024+5c/k0?sort=date (the site asked for a bot check – try again later)
+2026-11-28T17:53:25Z | ebay_active | 2024 5c | 65
+2026-11-28T17:53:14Z | ebay_sold | 2024 5c | 56
+2026-11-28T17:52:48Z | facebook | 2022 5c | 0 | nothing found – page “(4) Facebook”, 3399k characters, 0 listing links, 0 listings in its data, 0 prices in its text – starts “2 unread chats 2 Number of unread notifications 2 Marketplace Search results Notify Me Create new listing Filters Kialla” – says “groups Kialla · 38 km Filters Notify Me No 
+2026-11-28T17:52:45Z | gumtree | 2022 5c | 3
+2026-11-28T17:52:30Z | ebay_active | 2022 5c | 58
+2026-11-28T17:52:08Z | ebay_sold | 2022 5c | 25
+2026-11-28T17:51:41Z | facebook | 2021 5c | 0 | 1 found, none kept (not coins, or no price)
+2026-11-28T17:51:39Z | gumtree | 2021 5c | 0 | Error: 403 from https://www.gumtree.com.au/s-2021+5c/k0?sort=date (the site asked for a bot check – try again later)
+2026-11-28T17:51:22Z | ebay_active | 2021 5c | 64
+2026-11-28T17:50:57Z | ebay_sold | 2021 5c | 28
+2026-11-28T17:50:53Z | shop | Guy Stuff | 6
+2026-11-28T17:50:53Z | shop | Guardian Gold | 0
 2026-11-28T16:58:28Z | shop | Town Hall Coins | 1568
 2026-11-28T16:57:14Z | cashconverters | coin categories | 141
 2026-11-28T16:56:47Z | facebook | 2020 5c | 0 | nothing found – page “(3) Facebook”, 3412k characters, 0 listing links, 0 listings in its data, 0 prices in its text – starts “2 unread chats 2 Number of unread notifications 1 Marketplace Search results Notify Me Create new listing Filters Kialla” – says “groups Kialla · 38 km Filters Notify Me No 
@@ -732,19 +748,3 @@ ebay_sold: 3/3 worked, 85 kept
 2026-11-28T05:51:43Z | ebay_sold_sweep | Australian decimal coins $5–$7.50 · page 2 | 57 | 60 on the page, 0 new, 5 matched a catalogue coin · eBay repeated the last page (end of results)
 2026-11-28T05:50:49Z | ebay_sold_sweep | Australian decimal coins $5–$7.50 · page 1 | 57 | 60 on the page, 0 new, 6 matched a catalogue coin
 2026-11-28T05:49:54Z | shop | Guy Stuff | 6
-2026-11-28T05:49:54Z | shop | Guardian Gold | 0
-2026-11-28T05:49:54Z | ebay_sold_sweep | Australian decimal coins $3–$5 · page 2 | 57 | 60 on the page, 13 new, 6 matched a catalogue coin · eBay repeated the last page (end of results)
-2026-11-28T04:54:48Z | cashconverters | coin categories | 127
-2026-11-28T04:54:20Z | facebook | 2002 5c | 0 | 2 found, none kept (not coins, or no price)
-2026-11-28T04:54:17Z | gumtree | 2002 5c | 0 | Error: 403 from https://www.gumtree.com.au/s-2002+5c/k0?sort=date (the site asked for a bot check – try again later)
-2026-11-28T04:54:03Z | ebay_active | 2002 5c | 60
-2026-11-28T04:53:43Z | ebay_sold | 2002 5c | 6
-2026-11-28T04:53:15Z | facebook | 2001 5c | 0 | 1 found, none kept (not coins, or no price)
-2026-11-28T04:53:13Z | gumtree | 2001 5c | 0 | Error: 403 from https://www.gumtree.com.au/s-2001+5c/k0?sort=date (the site asked for a bot check – try again later)
-2026-11-28T04:52:58Z | ebay_active | 2001 5c | 64
-2026-11-28T04:52:37Z | ebay_sold | 2001 5c | 14
-2026-11-28T04:51:43Z | ebay_sold_sweep | Australian decimal coins $3–$5 · page 1 | 57 | 60 on the page, 1 new, 4 matched a catalogue coin
-2026-11-28T04:50:49Z | ebay_sold_sweep | Australian decimal coins $2–$3 · page 4 | 57 | 60 on the page, 0 new, 4 matched a catalogue coin · eBay repeated the last page (end of results)
-2026-11-28T04:49:53Z | shop | Guardian Gold | 0
-2026-11-28T04:49:53Z | shop | Prospect Stamps & Coins | 0
-2026-11-28T04:49:53Z | ebay_sold_sweep | Australian decimal coins $2–$3 · page 3 | 57 | 60 on the page, 21 new, 4 matched a catalogue coin
