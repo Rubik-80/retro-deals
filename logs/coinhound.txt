@@ -1,24 +1,24 @@
 # Coin Hound 2.65 refresh report
-Written 2026-11-29T11:58:10Z (29 Nov, 10:58 pm Sydney) · refresh slice started 2026-11-29T11:49:50Z, took 500 s
-Totals: {"ebay_sold_sweep":180,"shops":6,"ebay_sold":15,"ebay_active":97,"gumtree":0,"facebook":0,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":0,"claude_removed":0,"alerts":7}
-Time taken (seconds): searching 475 · pricing 3 · reading pages 3 · checks and alerts 19
-Last problem: gumtree (2008 10c): Error: 403 from https://www.gumtree.com.au/s-2008+10c/k0?sort=date (the site asked for a bot check – try again later)
-Stored: 17359 live · 26417 sold
+Written 2026-11-29T19:02:44Z (30 Nov, 6:02 am Sydney) · refresh slice started 2026-11-29T18:53:53Z, took 532 s
+Totals: {"ebay_sold":94,"ebay_active":147,"gumtree":0,"facebook":0,"shops":6,"cashconverters":130,"auction_houses":0,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":1,"claude_removed":0,"alerts":7,"sold_prices":"782 coins, 3263 sales"}
+Time taken (seconds): searching 491 · pricing 3 · reading pages 3 · checks and alerts 23
+Last problem: auction:downies (Downies Auctions): Error: page took too long to load
+Stored: 17679 live · 26714 sold
 Sources on: ebay_sold, ebay_active, ebay_auctions, gumtree, facebook, cashconverters, shops, auction_houses, lloyds
 eBay: not paused
 eBay developer keys: none (reading eBay's pages)
 Quick checks: every 30 min · last none yet
-Sold sweep (eBay sold listings, 240 a page): backfill finished 2026-11-22T01:05:21Z; pass 6: 11 of 20 searches done, 9 left · 304 pages read · 33,489 sales found, 13,399 new, 2,115 matched a catalogue coin · last error 2026-11-27T06:50:20Z: Australian decimal coins $30–$50 · page 2: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+Sold sweep (eBay sold listings, 240 a page): backfill finished 2026-11-22T01:05:21Z; pass 6 finished 2026-11-29T17:52:06Z · 316 pages read · 35,130 sales found, 13,706 new, 2,219 matched a catalogue coin · last error 2026-11-29T16:50:39Z: Coins, notes & bullion “australian bullion” · page 1: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
 Past-sales scan (gap-filler: coins with under 3 sales after the sold sweep): 380 of 3161 searches done, 16947 sales found (started 2026-11-22T01:05:28.346Z)
 Linked collection: 1939 wanted, 684 owned, catalogue 2978
-Sold prices shared with the collection app: 788 coins, 3273 matched sales (374 coins with a confident price), last checked 2026-11-29T08:58:59.536Z
+Sold prices shared with the collection app: 782 coins, 3263 matched sales (375 coins with a confident price), last checked 2026-11-29T19:02:44.716Z
 eBay sales from the collection app: 1041 sales in its file (saved 2026-11-23T06:01:05.000Z), 1011 added
-Claude's checks: last applied 2026-11-29T11:57:57Z (file from 2026-11-28T19:39:29Z) – 0 applied, 0 removed, 0 corrected, 0 verified
+Claude's checks: last applied 2026-11-29T19:02:16Z (file from 2026-11-28T19:39:29Z) – 1 applied, 0 removed, 0 corrected, 1 verified
 
 ## Sold sweep
-Sold sweep (eBay sold listings, 240 a page): backfill finished 2026-11-22T01:05:21Z; pass 6: 11 of 20 searches done, 9 left · 304 pages read · 33,489 sales found, 13,399 new, 2,115 matched a catalogue coin · last error 2026-11-27T06:50:20Z: Australian decimal coins $30–$50 · page 2: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+Sold sweep (eBay sold listings, 240 a page): backfill finished 2026-11-22T01:05:21Z; pass 6 finished 2026-11-29T17:52:06Z · 316 pages read · 35,130 sales found, 13,706 new, 2,219 matched a catalogue coin · last error 2026-11-29T16:50:39Z: Coins, notes & bullion “australian bullion” · page 1: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
 Fast backfill (charging and on Wi-Fi, app open): not running · last 2026-11-21T23:40:40Z · stopped: conditions · 4 pages this session
-Sales matched to catalogue coins (all sold prices, last 365 days): 788 of 2623 catalogue coins have matched sales (3273 sales); 294 have 3 or more, 374 a confident price
+Sales matched to catalogue coins (all sold prices, last 365 days): 782 of 2623 catalogue coins have matched sales (3263 sales); 293 have 3 or more, 375 a confident price
 - Australian decimal coins $0–$1: ? results · 2 pages · 132 sales, 52 new, 16 matched (12%) · eBay repeated the last page (end of results) · newest sale 2026-11-29
 - Australian decimal coins $1–$1.50: ? results · 3 pages · 198 sales, 19 new, 35 matched (18%) · eBay repeated the last page (end of results) · newest sale 2026-11-29
 - Australian decimal coins $1.50–$2: ? results · 2 pages · 132 sales, 0 new, 28 matched (21%) · eBay repeated the last page (end of results) · newest sale 2026-11-29
@@ -30,27 +30,30 @@ Sales matched to catalogue coins (all sold prices, last 365 days): 788 of 2623 c
 - Australian decimal coins $15–$20: ? results · 2 pages · 120 sales, 12 new, 8 matched (7%) · eBay repeated the last page (end of results) · newest sale 2026-11-29
 - Australian decimal coins $20–$30: ? results · 2 pages · 120 sales, 0 new, 7 matched (6%) · eBay repeated the last page (end of results) · newest sale 2026-11-29
 - Australian decimal coins $30–$50: ? results · 2 pages · 120 sales, 0 new, 8 matched (7%) · eBay repeated the last page (end of results) · newest sale 2026-11-29
-- Australian decimal coins $50–$100: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1 · newest sale 2026-11-28
-- Australian decimal coins $100–$250: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1 · newest sale 2026-11-28
-- Australian decimal coins $250+: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1 · newest sale 2026-11-28
-- Mint & proof sets “australia”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1 · newest sale 2026-11-28
-- Mint & proof sets “australian”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1 · newest sale 2026-11-29
-- Coins, notes & bullion “australian banknote”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1 · newest sale 2026-11-28
-- Coins, notes & bullion “australia note polymer”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1 · newest sale 2026-11-28
-- Coins, notes & bullion “perth mint”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1 · newest sale 2026-11-29
-- Coins, notes & bullion “australian bullion”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1 · newest sale 2026-11-29
+- Australian decimal coins $50–$100: ? results · 2 pages · 120 sales, 4 new, 8 matched (7%) · eBay repeated the last page (end of results) · newest sale 2026-11-29
+- Australian decimal coins $100–$250: ? results · 2 pages · 120 sales, 2 new, 6 matched (5%) · eBay repeated the last page (end of results) · newest sale 2026-11-29
+- Australian decimal coins $250+: ? results · 2 pages · 120 sales, 0 new, 6 matched (5%) · eBay repeated the last page (end of results) · newest sale 2026-11-29
+- Mint & proof sets “australia”: 857 results · 1 pages · 208 sales, 11 new, 37 matched (18%) · reached sales already stored (before 2026-11-27) · newest sale 2026-11-30
+- Mint & proof sets “australian”: ? results · 1 pages · 199 sales, 4 new, 37 matched (19%) · reached sales already stored (before 2026-11-28) · newest sale 2026-11-30
+- Coins, notes & bullion “australian banknote”: ? results · 1 pages · 233 sales, 209 new, 1 matched (0%) · reached sales already stored (before 2026-11-27) · newest sale 2026-11-30
+- Coins, notes & bullion “australia note polymer”: 898 results · 1 pages · 211 sales, 7 new, 1 matched (0%) · reached sales already stored (before 2026-11-27) · newest sale 2026-11-29
+- Coins, notes & bullion “perth mint”: ? results · 1 pages · 211 sales, 28 new, 3 matched (1%) · reached sales already stored (before 2026-11-28) · newest sale 2026-11-29
+- Coins, notes & bullion “australian bullion”: ? results · 1 pages · 219 sales, 42 new, 5 matched (2%) · reached sales already stored (before 2026-11-28) · newest sale 2026-11-29
 Categories eBay offered on these pages: Cointraderjem (3372)
 
-## This refresh: 13 steps, 1 with problems
-facebook: 2/2 worked, 0 kept
-gumtree: 1/2 worked, 0 kept
-ebay_active: 2/2 worked, 97 kept
-ebay_sold: 2/2 worked, 15 kept
-ebay_sold_sweep: 3/3 worked, 168 kept
+## This refresh: 16 steps, 3 with problems
+auction:downies: 0/1 worked, 0 kept
+cashconverters: 1/1 worked, 130 kept
+facebook: 3/3 worked, 0 kept
+gumtree: 1/3 worked, 0 kept
+ebay_active: 3/3 worked, 147 kept
+ebay_sold: 3/3 worked, 94 kept
 shops: 2/2 worked, 6 kept
 
 ### Problems this refresh
-- gumtree | 2008 10c | Error: 403 from https://www.gumtree.com.au/s-2008+10c/k0?sort=date (the site asked for a bot check – try again later)
+- auction:downies | Downies Auctions | Error: page took too long to load
+- gumtree | 2026 10c | Error: 403 from https://www.gumtree.com.au/s-2026+10c/k0?sort=date (the site asked for a bot check – try again later)
+- gumtree | 2020 10c | Error: 403 from https://www.gumtree.com.au/s-2020+10c/k0?sort=date (the site asked for a bot check – try again later)
 
 ## Shops: 52 on · 30 working · 4 read but nothing found · 0 no online shop · 0 failing · 0 website gone · 18 not read yet
 - Edlins (edlins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages (15 pages) · read 15 pages but found no priced products
@@ -66,7 +69,7 @@ shops: 2/2 worked, 6 kept
       page: /?page_id=686 32703ch · h1 “Contact Information” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 menu-item-623×1 menu-item-home×1 · last tried 2026-11-27T22:27:54Z · last worked 2026-11-27T22:27:54Z
 - Cockatoo Coins (cockatoocoins.com.au): not read yet
 - Coins Australia (coinsaustralia.com.au): ok – 2 kept of 6 found, read through its site map, page by page (6 pages) · moved to https://www.coinsaustralia.com.au · last tried 2026-11-28T18:58:54Z · last worked 2026-11-28T18:58:54Z
-- Guy Stuff (guystuff.com.au): ok – 6 kept of 72 found, read through browsing its pages in the hidden browser (4 pages) · read in the hidden browser · last tried 2026-11-29T11:51:11Z · last worked 2026-11-29T11:51:11Z
+- Guy Stuff (guystuff.com.au): ok – 6 kept of 72 found, read through browsing its pages in the hidden browser (4 pages) · read in the hidden browser · last tried 2026-11-29T18:55:42Z · last worked 2026-11-29T18:55:42Z
 - Heritage Numismatics (heritagenumismatics.com.au): ok – 27 kept of 58 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · last tried 2026-11-28T14:56:41Z · last worked 2026-11-28T14:56:41Z
 - I.S. Wright (iswright.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages (3 pages) · read 3 pages but found no priced products · moved to https://www.iswright.com.au
       page: / 16412ch · h1 “” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0
@@ -75,16 +78,16 @@ shops: 2/2 worked, 6 kept
 - Newcastle Coins (newcastlecoins.com.au): ok – 0 kept of 43 found, read through browsing its pages (40 pages) · 43 priced products found, none kept (not Australian coins, or filtered out) · last tried 2026-11-27T22:31:00Z · last worked 2026-11-27T22:31:00Z
 - Online Coins & Collectables (onlinecoinsandcollectables.com.au): ok – 377 kept of 4489 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · moved to https://www.onlinecoinsandcollectables.com.au · last tried 2026-11-28T14:57:50Z · last worked 2026-11-28T14:57:50Z
 - Prospect Stamps & Coins (prospectstampsandcoins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages in the hidden browser (3 pages) · read 3 pages but found no priced products · read in the hidden browser
-      page: / 283503ch · h1 “Categories” · $ amounts 46 · price elements 164 · buy buttons 0 · cards read 0 · classes ty-menu__item×138 ty-menu__item-link×138 cm-menu-item-responsive×136 ty-menu__submenu-item-header×128 ty-menu__item-link--vertical×128 ty-price-num×56
-      page: /top-menu/help/product-limits.html 70195ch · h1 “Product Limits” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
-      page: /top-menu/shop-location.html 69476ch · h1 “Shop Location” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
+      page: / 283285ch · h1 “Categories” · $ amounts 46 · price elements 164 · buy buttons 0 · cards read 0 · classes ty-menu__item×138 ty-menu__item-link×138 cm-menu-item-responsive×136 ty-menu__submenu-item-header×128 ty-menu__item-link--vertical×128 ty-price-num×56
+      page: /top-menu/help/product-limits.html 70233ch · h1 “Product Limits” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
+      page: /top-menu/shop-location.html 69473ch · h1 “Shop Location” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
       page: /index.php?dispatch=product_features.compare: hidden browser: this refresh's pages are used up – more next refresh
       page: /coin-accessories-and-catalogues/album-and-binder-pages/renniks-premier-australia-two-dollar-2-coin-album.html: hidden browser: this refresh's pages are used up – more next refresh
       page: /stamp-accessories-and-catalogues/stamp-catalogues/renniks-stamps-of-australia-18th-edition-the-stamp-collector-reference-stamp-catalogue.html: hidden browser: this refresh's pages are used up – more next refresh
       page: /the-perth-mint/2012-products/: hidden browser: this refresh's pages are used up – more next refresh
       page: /coin-accessories-and-catalogues/: hidden browser: this refresh's pages are used up – more next refresh
       page: /coin-accessories-and-catalogues/australian-coin-size-guide/: hidden browser: this refresh's pages are used up – more next refresh
-      page: /coin-accessories-and-catalogues/album-and-binder-pages/: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-11-29T11:51:05Z · last worked 2026-11-29T11:51:05Z
+      page: /coin-accessories-and-catalogues/album-and-binder-pages/: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-11-29T18:55:25Z · last worked 2026-11-29T18:55:25Z
 - Sydney Coins & Jewellery (sydneycoins.com.au): ok – 128 kept of 164 found, read through its Shopify product feed · last tried 2026-11-28T15:56:07Z · last worked 2026-11-28T15:56:07Z
 - Town Hall Coins (townhallcoins.com): ok – 1568 kept of 2126 found, read through its Shopify product feed · last tried 2026-11-28T16:59:21Z · last worked 2026-11-28T16:59:21Z
 - Wynyard Coin Centre (wynyardcoins.com.au): ok – 2019 kept of 4572 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 5 left out until their page is read · last tried 2026-11-28T17:56:55Z · last worked 2026-11-28T17:56:55Z
@@ -142,6 +145,8 @@ shops: 2/2 worked, 6 kept
 - 58% under | $5 vs usual $11.9, 6 sales, medium | 50c 2019 International Year of Indigenous Languages UNC | shop:Wynyard Coin Centre | read as: coin 2019 50c unc | AI: coin base  (1) 50c 2019 International Year of Indigenous Languages UNC | price not confirmed | https://wynyardcoins.com.au/products/50c-2019-international-year-of-indigenous-languages-unc-1
     id: shop:wynyardcoins.com.au:40816849518760 · key: 1srqch9 · Claude: verified 2026-11-27
     description read: Uncirculated condition.
+- 57% under | $45.95 vs usual $105.95, 2 sales, low | 2021 Australian 10c Proof Coin PCGS PR69DCAM | ebay | read as: coin 2021 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198481823138
+    id: ebay:198481823138 · key: voemgq
 - 56% under | $44.95 vs usual $100.95, 4 sales, medium | 2008 5c Australian Proof Coin PCGS PR68DCAM | ebay | read as: coin 2008 5c proof | AI: coin base  (1) 2008 5c proof, PCGS PR68DCAM | price not confirmed | https://www.ebay.com.au/itm/357074275842
     id: ebay:357074275842 · key: pc0hgg · Claude: verified 2026-11-28
 - 54% under | $5.5 vs usual $11.9, 6 sales, medium | 2019 50c International Year of Indigenous Languages Uncirculated Coin | shop:Southern Cross Coins | read as: coin 2019 50c unc | AI: coin base  (1) 2019 50c Indigenous Languages unc | price not confirmed | https://southerncrosscoins.com.au/product/2019-50c-international-year-of-indigenous-languages-uncirculated-coin/
@@ -155,9 +160,6 @@ shops: 2/2 worked, 6 kept
     description read: 2022 20c Diary of a Wombat: 20th Anniversary – Coloured Uncirculated Celebrate 20 years of one of Australia’s most cherished children’s stories with the 2022 "Diary of a Wombat" commemorative coin. Key Features and Specifications Year of Issue: 2022 Theme: 20th Anniversary of Diary of a Wombat Denomination: 20c Design: Features a vibrant coloured illustration of Mothball the wombat from the original book. Composition: Cupro-Nickel Finish: Coloured Uncirculated Legal Tender: Official Australian 20c coin. Condition Note: Uncirculated Quality: The coin is in pristine uncirculated condition, featuring bright colours and sharp struck details. 2022 20c Diary of a Wombat: 20th Anniversary – Coloure
 - 50% under | $37.8 vs usual $75, 2 sales, low | 2009 10c Australian Proof Coin PCGS PR69DCAM | ebay | read as: coin 2009 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/156481745679
     id: ebay:156481745679 · key: 1omrt80
-- 48% under | $55 vs usual $105.95, 2 sales, low | 2021 Australia 10 Cent Coin PCGS PR69DCAM #8212 | shop:Tasmanian Numismatics | read as: coin 2021 10c proof | AI: coin base  (1) 2021 Australia 10 Cent Coin PCGS PR69DCAM #8212 | price not confirmed | https://tasmaniannumismatics.com.au/product/2021-australia-10-cent-coin-pcgs-pr69dcam-8212/
-    id: shop:tasmaniannumismatics.com.au:39289 · key: 1uxuifa · Claude: verified 2026-11-27
-    description read: Graded by PCGS and is covered by their guarantee of grade and authenticity for life..
 - 47% under | $10 vs usual $19, 3 sales, low | 2007 20c Year of The Surf Lifesaver PNC | shop:Town Hall Coins | read as: pnc 2007 20c | AI: pnc base  (1) 2007 20c Year of The Surf Lifesaver PNC | price not confirmed | https://townhallcoins.com/products/2007-20c-year-of-the-surf-lifesaver-pnc
     id: shop:townhallcoins.com:46862596866288 · key: 1ou00o8 · Claude: verified 2026-11-27
 - 47% under | $12 vs usual $22.5, 2 sales, low | 2015 $1 ANZAC Centenary 'M' Counterstamp Uncirculated Coin | shop:Town Hall Coins | read as: coin 2015 $1 M mintmark unc | AI: coin base  (1) 2015 $1 ANZAC Centenary M counterstamp unc | price confirmed | https://townhallcoins.com/products/2015-1-anzac-centenary-m-counterstamp-uncirculated-coin
@@ -183,10 +185,11 @@ shops: 2/2 worked, 6 kept
 - 42% under | $17 vs usual $29.45, 2 sales, low | 2025 Australia 50c Christmas Festive Florals Uncirculated Coloured Coin – Yellow | shop:Tasmanian Numismatics | read as: coin 2025 50c unc | AI: coin base  (1) 2025 Australia 50c Christmas Festive Florals Uncirculated Coloured Coin – Yellow | price not confirmed | https://tasmaniannumismatics.com.au/product/2025-australia-50c-christmas-festive-florals-uncirculated-coloured-coin-yellow/
     id: shop:tasmaniannumismatics.com.au:74466 · key: 37hxdt · Claude: verified 2026-11-27
     description read: 2025 Australia 50c Christmas Festive Florals Uncirculated Coloured Coin – Yellow. A number of native Australian plants that flower in December each year have traditionally been seen as heralds of the Christmas season. One of these is the elegant Queensland Christmas orchid – Calanthe triplicata, which the Royal Australian Mint celebrates with this stunning 2025 50c Coloured Uncirculated Coin, the seventh release in the Mint’s ongoing Christmas coin program.. Australian legal tender.. Minted in CuNi to uncirculated finish..
+- 42% under | $55 vs usual $95, 2 sales, low | 2021 Australia 10 Cent Coin PCGS PR69DCAM #8212 | shop:Tasmanian Numismatics | read as: coin 2021 10c proof | AI: coin base  (1) 2021 Australia 10 Cent Coin PCGS PR69DCAM #8212 | price not confirmed | https://tasmaniannumismatics.com.au/product/2021-australia-10-cent-coin-pcgs-pr69dcam-8212/
+    id: shop:tasmaniannumismatics.com.au:39289 · key: 1uxuifa · Claude: verified 2026-11-27
+    description read: Graded by PCGS and is covered by their guarantee of grade and authenticity for life..
 - 42% under | $10 vs usual $17.23, 3 sales, low | Australia 2013 Parliament House 25th Anniversary 20c UNC Coin Carded | shop:Max Stern & Co | read as: coin 2013 20c unc | AI: coin base  (1) 2013 20c Parliament House 25th anniversary carded unc | price not confirmed | https://www.maxstern.com.au/australia-2013-parliament-house-25th-anniversary-2
     id: shop:maxstern.com.au:bf5e24a6c3f56dfa · key: w8l6yw · Claude: verified 2026-11-27
-- 42% under | $15.7 vs usual $27, 2 sales, low | 2026 Coin Year Set - $2, $1, 50c, 20c, 10c & 5c Coins RAM rolls | ebay | read as: set 2026 $2 unc | AI: set base  (1) 2026 six-coin year set 5c-$2 taken from RAM rolls - a set, not a roll | price not confirmed | https://www.ebay.com.au/itm/278338852034
-    id: ebay:278338852034 · key: 1f95fig · Claude: corrected 2026-11-28
 - 42% under | $55 vs usual $94, 3 sales, low | 2000 Australia 20c Coin PCGS PR69DCAM #6380 | shop:Tasmanian Numismatics | read as: coin 2000 20c proof | AI: coin base  (1) 2000 Australia 20c Coin PCGS PR69DCAM #6380 | price not confirmed | https://tasmaniannumismatics.com.au/product/2000-australia-20c-coin-pcgs-pr69dcam-6380/
     id: shop:tasmaniannumismatics.com.au:38055 · key: m43mpa · Claude: verified 2026-11-27
     description read: Graded by PCGS and is covered by their guarantee of grade and authenticity for life.. ** Please note that the image is for illustration purposes as there may be more than one coin available at this grade and the coin serial number may also vary**.
@@ -341,6 +344,8 @@ shops: 2/2 worked, 6 kept
     id: ebay:156820050476 · key: gfk4rv · Claude: verified 2026-11-28
 - 25% under | $29 vs usual $38.5 (melt $7.06), 3 sales, low | 2015 10c Australian Koala 1/10oz Silver Coin | shop:Town Hall Coins | read as: coin 2015 10c 0.1oz silver | AI: bullion_coin silver 0.1 (1) 2015 Perth Mint Koala 1/10oz silver bullion coin | price not confirmed | https://townhallcoins.com/products/2015-10c-australian-koala-1-10oz-silver-coin
     id: shop:townhallcoins.com:46862555939056 · key: fu8ond · Claude: corrected 2026-11-27
+- 25% under | $80 vs usual $105.95, 2 sales, low | 2021 Australian 10c Silver Decimal Proof PCGS - PR69DCAM- Silver | ebay | read as: coin 2021 10c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117036870010
+    id: ebay:117036870010 · key: qq8wd0
 - 24% under | $30 vs usual $39.45, 3 sales, low | 2026 $2 The Last Post C Mintmark Coloured Unc Card | shop:Coins & Collectables Victoria | read as: coin 2026 $2 C mintmark unc | AI: coin base  (1) 2026 $2 Last Post coloured C mintmark unc | price not confirmed | https://collectablesemporium.au/products/2026-2-the-last-post-c-mintmark-coloured-unc-card
     id: shop:coinsandcollectables.com.au:68006469370101 · key: fs96m4 · Claude: verified 2026-11-27
     description read: This striking $2 coloured coin commemorates the Last Post, and the Australian soldiers who have made the ultimate sacrifice in service of their country.
@@ -516,33 +521,127 @@ shops: 2/2 worked, 6 kept
 - 11% under | $95 vs usual $106.95, 4 sales, medium | 1966 Australia 10c Coin PCGS PR68DCAM #6777 | shop:Tasmanian Numismatics | read as: coin 1966 10c proof | AI: coin base  (1) 1966 10c proof PCGS PR68DCAM | price not confirmed | https://tasmaniannumismatics.com.au/product/1966-australia-10c-coin-pcgs-pr68dcam-6777/
     id: shop:tasmaniannumismatics.com.au:37714 · key: 1h7xpkn · Claude: verified 2026-11-27
     description read: Graded by PCGS and is covered by their guarantee of grade and authenticity for life..
-- 11% under | $20 vs usual $22.45, 4 sales, medium | 2012 20c Australia Remembers Merchant Navy Uncirculated Coin | shop:Coin City | read as: coin 2012 20c unc | AI: coin base  (1) 2012 20c Australia Remembers Merchant Navy Uncirculated Coin | price not confirmed | https://coincity.com.au/products/2012-20c-australia-remembers-merchant-navy-uncirculated-coin
-    id: shop:coincity.com.au:47817426534721 · key: r7gmeg · Claude: verified 2026-11-27
-    description read: 2012 20c Australia Remembers – Merchant Navy Unc Coin in CardThe Australia Remembers series recognises those who made beyond the battlefields in 2012, it pays tribute to the Australian Merchant Navy who have played an essential role in supporting Australian forces.Merchant mariners are a country’s l This ship was one of 6 River Class Vessels to serve from 1943 to 1947.This coin is presented in a blister with the now traditional poppy adorned card.The Merchant Mariners have similar numbers to the Nursing and National Serviceman and are equally passionate about their history.Denomination : 20cFin
 
 ## Needs checking: 0 listings held back as too cheap to be real
 
-## Last 3 days by source (975 steps)
-- 44 shops: every step worked, 25748 kept
-- auction:downies: 0/5 worked, 0 kept
-    5× Error: page took too long to load
-- gumtree: 34/140 worked, 22 kept
+## Last 3 days by source (1038 steps)
+- 44 shops: every step worked, 25777 kept
+- auction:downies: 0/6 worked, 0 kept
+    6× Error: page took too long to load
+- gumtree: 38/149 worked, 26 kept
     3× Error: 403 from https://www.gumtree.com.au/s-1995+10c/k0?sort=date (the site asked for a bot check – try again later)
     2× Error: 403 from https://www.gumtree.com.au/s-2001+10c/k0?sort=date (the site asked for a bot check – try again later)
     2× Error: 403 from https://www.gumtree.com.au/s-1966+10c/k0?sort=date (the site asked for a bot check – try again later)
-- ebay_sold_sweep: 103/106 worked, 7391 kept
-    3× eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-- ebay_sold: 145/146 worked, 2832 kept
-    1× Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-- ebay_active: 159/160 worked, 7500 kept
+- ebay_sold_sweep: 115/120 worked, 8856 kept
+    5× eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+- ebay_active: 162/166 worked, 7884 kept
+    3× Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
     1× Error: eBay keeps sending its error page (it limits how fast one visitor can search) – pausing eBay for 30 minutes, until <time>
-- facebook: 148/148 worked, 27 kept
-- cashconverters: 45/45 worked, 5871 kept
+- ebay_sold: 151/154 worked, 3181 kept
+    2× Error: eBay keeps sending its error page (it limits how fast one visitor can search) – pausing eBay for 30 minutes, until <time>
+    1× Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+- cashconverters: 50/50 worked, 6966 kept
+- facebook: 157/157 worked, 30 kept
+- collection: 1/1 worked, 0 kept
 - auction:noble: 6/6 worked, 0 kept
 - lloyds: 6/6 worked, 0 kept
 - auction:leski: 5/5 worked, 83 kept
 
 ## Log, newest first (last 150 steps)
+2026-11-29T18:58:50Z | auction:downies | Downies Auctions | 0 | Error: page took too long to load
+2026-11-29T18:57:23Z | cashconverters | coin categories | 130
+2026-11-29T18:56:53Z | facebook | 2026 10c | 0 | 21 found, none kept (not coins, or no price)
+2026-11-29T18:56:50Z | gumtree | 2026 10c | 0 | Error: 403 from https://www.gumtree.com.au/s-2026+10c/k0?sort=date (the site asked for a bot check – try again later)
+2026-11-29T18:56:37Z | ebay_active | 2026 10c | 47
+2026-11-29T18:56:19Z | ebay_sold | 2026 10c | 56
+2026-11-29T18:55:47Z | facebook | 2021 10c | 0 | 29 found, none kept (not coins, or no price)
+2026-11-29T18:55:45Z | gumtree | 2021 10c | 0
+2026-11-29T18:55:35Z | ebay_active | 2021 10c | 50
+2026-11-29T18:55:18Z | ebay_sold | 2021 10c | 22
+2026-11-29T18:54:36Z | facebook | 2020 10c | 0 | 23 found, none kept (not coins, or no price)
+2026-11-29T18:54:34Z | gumtree | 2020 10c | 0 | Error: 403 from https://www.gumtree.com.au/s-2020+10c/k0?sort=date (the site asked for a bot check – try again later)
+2026-11-29T18:54:21Z | ebay_active | 2020 10c | 50
+2026-11-29T18:54:02Z | ebay_sold | 2020 10c | 16
+2026-11-29T18:53:58Z | shop | Guy Stuff | 6
+2026-11-29T18:53:58Z | shop | Prospect Stamps & Coins | 0
+2026-11-29T17:55:29Z | cashconverters | coin categories | 205
+2026-11-29T17:55:00Z | facebook | 2019 10c | 2
+2026-11-29T17:54:57Z | gumtree | 2019 10c | 2
+2026-11-29T17:54:46Z | ebay_active | 2019 10c | 48
+2026-11-29T17:54:37Z | ebay_sold | 2019 10c | 51
+2026-11-29T17:54:14Z | facebook | 2018 10c | 0 | 39 found, none kept (not coins, or no price)
+2026-11-29T17:54:11Z | gumtree | 2018 10c | 0 | Error: 403 from https://www.gumtree.com.au/s-2018+10c/k0?sort=date (the site asked for a bot check – try again later)
+2026-11-29T17:54:00Z | ebay_active | 2018 10c | 50
+2026-11-29T17:53:48Z | ebay_sold | 2018 10c | 20
+2026-11-29T17:53:37Z | ebay_active | 2017 10c | 47
+2026-11-29T17:53:24Z | ebay_sold | 2017 10c | 14
+2026-11-29T17:53:13Z | ebay_active | 2016 10c | 50
+2026-11-29T17:53:01Z | ebay_sold | 2016 10c | 102
+2026-11-29T17:52:44Z | ebay_active | 2015 10c | 30
+2026-11-29T17:52:28Z | ebay_sold | 2015 10c | 22
+2026-11-29T17:52:08Z | ebay_active | 2014 10c | 36
+2026-11-29T17:51:46Z | shop | Guy Stuff | 6
+2026-11-29T17:51:46Z | shop | Prospect Stamps & Coins | 0
+2026-11-29T17:51:46Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 1 | 175 | 219 on the page, 42 new, 5 matched a catalogue coin · reached sales already stored (before 2026-11-28)
+2026-11-29T16:53:34Z | cashconverters | coin categories | 182
+2026-11-29T16:53:08Z | facebook | 2017 10c | 0 | 22 found, none kept (not coins, or no price)
+2026-11-29T16:53:05Z | gumtree | 2017 10c | 0 | 5 found, none kept (not coins, or no price)
+2026-11-29T16:52:42Z | facebook | 2016 10c | 0 | 46 found, none kept (not coins, or no price)
+2026-11-29T16:52:39Z | gumtree | 2016 10c | 0 | Error: 403 from https://www.gumtree.com.au/s-2016+10c/k0?sort=date (the site asked for a bot check – try again later)
+2026-11-29T16:51:59Z | ebay_sold | 2015 10c | 0 | Error: eBay keeps sending its error page (it limits how fast one visitor can search) – pausing eBay for 30 minutes, until 4:22 am
+2026-11-29T16:50:56Z | ebay_active | 2014 10c | 0 | Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+2026-11-29T16:50:39Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 1 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+2026-11-29T16:49:43Z | shop | Guy Stuff | 6
+2026-11-29T16:49:43Z | shop | Prospect Stamps & Coins | 0
+2026-11-29T16:49:43Z | ebay_sold_sweep | Coins, notes & bullion “perth mint” · page 1 | 177 | 211 on the page, 28 new, 3 matched a catalogue coin · reached sales already stored (before 2026-11-28)
+2026-11-29T15:53:23Z | cashconverters | coin categories | 206
+2026-11-29T15:52:57Z | facebook | 2015 10c | 0 | 27 found, none kept (not coins, or no price)
+2026-11-29T15:52:55Z | gumtree | 2015 10c | 0 | Error: 403 from https://www.gumtree.com.au/s-2015+10c/k0?sort=date (the site asked for a bot check – try again later)
+2026-11-29T15:52:25Z | ebay_sold | 2015 10c | 0 | Error: eBay keeps sending its error page (it limits how fast one visitor can search) – pausing eBay for 30 minutes, until 3:22 am
+2026-11-29T15:51:04Z | ebay_active | 2014 10c | 0 | Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+2026-11-29T15:50:45Z | ebay_sold_sweep | Coins, notes & bullion “perth mint” · page 1 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+2026-11-29T15:49:49Z | shop | Guy Stuff | 6
+2026-11-29T15:49:49Z | shop | Prospect Stamps & Coins | 0
+2026-11-29T15:49:49Z | ebay_sold_sweep | Coins, notes & bullion “australia note polymer” · page 1 | 201 | 211 on the page, 7 new, 1 matched a catalogue coin · reached sales already stored (before 2026-11-27)
+2026-11-29T15:49:45Z | collection | 1939 wanted, 684 owned | 0
+2026-11-29T14:54:52Z | cashconverters | coin categories | 175
+2026-11-29T14:54:23Z | facebook | 2014 10c | 0 | 28 found, none kept (not coins, or no price)
+2026-11-29T14:54:22Z | gumtree | 2014 10c | 0 | Error: 403 from https://www.gumtree.com.au/s-2014+10c/k0?sort=date (the site asked for a bot check – try again later)
+2026-11-29T14:53:15Z | ebay_active | 2014 10c | 0 | Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+2026-11-29T14:52:57Z | ebay_sold | 2014 10c | 10
+2026-11-29T14:52:04Z | ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 1 | 215 | 233 on the page, 209 new, 1 matched a catalogue coin · reached sales already stored (before 2026-11-27)
+2026-11-29T14:51:14Z | ebay_sold_sweep | Mint & proof sets “australian” · page 1 | 185 | 199 on the page, 4 new, 37 matched a catalogue coin · reached sales already stored (before 2026-11-28)
+2026-11-29T14:50:06Z | shop | Guy Stuff | 6
+2026-11-29T14:50:06Z | shop | Prospect Stamps & Coins | 0
+2026-11-29T14:50:06Z | ebay_sold_sweep | Mint & proof sets “australia” · page 1 | 181 | 208 on the page, 11 new, 37 matched a catalogue coin · reached sales already stored (before 2026-11-27)
+2026-11-29T13:57:20Z | cashconverters | coin categories | 191
+2026-11-29T13:56:53Z | facebook | 2013 10c | 1
+2026-11-29T13:56:50Z | gumtree | 2013 10c | 1
+2026-11-29T13:56:36Z | ebay_active | 2013 10c | 34
+2026-11-29T13:56:21Z | ebay_sold | 2013 10c | 23
+2026-11-29T13:55:53Z | facebook | 2012 10c | 0 | 29 found, none kept (not coins, or no price)
+2026-11-29T13:55:51Z | gumtree | 2012 10c | 0 | Error: 403 from https://www.gumtree.com.au/s-2012+10c/k0?sort=date (the site asked for a bot check – try again later)
+2026-11-29T13:55:36Z | ebay_active | 2012 10c | 49
+2026-11-29T13:55:18Z | ebay_sold | 2012 10c | 16
+2026-11-29T13:54:22Z | ebay_sold_sweep | Australian decimal coins $250+ · page 2 | 55 | 60 on the page, 0 new, 3 matched a catalogue coin · eBay repeated the last page (end of results)
+2026-11-29T13:53:25Z | ebay_sold_sweep | Australian decimal coins $250+ · page 1 | 55 | 60 on the page, 0 new, 3 matched a catalogue coin
+2026-11-29T13:52:30Z | shop | Guy Stuff | 6
+2026-11-29T13:52:30Z | shop | Prospect Stamps & Coins | 0
+2026-11-29T13:52:30Z | ebay_sold_sweep | Australian decimal coins $100–$250 · page 2 | 55 | 60 on the page, 2 new, 3 matched a catalogue coin · eBay repeated the last page (end of results)
+2026-11-29T12:55:56Z | cashconverters | coin categories | 191
+2026-11-29T12:55:33Z | facebook | 2011 10c | 0 | 29 found, none kept (not coins, or no price)
+2026-11-29T12:55:31Z | gumtree | 2011 10c | 1
+2026-11-29T12:55:17Z | ebay_active | 2011 10c | 28
+2026-11-29T12:54:58Z | ebay_sold | 2011 10c | 22
+2026-11-29T12:54:29Z | facebook | 2010 10c | 0 | 27 found, none kept (not coins, or no price)
+2026-11-29T12:54:27Z | gumtree | 2010 10c | 0 | Error: 403 from https://www.gumtree.com.au/s-2010+10c/k0?sort=date (the site asked for a bot check – try again later)
+2026-11-29T12:54:14Z | ebay_active | 2010 10c | 45
+2026-11-29T12:53:54Z | ebay_sold | 2010 10c | 5
+2026-11-29T12:52:55Z | ebay_sold_sweep | Australian decimal coins $100–$250 · page 1 | 56 | 60 on the page, 0 new, 3 matched a catalogue coin
+2026-11-29T12:52:02Z | ebay_sold_sweep | Australian decimal coins $50–$100 · page 2 | 56 | 60 on the page, 4 new, 3 matched a catalogue coin · eBay repeated the last page (end of results)
+2026-11-29T12:51:07Z | shop | Prospect Stamps & Coins | 0
+2026-11-29T12:51:07Z | shop | Guy Stuff | 5
+2026-11-29T12:51:07Z | ebay_sold_sweep | Australian decimal coins $50–$100 · page 1 | 54 | 60 on the page, 0 new, 5 matched a catalogue coin
 2026-11-29T11:54:41Z | facebook | 2009 10c | 0 | 36 found, none kept (not coins, or no price)
 2026-11-29T11:54:38Z | gumtree | 2009 10c | 0 | 2 found, none kept (not coins, or no price)
 2026-11-29T11:54:19Z | ebay_active | 2009 10c | 32
@@ -599,97 +698,3 @@ shops: 2/2 worked, 6 kept
 2026-11-29T07:54:41Z | ebay_active | 2002 10c | 57
 2026-11-29T07:53:46Z | ebay_sold_sweep | Australian decimal coins $7.50–$10 · page 1 | 57 | 60 on the page, 2 new, 4 matched a catalogue coin
 2026-11-29T07:52:54Z | ebay_sold_sweep | Australian decimal coins $5–$7.50 · page 2 | 57 | 60 on the page, 1 new, 5 matched a catalogue coin · eBay repeated the last page (end of results)
-2026-11-29T07:51:55Z | shop | Guy Stuff | 6
-2026-11-29T07:51:55Z | shop | Prospect Stamps & Coins | 0
-2026-11-29T07:51:55Z | ebay_sold_sweep | Australian decimal coins $5–$7.50 · page 1 | 56 | 60 on the page, 11 new, 5 matched a catalogue coin
-2026-11-29T06:57:15Z | cashconverters | coin categories | 97
-2026-11-29T06:56:52Z | facebook | 2001 10c | 0 | 18 found, none kept (not coins, or no price)
-2026-11-29T06:56:49Z | gumtree | 2001 10c | 0 | Error: 403 from https://www.gumtree.com.au/s-2001+10c/k0?sort=date (the site asked for a bot check – try again later)
-2026-11-29T06:56:32Z | ebay_active | 2001 10c | 65
-2026-11-29T06:55:18Z | ebay_sold_sweep | Australian decimal coins $3–$5 · page 2 | 57 | 60 on the page, 5 new, 8 matched a catalogue coin · eBay repeated the last page (end of results)
-2026-11-29T06:54:29Z | ebay_sold_sweep | Australian decimal coins $3–$5 · page 1 | 64 | 66 on the page, 0 new, 12 matched a catalogue coin
-2026-11-29T06:53:37Z | ebay_sold_sweep | Australian decimal coins $2–$3 · page 2 | 64 | 66 on the page, 0 new, 12 matched a catalogue coin · eBay repeated the last page (end of results)
-2026-11-29T06:52:41Z | shop | Guy Stuff | 6
-2026-11-29T06:52:41Z | shop | Prospect Stamps & Coins | 0
-2026-11-29T06:52:41Z | ebay_sold_sweep | Australian decimal coins $2–$3 · page 1 | 64 | 66 on the page, 11 new, 12 matched a catalogue coin
-2026-11-29T05:54:45Z | gumtree | 2002 10c | 0 | 35 found, none kept (not coins, or no price)
-2026-11-29T05:54:35Z | ebay_active | 2002 10c | 46
-2026-11-29T05:54:16Z | ebay_sold | 2002 10c | 8
-2026-11-29T05:53:51Z | facebook | 2001 10c | 1
-2026-11-29T05:53:49Z | gumtree | 2001 10c | 0 | Error: 403 from https://www.gumtree.com.au/s-2001+10c/k0?sort=date (the site asked for a bot check – try again later)
-2026-11-29T05:53:38Z | ebay_active | 2001 10c | 48
-2026-11-29T05:53:23Z | ebay_sold | 2001 10c | 12
-2026-11-29T05:52:38Z | ebay_sold_sweep | Australian decimal coins $1.50–$2 · page 2 | 63 | 66 on the page, 0 new, 14 matched a catalogue coin · eBay repeated the last page (end of results)
-2026-11-29T05:51:53Z | ebay_sold_sweep | Australian decimal coins $1.50–$2 · page 1 | 63 | 66 on the page, 0 new, 14 matched a catalogue coin
-2026-11-29T05:51:03Z | ebay_sold_sweep | Australian decimal coins $1–$1.50 · page 3 | 63 | 66 on the page, 0 new, 14 matched a catalogue coin · eBay repeated the last page (end of results)
-2026-11-29T05:50:10Z | shop | Guy Stuff | 6
-2026-11-29T05:50:10Z | shop | Prospect Stamps & Coins | 0
-2026-11-29T05:50:10Z | ebay_sold_sweep | Australian decimal coins $1–$1.50 · page 2 | 63 | 66 on the page, 18 new, 14 matched a catalogue coin
-2026-11-29T04:55:32Z | facebook | 2000 10c | 2
-2026-11-29T04:55:29Z | gumtree | 2000 10c | 0 | 9 found, none kept (not coins, or no price)
-2026-11-29T04:55:16Z | ebay_active | 2000 10c | 48
-2026-11-29T04:54:57Z | ebay_sold | 2000 10c | 19
-2026-11-29T04:54:32Z | facebook | 1999 10c | 1
-2026-11-29T04:54:30Z | gumtree | 1999 10c | 0 | Error: 403 from https://www.gumtree.com.au/s-1999+10c/k0?sort=date (the site asked for a bot check – try again later)
-2026-11-29T04:54:19Z | ebay_active | 1999 10c | 45
-2026-11-29T04:53:57Z | ebay_sold | 1999 10c | 12
-2026-11-29T04:53:01Z | ebay_sold_sweep | Australian decimal coins $1–$1.50 · page 1 | 63 | 66 on the page, 1 new, 7 matched a catalogue coin
-2026-11-29T04:52:17Z | ebay_sold_sweep | Australian decimal coins $1–$2 · page 1 | 0 | 234,183 results – more than eBay shows, so split into 2 price bands
-2026-11-29T04:51:35Z | ebay_sold_sweep | Australian decimal coins $0–$1 · page 2 | 63 | 66 on the page, 0 new, 8 matched a catalogue coin · eBay repeated the last page (end of results)
-2026-11-29T04:50:48Z | shop | Guy Stuff | 6
-2026-11-29T04:50:48Z | shop | Prospect Stamps & Coins | 0
-2026-11-29T04:50:48Z | ebay_sold_sweep | Australian decimal coins $0–$1 · page 1 | 63 | 66 on the page, 52 new, 8 matched a catalogue coin
-2026-11-29T03:53:35Z | cashconverters | coin categories | 213
-2026-11-29T03:53:12Z | facebook | 1998 10c | 0 | 9 found, none kept (not coins, or no price)
-2026-11-29T03:53:09Z | gumtree | 1998 10c | 0 | 1 found, none kept (not coins, or no price)
-2026-11-29T03:53:02Z | ebay_active | 1998 10c | 44
-2026-11-29T03:52:54Z | ebay_sold | 1998 10c | 7
-2026-11-29T03:52:31Z | facebook | 1997 10c | 0 | 24 found, none kept (not coins, or no price)
-2026-11-29T03:52:30Z | gumtree | 1997 10c | 0 | Error: 403 from https://www.gumtree.com.au/s-1997+10c/k0?sort=date (the site asked for a bot check – try again later)
-2026-11-29T03:52:22Z | ebay_active | 1997 10c | 43
-2026-11-29T03:52:14Z | ebay_sold | 1997 10c | 19
-2026-11-29T03:51:54Z | facebook | 1994 10c | 0 | 7 found, none kept (not coins, or no price)
-2026-11-29T03:51:51Z | gumtree | 1994 10c | 0 | Error: 403 from https://www.gumtree.com.au/s-1994+10c/k0?sort=date (the site asked for a bot check – try again later)
-2026-11-29T03:51:45Z | ebay_active | 1994 10c | 37
-2026-11-29T03:51:37Z | ebay_sold | 1994 10c | 15
-2026-11-29T03:51:17Z | facebook | 1993 10c | 0 | 8 found, none kept (not coins, or no price)
-2026-11-29T03:51:14Z | gumtree | 1993 10c | 0
-2026-11-29T03:51:06Z | ebay_active | 1993 10c | 37
-2026-11-29T03:50:58Z | ebay_sold | 1993 10c | 14
-2026-11-29T03:50:35Z | facebook | 1992 10c | 0 | 20 found, none kept (not coins, or no price)
-2026-11-29T03:50:33Z | gumtree | 1992 10c | 0 | Error: 403 from https://www.gumtree.com.au/s-1992+10c/k0?sort=date (the site asked for a bot check – try again later)
-2026-11-29T03:50:19Z | ebay_active | 1992 10c | 47
-2026-11-29T03:50:01Z | ebay_sold | 1992 10c | 7
-2026-11-29T03:49:58Z | shop | Guy Stuff | 6
-2026-11-29T03:49:58Z | shop | Guardian Gold | 0
-2026-11-29T02:55:03Z | auction:noble | Noble Numismatics | 0 | 2 found, none kept (not coins, or no price)
-2026-11-29T02:53:34Z | cashconverters | coin categories | 123
-2026-11-29T02:53:08Z | facebook | 1991 10c | 0 | 11 found, none kept (not coins, or no price)
-2026-11-29T02:53:06Z | gumtree | 1991 10c | 0 | Error: 403 from https://www.gumtree.com.au/s-1991+10c/k0?sort=date (the site asked for a bot check – try again later)
-2026-11-29T02:52:55Z | ebay_active | 1991 10c | 47
-2026-11-29T02:52:42Z | ebay_sold | 1991 10c | 24
-2026-11-29T02:52:15Z | facebook | 1990 10c | 0 | 25 found, none kept (not coins, or no price)
-2026-11-29T02:52:12Z | gumtree | 1990 10c | 0 | 1 found, none kept (not coins, or no price)
-2026-11-29T02:51:54Z | ebay_active | 1990 10c | 44
-2026-11-29T02:51:33Z | ebay_sold | 1990 10c | 11
-2026-11-29T02:51:01Z | facebook | 1989 10c | 1
-2026-11-29T02:50:59Z | gumtree | 1989 10c | 0 | Error: 403 from https://www.gumtree.com.au/s-1989+10c/k0?sort=date (the site asked for a bot check – try again later)
-2026-11-29T02:50:46Z | ebay_active | 1989 10c | 46
-2026-11-29T02:50:28Z | ebay_sold | 1989 10c | 5
-2026-11-29T02:50:25Z | shop | Guy Stuff | 4
-2026-11-29T02:50:25Z | shop | Guardian Gold | 0
-2026-11-29T02:45:38Z | facebook | 1988 10c | 0 | 13 found, none kept (not coins, or no price)
-2026-11-29T02:29:30Z | ebay_active | 1988 10c | 47
-2026-11-29T02:28:47Z | ebay_sold | 1988 10c | 17
-2026-11-29T02:28:20Z | facebook | 1984 10c | 0 | 11 found, none kept (not coins, or no price)
-2026-11-29T02:27:59Z | ebay_active | 1984 10c | 37
-2026-11-29T02:27:50Z | ebay_sold | 1984 10c | 11
-2026-11-29T02:27:29Z | facebook | 1983 10c | 0 | 11 found, none kept (not coins, or no price)
-2026-11-29T02:27:20Z | ebay_active | 1983 10c | 45
-2026-11-29T02:27:10Z | ebay_sold | 1983 10c | 20
-2026-11-29T02:26:45Z | facebook | 1982 10c | 0 | 15 found, none kept (not coins, or no price)
-2026-11-29T02:26:35Z | ebay_active | 1982 10c | 45
-2026-11-29T02:26:25Z | ebay_sold | 1982 10c | 15
-2026-11-29T02:25:56Z | facebook | 1981 10c | 2
-2026-11-29T02:25:46Z | ebay_active | 1981 10c | 48
-2026-11-29T02:25:34Z | ebay_sold | 1981 10c | 21
