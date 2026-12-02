@@ -1,9 +1,9 @@
 # Coin Hound 2.65 refresh report
-Written 2026-12-02T00:10:33Z (2 Dec, 11:10 am Sydney) · refresh slice started 2026-12-02T00:02:09Z, took 505 s
-Totals: {"ebay_sold_sweep":425,"ebay_active":200,"gumtree":9,"shops":5,"facebook":4,"ebay_sold":124,"cashconverters":174,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":0,"claude_removed":0,"alerts":7}
-Time taken (seconds): searching 476 · pricing 3 · reading pages 3 · checks and alerts 22
-Last problem: gumtree (2009 20c): Error: 403 from https://www.gumtree.com.au/s-2009+20c/k0?sort=date (the site asked for a bot check – try again later)
-Stored: 15807 live · 30589 sold
+Written 2026-12-02T04:11:10Z (2 Dec, 3:11 pm Sydney) · refresh slice started 2026-12-02T04:02:47Z, took 504 s
+Totals: {"ebay_sold":277,"ebay_active":199,"gumtree":3,"facebook":1,"shops":7,"cashconverters":156,"auction_houses":0,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":0,"claude_removed":0,"alerts":7,"sold_prices":"909 coins, 3933 sales"}
+Time taken (seconds): searching 464 · pricing 3 · reading pages 2 · checks and alerts 21
+Last problem: gumtree (2013 20c): Error: 403 from https://www.gumtree.com.au/s-2013+20c/k0?sort=date (the site asked for a bot check – try again later)
+Stored: 15129 live · 30591 sold
 Sources on: ebay_sold, ebay_active, ebay_auctions, gumtree, facebook, cashconverters, shops, auction_houses, lloyds
 eBay: not paused
 eBay developer keys: none (reading eBay's pages)
@@ -11,14 +11,14 @@ Quick checks: every 30 min · last none yet
 Sold sweep (eBay sold listings, 240 a page): backfill finished 2026-11-22T01:05:21Z; pass 7 finished 2026-12-02T00:03:16Z · 350 pages read · 38,237 sales found, 14,212 new, 2,668 matched a catalogue coin · last error 2026-11-29T16:50:39Z: Coins, notes & bullion “australian bullion” · page 1: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
 Past-sales scan (gap-filler: coins with under 3 sales after the sold sweep): 406 of 3133 searches done, 21326 sales found (started 2026-11-22T01:05:28.346Z)
 Linked collection: 1939 wanted, 684 owned, catalogue 2978
-Sold prices shared with the collection app: 909 coins, 3935 matched sales (455 coins with a confident price), last checked 2026-12-01T20:10:04.068Z
+Sold prices shared with the collection app: 909 coins, 3933 matched sales (454 coins with a confident price), last checked 2026-12-02T04:11:10.925Z
 eBay sales from the collection app: 1041 sales in its file (saved 2026-11-23T06:01:05.000Z), 1011 added
-Claude's checks: last applied 2026-12-02T00:10:19Z (file from 2026-12-01T19:39:35Z) – 0 applied, 0 removed, 0 corrected, 0 verified
+Claude's checks: last applied 2026-12-02T04:10:44Z (file from 2026-12-01T19:39:35Z) – 0 applied, 0 removed, 0 corrected, 0 verified
 
 ## Sold sweep
 Sold sweep (eBay sold listings, 240 a page): backfill finished 2026-11-22T01:05:21Z; pass 7 finished 2026-12-02T00:03:16Z · 350 pages read · 38,237 sales found, 14,212 new, 2,668 matched a catalogue coin · last error 2026-11-29T16:50:39Z: Coins, notes & bullion “australian bullion” · page 1: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
 Fast backfill (charging and on Wi-Fi, app open): not running · last 2026-11-21T23:40:40Z · stopped: conditions · 4 pages this session
-Sales matched to catalogue coins (all sold prices, last 365 days): 909 of 2623 catalogue coins have matched sales (3935 sales); 363 have 3 or more, 455 a confident price
+Sales matched to catalogue coins (all sold prices, last 365 days): 909 of 2623 catalogue coins have matched sales (3933 sales); 363 have 3 or more, 454 a confident price
 - Australian decimal coins $0–$1: ? results · 2 pages · 132 sales, 59 new, 22 matched (17%) · eBay repeated the last page (end of results) · newest sale 2026-11-30
 - Australian decimal coins $1–$1.50: ? results · 2 pages · 132 sales, 4 new, 21 matched (16%) · eBay repeated the last page (end of results) · newest sale 2026-11-30
 - Australian decimal coins $1.50–$2: ? results · 2 pages · 132 sales, 30 new, 21 matched (16%) · eBay repeated the last page (end of results) · newest sale 2026-11-30
@@ -42,17 +42,17 @@ Sales matched to catalogue coins (all sold prices, last 365 days): 909 of 2623 c
 Categories eBay offered on these pages: Cointraderjem (3372)
 
 ## This refresh: 17 steps, 2 with problems
-shops: 3/3 worked, 5 kept
-cashconverters: 1/1 worked, 174 kept
-facebook: 3/3 worked, 4 kept
-gumtree: 1/3 worked, 9 kept
-ebay_active: 3/3 worked, 200 kept
-ebay_sold: 2/2 worked, 124 kept
-ebay_sold_sweep: 2/2 worked, 347 kept
+auction:noble: 1/1 worked, 0 kept
+shops: 3/3 worked, 7 kept
+cashconverters: 1/1 worked, 156 kept
+facebook: 3/3 worked, 1 kept
+gumtree: 1/3 worked, 3 kept
+ebay_active: 3/3 worked, 199 kept
+ebay_sold: 3/3 worked, 277 kept
 
 ### Problems this refresh
-- gumtree | 2009 20c | Error: 403 from https://www.gumtree.com.au/s-2009+20c/k0?sort=date (the site asked for a bot check – try again later)
-- gumtree | 2008 20c | Error: 403 from https://www.gumtree.com.au/s-2008+20c/k0?sort=date (the site asked for a bot check – try again later)
+- gumtree | 2013 20c | Error: 403 from https://www.gumtree.com.au/s-2013+20c/k0?sort=date (the site asked for a bot check – try again later)
+- gumtree | 2011 20c | Error: 403 from https://www.gumtree.com.au/s-2011+20c/k0?sort=date (the site asked for a bot check – try again later)
 
 ## Shops: 52 on · 31 working · 4 read but nothing found · 0 no online shop · 0 failing · 0 website gone · 17 not read yet
 - Edlins (edlins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages (15 pages) · read 15 pages but found no priced products
@@ -68,7 +68,7 @@ ebay_sold_sweep: 2/2 worked, 347 kept
       page: /?page_id=686 32703ch · h1 “Contact Information” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 menu-item-623×1 menu-item-home×1 · last tried 2026-11-27T22:27:54Z · last worked 2026-11-27T22:27:54Z
 - Cockatoo Coins (cockatoocoins.com.au): not read yet
 - Coins Australia (coinsaustralia.com.au): ok – 2 kept of 6 found, read through its site map, page by page (6 pages) · moved to https://www.coinsaustralia.com.au · last tried 2026-11-28T18:58:54Z · last worked 2026-11-28T18:58:54Z
-- Guy Stuff (guystuff.com.au): ok – 5 kept of 48 found, read through browsing its pages in the hidden browser (3 pages) · read in the hidden browser · last tried 2026-12-02T00:03:41Z · last worked 2026-12-02T00:03:41Z
+- Guy Stuff (guystuff.com.au): ok – 6 kept of 72 found, read through browsing its pages in the hidden browser (4 pages) · read in the hidden browser · last tried 2026-12-02T04:04:25Z · last worked 2026-12-02T04:04:25Z
 - Heritage Numismatics (heritagenumismatics.com.au): ok – 27 kept of 58 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · last tried 2026-11-28T14:56:41Z · last worked 2026-11-28T14:56:41Z
 - I.S. Wright (iswright.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages (3 pages) · read 3 pages but found no priced products · moved to https://www.iswright.com.au
       page: / 16412ch · h1 “” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0
@@ -76,17 +76,17 @@ ebay_sold_sweep: 2/2 worked, 347 kept
       page: /?s=coin&post_type=product 16412ch · h1 “” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · last tried 2026-11-18T08:21:57Z · last worked 2026-11-18T08:21:57Z
 - Newcastle Coins (newcastlecoins.com.au): ok – 0 kept of 43 found, read through browsing its pages (40 pages) · 43 priced products found, none kept (not Australian coins, or filtered out) · last tried 2026-11-27T22:31:00Z · last worked 2026-11-27T22:31:00Z
 - Online Coins & Collectables (onlinecoinsandcollectables.com.au): ok – 377 kept of 4489 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · moved to https://www.onlinecoinsandcollectables.com.au · last tried 2026-11-28T14:57:50Z · last worked 2026-11-28T14:57:50Z
-- Prospect Stamps & Coins (prospectstampsandcoins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages in the hidden browser (4 pages) · read 4 pages but found no priced products · read in the hidden browser
-      page: / 272528ch · h1 “Categories” · $ amounts 44 · price elements 154 · buy buttons 0 · cards read 0 · classes ty-menu__item×138 ty-menu__item-link×138 cm-menu-item-responsive×136 ty-menu__submenu-item-header×128 ty-menu__item-link--vertical×128 ty-price-num×52
+- Prospect Stamps & Coins (prospectstampsandcoins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages in the hidden browser (3 pages) · read 3 pages but found no priced products · read in the hidden browser
+      page: / 272075ch · h1 “Categories” · $ amounts 44 · price elements 154 · buy buttons 0 · cards read 0 · classes ty-menu__item×138 ty-menu__item-link×138 cm-menu-item-responsive×136 ty-menu__submenu-item-header×128 ty-menu__item-link--vertical×128 ty-price-num×52
       page: /top-menu/help/product-limits.html 71364ch · h1 “Product Limits” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
       page: /top-menu/shop-location.html 70500ch · h1 “Shop Location” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
-      page: /index.php?dispatch=product_features.compare 68601ch · h1 “Compare” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-cs-controller-product_features×27 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8
-      page: /index.php?dispatch=auth.login_form&return_url=index.php%3Fdispatch%3Dproduct_features.compare: hidden browser: this refresh's pages are used up – more next refresh
+      page: /index.php?dispatch=product_features.compare: hidden browser: this refresh's pages are used up – more next refresh
       page: /coin-accessories-and-catalogues/album-and-binder-pages/renniks-premier-australia-two-dollar-2-coin-album.html: hidden browser: this refresh's pages are used up – more next refresh
       page: /stamp-accessories-and-catalogues/stamp-catalogues/renniks-stamps-of-australia-18th-edition-the-stamp-collector-reference-stamp-catalogue.html: hidden browser: this refresh's pages are used up – more next refresh
       page: /the-perth-mint/2012-products/: hidden browser: this refresh's pages are used up – more next refresh
       page: /coin-accessories-and-catalogues/: hidden browser: this refresh's pages are used up – more next refresh
-      page: /coin-accessories-and-catalogues/australian-coin-size-guide/: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-12-02T00:04:03Z · last worked 2026-12-02T00:04:03Z
+      page: /coin-accessories-and-catalogues/australian-coin-size-guide/: hidden browser: this refresh's pages are used up – more next refresh
+      page: /coin-accessories-and-catalogues/album-and-binder-pages/: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-12-02T04:04:15Z · last worked 2026-12-02T04:04:15Z
 - Sydney Coins & Jewellery (sydneycoins.com.au): ok – 128 kept of 164 found, read through its Shopify product feed · last tried 2026-11-28T15:56:07Z · last worked 2026-11-28T15:56:07Z
 - Town Hall Coins (townhallcoins.com): ok – 1568 kept of 2126 found, read through its Shopify product feed · last tried 2026-11-28T16:59:21Z · last worked 2026-11-28T16:59:21Z
 - Wynyard Coin Centre (wynyardcoins.com.au): ok – 2019 kept of 4572 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 5 left out until their page is read · last tried 2026-11-28T17:56:55Z · last worked 2026-11-28T17:56:55Z
@@ -108,7 +108,7 @@ ebay_sold_sweep: 2/2 worked, 347 kept
 - Mint Coins (mintcoins.com.au): not read yet
 - Swan Bullion (swanbullion.com): ok – 17 kept of 79 found, read through its WooCommerce product feed · 0 stand-in prices replaced from the product page, 2 left out until their page is read · last tried 2026-12-01T00:07:30Z · last worked 2026-12-01T00:07:30Z
 - The Coin Company (thecoincompany.com.au): ok – 0 kept of 1 found, read through its site map, page by page (3 pages) · 1 priced products found, none kept (not Australian coins, or filtered out) · last tried 2026-12-02T00:07:15Z · last worked 2026-12-02T00:07:15Z
-- The Perth Mint (www.perthmint.com): ok – 21 kept of 23 found, read through its site map, page by page (70 pages) · last tried 2026-11-27T22:39:48Z · last worked 2026-11-27T22:39:48Z
+- The Perth Mint (www.perthmint.com): ok – 1 kept of 1 found, read through its site map, page by page (3 pages) · last tried 2026-12-02T04:07:54Z · last worked 2026-12-02T04:07:54Z
 - Royal Australian Mint eShop (eshop.ramint.gov.au): not read yet
 - Coinworks (coinworks.com.au): ok – 0 kept of 1 found, read through its site map, page by page (44 pages) · 1 priced products found, none kept (not Australian coins, or filtered out) · last tried 2026-11-18T15:11:03Z · last worked 2026-11-18T15:11:03Z
 - Drake Sterling Numismatics (www.drakesterling.com): not read yet
@@ -132,8 +132,6 @@ ebay_sold_sweep: 2/2 worked, 347 kept
 - SA Gold Traders (sagoldtraders.com.au): not read yet
 
 ## Top 150 deals as the app shows them (best first)
-- 74% under | $3.23 vs usual $12.3, 2 sales, low | 2011 Circulated20c 20c Coin - Royal Wedding - William & Catherine | ebay | read as: coin 2011 20c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/318929404423
-    id: ebay:318929404423 · key: t00f9r
 - 66% under | $5 vs usual $14.5, 9 sales, high | 2001 50c Centenary of Federation Uncirculated Coin in Pack | shop:Coin City | read as: coin 2001 50c unc | AI: coin base  (1) 2001 50c Centenary of Federation unc | page/description: {"denom":"50c","finish":"unc"} | price not confirmed | https://coincity.com.au/products/2001-50c-centenary-of-federation-uncirculated-coin-in-pack
     id: shop:coincity.com.au:47817503572289 · key: ms1z5o · Claude: verified 2026-11-30
     description read: 2001 50c Centenary of Federation Uncirculated Coin in Pack. Honouring 100 years of nationhood, Australia celebrates the Centenary of Federation in 2001.Uniting the colonies as one country, and confirming a growing sense of national identity, the official ceremony was held in Sydney's Centennial Park on January 1st 1901.. Celebrating the most important milestone on the road to independence, the 100th anniversary of Federation has been recognised with the approval of an official legal tender commemorative.. In strictly uncirculated condition, the 2001 Centenary of Federation 50c is struck by the Royal Australian Mint, Canberra.. Denomination : 50c. Finish : Uncirculated. Metal : Cupro Nickel. 
@@ -145,6 +143,8 @@ ebay_sold_sweep: 2/2 worked, 347 kept
 - 55% under | $6.5 vs usual $14.5, 2 sales, low | Australia 2010 Lost Soldiers of Fromelles Remembers 20c UNC Coin Carded RAM | shop:Max Stern & Co | read as: coin 2010 20c unc | AI: not read | price not confirmed | https://www.maxstern.com.au/australia-2010-lost-soldiers-of-fromelles-remember
     id: shop:maxstern.com.au:cc2004a1926d203d · key: fk5ro4
     description read: Region of Origin: Australia/ Oceania.
+- 55% under | $2.5 vs usual $5.5, 6 sales, medium | 2013 Australian 20c Coin – Centenary of Canberra (1913–2013) – Free Postage | ebay | read as: coin 2013 20c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117548463615
+    id: ebay:117548463615 · key: h7jhaa
 - 51% under | $8.5 vs usual $17.5, 4 sales, medium | 2026 20c 1941: Service Amid Strife - Women’s Services Coloured Uncirculated Coin | shop:Direct Coins | read as: coin 2026 20c unc | AI: coin base  (1) 2026 20c Service Amid Strife Women's Services coloured unc | price confirmed | https://directcoins.com.au/products/2026-20c-1941-strife-amid-service-women-s-services-coloured-uncirculated-coin
     id: shop:directcoins.com.au:52905955983679 · key: 1s809lc · Claude: verified 2026-11-30
     description read: This 2026 20c Coloured Uncirculated Coin commemorates this significant milestone in Australian military history. This 2026 20c Coloured Uncirculated Coin commemorates this significant milestone in Australian military history. This 2026 20c Coloured Uncirculated Coin commemorates this significant milestone in Australian military history. This 2026 20c Coloured Uncirculated Coin commemorates this significant milestone in Australian military history..
@@ -158,6 +158,8 @@ ebay_sold_sweep: 2/2 worked, 347 kept
 - 46% under | $16 vs usual $29.5, 2 sales, low | Australia 2022 50c Aluminium Bronze Henry Lawson -On the Edge of a Plain Uncirculated | shop:The Purple Penny | read as: coin 2022 50c unc | AI: coin base  (1) 2022 50c Al-Br Henry Lawson On the Edge of a Plain unc | price not confirmed | https://www.thepurplepenny.com/product/2022-50c-albr-on-the-edge-of-a-plain-carded-coin/
     id: shop:thepurplepenny.com:21388 · key: 1xgha3n · Claude: verified 2026-11-30
     description read: Struck to Uncirculated quality in aluminium bronze (the same metal used in dollar coins) this 50 cent coin celebrates On the Edge of a Plain, one of Australia’s most beloved poems by Australian poet Henry Lawson.
+- 46% under | $3 vs usual $5.5, 6 sales, medium | Australia 2013 20c Coin - Centenary of Canberra 1913-2013 *LOW MINTAGE* | ebay | read as: coin 2013 20c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900120321545
+    id: ebay:900120321545 · key: g0ra00
 - 42% under | $55 vs usual $95, 2 sales, low | 2021 Australia 10 Cent Coin PCGS PR69DCAM #8212 | shop:Tasmanian Numismatics | read as: coin 2021 10c proof | AI: coin base  (1) 2021 Australia 10 Cent Coin PCGS PR69DCAM #8212 | price not confirmed | https://tasmaniannumismatics.com.au/product/2021-australia-10-cent-coin-pcgs-pr69dcam-8212/
     id: shop:tasmaniannumismatics.com.au:39289 · key: 1uxuifa · Claude: verified 2026-11-30
     description read: Graded by PCGS and is covered by their guarantee of grade and authenticity for life..
@@ -180,6 +182,8 @@ ebay_sold_sweep: 2/2 worked, 347 kept
     description read: The Australia The Last Post 2026 $2 C Mintmark Colour Uncirculated Coin combines a powerful remembrance theme with an official Royal Australian Mint release, making it a standout collectable coin for Australian collectors. Featuring a stunning coloured design and desirable Canberra Mintmark, this limited-edition issue offers lasting appeal for both collectors and gift buyers.. Popular Canberra “C” Mintmark. Premium Uncirculated finish. Australian legal tender $2 coin. Highly sought-after addition to the $2 Mintmark series. Metal: Aluminium-Bronze. Finish: Uncirculated. Legal Tender: $2. Mintmark: Canberra “C” Mintmark. Pay tribute to one of Australia’s most powerful symbols of remembrance wi
 - 42% under | $27.5 vs usual $47, 4 sales, medium | 2026 $2 The Last Post 'C' Mintmark Coloured Uncirculated Coin | shop:Town Hall Coins | read as: coin 2026 $2 C mintmark unc | AI: coin base  (1) 2026 $2 Last Post coloured C mintmark unc | price not confirmed | https://townhallcoins.com/products/2026-2-the-last-post-c-mintmark-coloured-uncirculated-coin
     id: shop:townhallcoins.com:67837005922356 · key: nb4059 · Claude: verified 2026-11-30
+- 41% under | $3.25 vs usual $5.5, 6 sales, medium | 2013 20c Decimal Coin Centenary of Canberra 1913-2013 | ebay | read as: coin 2013 20c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287739791571
+    id: ebay:287739791571 · key: ud9len
 - 40% under | $15 vs usual $25, 3 sales, low | 50c 2024 Year of the Dragon UNC | shop:Wynyard Coin Centre | read as: coin 2024 50c unc | AI: coin base  (1) 2024 50c Year of the Dragon unc | price not confirmed | https://wynyardcoins.com.au/products/50c-2024-year-of-the-dragon-unc
     id: shop:wynyardcoins.com.au:44716044648665 · key: 1h87nhv · Claude: verified 2026-11-30
     description read: In 2024 we celebrate the fifth of the twelve-year cycle in the Lunar Calendar, with the Year of the Dragon. This 2024 tetra-decagon shaped 50 cent, with its traditional and auspicious design, will make an honored and traditional gift for Chinese New Year. Uncirculated (UNC). Category: $0.50 Coin, 2024, 2024 Year of the Dragon, Australian Decimal Coins, Gift Ideas, Royal Australian Mint.
@@ -224,8 +228,6 @@ ebay_sold_sweep: 2/2 worked, 347 kept
     id: ebay:116451930255 · key: 17nsr6t · Claude: verified 2026-11-30
 - 33% under | $55 vs usual $82, 2 sales, low | 1986 Australia 20c Coin PCGS PR69DCAM #6505 | ebay | read as: coin 1986 20c proof | AI: coin base  (1) 1986 20c proof, PCGS PR69DCAM | price not confirmed | https://www.ebay.com.au/itm/124948948608
     id: ebay:124948948608 · key: 187cznb · Claude: verified 2026-11-30
-- 33% under | $16.99 vs usual $25.28, 2 sales, low | 1991 10c PROOF COIN "LYREBIRD" "STUNNING RARE COIN" | ebay | read as: coin 1991 10c proof | AI: coin base  (1) 1991 10c lyrebird proof, ex proof set | price not confirmed | https://www.ebay.com.au/itm/128084094640
-    id: ebay:128084094640 · key: 5d52l2 · Claude: verified 2026-11-30
 - 33% under | $4.62 vs usual $6.85, 11 sales, high | Australia 2001 20c Centenary of Federation NSW | ebay | read as: coin 2001 20c | AI: coin base  (1) 2001 20c Centenary of Federation NSW | price not confirmed | https://www.ebay.com.au/itm/900101010107
     id: ebay:900101010107 · key: 1iyeluy · Claude: verified 2026-12-01
 - 32% under | $20 vs usual $29.5, 2 sales, low | 2022 On The Edge Of A Plain By Henry Lawson 50c Uncirculated Coin RAM | shop:Guy Stuff | read as: coin 2022 50c unc | AI: coin base  (1) 2022 50c Henry Lawson On the Edge of a Plain unc | price not confirmed | https://guystuff.com.au/2022-on-the-edge-of-a-plain-by-henry-lawson-50c-uncirculated-coin-ram.html
@@ -233,6 +235,9 @@ ebay_sold_sweep: 2/2 worked, 347 kept
 - 31% under | $12 vs usual $17.5, 4 sales, medium | 2022 20c Coloured Uncirculated Coin - 20th Anniversary of Diary of a Wombat | shop:Loose Change Coins | read as: coin 2022 20c unc | AI: coin base  (1) 2022 20c Coloured Uncirculated Coin - 20th Anniversary of Diary of a Wombat | page/description: {"metal":null,"metal_by":"label","year":2022,"denom":"20c"} | price confirmed | https://loosechangecoins.com.au/products/2022-20th-anniversary-of-diary-of-a-wombat-20c-cuni-coloured-uncirculated-coin
     id: shop:loosechangecoins.com.au:43139569254647 · key: j6tdvi · Claude: verified 2026-11-30
     description read: 2022 20c Diary of a Wombat: 20th Anniversary – Coloured Uncirculated Celebrate 20 years of one of Australia’s most cherished children’s stories with the 2022 "Diary of a Wombat" commemorative coin. Key Features and Specifications Year of Issue: 2022 Theme: 20th Anniversary of Diary of a Wombat Denomination: 20c Design: Features a vibrant coloured illustration of Mothball the wombat from the original book. Composition: Cupro-Nickel Finish: Coloured Uncirculated Legal Tender: Official Australian 20c coin. Condition Note: Uncirculated Quality: The coin is in pristine uncirculated condition, featuring bright colours and sharp struck details. 2022 20c Diary of a Wombat: 20th Anniversary – Coloure
+- 31% under | $17.95 vs usual $25.95, 2 sales, low | 2013 20c Ashes Uncirculated Coin in Card | shop:Coin City | read as: coin 2013 20c unc | AI: not read | page/description: {"denom":"20c","finish":"unc"} | price not confirmed | https://coincity.com.au/products/2013-20c-ashes-uncirculated-coin-in-card
+    id: shop:coincity.com.au:47817294872897 · key: 1kvixpf
+    description read: 2013 20c The Ashes Uncirculated Cupro Nickel Coin in Card. Continuing the Royal Australian Mint's tradition of commemorating important Australian sporting events the 2013-2014 Commonwealth Bank Ashes Series is commemorated with this 20c uncirculated coin.. Denomination : 20c. Quality : Uncirculated. Metal : Cupro Nickel. Diameter : 28.52 mm. Category: 2013 20c Ashes Uncirculated Coin in Card, 2013 Decimal Coins, Ashes Coins, Ashes Collectible Coins, Cricket Collectible Coins, Decimal Coins.
 - 31% under | $19 vs usual $27.45, 4 sales, medium | 2012 50c 50th Anniversary of The Australian Ballet Uncirculated Coin | shop:Town Hall Coins | read as: coin 2012 50c unc | AI: coin base  (1) 2012 50c Australian Ballet 50th unc | price not confirmed | https://townhallcoins.com/products/2012-50c-50th-anniversary-of-the-australian-ballet-uncirculated-coin
     id: shop:townhallcoins.com:46862555250928 · key: 1mqpejz · Claude: verified 2026-11-30
 - 30% under | $90 vs usual $128.25 (melt $35.31), 2 sales, low | Australia 2020 $1 Kangaroos at Dawn 1/2oz .999 Silver Proof | shop:The Purple Penny | read as: coin 2020 $1 0.5oz silver proof | AI: coin silver 0.5 (1) 2020 $1 Kangaroos at Dawn 1/2oz silver proof | price not confirmed | https://www.thepurplepenny.com/product/australia-2020-1-kangaroos-at-dawn-1-2oz-999-silver-proof/
@@ -277,8 +282,6 @@ ebay_sold_sweep: 2/2 worked, 347 kept
 - 25% under | $15 vs usual $19.95, 7 sales, medium | 2020 The Afghan Cameleers 50c Uncirculated Coin | shop:Sydney Coins & Jewellery | read as: coin 2020 50c unc | AI: coin base  (1) 2020 The Afghan Cameleers 50c Uncirculated Coin | price not confirmed | https://sydneycoins.com.au/products/2020-the-afghan-cameleers-50c-uncirculated-coin
     id: shop:sydneycoins.com.au:50380982124863 · key: 183gzw5 · Claude: verified 2026-11-30
     description read: Struck with precision, this uncirculated coin is a unique addition to any collection.
-- 25% under | $34.62 vs usual $45.95, 4 sales, medium | 1991 10c Australian Proof Coin PCGS PR69DCAM | ebay | read as: coin 1991 10c proof | AI: coin base  (1) 1991 10c proof, PCGS PR69DCAM | price not confirmed | https://www.ebay.com.au/itm/156481672412
-    id: ebay:156481672412 · key: 1epn1hl · Claude: verified 2026-11-30
 - 25% under | $55 vs usual $73, 2 sales, low | 1998 Australia 20c Coin PCGS PR69DCAM #6359 | shop:Tasmanian Numismatics | read as: coin 1998 20c proof | AI: coin base  (1) 1998 Australia 20c Coin PCGS PR69DCAM #6359 | price not confirmed | https://tasmaniannumismatics.com.au/product/1998-australia-20c-coin-pcgs-pr69dcam-6359/
     id: shop:tasmaniannumismatics.com.au:38018 · key: 18bdr0e · Claude: verified 2026-11-30
     description read: Graded by PCGS and is covered by their guarantee of grade and authenticity for life..
@@ -299,6 +302,8 @@ ebay_sold_sweep: 2/2 worked, 347 kept
 - 23% under | $214.03 vs usual $279 (melt $185.53), 2 sales, low | 1 Gram Perth Mint Gold Minted Bar | shop:Bullion Money | read as: bar 0.0322oz gold | AI: bar gold 0.0322 (1) Perth Mint 1g gold minted bar | page/description: {"metal":"gold","metal_by":"label","weight_oz":0.0322} | price not confirmed | https://bullionmoney.com.au/product/1-gram-perth-mint-gold-bar/
     id: shop:bullionmoney.com.au:574 · key: 1em80tn · Claude: verified 2026-12-01
     description read: The 1g Perth Mint Gold Minted Bar is struck from 99.99% pure gold by The Perth Mint. Sealed in tamper-evident CertiCard® packaging, it offers trusted quality in a compact and affordable size.. 1g Perth Mint Gold Minted Bar. The 1g Perth Mint Gold Minted Bar is a premium investment-grade bullion bar struck from 1 gram of 99.99% pure gold. Manufactured by The Perth Mint, Australia’s internationally recognised LBMA-accredited precious metals refiner, this beautifully finished minted bar offers exceptional purity in a convenient and affordable size.. Precision minted to exacting standards, the obverse features The Perth Mint’s iconic swan logo, together with the bar’s weight and purity. Each bar
+- 23% under | $13.99 vs usual $18.17, 6 sales, medium | 2013 25th Anniversary of Parliament House PNC with 20c Coin | ebay | read as: pnc 2013 20c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206717969899
+    id: ebay:206717969899 · key: 1ifch1
 - 22% under | $798.6 vs usual $1024.7 (melt $706.2), 2 sales, low | 10oz ABC Bullion Silver Cast Bar | shop:Bullion Money | read as: bar 10oz silver | AI: bar silver 10 (1) ABC Bullion 10oz silver cast bar | page/description: {"metal":"silver","metal_by":"purity","weight_oz":10} | price not confirmed | https://bullionmoney.com.au/product/10-oz-abc-bullion-silver-bar/
     id: shop:bullionmoney.com.au:666 · key: sbgl45 · Claude: verified 2026-12-01
     description read: The ABC Bullion 10oz Silver Cast Bar is produced from 99.9% pure silver and features a traditional cast finish. Combining trusted Australian refining with a popular investment size, it is an ideal choice for investors seeking physical silver bullion.. ABC Bullion 10oz Silver Cast Bar. The ABC Bullion 10oz Silver Cast Bar is a popular choice for investors seeking physical silver bullion from one of Australia’s most trusted refiners. Made from 99.9% pure silver, this investment-grade bar combines recognised quality with a traditional cast finish.. Produced by ABC Bullion, each 10oz Silver Cast Bar is manufactured to strict refining standards and stamped with the ABC Bullion logo, weight, and p
@@ -323,6 +328,8 @@ ebay_sold_sweep: 2/2 worked, 347 kept
 - 20% under | $55 vs usual $69, 2 sales, low | 2001 Australia 20c Coin PCGS PR69DCAM #6397 | shop:Tasmanian Numismatics | read as: coin 2001 20c proof | AI: coin base  (1) 2001 Australia 20c Coin PCGS PR69DCAM #6397 | price not confirmed | https://tasmaniannumismatics.com.au/product/2001-australia-20c-coin-pcgs-pr69dcam-6397/
     id: shop:tasmaniannumismatics.com.au:38057 · key: 1891evl · Claude: verified 2026-11-30
     description read: Graded by PCGS and is covered by their guarantee of grade and authenticity for life.. ** Please note that the image is for illustration purposes as there may be more than one coin available at this grade and the coin serial number may also vary**.
+- 20% under | $4.39 vs usual $5.5, 6 sales, medium | Australia 2013 CANBERRA CENTENARY 20c coin QEII | ebay | read as: coin 2013 20c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227581532311
+    id: ebay:227581532311 · key: 1ywn00
 - 20% under | $5.47 vs usual $6.85, 11 sales, high | Australia 2001 20c NSW Centenary of Federation coin 20 cents | ebay | read as: coin 2001 20c | AI: coin base  (1) 2001 20c Centenary of Federation NSW | price not confirmed | https://www.ebay.com.au/itm/227614926407
     id: ebay:227614926407 · key: 1oeiqno · Claude: verified 2026-12-01
 - 20% under | $20 vs usual $25, 2 sales, low | $2 2024 Tooth Fairy UNC | shop:Wynyard Coin Centre | read as: coin 2024 $2 unc | AI: coin base  (1) 2024 $2 Tooth Fairy AlBr unc on card | price not confirmed | https://wynyardcoins.com.au/products/2-2024-tooth-fairy-unc
@@ -346,8 +353,6 @@ ebay_sold_sweep: 2/2 worked, 347 kept
     description read: *Note this is a stock image of this product from the Royal Australian Mint, we may have multiples available..
 - 17% under | $63.26 vs usual $75.99, 2 sales, low | Royal Australian Mint 1986 Australia Proof Coin Set $1 50c 20c 10c 5c Case | ebay | read as: proof_set 1986 $1 proof | AI: proof_set base  (1) 1986 RAM proof set in case | price not confirmed | https://www.ebay.com.au/itm/128149677672
     id: ebay:128149677672 · key: 196909b · Claude: verified 2026-11-30
-- 17% under | $45 vs usual $54, 2 sales, low | 1975 Proof 10c Coin PCGS PR69DCAM #6877 | ebay | read as: coin 1975 10c proof | AI: coin base  (1) 1975 10c proof, PCGS PR69DCAM #6877 | price not confirmed | https://www.ebay.com.au/itm/115468980757
-    id: ebay:115468980757 · key: 13e4cl0 · Claude: verified 2026-11-30
 - 17% under | $125 vs usual $150, 2 sales, low | First Prefix BA93 1993 Fraser Evans $5 Banknote PCGS 67 PPQ #5001 | shop:Tasmanian Numismatics | read as: note 1993 $5 | AI: banknote   (1) 1993 $5 Fraser/Evans polymer note, first prefix BA93, PCGS 67 PPQ | page/description: {"banknote":true} | price not confirmed | https://tasmaniannumismatics.com.au/product/first-prefix-ba93-1993-fraser-evans-5-banknote-pcgs-67-ppq-5001/
     id: shop:tasmaniannumismatics.com.au:64326 · key: 1vwjjrj · Claude: verified 2026-11-30
     description read: **Graded by PCGS and is covered by their guarantee of grade and authenticity for life. The PCGS holder may have a fine protective layer of film, which can be removed if desired.**. Category: Australian Banknotes, Decimal, Five Dollars.
@@ -357,11 +362,16 @@ ebay_sold_sweep: 2/2 worked, 347 kept
 - 17% under | $25 vs usual $29.98, 4 sales, medium | 2025 50c Celebrations Coloured Uncirculated Coin | shop:Coins & Collectables Victoria | read as: coin 2025 50c unc | AI: coin base  (1) 2025 50c Celebrations coloured unc | price not confirmed | https://collectablesemporium.au/products/2025-50c-celebrations-coloured-uncirculated-coin
     id: shop:coinsandcollectables.com.au:46222149583093 · key: zjsyme · Claude: verified 2026-12-01
     description read: This colourful uncirculated coin is a playful modern twist on Stuart Delvin's iconic 50c design bearing the Australian Coat of Arms. Category: Base Metal Coin, *A, 2025, Last One, Q4-25, ST_Q3_26.
+- 16% under | $10 vs usual $11.95, 5 sales, medium | 2013 20c 20 Cent CENTENARY OF CANBERRA Coin in 2x2 Holder - a/ Uncirculated | ebay | read as: coin 2013 20c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/880090245986
+    id: ebay:880090245986 · key: ph34zc
 - 15% under | $75 vs usual $88.68, 2 sales, low | $1 2000 HMAS Sydney II Silver Proof | shop:Wynyard Coin Centre | read as: coin 2000 $1 silver proof | AI: coin silver  (1) $1 2000 HMAS Sydney II Silver Proof | page/description: {"metal":"silver","metal_by":"purity"} | price not confirmed | https://wynyardcoins.com.au/products/1-2000-hmas-sydney-ii-silver-proof
     id: shop:wynyardcoins.com.au:37234234654888 · key: 7e0abd · Claude: verified 2026-11-08
     description read: This $1 fine silver proof was issued to commemorate those who perished when the HMAS Sydney II was lost with all crew on 19th November 1941. Second quality outer box. $1 99.9% Fine Silver. Proof (FDC). Category: $1 Coin, 1991-2000, Australian Decimal Coins, Royal Australian Mint, Silver.
 - 15% under | $64.61 vs usual $75.99, 2 sales, low | Royal Australian Mint 1986 Proof Set $1 50c 20c 10c 5c in Case | ebay | read as: proof_set 1986 $1 proof | AI: proof_set base  (1) 1986 RAM proof set in case | price not confirmed | https://www.ebay.com.au/itm/137769000451
     id: ebay:137769000451 · key: jd5w43 · Claude: verified 2026-11-30
+- 15% under | $8.5 vs usual $10, 5 sales, medium | 2013 20c Coin - Centenary of Canberra - Uncirculated | shop:Loose Change Coins | read as: coin 2013 20c unc | AI: coin base  (1) 2013 20c Centenary of Canberra unc, single coin in flip | price not confirmed | https://loosechangecoins.com.au/products/2013-australian-20-cent-coin-the-centenary-of-canberra-low-mintage-1
+    id: shop:loosechangecoins.com.au:31312790290565 · key: 11lol00 · Claude: verified 2026-11-27
+    description read: 2013 20c "Centenary of Canberra" — Uncirculated (Ex-Security Bag). Single Uncirculated 20c coin struck to circulating standard by the Royal Australian Mint. Technical Specs: Cupronickel (75% Copper, 25% Nickel), 11.30g weight, 28.52mm diameter, reeded edge.. Please Note:. Package Contents: This listing is for a single uncirculated coin only, supplied in a protective Mylar flip.. Condition Detail: Retains uncirculated details and full original mint bloom. Image Note: All available coins remain in excellent condition for their age and will be in a similar condition to that shown.. Issued in 2013 to celebrate the centenary of Australia's capital, this one-year-only 20c coin features a architect
 - 15% under | $17 vs usual $19.95, 7 sales, medium | 50c 2020 Afghan Cameleers UNC | shop:Wynyard Coin Centre | read as: coin 2020 50c unc | AI: coin base  (1) 50c 2020 Afghan Cameleers UNC | price not confirmed | https://wynyardcoins.com.au/products/50c-2020-afghan-cameleers-unc
     id: shop:wynyardcoins.com.au:36527422767272 · key: 1s21yxd · Claude: verified 2026-11-30
     description read: To commemorate their work the Royal Australian Mint has released a special 50 cent uncirculated coin.. Uncirculated.
@@ -409,6 +419,8 @@ ebay_sold_sweep: 2/2 worked, 347 kept
     description read: This never before struck Australian 2017 bronze 21mm two cent "Kangaroo and Joey" is based on Mr Stuart Devlin's original 1966 design concept and this unique type has been issued by the Royal Australian Mint.. Available only in uncirculated quality in original Royal Australian Mint packaging..
 - 10% under | $42 vs usual $46.51, 3 sales, low | 1969 Australia 20 Cents 20c Proof Coin GEM FDC - Low Mintage 13k | ebay | read as: coin 1969 20c proof | AI: coin base  (1) 1969 20c proof, cupro-nickel, not gold | price not confirmed | https://www.ebay.com.au/itm/147652407051
     id: ebay:147652407051 · key: 1eu8tpq · Claude: corrected 2026-12-01
+- 9% under | $19.71 vs usual $21.75, 2 sales, low | 2012 Australia Remembers Merchant Navy 20c 20 Cent Coin on RAM Card | ebay | read as: coin 2012 20c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/178556925509
+    id: ebay:178556925509 · key: 17xjz67
 - 9% under | $29.5 vs usual $32.5, 3 sales, low | 50c 2024 NAIDOC Week Coloured Frosted UNC | shop:Wynyard Coin Centre | read as: coin 2024 50c unc | AI: coin base  (1) 2024 50c NAIDOC coloured frosted unc | price not confirmed | https://wynyardcoins.com.au/products/50c-2024-naidoc-week-coloured-frosted-unc
     id: shop:wynyardcoins.com.au:45621692367065 · key: 1jp6rhe · Claude: verified 2026-11-30
     description read: The Royal Australian Mint honours this historic milestone and the rich cultural heritage and achievements of Aboriginal and Torres Strait Islander peoples with this 2024 50c Coloured Frosted Uncirculated Coin designed by Dagoman, Wardaman, Gurindji artist Cortney Glass.. Frosted Uncirculated (UNC).
@@ -438,8 +450,6 @@ ebay_sold_sweep: 2/2 worked, 347 kept
     id: ebay:307289761713 · key: 1u872w1 · Claude: verified 2026-12-01
 - 8% under | $45 vs usual $48.97, 3 sales, low | 2019 50c Australian Spies & Spooks 70 Years of ASIO Uncirculated Coin | shop:Town Hall Coins | read as: coin 2019 50c unc | AI: coin base  (1) 2019 50c ASIO 70 Years unc | price not confirmed | https://townhallcoins.com/products/2019-50c-australian-spies-spooks-70-years-of-asio-uncirculated-coin
     id: shop:townhallcoins.com:46862453047536 · key: je61yk · Claude: verified 2026-11-30
-- 8% under | $4 vs usual $4.35, 3 sales, low | 1997 Australian 10c Coin Circulated - Scarce with very low Mintage | ebay | read as: coin 1997 10c circulated | AI: coin base  (1) 1997 10c circulated | price not confirmed | https://www.ebay.com.au/itm/327346903196
-    id: ebay:327346903196 · key: qo26m7 · Claude: verified 2026-11-30
 - 8% under | $23 vs usual $25, 2 sales, low | 2024 $2 Tooth Fairy Uncirculated Coin | shop:Town Hall Coins | read as: coin 2024 $2 unc | AI: coin base  (1) 2024 $2 Tooth Fairy AlBr unc | price not confirmed | https://townhallcoins.com/products/2024-2-tooth-fairy-uncirculated-coin
     id: shop:townhallcoins.com:47788809060592 · key: 15mtmo8 · Claude: verified 2026-12-01
 - 8% under | $17.5 vs usual $18.95, 5 sales, medium | 2026 50c Koala Series Uncirculated Coin in RAM Card | shop:Coin City | read as: coin 2026 50c unc | AI: coin base  (1) 2026 50c Koala Series unc in card | page/description: {"denom":"50c","finish":"unc"} | price not confirmed | https://coincity.com.au/products/2025-50c-koala-series-uncirculated-coin-in-ram-card-copy
@@ -461,8 +471,6 @@ ebay_sold_sweep: 2/2 worked, 347 kept
     description read: The 1941 Service Amid Strife 20-cent coloured uncirculated 3-coin set honours the courage and sacrifice of those who served during World War II. Each coin in this limited set features vibrant colour printing and pristine uncirculated condition, making it a striking addition to any collection.
 - 7% under | $50 vs usual $54, 2 sales, low | 2026 20c 1941 Service Amid Strife Coloured Uncirculated 3 Coin Set | shop:Town Hall Coins | read as: set 2026 20c unc | AI: set base  (1) 2026 RAM 1941 Service Amid Strife three-coin 20c coloured unc set – 2026 issue, not 1941 | price not confirmed | https://townhallcoins.com/products/2026-20c-1914-service-amid-strife-coloured-uncirculated-3-coin-set
     id: shop:townhallcoins.com:49690173243632 · key: lgxz8g · Claude: corrected 2026-11-30
-- 7% under | $26.5 vs usual $28.5, 8 sales, high | 1981 RAM 1c, 2c, 5c, 10c, 20c, & 50c 6 Coin Mint Set - Red Wallet | ebay | read as: mint_set 1981 50c unc | AI: mint_set base  (1) 1981 RAM six-coin unc mint set (1c–50c) – whole set, not a 50c | price not confirmed | https://www.ebay.com.au/itm/397866263440
-    id: ebay:397866263440 · key: 1mmhuh0 · Claude: corrected 2026-11-30
 - 7% under | $13.99 vs usual $14.99, 2 sales, low | Australia 20c Twenty Cents 1972 Elizabeth II Coin - Uncirculated | ebay | read as: coin 1972 20c unc | AI: coin base  (1) 1972 20c uncirculated | price not confirmed | https://www.ebay.com.au/itm/287637319736
     id: ebay:287637319736 · key: 4um9hk · Claude: verified 2026-12-01
 - 7% under | $60 vs usual $64.3, 15 sales, high | 2022 $2 Australian Honey Bee Coloured C Mintmark Uncirculated Coin in RAM Card | shop:Coin City | read as: coin 2022 $2 C mintmark unc | AI: coin base  (1) 2022 $2 Honey Bee coloured C mintmark unc | page/description: {"metal":null,"metal_by":"label","denom":"$2","finish":"unc"} | price not confirmed | https://coincity.com.au/products/2022-2-australian-honey-bee-coloured-c-mintmark-uncirculated-coin-in-ram-card
@@ -479,6 +487,8 @@ ebay_sold_sweep: 2/2 worked, 347 kept
 - 6% under | $15 vs usual $16.03, 3 sales, low | 2008 50c 25th Anniversary of America's Cup Victory Australia II Uncirculated Coin | shop:Town Hall Coins | read as: coin 2008 50c unc | AI: coin base  (1) 2008 50c America's Cup Australia II 25th anniversary, unc | price not confirmed | https://townhallcoins.com/products/2008-50c-25th-anniversary-of-americas-cup-victory-australia-ii-uncirculated-coin
     id: shop:townhallcoins.com:46862436729072 · key: 15b7d3m · Claude: verified 2026-11-30
     description read: Marking the Silver anniversary of Australia II’s 1983 America’s Cup victory, this coin commemorates one of our country’s greatest sporting moments. After weeks of speculation and controversy, Australia II finally crossed the finish line in the closing race of the series. Skippered by John Bertrand and with its famous Lexcen-designed winged keel, the yacht ended the United States’ 132-year winning streak - the longest in modern sports history..
+- 6% under | $209.45 vs usual $222, 7 sales, medium | RAM 2013 Uncirculated Mint Coin Set - Special Edition Coloured 20c Coin - RARE | ebay | read as: mint_set 2013 20c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840180563538
+    id: ebay:840180563538 · key: jjibot
 - 6% under | $3.68 vs usual $3.9, 2 sales, low | 1979 AUSTRALIAN 20 CENT COIN - NICE VINTAGE 20c - Circulated | ebay | read as: coin 1979 20c circulated | AI: coin base  (1) 1979 20c circulated | price not confirmed | https://www.ebay.com.au/itm/157623195136
     id: ebay:157623195136 · key: c16nxi · Claude: verified 2026-12-01
 - 6% under | $28.26 vs usual $29.95, 4 sales, medium | 2009 Australia Two Coin Unc Set $1 and 20c International Year of Astronomy RAM | ebay | read as: mint_set 2009 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267732301823
@@ -496,45 +506,51 @@ ebay_sold_sweep: 2/2 worked, 347 kept
     description read: 1982 Australian $1 Note - Johnston/Stone - R78 - Uncirculated. Own a crisp piece of Australian history with this Uncirculated 1982 $1 note featuring the signatures of R.A. This is the final paper one dollar note issue, making it a highly collectible piece of currency history.. Year: 1982 (Final Paper $1 Note Issue). Condition: Uncirculated.. Presentation: Supplied in a brand-new Lighthouse Basic Bank Note Sleeve for protection.. Category: Banknotes, 1 Dollar Note, 1982, Australian Paper Banknote, Paper Note.
 - 5% under | $19 vs usual $19.95, 4 sales, medium | 2022 20c AC/DC Let There Be Rock PNC | shop:Town Hall Coins | read as: pnc 2022 20c | AI: pnc base  (1) 2022 AC/DC Let There Be Rock 45th anniversary stamp & 20c coin cover | price not confirmed | https://townhallcoins.com/products/2022-20c-ac-dc-let-there-be-rock-pnc
     id: shop:townhallcoins.com:47788801949936 · key: 5gskku · Claude: verified 2026-11-30
-- 4% under | $55 vs usual $57.55, 6 sales, low | 1991 Australia 20c Coin PCGS PR69DCAM #6532 | ebay | read as: coin 1991 20c proof | AI: coin base  (1) 1991 20c proof, PCGS PR69DCAM | price not confirmed | https://www.ebay.com.au/itm/124948949151
-    id: ebay:124948949151 · key: yu0dxl · Claude: verified 2026-11-30
-- 4% under | $17800.52 vs usual $18524.51 (melt $18524.51), 0 sales, melt only | 100g Ainslie Minted Gold Bar | Ainslie Bullion | shop:Ainslie Bullion | read as: bar 3.2151oz gold | AI: bar gold 3.2151 (1) 100g Ainslie Minted Gold Bar | Ainslie Bullion | price not confirmed | https://ainsliebullion.com.au/Buy/View/Product/Name/100g-Ainslie-Minted-Gold-Bar/ID/507
-    id: shop:ainsliebullion.com.au:ebbb6a71697c9168 · key: 1tc7n9g · Claude: verified 2026-11-30
-    description read: Introducing the 100g Ainslie Minted Gold Bar. The presentation of the bar with serial number and tec Introducing the 100g Ainslie Minted Gold Bar. The presentation of the bar with serial number and tec Introducing the 100g Ainslie Minted Gold Bar.
-- 4% under | $55384.12 vs usual $57617.2 (melt $57617.2), 0 sales, melt only | 10oz Minted Gold Bar Perth Mint | Ainslie Bullion | shop:Ainslie Bullion | read as: bar 10oz gold | AI: bar gold 10 (1) 10oz Minted Gold Bar Perth Mint | Ainslie Bullion | price not confirmed | https://ainsliebullion.com.au/Buy/View/Product/Name/10oz-Minted-Gold-Bar-Perth-Mint/ID/23
-    id: shop:ainsliebullion.com.au:f316333b1a0ef88c · key: brpzcl · Claude: verified 2026-11-30
-    description read: Perth Mint's classic minted 10oz gold bar. The 10oz Perth Mint “Minted” Gold Bars feature a new innovative tamper-proof display card. Each bar is ind Perth Mint's classic minted 10oz gold bar. The 10oz Perth Mint “Minted” Gold Bars feature a new innovative tamper-proof display card. Each bar is ind Perth Mint's classic minted 10oz gold bar. The 10oz Perth Mint “Minted” Gold Bars feature a new innovative tamper-proof display card.
-- 4% under | $17805.54 vs usual $18524.51 (melt $18524.51), 0 sales, melt only | 100g Minted Gold Bar Perth Mint | Ainslie Bullion | shop:Ainslie Bullion | read as: bar 3.2151oz gold | AI: bar gold 3.2151 (1) 100g Minted Gold Bar Perth Mint | Ainslie Bullion | price not confirmed | https://ainsliebullion.com.au/Buy/View/Product/Name/100g-Minted-Gold-Bar-Perth-Mint/ID/191
-    id: shop:ainsliebullion.com.au:f72dc0a5ac224070 · key: hgl2vy · Claude: verified 2026-11-30
-    description read: The 100g Perth Mint “Minted” Gold Bars feature a new innovative tamper-proof display card. Each bar is individually serial numbered, blister packed a The 100g Perth Mint “Minted” Gold Bars feature a new innovative tamper-proof display card. Each bar is individually serial numbered, blister packed a The 100g Perth Mint “Minted” Gold Bars feature a new innovative tamper-proof display card.
 
 ## Needs checking: 1 listing held back as too cheap to be real
 - 87% under | $14.95 vs usual $115, 2 sales, low | 2019 $2 100 Years of Repatriation Uncirculated Coin | shop:Southern Cross Coins | read as: coin 2019 $2 unc | AI: coin base  (1) 2019 $2 Repatriation AlBr unc ex mint roll, no mintmark | page/description: {"year":2019} | price not confirmed | HELD BACK: 87% under what matching sales went for – probably not the same item | https://southerncrosscoins.com.au/product/2019-2-100-years-of-repatriation-uncirculated/
     id: shop:southerncrosscoins.com.au:1852 · key: 15zqy7u · Claude: verified 2026-12-01
     description read: Struck by the Royal Australian Mint dated 2019, this 100 Years of Repatriation two dollar, al/bronze uncirculated recognises the 1919 Australia Repatriation Department, which undertook the massive task of repatriating Australian servicemen and women after the First World War. Uncirculated coin, taken from a Mint roll. Struck by the Royal Australian Mint dated 2019, this 100 Years of Repatriation two dollar, al/bronze uncirculated recognises the 1919 Australia Repatriation Department, which undertook the massive task of repatriating Australian servicemen and women after the First World War. Uncirculated coin, taken from a Mint roll.
 
-## Last 3 days by source (688 steps)
-- 19 shops: every step worked, 5924 kept
-- auction:downies: 0/2 worked, 0 kept
-    2× Error: page took too long to load
-- gumtree: 59/118 worked, 57 kept
+## Last 3 days by source (601 steps)
+- 19 shops: every step worked, 5912 kept
+- auction:downies: 0/1 worked, 0 kept
+    1× Error: page took too long to load
+- gumtree: 56/103 worked, 60 kept
     2× Error: 403 from https://www.gumtree.com.au/s-2008+20c/k0?sort=date (the site asked for a bot check – try again later)
     2× Error: 403 from https://www.gumtree.com.au/s-2001+20c/k0?sort=date (the site asked for a bot check – try again later)
     2× Error: 403 from https://www.gumtree.com.au/s-1982+20c/k0?sort=date (the site asked for a bot check – try again later)
+- ebay_active: 103/106 worked, 4570 kept
+    3× Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
 - ebay_sold_sweep: 73/75 worked, 5864 kept
     2× eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-- ebay_active: 123/126 worked, 5348 kept
-    3× Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-- ebay_sold: 133/135 worked, 6321 kept
+- ebay_sold: 113/115 worked, 6295 kept
     2× Error: eBay keeps sending its error page (it limits how fast one visitor can search) – pausing eBay for 30 minutes, until <time>
-- cashconverters: 25/25 worked, 3547 kept
-- facebook: 123/123 worked, 47 kept
-- lloyds: 2/2 worked, 0 kept
-- auction:leski: 2/2 worked, 0 kept
-- collection: 1/1 worked, 0 kept
 - auction:noble: 1/1 worked, 0 kept
+- cashconverters: 22/22 worked, 3204 kept
+- facebook: 102/102 worked, 45 kept
+- lloyds: 1/1 worked, 0 kept
+- auction:leski: 1/1 worked, 0 kept
+- collection: 1/1 worked, 0 kept
 
 ## Log, newest first (last 150 steps)
+2026-12-02T04:07:44Z | auction:noble | Noble Numismatics | 0 | 2 found, none kept (not coins, or no price)
+2026-12-02T04:07:37Z | shop | The Perth Mint | 1
+2026-12-02T04:05:54Z | cashconverters | coin categories | 156
+2026-12-02T04:05:26Z | facebook | 2013 20c | 0 | 24 found, none kept (not coins, or no price)
+2026-12-02T04:05:24Z | gumtree | 2013 20c | 0 | Error: 403 from https://www.gumtree.com.au/s-2013+20c/k0?sort=date (the site asked for a bot check – try again later)
+2026-12-02T04:05:11Z | ebay_active | 2013 20c | 66
+2026-12-02T04:05:00Z | ebay_sold | 2013 20c | 125
+2026-12-02T04:04:29Z | facebook | 2012 20c | 0 | 36 found, none kept (not coins, or no price)
+2026-12-02T04:04:26Z | gumtree | 2012 20c | 3
+2026-12-02T04:04:12Z | ebay_active | 2012 20c | 65
+2026-12-02T04:03:53Z | ebay_sold | 2012 20c | 38
+2026-12-02T04:03:26Z | facebook | 2011 20c | 1
+2026-12-02T04:03:23Z | gumtree | 2011 20c | 0 | Error: 403 from https://www.gumtree.com.au/s-2011+20c/k0?sort=date (the site asked for a bot check – try again later)
+2026-12-02T04:03:10Z | ebay_active | 2011 20c | 68
+2026-12-02T04:02:54Z | ebay_sold | 2011 20c | 114
+2026-12-02T04:02:51Z | shop | Guy Stuff | 6
+2026-12-02T04:02:51Z | shop | Prospect Stamps & Coins | 0
 2026-12-02T00:06:50Z | shop | The Coin Company | 0
 2026-12-02T00:05:42Z | cashconverters | coin categories | 174
 2026-12-02T00:05:18Z | facebook | 2010 20c | 2
@@ -668,20 +684,3 @@ ebay_sold_sweep: 2/2 worked, 347 kept
 2026-12-01T11:08:12Z | ebay_active | 1977 20c | 39
 2026-12-01T11:07:51Z | facebook | 1976 20c | 0 | 18 found, none kept (not coins, or no price)
 2026-12-01T11:07:48Z | gumtree | 1976 20c | 1
-2026-12-01T11:07:40Z | ebay_active | 1976 20c | 43
-2026-12-01T11:07:18Z | facebook | 1975 20c | 2
-2026-12-01T11:07:16Z | gumtree | 1975 20c | 0 | Error: 403 from https://www.gumtree.com.au/s-1975+20c/k0?sort=date (the site asked for a bot check – try again later)
-2026-12-01T11:07:06Z | ebay_active | 1975 20c | 36
-2026-12-01T08:03:30Z | ebay_sold_sweep | Australian decimal coins $100–$250 · page 1 | 61 | 66 on the page, 23 new, 13 matched a catalogue coin
-2026-12-01T05:44:51Z | facebook | 2007 20c | 0 | 12 found, none kept (not coins, or no price)
-2026-12-01T05:44:48Z | gumtree | 2007 20c | 0 | 3 found, none kept (not coins, or no price)
-2026-12-01T05:44:33Z | ebay_active | 2007 20c | 50
-2026-12-01T05:44:19Z | ebay_sold | 2007 20c | 25
-2026-12-01T05:43:57Z | facebook | 2006 20c | 0 | 15 found, none kept (not coins, or no price)
-2026-12-01T05:43:54Z | gumtree | 2006 20c | 0 | 3 found, none kept (not coins, or no price)
-2026-12-01T05:43:46Z | ebay_active | 2006 20c | 37
-2026-12-01T05:43:38Z | ebay_sold | 2006 20c | 11
-2026-12-01T05:43:14Z | facebook | 2005 20c | 1
-2026-12-01T05:43:11Z | gumtree | 2005 20c | 0 | 8 found, none kept (not coins, or no price)
-2026-12-01T05:43:03Z | ebay_active | 2005 20c | 50
-2026-12-01T05:42:55Z | ebay_sold | 2005 20c | 42
