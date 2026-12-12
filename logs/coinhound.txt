@@ -1,21 +1,23 @@
 # Coin Hound 2.70 refresh report
-Written 2026-12-12T07:34:09Z (12 Dec, 6:34 pm Sydney) · refresh slice started 2026-12-12T07:26:24Z, took 466 s
-Totals: {"ebay_sold_sweep":240,"shops":182,"ebay_active":112,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":4,"claude_removed":0,"alerts":7}
-Time taken (seconds): searching 446 · pricing 2 · reading pages 2 · checks and alerts 15
-Stored: 11297 live · 1143 sold
-Sources on: ebay_sold, ebay_active, ebay_auctions, cashconverters, shops, auction_houses, lloyds
+Written 2026-12-12T09:04:13Z (12 Dec, 8:04 pm Sydney) · refresh slice started 2026-12-12T08:56:13Z, took 481 s
+Totals: {"ebay_sold_sweep":300,"shops":32,"ebay_active":56,"gumtree":0,"facebook":0,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":7,"claude_removed":0,"alerts":6}
+Time taken (seconds): searching 456 · pricing 3 · reading pages 2 · checks and alerts 18
+Last problem: gumtree (1969 1c): Error: 403 from https://www.gumtree.com.au/s-1969+1c/k0?sort=date (the site asked for a bot check – try again later)
+Stored: 11376 live · 1209 sold
+Sources on: ebay_sold, ebay_active, ebay_auctions, gumtree, facebook, cashconverters, shops, auction_houses, lloyds
 eBay: not paused
 eBay developer keys: none (reading eBay's pages)
 Quick checks: every 30 min · last none yet
-Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 7 of 19 searches done, 12 left · 15 pages read · 930 sales found, 123 new, 163 matched a catalogue coin
+Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 9 of 19 searches done, 10 left · 22 pages read · 1,346 sales found, 190 new, 212 matched a catalogue coin
+Past-sales scan: 0 of 3438 searches done, 0 sales found (started 2026-12-12T08:40:14.025Z) – waiting for the sold sweep's backfill
 Linked collection: 1958 wanted, 693 owned, catalogue 3006
 Sold prices shared with the collection app: 322 coins, 641 matched sales (98 coins with a confident price), last checked 2026-12-12T07:15:57.086Z
 eBay sales from the collection app: 1041 sales in its file (saved 2026-11-23T06:01:05.000Z), 1022 added
-Claude's checks: last applied 2026-12-12T07:34:00Z (file from 2026-12-11T19:39:32Z) – 4 applied, 0 removed, 0 corrected, 4 verified
+Claude's checks: last applied 2026-12-12T09:03:59Z (file from 2026-12-11T19:39:32Z) – 7 applied, 0 removed, 0 corrected, 7 verified
 
 ## Sold sweep
-Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 7 of 19 searches done, 12 left · 15 pages read · 930 sales found, 123 new, 163 matched a catalogue coin
-Fast backfill (charging and on Wi-Fi, app open): not used yet
+Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 9 of 19 searches done, 10 left · 22 pages read · 1,346 sales found, 190 new, 212 matched a catalogue coin
+Fast backfill (charging and on Wi-Fi, app open): not running · last 2026-12-12T07:51:31Z · stopped: conditions · 1 pages this session
 Sales matched to catalogue coins (all sold prices, last 365 days): 322 of 2651 catalogue coins have matched sales (641 sales); 66 have 3 or more, 98 a confident price
 - Australian decimal coins $0–$1: ? results · 2 pages · 132 sales, 65 new, 40 matched (30%) · eBay repeated the last page (end of results) · newest sale 2026-12-11
 - Australian decimal coins $1–$2: ? results · 2 pages · 132 sales, 0 new, 40 matched (30%) · eBay repeated the last page (end of results) · newest sale 2026-12-11
@@ -24,9 +26,9 @@ Sales matched to catalogue coins (all sold prices, last 365 days): 322 of 2651 c
 - Australian decimal coins $5–$7.50: ? results · 2 pages · 120 sales, 0 new, 14 matched (12%) · eBay repeated the last page (end of results) · newest sale 2026-12-12
 - Australian decimal coins $7.50–$10: ? results · 2 pages · 120 sales, 3 new, 11 matched (9%) · eBay repeated the last page (end of results) · newest sale 2026-12-12
 - Australian decimal coins $10–$15: ? results · 2 pages · 120 sales, 1 new, 10 matched (8%) · eBay repeated the last page (end of results) · newest sale 2026-12-12
-- Australian decimal coins $15–$20: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
-- Australian decimal coins $20–$30: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
-- Australian decimal coins $30–$50: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
+- Australian decimal coins $15–$20: ? results · 4 pages · 236 sales, 67 new, 34 matched (14%) · eBay repeated the last page (end of results) · newest sale 2026-12-12
+- Australian decimal coins $20–$30: ? results · 2 pages · 120 sales, 0 new, 10 matched (8%) · eBay repeated the last page (end of results) · newest sale 2026-12-12
+- Australian decimal coins $30–$50: ? results · 1 pages · 60 sales, 0 new, 5 matched (8%) · next page 2 · newest sale 2026-12-12
 - Australian decimal coins $50–$100: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
 - Australian decimal coins $100–$250: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
 - Australian decimal coins $250+: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
@@ -37,12 +39,17 @@ Sales matched to catalogue coins (all sold prices, last 365 days): 322 of 2651 c
 - Coins, notes & bullion “perth mint”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
 - Coins, notes & bullion “australian bullion”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
 
-## This refresh: 14 steps, 0 with problems
-shops: 7/7 worked, 182 kept
-ebay_active: 3/3 worked, 112 kept
-ebay_sold_sweep: 4/4 worked, 224 kept
+## This refresh: 11 steps, 1 with problems
+shops: 3/3 worked, 32 kept
+facebook: 1/1 worked, 0 kept
+gumtree: 0/1 worked, 0 kept
+ebay_active: 1/1 worked, 56 kept
+ebay_sold_sweep: 5/5 worked, 287 kept
 
-## Shops: 53 on · 27 working · 2 read but nothing found · 0 no online shop · 0 failing · 0 website gone · 24 not read yet
+### Problems this refresh
+- gumtree | 1969 1c | Error: 403 from https://www.gumtree.com.au/s-1969+1c/k0?sort=date (the site asked for a bot check – try again later)
+
+## Shops: 53 on · 28 working · 2 read but nothing found · 0 no online shop · 0 failing · 0 website gone · 23 not read yet
 - Edlins (edlins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages (15 pages) · read 15 pages but found no priced products
       page: / 33291ch · h1 “EDLINS” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 menu-item-623×1 menu-item-home×1
       page: /?page_id=476 42910ch · h1 “Auction Catalogue” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 current-menu-item×1 page_item×1
@@ -53,25 +60,25 @@ ebay_sold_sweep: 4/4 worked, 224 kept
       page: /?page_id=34 34747ch · h1 “Gold and Silver Bullion” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 menu-item-623×1 menu-item-home×1
       page: /?page_id=674 33353ch · h1 “Company Profile” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 menu-item-623×1 menu-item-home×1
       page: /?page_id=42 35884ch · h1 “Location” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 menu-item-623×1 menu-item-home×1
-      page: /?page_id=686 32703ch · h1 “Contact Information” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 menu-item-623×1 menu-item-home×1 · last tried 2026-12-11T23:57:42Z · last worked 2026-12-11T23:57:42Z
+      page: /?page_id=686 32703ch · h1 “Contact Information” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 menu-item-623×1 menu-item-home×1 · last tried 2026-12-12T08:40:39Z · last worked 2026-12-12T08:40:39Z
 - Cockatoo Coins (cockatoocoins.com.au): not read yet
 - Coins Australia (coinsaustralia.com.au): ok – 0 kept of 9 found, read through its site map, page by page (31 pages) · 9 priced products found, none kept (not Australian coins, or filtered out) · moved to https://www.coinsaustralia.com.au · last tried 2026-12-11T23:59:05Z · last worked 2026-12-11T23:59:05Z
-- Guy Stuff (guystuff.com.au): ok – 6 kept of 72 found, read through browsing its pages in the hidden browser (4 pages) · read in the hidden browser · last tried 2026-12-12T07:27:42Z · last worked 2026-12-12T07:27:42Z
+- Guy Stuff (guystuff.com.au): ok – 6 kept of 72 found, read through browsing its pages in the hidden browser (4 pages) · read in the hidden browser · last tried 2026-12-12T08:57:33Z · last worked 2026-12-12T08:57:33Z
 - Heritage Numismatics (heritagenumismatics.com.au): ok – 25 kept of 55 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · last tried 2026-12-11T23:57:54Z · last worked 2026-12-11T23:57:54Z
 - I.S. Wright (iswright.com.au): not read yet
 - Newcastle Coins (newcastlecoins.com.au): ok – 243 kept of 252 found, read through browsing its pages (40 pages) · last tried 2026-12-12T07:11:22Z · last worked 2026-12-12T07:11:22Z
 - Online Coins & Collectables (onlinecoinsandcollectables.com.au): ok – 364 kept of 4459 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · moved to https://www.onlinecoinsandcollectables.com.au · last tried 2026-12-11T23:59:25Z · last worked 2026-12-11T23:59:25Z
 - Prospect Stamps & Coins (prospectstampsandcoins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages in the hidden browser (3 pages) · read 3 pages but found no priced products · read in the hidden browser
-      page: / 275183ch · h1 “Categories” · $ amounts 44 · price elements 154 · buy buttons 0 · cards read 0 · classes ty-menu__item×138 ty-menu__item-link×138 cm-menu-item-responsive×136 ty-menu__submenu-item-header×128 ty-menu__item-link--vertical×128 ty-price-num×52
-      page: /top-menu/help/product-limits.html 71883ch · h1 “Product Limits” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
-      page: /top-menu/shop-location.html 71019ch · h1 “Shop Location” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
+      page: / 275086ch · h1 “Categories” · $ amounts 44 · price elements 154 · buy buttons 0 · cards read 0 · classes ty-menu__item×138 ty-menu__item-link×138 cm-menu-item-responsive×136 ty-menu__submenu-item-header×128 ty-menu__item-link--vertical×128 ty-price-num×52
+      page: /top-menu/help/product-limits.html 71993ch · h1 “Product Limits” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
+      page: /top-menu/shop-location.html 71129ch · h1 “Shop Location” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
       page: /index.php?dispatch=product_features.compare: hidden browser: this refresh's pages are used up – more next refresh
       page: /coin-accessories-and-catalogues/album-and-binder-pages/renniks-premier-australia-two-dollar-2-coin-album.html: hidden browser: this refresh's pages are used up – more next refresh
       page: /stamp-accessories-and-catalogues/stamp-catalogues/renniks-stamps-of-australia-18th-edition-the-stamp-collector-reference-stamp-catalogue.html: hidden browser: this refresh's pages are used up – more next refresh
       page: /the-perth-mint/2012-products/: hidden browser: this refresh's pages are used up – more next refresh
       page: /coin-accessories-and-catalogues/: hidden browser: this refresh's pages are used up – more next refresh
       page: /coin-accessories-and-catalogues/australian-coin-size-guide/: hidden browser: this refresh's pages are used up – more next refresh
-      page: /coin-accessories-and-catalogues/album-and-binder-pages/: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-12-12T07:27:20Z · last worked 2026-12-12T07:27:20Z
+      page: /coin-accessories-and-catalogues/album-and-binder-pages/: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-12-12T08:57:23Z · last worked 2026-12-12T08:57:23Z
 - Sydney Coins & Jewellery (sydneycoins.com.au): ok – 121 kept of 157 found, read through its Shopify product feed · last tried 2026-12-11T23:58:30Z · last worked 2026-12-11T23:58:30Z
 - Town Hall Coins (townhallcoins.com): ok – 1756 kept of 2356 found, read through its Shopify product feed · last tried 2026-12-11T23:59:25Z · last worked 2026-12-11T23:59:25Z
 - Wynyard Coin Centre (wynyardcoins.com.au): ok – 2021 kept of 4579 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 5 left out until their page is read · last tried 2026-12-12T00:01:22Z · last worked 2026-12-12T00:01:22Z
@@ -111,7 +118,7 @@ ebay_sold_sweep: 4/4 worked, 224 kept
 - The Coin Chest (the-coin-chest.com): not read yet
 - Ainslie Bullion (ainsliebullion.com.au): not read yet
 - KJC Bullion (www.kjc-gold-silver-bullion.com.au): ok – 10 kept of 14 found, read through its site map, page by page (14 pages) · last tried 2026-12-12T07:31:32Z · last worked 2026-12-12T07:31:32Z
-- Great Southland Bullion (greatsouthlandbullion.com.au): not read yet
+- Great Southland Bullion (greatsouthlandbullion.com.au): ok – 26 kept of 36 found, read through its WooCommerce product feed · moved to https://greatsouthlandbullion.au · last tried 2026-12-12T09:01:19Z · last worked 2026-12-12T09:01:19Z
 - Bradford Coins (bradfordcoins.com.au): not read yet
 - Bullion Money (bullionmoney.com.au): not read yet
 - Ceylon Exchange (ceylonexchange.com.au): not read yet
@@ -137,6 +144,192 @@ ebay_sold_sweep: 4/4 worked, 224 kept
 ## Needs checking: 0 listings held back as too cheap to be real
 
 ## 250 most recent listings (newest first)
+- no sales yet | $5886.89 | Perth Mint:  Gold Bullion Cast Bar-1oz | shop:Great Southland Bullion | read as: bar 1oz gold | AI: bar gold 1 (1) Perth Mint 1oz 99.99% gold cast bar | price not confirmed | https://greatsouthlandbullion.au/product/the-perth-mint-1-oz-gold-cast-bar/
+    id: shop:greatsouthlandbullion.com.au:3010 · key: 1becc7x · Claude: verified 2026-11-19
+    description read: Perth Mint: Gold Bullion Cast Bar-1oz. 99.99& pure gold. Category: Gold Bullion Bars.
+- no sales yet | $1960.08 | Perth Mint:  Gold Bullion Minted Bar-10g | shop:Great Southland Bullion | read as: bar 0.3215oz gold | AI: not read | page/description: {"metal":"gold","metal_by":"purity","weight_oz":0.3215} | price not confirmed | https://greatsouthlandbullion.au/product/the-perth-mint-10g-kangaroo-minted-gold-bar/
+    id: shop:greatsouthlandbullion.com.au:3016 · key: 1ve2q4
+    description read: Perth Mint: Gold Bullion Minted Bar-10g. 99.99% pure gold. Category: Gold Bullion Bars.
+- no sales yet | $5906.89 | Perth Mint:  Gold Bullion Minted Bar-1oz | shop:Great Southland Bullion | read as: bar 1oz gold | AI: bar gold 1 (1) Perth Mint 1oz Kangaroo gold minted bar | page/description: {"metal":"gold","metal_by":"purity","weight_oz":1} | price not confirmed | https://greatsouthlandbullion.au/product/the-perth-mint-1oz-kangaroo-minted-gold-bar/
+    id: shop:greatsouthlandbullion.com.au:3025 · key: f5d704 · Claude: verified 2026-11-23
+    description read: Perth Mint: Gold Bullion Minted Bar-1oz. 99.99% pure gold. Category: Gold Bullion Bars.
+- no sales yet | $7252.8 | ABC Bullion:  Gold Bullion Tael Cast Bar-37.5g | shop:Great Southland Bullion | read as: bar 1.2057oz gold | AI: not read | page/description: {"metal":"gold","metal_by":"purity","weight_oz":1.2057} | price not confirmed | https://greatsouthlandbullion.au/product/abc-bullion-37-5g-gold-tael-cast-bar/
+    id: shop:greatsouthlandbullion.com.au:3826 · key: qvwv68
+    description read: ABC Bullion: Gold Bullion Tael Cast Bar-37.5g. 99.99% Pure Gold. Category: Gold Bullion Bars.
+- no sales yet | $2468.23 | Perth Mint:  Silver Bullion Cast Bar-1kg | shop:Great Southland Bullion | read as: bar 32.1507oz silver | AI: bar silver 32.1507 (1) Perth Mint 1kg silver cast bar | page/description: {"metal":"silver","metal_by":"purity","weight_oz":32.1507} | price not confirmed | https://greatsouthlandbullion.au/product/the-perth-mint-1-kilo-silver-cast-bar/
+    id: shop:greatsouthlandbullion.com.au:4684 · key: 1sm1nrd · Claude: verified 2026-11-30
+    description read: Perth Mint: Silver Bullion Cast Bar-1kg. 99.99% pure silver. Category: Silver Bullion Bars.
+- no sales yet | $2438.23 | Perth Mint:  Silver Bullion Cast Bar-1kg (Secondary) | shop:Great Southland Bullion | read as: bar 32.1507oz silver | AI: not read | page/description: {"metal":"silver","metal_by":"purity","weight_oz":32.1507} | price not confirmed | https://greatsouthlandbullion.au/product/the-perth-mint-1-kilo-silver-cast-bar-secondary/
+    id: shop:greatsouthlandbullion.com.au:5646 · key: 1ckxfpo
+    description read: Perth Mint: Silver Bullion Cast Bar-1kg (Secondary). 99.99% pure silver. Secondary bullion (pre-owned) may show signs of wear or handling but it does not impact the value of the product as bullion is based purely on the metal content.. Category: Silver Bullion Bars.
+- no sales yet | $79.37 | Perth Mint:  Silver Bullion Coin-1oz (Kangaroo – Secondary) | shop:Great Southland Bullion | read as: bullion 1oz silver | AI: not read | page/description: {"metal":"silver","metal_by":"purity","weight_oz":1} | price not confirmed | https://greatsouthlandbullion.au/product/the-perth-mint-australian-kangaroo-2022-1oz-silver-bullion-coin-secondary/
+    id: shop:greatsouthlandbullion.com.au:5660 · key: 1mtmi96
+    description read: Perth Mint: Silver Bullion Coin-1oz (Kangaroo – Secondary). 99.99% pure silver. Australian legal tender. Secondary bullion (pre-owned) may show signs of wear or handling but it does not impact the value of the product as bullion is based purely on the metal content.. Actual product image and year may differ according to stock availability.. Category: Silver Bullion Coins.
+- no sales yet | $5861.89 | ABC Bullion:  Gold Bullion Cast Bar-1oz (Secondary) | shop:Great Southland Bullion | read as: bar 1oz gold | AI: not read | page/description: {"metal":"gold","metal_by":"purity","weight_oz":1} | price not confirmed | https://greatsouthlandbullion.au/product/abc-bullion-1oz-gold-cast-bar-secondary/
+    id: shop:greatsouthlandbullion.com.au:6023 · key: vn8kgj
+    description read: ABC Bullion: Gold Bullion Cast Bar-1oz (Secondary). 99.99% Pure Gold. Secondary bullion (pre-owned) may show signs of wear or handling but it does not impact the value of the product as bullion is based purely on the metal content.. Category: Gold Bullion Bars.
+- no sales yet | $82.37 | Perth Mint:  Silver Bullion Coin-1oz (Kangaroo 2026) | shop:Great Southland Bullion | read as: bullion 2026 1oz silver | AI: not read | page/description: {"metal":"silver","metal_by":"purity","weight_oz":1} | price not confirmed | https://greatsouthlandbullion.au/product/perth-mint-1oz-silver-bullion-kangaroo-coin-2026/
+    id: shop:greatsouthlandbullion.com.au:7869 · key: epkxtk
+    description read: Perth Mint: Silver Bullion Coin-1oz (Kangaroo 2026). 99.99% pure silver. Australian legal tender. Category: Silver Bullion Coins.
+- no sales yet | $83.37 | Perth Mint:  Silver Bullion Coin-1oz (Kookaburra 2026) | shop:Great Southland Bullion | read as: bullion 2026 $1 1oz silver | AI: bullion_coin silver 1 (1) 2026 Perth Mint Kookaburra 1oz silver bullion coin | page/description: {"metal":"silver","metal_by":"purity","weight_oz":1} | price not confirmed | https://greatsouthlandbullion.au/product/perth-mint-1oz-silver-bullion-kookaburra-coin-2026/
+    id: shop:greatsouthlandbullion.com.au:7959 · key: e3911s · Claude: verified 2026-11-21
+    description read: Perth Mint: Silver Bullion Coin-1oz (Kookaburra 2026). 99.99% pure silver. Australian legal tender. Category: Silver Bullion Coins.
+- no sales yet | $81.37 | Perth Mint:  Silver Bullion Minted Bar-1oz | shop:Great Southland Bullion | read as: bar 1oz silver | AI: not read | page/description: {"metal":"silver","metal_by":"purity","weight_oz":1} | price not confirmed | https://greatsouthlandbullion.au/product/perth-mint-1oz-silver-bullion-minted-bar/
+    id: shop:greatsouthlandbullion.com.au:8023 · key: 19g43d0
+    description read: Perth Mint: Silver Bullion Minted Bar-1oz. 99.99% pure silver. Weight and purity stamp. Category: Silver Bullion Bars.
+- no sales yet | $2438.23 | ABC Bullion:  Silver Bullion Cast Bar-1kg (Secondary) | shop:Great Southland Bullion | read as: bar 32.1507oz silver | AI: not read | price not confirmed | https://greatsouthlandbullion.au/product/abc-bullion-1kg-silver-bullion-cast-bar-secondary/
+    id: shop:greatsouthlandbullion.com.au:8046 · key: 5jr8ux
+    description read: ABC Bullion: Silver Bullion Cast Bar-1kg (Secondary). 99.95% pure silver. Category: Silver Bullion Bars.
+- no sales yet | $83.37 | Perth Mint:  Silver Bullion Coin-1oz (Wonders of Australia The Outback) | shop:Great Southland Bullion | read as: bullion 1oz silver | AI: not read | page/description: {"metal":"silver","metal_by":"purity","weight_oz":1} | price not confirmed | https://greatsouthlandbullion.au/product/perth-mint-silver-bullion-coin-1oz-wonders-of-australia-the-outback/
+    id: shop:greatsouthlandbullion.com.au:8294 · key: 1lenuqm
+    description read: Perth Mint: Silver Bullion Coin-1oz (Wonders of Australia The Outback). 99.99% pure silver. Australian legal tender. Category: Silver Bullion Coins.
+- no sales yet | $3827.16 | Perth Mint:  Gold Bullion Minted Bar-20g | shop:Great Southland Bullion | read as: bar 0.643oz gold | AI: not read | page/description: {"metal":"gold","metal_by":"purity","weight_oz":0.643} | price not confirmed | https://greatsouthlandbullion.au/product/perth-mint-gold-bullion-minted-bar-20g/
+    id: shop:greatsouthlandbullion.com.au:8347 · key: 1406538
+    description read: Perth Mint: Gold Bullion Minted Bar-20g. 99.99% pure gold. Category: Gold Bullion Bars.
+- no sales yet | $1000.04 | Perth Mint:  Gold Bullion Minted Bar-5g | shop:Great Southland Bullion | read as: bar 0.1608oz gold | AI: not read | page/description: {"metal":"gold","metal_by":"purity","weight_oz":0.1608} | price not confirmed | https://greatsouthlandbullion.au/product/perth-mint-gold-bullion-minted-bar-5g/
+    id: shop:greatsouthlandbullion.com.au:8432 · key: q5red6
+    description read: Perth Mint: Gold Bullion Minted Bar-5g. 99.99% pure gold. Category: Gold Bullion Bars.
+- no sales yet | $228.61 | Perth Mint:  Gold Bullion Minted Bar-1g | shop:Great Southland Bullion | read as: bar 0.0322oz gold | AI: bar gold 0.0322 (1) Perth Mint 1g gold minted bar | page/description: {"metal":"gold","metal_by":"purity","weight_oz":0.0322} | price not confirmed | https://greatsouthlandbullion.au/product/perth-mint-gold-bullion-minted-bar-1g/
+    id: shop:greatsouthlandbullion.com.au:8718 · key: 14d7ozm · Claude: verified 2026-11-30
+    description read: Perth Mint: Gold Bullion Minted Bar-1g. 99.99% pure gold. Category: Gold Bullion Bars.
+- no sales yet | $83.37 | Perth Mint:  Silver Bullion Coin-1oz (Koala 2026) | shop:Great Southland Bullion | read as: bullion 2026 $1 1oz silver | AI: bullion_coin silver 1 (1) 2026 Perth Mint Koala 1oz silver bullion coin | page/description: {"metal":"silver","metal_by":"purity","weight_oz":1} | price not confirmed | https://greatsouthlandbullion.au/product/perth-mint-silver-bullion-coin-1oz-koala-2026/
+    id: shop:greatsouthlandbullion.com.au:8960 · key: z4nops · Claude: verified 2026-11-21
+    description read: Perth Mint: Silver Bullion Coin-1oz (Koala 2026). 99.99% pure silver. Australian legal tender. Category: Silver Bullion Coins.
+- no sales yet | $83.37 | Perth Mint:  Silver Bullion Coin-1oz (Australian Wedge-tailed Eagle 2026) | shop:Great Southland Bullion | read as: bullion 2026 $1 1oz silver | AI: bullion_coin silver 1 (1) 2026 Perth Mint Wedge-tailed Eagle 1oz silver bullion coin | page/description: {"metal":"silver","metal_by":"purity"} | price not confirmed | https://greatsouthlandbullion.au/product/perth-mint-silver-bullion-coin-1oz-australian-wedge-tailed-eagle-2026/
+    id: shop:greatsouthlandbullion.com.au:8963 · key: r0k0gk · Claude: verified 2026-11-21
+    description read: Perth Mint: Silver Bullion Coin-1oz (Australian Wedge-tailed Eagle 2026). 99.99% pure silver. Australian legal tender. Category: Silver Bullion Coins.
+- no sales yet | $793.72 | Perth Mint: Silver Bullion Cast Bar-10oz | shop:Great Southland Bullion | read as: bar 10oz silver | AI: not read | page/description: {"metal":"silver","metal_by":"purity","weight_oz":10} | price not confirmed | https://greatsouthlandbullion.au/product/perth-mint-silver-bullion-cast-bar-10oz/
+    id: shop:greatsouthlandbullion.com.au:9060 · key: 1nh0e0d
+    description read: Perth Mint: Silver Bullion Cast Bar-10oz. 99.99% pure silver. Category: Silver Bullion Bars.
+- no sales yet | $2980.95 | Perth Mint:  Gold Bullion Cast Bar-1/2oz | shop:Great Southland Bullion | read as: bar 0.5oz gold | AI: not read | page/description: {"metal":"gold","metal_by":"purity","weight_oz":0.5} | price not confirmed | https://greatsouthlandbullion.au/product/perth-mint-gold-bullion-cast-bar-1-2oz/
+    id: shop:greatsouthlandbullion.com.au:9324 · key: 13q5pt8
+    description read: Perth Mint: Gold Bullion Cast Bar-1/2oz. 99.99% Pure Gold. Category: Gold Bullion Bars.
+- no sales yet | $2970.95 | Perth Mint:  Gold Bullion Coin-1/2oz (Kangaroo – Secondary) | shop:Great Southland Bullion | read as: bullion 0.5oz gold | AI: not read | page/description: {"metal":"gold","metal_by":"purity","weight_oz":0.5} | price not confirmed | https://greatsouthlandbullion.au/product/perth-mint-gold-bullion-coin-1-2oz-kangaroo-secondary/
+    id: shop:greatsouthlandbullion.com.au:9335 · key: 1cqgmdv
+    description read: Perth Mint: Gold Bullion Coin-1/2oz (Kangaroo – Secondary). 99.99% pure gold. Australian legal tender. Secondary bullion (pre-owned) may show signs of wear or handling but it does not impact the value of the product as bullion is based purely on the metal content.. Actual product image and year may differ according to stock availability.. Category: Gold Bullion Coins.
+- no sales yet | $166.74 | Perth Mint: Silver Bullion Coin-2oz (Australian Lunar Series-Secondary) | shop:Great Southland Bullion | read as: bullion 2oz silver | AI: not read | page/description: {"metal":"silver","metal_by":"purity"} | price not confirmed | https://greatsouthlandbullion.au/product/perth-mint-silver-bullion-coin-2oz-australian-lunar-series-secondary/
+    id: shop:greatsouthlandbullion.com.au:9339 · key: 16jnqf8
+    description read: Perth Mint: Silver Bullion Coin-2oz (Australian Lunar Series-Secondary). 99.99% pure silver. Australian legal tender. Secondary bullion (pre-owned) may show signs of wear or handling but it does not impact the value of the product as bullion is based purely on the metal content.. Actual product image and year may differ according to stock availability.. Category: Silver Bullion Coins.
+- no sales yet | $5861.89 | Perth Mint:  Gold Bullion Coin-1oz (Assorted Designs – Secondary) | shop:Great Southland Bullion | read as: bullion 1oz gold | AI: not read | page/description: {"metal":"gold","metal_by":"purity","weight_oz":1} | price not confirmed | https://greatsouthlandbullion.au/product/perth-mint-gold-bullion-coin-1oz-assorted-designs-secondary/
+    id: shop:greatsouthlandbullion.com.au:9344 · key: 10pcjx6
+    description read: Perth Mint: Gold Bullion Coin-1oz (Assorted Designs – Secondary). 99.99% pure gold. Secondary bullion (pre-owned) may show signs of wear or handling but it does not impact the value of the product as bullion is based purely on the metal content.. Actual product image and year may differ according to stock availability.. Category: Gold Bullion Coins.
+- no sales yet | $82.37 | Perth Mint:  Silver Bullion Coin-1oz (Kangaroo 2027) | shop:Great Southland Bullion | read as: bullion 2027 1oz silver | AI: not read | page/description: {"metal":"silver","metal_by":"purity","weight_oz":1} | price not confirmed | https://greatsouthlandbullion.au/product/perth-mint-silver-bullion-coin-1oz-kangaroo-2027/
+    id: shop:greatsouthlandbullion.com.au:9356 · key: 16lum1k
+    description read: Perth Mint: Silver Bullion Coin-1oz (Kangaroo 2027). 99.99% pure silver. Australian legal tender. Category: Silver Bullion Coins.
+- no sales yet | $1517.44 | Perth Mint:  Silver Bullion Cast Bar-20oz (Secondary) | shop:Great Southland Bullion | read as: bar 20oz silver | AI: not read | price not confirmed | https://greatsouthlandbullion.au/product/perth-mint-silver-bullion-cast-bar-20oz-secondary/
+    id: shop:greatsouthlandbullion.com.au:9358 · key: 1yhpjko
+    description read: Perth Mint: Silver Bullion Cast Bar-20oz (Secondary). 99.95% pure silver. Secondary bullion (pre-owned) may show signs of wear or handling but it does not impact the value of the product as bullion is based purely on the metal content.. Category: Silver Bullion Bars.
+- no sales yet | $9470.4 | Perth Mint:  Gold Bullion Minted Bar-50g | shop:Great Southland Bullion | read as: bar 1.6075oz gold | AI: not read | page/description: {"metal":"gold","metal_by":"purity","weight_oz":1.6075} | price not confirmed | https://greatsouthlandbullion.au/product/perth-mint-gold-bullion-minted-bar-50g/
+    id: shop:greatsouthlandbullion.com.au:9363 · key: 1cewflo
+    description read: Perth Mint: Gold Bullion Minted Bar-50g. 99.99% pure gold. Category: Gold Bullion Bars.
+- no sales yet | $95 | 1969 Australian 1c Decimal Proof PCGS - PR69RD DCAM | ebay | read as: coin 1969 1c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117205032908
+    id: ebay:117205032908 · key: 1k1niph
+- no sales yet | $67.26 | 1969 Australia 1c Coin PCGS MS64RD | ebay | read as: coin 1969 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/136583809755
+    id: ebay:136583809755 · key: 1h5h6t4
+- no sales yet | $98.25 | Australia 1969 One Cent 1c Elizabeth II - Uncirculated | ebay | read as: coin 1969 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/145427814446
+    id: ebay:145427814446 · key: 29pj4w
+- no sales yet | $8 | Australia 1969 One Cent 1c Elizabeth II - X 2 Very High Grade. | ebay | read as: coin 1969 1c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/145549353165
+    id: ebay:145549353165 · key: amzqc8
+- no sales yet | $34 | 1969 Australia 1 Cent 1c Proof Coin GEM FDC - Low Mintage 13k | ebay | read as: coin 1969 1c gold proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147652392869
+    id: ebay:147652392869 · key: o0cd77
+- no sales yet | $284.56 | 1969 Royal Australian Mint Australia Proof Set 20c 10c 5c 2c 1c | ebay | read as: proof_set 1969 20c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147661410774
+    id: ebay:147661410774 · key: t2865
+- no sales yet | $6 | 1969 Australia 1c One Cent ** CIRCULATED ** #B19b | ebay | read as: coin 1969 1c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/154655445921
+    id: ebay:154655445921 · key: rhi21z
+- no sales yet | $7.45 | 1969 Australia 1c One Cent #1709-69-3 =SUPPLIED IN A 2X2= | ebay | read as: coin 1969 1c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/154656128832
+    id: ebay:154656128832 · key: 1386hvo
+- no sales yet | $7.45 | 1969 Australia 1c One Cent #1709-69-5 =SUPPLIED IN A 2X2= | ebay | read as: coin 1969 1c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/154656129221
+    id: ebay:154656129221 · key: 1uh66j6
+- no sales yet | $7.45 | 1969 Australia 1c One Cent #1709-69-2 =SUPPLIED IN A 2X2= | ebay | read as: coin 1969 1c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/154656129286
+    id: ebay:154656129286 · key: 1ol61lf
+- no sales yet | $7.45 | 1969 Australia 1c One Cent ** aUNC ** BB1807-17 | ebay | read as: coin 1969 1c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/154656133558
+    id: ebay:154656133558 · key: xuuuda
+- no sales yet | $10.5 | 1969 Australia 1c One Cent #1708-03-11 =UNCIRCULATED= | ebay | read as: coin 1969 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/154656136697
+    id: ebay:154656136697 · key: 1uhjoap
+- no sales yet | $169.6 | 1969 1c Australian Proof Coin PCGS PR69DCAM | ebay | read as: coin 1969 1c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/156540274197
+    id: ebay:156540274197 · key: 10mkm18
+- no sales yet | $4.7 | 1 cent coin 1c 1969 | ebay | read as: coin 1969 1c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/165539311772
+    id: ebay:165539311772 · key: 1rpfknw
+- no sales yet | $134.5 | Australian 1969 Decimal Set 1c to 50c UNC. Set (6 coins) | ebay | read as: mint_set 1969 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/176028932034
+    id: ebay:176028932034 · key: 1y8mms1
+- no sales yet | $197.95 | 1969 1c. Official RAM Roll H/T. Canberra Mint coins (50 coins) Choice - GEM UNC. | ebay | read as: roll 1969 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/176926220801
+    id: ebay:176926220801 · key: csqkc4
+- no sales yet | $174.5 | Australian 1969 Decimal Set 1c to 50c Choice UNC. Set (6 coins) | ebay | read as: mint_set 1969 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/186162572411
+    id: ebay:186162572411 · key: 1y7dmkw
+- no sales yet | $290.4 | 1969 1c 1 Cent Coin Roll RAM - Unc - Heads Tails - 50 Coins | ebay | read as: roll 1969 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/196122596232
+    id: ebay:196122596232 · key: 1f48819
+- no sales yet | $9.45 | 1969 1c 1 Cent Coin in 2x2 Holder - Unc | ebay | read as: coin 1969 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/196419911754
+    id: ebay:196419911754 · key: 14o34qu
+- no sales yet | $4.85 | Australia 1969 1 cent 1c red brown (RB) coin circulated condition scarce | ebay | read as: coin 1969 1c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/197535457594
+    id: ebay:197535457594 · key: 1ofn78m
+- no sales yet | $7.9 | 1969 Australia 1 One Cent Coin 1c QEII - Cir-Good Condition 🇦🇺 In 2x2 Holder | ebay | read as: coin 1969 1c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/204698256553
+    id: ebay:204698256553 · key: el7beb
+- no sales yet | $16.95 | 1969 1c 1 Cent Coin in 2x2 Holder - Choice Unc - ish - See Description | ebay | read as: coin 1969 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/204698555742
+    id: ebay:204698555742 · key: 13tdqws
+- no sales yet | $1.66 | 6 x Different 1c Unc. 1969 - 1984.Toned & Spotty 1 cent(LotE319p) | ebay | read as: coin 1984 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227079951763
+    id: ebay:227079951763 · key: cr1tu0
+- no sales yet | $11.95 | 1969 1c.Uncirculated.1 cent coin(Lot1E818p) | ebay | read as: coin 1969 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080053984
+    id: ebay:227080053984 · key: 1csai5c
+- no sales yet | $39.95 | 1969 1c,2c,5c,10c.Uncirculated.1,2,5,10 cent Mint Roll Coins(LotE1026p) | ebay | read as: roll 1969 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227628618100
+    id: ebay:227628618100 · key: 18jo3no
+- no sales yet | $85.5 | Australia 1969 Proof 1c Coin PCGS PR69RD DCAM #2829 | ebay | read as: coin 1969 1c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/236921838545
+    id: ebay:236921838545 · key: 1wzj5h8
+- no sales yet | $4 | 1969 Australia One Cent Coin 1c - Circulated Vintage coin. | ebay | read as: coin 1969 1c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/236965913556
+    id: ebay:236965913556 · key: nwtgv
+- no sales yet | $150 | 1969 AUSTRALIAN UNC 6 COIN SET - 1c to 50c - RED FOLDER - SCARCE - FREE AU POST | ebay | read as: mint_set 1969 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/256403235245
+    id: ebay:256403235245 · key: 1t6plxs
+- no sales yet | $8.35 | Australia QEII 1969 Feathertail Glider 1c Coin - Unc | ebay | read as: coin 1969 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267099156687
+    id: ebay:267099156687 · key: advue
+- no sales yet | $5 | 10 x 1969 1c.Lightly Circulated.Plenty of Lustre.1 cent coins(LotE525p) | ebay | read as: coin 1969 1c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267741848204
+    id: ebay:267741848204 · key: de9396
+- no sales yet | $19.95 | 1969 1c.Rev.Planchet Flaw Error/Variety.Fine.1 cent coin(LotE626p) | ebay | read as: coin 1969 1c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267743553659
+    id: ebay:267743553659 · key: 1bsvevm
+- no sales yet | $189 | Australia 1969 1c Coin Roll - Royal Australian Mint - 50 Coins - UNC H/T | ebay | read as: roll 1969 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/286415829591
+    id: ebay:286415829591 · key: qep7ae
+- no sales yet | $529.98 | Australia $1 C of A Phillips Randall 5 Consec aUNC Bankotes - AUL - 1969 | ebay | read as: coin 1969 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287094444826
+    id: ebay:287094444826 · key: 1nzra2h
+- no sales yet | $150 | 1969 Australia 1c Proof PCGS PR69DCAM Deep Cameo Bronze Cent | ebay | read as: coin 1969 1c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298323054293
+    id: ebay:298323054293 · key: 1en4py6
+- no sales yet | $139.7 | 1969 One Cent 1c PCGS PR68DCAM | ebay | read as: coin 1969 1c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/304767367276
+    id: ebay:304767367276 · key: 3yhegm
+- no sales yet | $9.5 | 1969 Australia Uncirculated Lustrous 1c One Cent Coin Elizabeth II - 4a | ebay | read as: coin 1969 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/305499216992
+    id: ebay:305499216992 · key: k0gqwn
+- no sales yet | $97.5 | 1969 Australia Uncirculated 1c One Cent Coin PCGS MS66RD | ebay | read as: coin 1969 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/306789286586
+    id: ebay:306789286586 · key: 1g40g2n
+- no sales yet | $8.2 | Australia 1969 One Cent 1c Elizabeth II Toned Luster Uncirculated . | ebay | read as: coin 1969 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307238620582
+    id: ebay:307238620582 · key: 1a7kp22
+- no sales yet | $39.84 | 1969 1 Cent PROOF Coin - One Cent Proof Coin 1c - comes in 2x2 | ebay | read as: coin 1969 1c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/317922633204
+    id: ebay:317922633204 · key: 1942ne3
+- no sales yet | $7.95 | 1969 1 Cent Coin - Uncirculated - One Cent 1c - Ex RAM Roll - Comes In 2x2 | ebay | read as: roll 1969 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/318617139202
+    id: ebay:318617139202 · key: 15ybcl
+- no sales yet | $39.52 | Royal Australian Mint 1981 Proof Set 1c 2c 5c 10c Round 20c and 50c Australia | ebay | read as: proof_set 1981 50c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/318915479683
+    id: ebay:318915479683 · key: 1jaql1k
+- no sales yet | $6.2 | 1969 Australia 1c One Cent Limited Circulated In 2x2 | ebay | read as: coin 1969 1c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/326265314114
+    id: ebay:326265314114 · key: 1m7u6n5
+- no sales yet | $167.96 | 1969 AUSTRALIA 1C CENT PCGS MS67 RD FINEST GRADE SPOTLESS * | ebay | read as: coin 1969 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366677674535
+    id: ebay:366677674535 · key: 2u4r9t
+- no sales yet | $6.4 | Australia 1969 1 cent Feather Tailed Glider UNC- AU 1c X Mint roll - #MR0169 26 | ebay | read as: roll 1969 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377615390765
+    id: ebay:377615390765 · key: 4yhk1n
+- no sales yet | $29.99 | Australian 1966 1967 1968 1969 1c Cent Circulated Coin Feather Tailed Glider. | ebay | read as: coin 1969 1c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/397807266602
+    id: ebay:397807266602 · key: cv0ao7
+- no sales yet | $3.33 | 1969 Australian 1c coin Circulated Various Con’d X 3 | ebay | read as: coin 1969 1c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/405734387962
+    id: ebay:405734387962 · key: i98146
+- no sales yet | $194.46 | Royal Australian Mint 1969 Australian Decimal Coin Set 50c 20c 10c 5c 2c 1c | ebay | read as: set 1969 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407228548784
+    id: ebay:407228548784 · key: bp0xg5
+- no sales yet | $379.96 | Royal Australian Mint 1969 Australia Proof Coin Set 1c 2c 5c 10c 20c 50c | ebay | read as: proof_set 1969 50c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407238275181
+    id: ebay:407238275181 · key: noza66
+- no sales yet | $104 | Australia 1969 1c PCGS MS66RD | ebay | read as: coin 1969 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800579287950
+    id: ebay:800579287950 · key: dikfa3
+- no sales yet | $5.5 | 1969 One Cent Coin - 1c Feather Tailed Glider Design – UNC – UC6901-12 | ebay | read as: coin 1969 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/880196665038
+    id: ebay:880196665038 · key: nwlpqb
+- no sales yet | $65 | Australia: 1c Coin (1969)(PCGS - MS64RD) | ebay | read as: coin 1969 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960027853358
+    id: ebay:960027853358 · key: 1tn71m5
+- no sales yet | $83.16 | 1969 Australian 1c Decimal Proof PCGS - PR68 DCAM | ebay | read as: coin 1969 1c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960251912517
+    id: ebay:960251912517 · key: 1n6ary2
+- no sales yet | $30 | #001 - New Release - Our Animals Our Country Coin Set - 5 Coin Set (No Tube) | ebay | read as: set | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227658028603
+    id: ebay:227658028603 · key: il80qh
+- no sales yet | $250 | PSCG MS67 2011 REMEMBRANCE POPPY 5$ COIN | ebay | read as: coin 2011 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960296373399
+    id: ebay:960296373399 · key: pbxbmo
 - no sales yet | $11.64 | 1986 Australia 1c One Cent Coin - FEATHERTAIL GLIDER - taken from Mint set UNC | ebay | read as: coin 1986 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127853206368
     id: ebay:127853206368 · key: 1ymwnax
 - no sales yet | $42.35 | 1986 GRADED SLAB, RAM UNC 1c Coin. Possum | ebay | read as: coin 1986 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127910917480
@@ -535,248 +728,33 @@ ebay_sold_sweep: 4/4 worked, 224 kept
     description read: Parents and grandparents alike will have fond memories of leaving a tooth out overnight and discovering that a silver coin had magically appeared by the next morning.. Australian legal tender.
 - no sales yet | $38 | Coin Pockets - Plastic/Myler - 50x50mm 100pk | shop:Coins & Collectables Victoria | read as: coin | AI: not read | price not confirmed | https://collectablesemporium.au/products/coin-ockets-for-1-coin-50x50mm
     id: shop:coinsandcollectables.com.au:46412859179253 · key: 72qij7
-- no sales yet | $7 | Velour Coin Pouch - Large, Black 1pk | shop:Coins & Collectables Victoria | read as: coin | AI: not read | price not confirmed | https://collectablesemporium.au/products/velour-coin-pouch-large-black-1pk
-    id: shop:coinsandcollectables.com.au:46412897845493 · key: 1pz9n6j
-    description read: The coin pouch is made of fine and sturdy velvet and is equipped with a cord with which the pouch can be securely closed.
-- no sales yet | $7 | Velour Coin Pouch - Large, Blue 1pk | shop:Coins & Collectables Victoria | read as: coin | AI: not read | price not confirmed | https://collectablesemporium.au/products/velour-coin-pouch-large-blue-1pk
-    id: shop:coinsandcollectables.com.au:46412898009333 · key: 1avictc
-    description read: The coin pouch is made of fine and sturdy velvet and is equipped with a cord with which the pouch can be securely closed.
-- no sales yet | $5 | Velour Coin Pouch - Small, Blue 1pk | shop:Coins & Collectables Victoria | read as: coin | AI: not read | price not confirmed | https://collectablesemporium.au/products/velour-coin-pouch-small-blue-1pk
-    id: shop:coinsandcollectables.com.au:46412898271477 · key: m82z7c
-    description read: The coin pouch is made of fine and sturdy velvet and is equipped with a cord with which the pouch can be securely closed.
-- no sales yet | $5 | Velour Coin Pouch - Small, Black 1pk | shop:Coins & Collectables Victoria | read as: coin | AI: not read | price not confirmed | https://collectablesemporium.au/products/velour-coin-pouch-small-black-1pk
-    id: shop:coinsandcollectables.com.au:46412898369781 · key: imo9df
-    description read: The coin pouch is made of fine and sturdy velvet and is equipped with a cord with which the pouch can be securely closed.
-- no sales yet | $9 | ENCAP Plastic Sheet - PCGS Slab - 9 Spots (Pack of 2) | shop:Coins & Collectables Victoria | read as: coin | AI: not read | price not confirmed | https://collectablesemporium.au/products/encap-plastic-sheet-pcgs-slab-9-spots-pack-of-2
-    id: shop:coinsandcollectables.com.au:46412904399093 · key: v3op03
-    description read: Holds 9 Slab Capsules up to 63 x 85mm (2.5″ x 3.25″) in size. Holds Everslab, Quickslab and PCGS Coin Capsules. Sheets are made from high quality plastic which is stiff and retains shape.. Sheets fit all GRANDE Ringbinders.
-- no sales yet | $20 | 2025 $1 ANZAC Day Coin in Card | shop:Coins & Collectables Victoria | read as: coin 2025 $1 | AI: not read | price not confirmed | https://collectablesemporium.au/products/2025-1-anzac-day-coin-in-card
-    id: shop:coinsandcollectables.com.au:46449635328245 · key: 49yhzy
-    description read: ANZAC Day falls on the 25 April each year, the day Australian and New Zealand troops landed on the Gallipoli peninsula in 1915. Also on the reverse is the 2025 year-date and. The Perth Mint's 'P' mintmark. Issued as Australian legal tender, the uncirculated aluminium bronze coin is housed in a beautifully designed card with a circular window revealing the coin's reverse and obverse designs.. Category: Base Metal Coin, *A, PM_MAR_25, Q1-26.
-- no sales yet | $25 | 2022 $2 Australia Frontline Workers Coin Pack | shop:Coins & Collectables Victoria | read as: coin 2022 $2 | AI: not read | price not confirmed | https://collectablesemporium.au/products/australia-frontline-workers-2022-2-coin-pack
-    id: shop:coinsandcollectables.com.au:46461114712309 · key: 1kybq8p
-    description read: A unique, one-year-only Australian legal tender issue, struck by the Royal Australian Mint, 2022 Frontline Workers $2 is a must-have in Uncirculated condition – as here!. Even if you’re lucky, and find one or two, they will not be in Uncirculated condition.. The Frontline Workers 2022 $2 Aluminium-Bronze Uncirculated Coin Pack gives you the chance to secure this key decimal type in premium quality – as good as the day it left the Royal Australian Mint.
-- no sales yet | $25 | Australia Centenary of Federation 2001 20c Northern Territory Coin Pack | shop:Coins & Collectables Victoria | read as: coin 2001 20c | AI: not read | price not confirmed | https://collectablesemporium.au/products/australia-centenary-of-federation-2001-20c-northern-territory-coin-pack
-    id: shop:coinsandcollectables.com.au:46461123133685 · key: rxangl
-    description read: Australian legal tender from the Royal Australian Mint.
-- no sales yet | $40 | 60 Years of the Royal Australian Mint - 2025 $1 Mintmark & Privy Mark Four-Coin Set | shop:Coins & Collectables Victoria | read as: set 2025 $1 | AI: not read | price not confirmed | https://collectablesemporium.au/products/60-years-of-the-royal-australian-mint-2025-1-mintmark-privy-mark-four-coin-set
-    id: shop:coinsandcollectables.com.au:46515901202677 · key: 1oxt3r4
-- no sales yet | $20 | 2025 $1 Centenary of the Royal Australian Corps of Signals Uncirculated Coin Card | shop:Coins & Collectables Victoria | read as: coin 2025 $1 unc | AI: not read | price not confirmed | https://collectablesemporium.au/products/centenary-of-the-royal-australian-corps-of-signals-2025-1-uncirculated-coin
-    id: shop:coinsandcollectables.com.au:46515929841909 · key: uf8br8
-    description read: To commemorate this milestone, the Royal Australian Mint proudly presents the 2025 $1 Uncirculated Coin – Centenary of the Royal Australian Corps of Signals. He holds a lightning bolt, signifying rapid communication, while a second bolt beneath his foot reinforces the Corps’ motto, Certa Cito – Swift and Sure.. Category: Base Metal Coin, *A, 2025, Q2-26, ST_Q3_26.
-- no sales yet | $97 | HM King Charles III 2025 $2 Non-Premium Coin Roll (With Coin Tube) | shop:Coins & Collectables Victoria | read as: roll 2025 $2 | AI: not read | price not confirmed | https://collectablesemporium.au/products/hm-king-charles-iii-2025-2-non-premium-coin-roll-with-coin-tube
-    id: shop:coinsandcollectables.com.au:46516076511477 · key: 8r6vu9
-- no sales yet | $25 | Postcards from the Front 2025 $1 PNC (Perth Mint) | shop:Coins & Collectables Victoria | read as: pnc 2025 $1 | AI: not read | price not confirmed | https://collectablesemporium.au/products/postcards-from-the-front-2025-1-pnc-perth-mint
-    id: shop:coinsandcollectables.com.au:46567404372213 · key: 8ols0j
-    description read: This Postal Numismatic Cover is highly collectable, featuring a pictorial envelope with an uncirculated 2025 $1 coin, struck by the Perth Mint from the Postcards from the Front stamp issue.. Category: PNC, *A, 2025, Q1-26, Q4-25, ST_Q3_26.
-- no sales yet | $20 | 2024 $1 Australian Olympic Team Coloured Uncirculated Coin Card | shop:Coins & Collectables Victoria | read as: coin 2024 $1 unc | AI: not read | price not confirmed | https://collectablesemporium.au/products/2024-1-australian-olympic-team-coloured-uncirculated-coin-card
-    id: shop:coinsandcollectables.com.au:46709253406965 · key: 173jd2d
-- no sales yet | $25 | 30th Anniversary of the Torres Strait Islander Flag 2025 $2 Coloured C Mintmark Uncirc Coin Card | shop:Coins & Collectables Victoria | read as: coin 2025 $2 C mintmark | AI: not read | price not confirmed | https://collectablesemporium.au/products/30th-anniversary-of-the-torres-strait-islander-flag-2025-2-coloured-c-mintmark-uncirc-coin-card
-    id: shop:coinsandcollectables.com.au:46778138919157 · key: 1u7kbpy
-    description read: Designed by the late Bernard Namok in 1992, the flag holds deep cultural and historical significance for Torres Strait Islander people. The Royal Australian Mint commemorates this significant anniversary with the release of this stunning 2025 $2 C Mintmark Coloured Uncirculated Coin, which celebrates the enduring legacy of the flag and honours the rich traditions, history and contributions of Torres Strait Islander communities acros Struck to the Royal Australian Mint’s uncirculated finish standard.. Coin’s reverse features a 'C' Mintmark and a stylised representation of the Torres Strait Islander Flag design and Islander art. Australian legal tender.
-- no sales yet | $17 | 2025 $2 Torres Strait Islander Flag 30th Anniversary AlBr Coin Pack | shop:Coins & Collectables Victoria | read as: coin 2025 $2 | AI: not read | price not confirmed | https://collectablesemporium.au/products/torres-strait-islander-flag-30th-anniversary-2025-2-albr-coin-pack
-    id: shop:coinsandcollectables.com.au:46789436211445 · key: 7nfgtk
-    description read: A must-have for a complete collection, we are delighted to present the Australian legal tender Torres Strait Islander Flag 2025 $2 Aluminium-Bronze Uncirculated Coin!. Sure to be just as hotly pursued as its predecessors, this one-year-only type pays homage to the 30th anniversary of the Torres Strait Islander Flag. Even if you’re lucky, and find one, it will not be in top grade.
-- no sales yet | $20 | His Majesty King Charles III 2025 50c PNC (RAM) | shop:Coins & Collectables Victoria | read as: pnc 2025 50c | AI: not read | price not confirmed | https://collectablesemporium.au/products/his-majesty-king-charles-iii-2025-50c-pnc-ram
-    id: shop:coinsandcollectables.com.au:46879883362549 · key: alpzr5
-    description read: This Postal Numismatic Cover is highly collectable, featuring a pictorial envelope with 2025 Circulating CuNi 50c coin.. The stamp was issued in 2023 and features the official coronation portrait of King Charles III, who is wearing St Edward's crown.. Stamp design Sharon Rodziewicz, Australia Post Design Studio. Cover design: Jo Mure. Stamp photograph Hugo Burmand/Buckingham Palace via Getty Images. Cover photograph. Category: PNC, *A, AP_Aug25, Q1-26, Q2-26, ST_Q3_26.
-- no sales yet | $150 | 2025 50c Steam Giants Colour Uncirculated 7 Coin Set | shop:Coins & Collectables Victoria | read as: mint_set 2025 50c unc | AI: not read | price not confirmed | https://collectablesemporium.au/products/steam-giants-2025-50c-colour-uncirculated-7-coin-set
-    id: shop:coinsandcollectables.com.au:46937135579381 · key: 15nateq
-    description read: Sure to inspire overwhelming demand, with railway tributes always so popular around the world, we are delighted to present the Royal Australian Mint’s Australia Steam Giants 2025 50c Colour Cupro-Nickel Uncirculated 7-Coin Set!. Forming a triumphant tribute to the Golden Age of Australian Steam, this vibrant new Australian legal tender release comprises seven 50c coins. For those keen to keep their collection complete, these unique, one-year-only Australian Steam Train 50c coins are simply a must-have..
-- no sales yet | $25 | Cobb & Co Centenary of Last Passenger Service 2024 $1 Unc Coin Card | shop:Coins & Collectables Victoria | read as: coin 2024 $1 unc | AI: not read | price not confirmed | https://collectablesemporium.au/products/cobb-co-centenary-of-last-passenger-service-2024-1-unc-coin-card
-    id: shop:coinsandcollectables.com.au:46977098219765 · key: 4vhd9p
-    description read: An official Royal Australian Mint issue, we are delighted to present the Cobb & Co Centenary of Last Passenger Service 2024 $1 Aluminium-Bronze Uncirculated Coin!. As detailed below, Cobb & Co was established in 1853 as a direct result of the Gold Rush.
-- no sales yet | $35 | Fast & Furious 2025 $1 PNC | shop:Coins & Collectables Victoria | read as: pnc 2025 $1 | AI: not read | price not confirmed | https://collectablesemporium.au/products/fast-furious-2025-1-pnc
-    id: shop:coinsandcollectables.com.au:46987767447797 · key: 1ftdxe2
-    description read: The Coin Company is excited to present Fast and Furious Postal Numismatic Cover (PNC) - a collaboration between The Coin Company and Australia Post.. This Postal Numismatic Cover is highly collectable, featuring a pictorial envelope with an uncirculated $1 Bullion coin. No more than 5000 of the Fast and Furious Postal Numismatic Cover (PNC) will be released. Category: PNC, *A, AP_Aug25, Q2-26, ST_Q3_26.
-- no sales yet | $150 | 2025 50c Christmas Festive Florals Coloured Fine Silver Proof Coin | shop:Coins & Collectables Victoria | read as: coin 2025 50c silver proof | AI: not read | price not confirmed | https://collectablesemporium.au/products/christmas-festive-florals-2025-50c-coloured-fine-silver-proof-coin
-    id: shop:coinsandcollectables.com.au:47017348071669 · key: 1j1b64v
-    description read: A number of native Australian plants that flower in December each year have traditionally been seen as heralds of the Christmas season. One of these is the elegant Queensland Christmas orchid - Calanthe triplicata, which the Royal Australian Mint celebrates with this stunning 2025 50c Coloured Fine Silver Proof Coin,.. Found in the lush, shaded rainforests, this native orchid enchants with its pure white flowers and elegant sprays, a quiet reminder of nature's enduring grace and the magic of an Australian Christmas. The design for this beautiful new 2025 50c Coloured Fine Silver Proof Coin reimagines the Queensland Christmas orchid as an ornate bauble.. Category: Silver Coin, *A, 2025, Q1-26
-- no sales yet | $25 | His Majesty King Charles III 2025 $2 & $1 PNC (RAM) | shop:Coins & Collectables Victoria | read as: pnc 2025 $2 | AI: not read | price not confirmed | https://collectablesemporium.au/products/his-majesty-king-charles-iii-2025-2-1-pnc-ram
-    id: shop:coinsandcollectables.com.au:47060659863797 · key: x4b4wu
-    description read: This Postal Numismatic Cover is highly collectable, featuring a pictorial envelope with 2025 circulating AlBr $1 and $2 coin.. This cover bears the stamp issued in 2023 for the King's coronation. The other portrait stamp was issued in 2024 to honour the King's 76th birthday.. Category: PNC, *A, Q1-26, Q2-26, ST_Q3_26.
-- no sales yet | $27 | 30th Anniversary of the Torres Strait Islander Flag 2025 Coloured $2 PNC (RAM) | shop:Coins & Collectables Victoria | read as: pnc 2025 $2 | AI: not read | price not confirmed | https://collectablesemporium.au/products/30th-anniversary-of-the-torres-strait-islander-flag-2025-coloured-2-pnc-ram
-    id: shop:coinsandcollectables.com.au:47060810498293 · key: 9kmc0m
-    description read: This Postal Numismatic Cover celebrates 30 years of official recognition of the Torres Strait Islander Flag as a "Flag of Australia".. Category: PNC, *A, AP_Sep25, Q1-26, Q2-26, ST_Q3_26.
-- no sales yet | $35 | 30 Years of Toy Story 2025 $1 PNC (Perth Mint) | shop:Coins & Collectables Victoria | read as: pnc 2025 $1 | AI: not read | price not confirmed | https://collectablesemporium.au/products/30-years-of-toy-story-2025-1-pnc-perth-mint
-    id: shop:coinsandcollectables.com.au:47220342784245 · key: pb06ut
-    description read: Postal Numismatic Cover celebrates 30 years of Toy Story. Tuvalu legal tender. This Postal Numismatic Cover is highly collectable, featuring a pictorial envelope with a 2025 uncirculated AlBr $1.00 Tuvalu Coin.. Category: PNC, *A, New release, Q2-26, ST_Q3_26.
-- no sales yet | $299 | 2026 1oz Mammals of Australia Red Kangaroo Silver Coloured Proof Coin | shop:Coins & Collectables Victoria | read as: bullion 2026 1oz silver proof | AI: not read | page/description: {"metal":"silver","metal_by":"purity","weight_oz":1} | price not confirmed | https://collectablesemporium.au/products/2026-1oz-mammals-of-australia-red-kangaroo-silver-coloured-proof-coin
-    id: shop:coinsandcollectables.com.au:47271096123637 · key: jbefe3
-    description read: A unique and fascinating tribute to Australia’s number one native icon, based on illustrations from legendary naturalist John Gould, we are delighted to unveil the Mammals of Australia 2026 $1 Red Kangaroo 1oz Silver Proof Coin!. Capturing a unique piece of Australian history in glorious full-colour, this official legal tender coin is struck to the peak of Proof quality from 1oz of 99.9% pure silver. Sure to catch the eye of animal lovers worldwide, and a must-have for collectors of the Birds of Australia Silver Proof Series, the broad 38.60mm flan is adorned with a striking depiction of Red Kangaroos – the largest kangaroo species, and biggest land-dwelling mammal native to Australia.. Cate
-- no sales yet | $115 | 2026 Collector’s Edition Non-Circulation $2 Special Wrap Roll: 30th Anniversary of the Toonie | shop:Coins & Collectables Victoria | read as: roll 2026 $2 | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-collector-s-edition-non-circulation-2-special-wrap-roll-30th-anniversary-of-the-toonie
-    id: shop:coinsandcollectables.com.au:47280277389557 · key: ljq2zf
-    description read: Each Special Wrap Roll contains 25 of these double-dated $2 coins, each distinguished by the “W” mint mark of the Royal Canadian Mint’s Winnipeg facility—the place that has produced the Toonie since the coin denomination’s debut in 1996.
-- no sales yet | $55 | 2019 50c 70 Years of ASIO Australian Spies & Spooks Unc Card | shop:Coins & Collectables Victoria | read as: coin 2019 50c unc | AI: not read | price not confirmed | https://collectablesemporium.au/products/2019-50c-70-years-of-asio-australian-spies-spooks-unc-card
-    id: shop:coinsandcollectables.com.au:47285725069557 · key: 1j4uqau
-    description read: Evoking a bygone era of cold war espionage, the design of this uncirculated 50c coin is filled with secret symbols to discover and coded messages to break.. Founded in 1949, the Australian Security Intelligence Organisation (ASIO) has been an integral part of Australia's landscape, committed to protecting the country, citizens and interests from those who wish it harm. This 50c uncirculated coin is presented on a card showing both vintage and contemporary ASIO images.. Category: Base Metal Coin, *A, ST_Q3_26.
-- no sales yet | $15 | 2024 $1 NRL Canberra Raiders Team Uncirculated Coin Card | shop:Coins & Collectables Victoria | read as: coin 2024 $1 unc | AI: not read | price not confirmed | https://collectablesemporium.au/products/2024-1-nrl-canberra-raiders-team-uncirculated-coin-card
-    id: shop:coinsandcollectables.com.au:47458677883125 · key: 7xbt7v
-    description read: This is your chance to own a highly collectible Australian legal tender $1 coin celebrating the Canberra Raiders. There are 17 x $1 Australian legal tender coins showcasing all 17 NRL teams, along with two special release $2 coloured coins celebrating the 2024 National Rugby League Men's (NRL) and Women's (NRLW) Premierships..
-- no sales yet | $15 | 2024 $1 NRL Cronulla-Sutherland Sharks Team Uncirculated Coin Card | shop:Coins & Collectables Victoria | read as: coin 2024 $1 unc | AI: not read | price not confirmed | https://collectablesemporium.au/products/2024-1-nrl-cronulla-sutherland-sharks-team-uncirculated-coin-card
-    id: shop:coinsandcollectables.com.au:47458679521525 · key: 17vjlnh
-    description read: This is your chance to own a highly collectible Australian legal tender $1 coin celebrating the Cronulla-Sutherland Sharks. There are 17 x $1 Australian legal tender coins showcasing all 17 NRL teams, along with two special release $2 coloured coins celebrating the 2024 National Rugby League Men's (NRL) and Women's (NRLW) Premierships..
-- no sales yet | $15 | 2024 $1 NRL Penrith Panthers Team Uncirculated Coin Card | shop:Coins & Collectables Victoria | read as: coin 2024 $1 unc | AI: not read | price not confirmed | https://collectablesemporium.au/products/2024-1-nrl-penrith-panthers-team-uncirculated-coin-card
-    id: shop:coinsandcollectables.com.au:47458681585909 · key: m4i46l
-    description read: This is your chance to own a highly collectible Australian legal tender $1 coin celebrating the Penrith Panthers. There are 17 x $1 Australian legal tender coins showcasing all 17 NRL teams, along with two special release $2 coloured coins celebrating the 2024 National Rugby League Men's (NRL) and Women's (NRLW) Premierships..
-- no sales yet | $15 | 2024 $1 NRL Parramatta Eels Team Uncirculated Coin Card | shop:Coins & Collectables Victoria | read as: coin 2024 $1 unc | AI: not read | price not confirmed | https://collectablesemporium.au/products/2024-1-nrl-parramatta-eels-team-uncirculated-coin-card
-    id: shop:coinsandcollectables.com.au:47458689417461 · key: 1r6kk51
-    description read: This is your chance to own a highly collectible Australian legal tender $1 coin celebrating the Parramatta Eels. There are 17 x $1 Australian legal tender coins showcasing all 17 NRL teams, along with two special release $2 coloured coins celebrating the 2024 National Rugby League Men's (NRL) and Women's (NRLW) Premierships..
-- no sales yet | $15 | 2024 $1 NRL Dolphins Team Uncirculated Coin Card | shop:Coins & Collectables Victoria | read as: coin 2024 $1 unc | AI: not read | price not confirmed | https://collectablesemporium.au/products/2024-1-nrl-dolphins-team-uncirculated-coin-card
-    id: shop:coinsandcollectables.com.au:47458689941749 · key: 19qnrlp
-    description read: This is your chance to own a highly collectible Australian legal tender $1 coin celebrating the Dolphins. There are 17 x $1 Australian legal tender coins showcasing all 17 NRL teams, along with two special release $2 coloured coins celebrating the 2024 National Rugby League Men's (NRL) and Women's (NRLW) Premierships..
-- no sales yet | $15 | 2024 $1 NRL North Queensland Cowboys Team Uncirculated Coin Card | shop:Coins & Collectables Victoria | read as: coin 2024 $1 unc | AI: not read | price not confirmed | https://collectablesemporium.au/products/2024-1-nrl-north-queensland-cowboys-team-uncirculated-coin-card
-    id: shop:coinsandcollectables.com.au:47458758131957 · key: p3rkgh
-    description read: This is your chance to own a highly collectible Australian legal tender $1 coin celebrating the North Queensland Cowboys. There are 17 x $1 Australian legal tender coins showcasing all 17 NRL teams, along with two special release $2 coloured coins celebrating the 2024 National Rugby League Men's (NRL) and Women's (NRLW) Premierships..
-- no sales yet | $310 | 2026 1oz Native Impressions: Wedge-Tailed Eagle Silver Super Incused Rose Gold Coin | shop:Coins & Collectables Victoria | read as: bullion 2026 1oz silver | AI: not read | page/description: {"metal":"silver","metal_by":"purity"} | price not confirmed | https://collectablesemporium.au/products/2026-1oz-native-impressions-wedge-tailed-eagle-silver-super-incused-rose-gold-coin
-    id: shop:coinsandcollectables.com.au:47540766474485 · key: qexw9r
-    description read: Presenting the 2026 1oz Native Impressions - Wedge-Tailed Eagle Silver Super Incused Rose Gold Coin, the third instalment in the Native Impressions series. Crafted from 99.9% pure silver, this coin showcases exceptional artistry through advanced super-incused strike technology. The coin also features selectively applied rose gold plating to the incuse Wedge-Tailed Eagle and the outer rim and edge. The coin’s obverse features the King Charles III effigy finished in rose gold plating, the year-date and the monetary denomination.. No more than 1000 of the 2026 Native Impressions - 1oz Wedge-Tailed Eagle Silver Super Incused Rose Gold Coin will be released.. The coin enclosed is produced by The 
-- no sales yet | $275 | 2026 1oz Australian Emu Silver Coloured Coin | shop:Coins & Collectables Victoria | read as: bullion 2026 1oz silver | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-1oz-australian-emu-silver-coloured-coin
-    id: shop:coinsandcollectables.com.au:47551401165045 · key: 19ahhxs
-    description read: The Perth Mint is delighted to present the Australian Emu 2026 1oz Silver Coloured Coin.. The inscription ‘AUSTRALIAN EMU’ appears within the design, which also includes the coin’s weight, purity, 2026 year-date, and The Perth Mint’s ‘P’ mintmark.. Category: Coin, *A, 1oz, 2026, Coloured, PM_Feb26, PM_Jan26, Silver.
-- no sales yet | $20 | 2026 $1 Winter Olympics Colour Uncirculated Coin Card | shop:Coins & Collectables Victoria | read as: coin 2026 $1 unc | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-1-winter-olympics-colour-uncirculated-coin-card
-    id: shop:coinsandcollectables.com.au:47593128886517 · key: tohgjw
-    description read: Since Steven Bradbury’s iconic gold medal performance in 2002, Australia has grown to become a respected winter sports nation. Driven by innovation, world-class training programs and the green & gold spirit, Australia’s Winter Olympians will be aiming high this month at the XXV Winter Olympic Games..
-- no sales yet | $20 | 2026 $1 Winter Paralympics Colour Uncirculated Coin Card | shop:Coins & Collectables Victoria | read as: coin 2026 $1 unc | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-1-winter-paralympics-colour-uncirculated-coin-card
-    id: shop:coinsandcollectables.com.au:47593159819509 · key: ji7jn4
-    description read: A must-have for sports fans and collectors alike, we are delighted to present the Royal Australian Mint’s Winter Paralympics 2026 $1 Colour Aluminium-Bronze Uncirculated Coin!.
-- no sales yet | $210 | 2024 1oz Koala Fine Silver High Relief Coin | shop:Coins & Collectables Victoria | read as: bullion 2024 1oz silver circulated | AI: not read | price not confirmed | https://collectablesemporium.au/products/2024-1oz-koala-fine-silver-high-relief-coin
-    id: shop:coinsandcollectables.com.au:47612435136757 · key: ieqwnu
-    description read: Koala, among the most recognisable of Australia’s distinctive native animals, features on the Royal Australian Mint’s new gold and silver coins, minted exclusively for Emporium Hamburg for European investors and collectors. Category: Silver Coin, *A, 1oz, 2024, Proof, Silver, ST_Q3_26.
-- no sales yet | $50 | 2024 Change of Monarch Six Coin Uncirc Mint Year Set | shop:Coins & Collectables Victoria | read as: mint_set 2024 unc | AI: not read | price not confirmed | https://collectablesemporium.au/products/2024-change-of-monarch-six-coin-uncirc-mint-year-set
-    id: shop:coinsandcollectables.com.au:47612510699765 · key: 1ptq8of
-    description read: The Royal Australian Mint commemorates this historic numismatic turning point with this unique and historic 2024 Six-Coin Uncirculated Year Set – Change of Monarch.. Tradition holds that Australian legal tender coins bear the effigy of the Monarch on their obverse. Struck to the Mint’s uncirculated finish..
-- no sales yet | $250 | 2023 50c Year of the Rabbit PNC with Envelope Privy Mark | shop:Coins & Collectables Victoria | read as: pnc 2023 50c | AI: not read | price not confirmed | https://collectablesemporium.au/products/2023-50c-year-of-the-rabbit-pnc-with-envelope-privy-mark
-    id: shop:coinsandcollectables.com.au:47655346045173 · key: iumg8i
-    description read: Royal Australian Mint tetradecagon (14-sided) 50 cent featuring the Lunar Year of the Rabbit. Coin with an exclusive envelope privy mark only seen on coins in this exact PNC. Individually numbered PNC, only 888 made. Foiled accents and postmark, Impressions range from Australia Post.. Category: PNC, 2023, 50c, Lunar_Rabbit.
-- no sales yet | $210 | 2026 1oz Kookaburra Gold Plated Coin in Card Perth Stamp & Coin Show Special | shop:Coins & Collectables Victoria | read as: pnc 2026 | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-1oz-kookaburra-gold-plated-coin-in-card-perth-stamp-coin-show-special
-    id: shop:coinsandcollectables.com.au:47703961567477 · key: 1g64m7m
-    description read: Marking the 2026 Perth Stamp & Coin Show to be held between 6th and 8th March 2026, the Perth Mint is pleased to present this exclusive gold-plated coin show special featuring the 2026 Australian Kookaburra.. Included in the design is the inscription ‘KOOKABURRA’, along with The Perth Mint’s ‘P’ mintmark, and the coin’s weight, purity, and 2026 year-date. The obverse bears the Dan Thorne effigy of His Majesty King Charles III, and the coin’s monetary denomination.. The coin is housed in a special Perth Stamp & Coin Show presentation card, featuring a fold-out stand for upright display.. Category: Silver Coin, *A, 1oz, 2026, Gold Plated, PM_Mar26, ST_Q3_26.
-- no sales yet | $30 | Australian Signals Directorate 75th Anniversary 2022 50c Uncirculated Coin Card | shop:Coins & Collectables Victoria | read as: coin 2022 50c unc | AI: not read | price not confirmed | https://collectablesemporium.au/products/australian-signals-directorate-75th-anniversary-2022-50c-uncirculated-coin-card
-    id: shop:coinsandcollectables.com.au:47823574401269 · key: sum998
-    description read: The Royal Australian Mint commemorates the 75th anniversary of the ASD with this striking 2022 50c Uncirculated Coin. Category: Base Metal Coin, *A, 2022, Last One, Soldout.
-- no sales yet | $17.5 | 2026 $1 ANZAC Day Coin in Card | shop:Coins & Collectables Victoria | read as: coin 2026 $1 | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-1-anzac-day-coin-in-card
-    id: shop:coinsandcollectables.com.au:47879215317237 · key: 4gqg4v
-    description read: Anzac Day falls on the 25 April each year, the day Australian and New Zealand troops landed on the Gallipoli peninsula in 1915. The red poppy holds profound significance, stemming from its connection to World War I, where it emerged as a symbol of remembrance—thriving amidst the devastated battlefields of Europe. Included in the design is a motif representing a torch and an eternal flame, the inscriptions ‘25 APRIL’ and ‘LEST WE FORGET’, the year-date and a ‘P’ mintmark. Issued as Australian legal tender, the uncirculated aluminium bronze coin is housed in a beautifully designed card with a circular window revealing the coin’s reverse and obverse design.. Category: Base Metal Coin, *A, 2026,
-- no sales yet | $25 | 2026 $2 Dawn Service C Mintmark Colour AlBr Uncirc Coin Card | shop:Coins & Collectables Victoria | read as: coin 2026 $2 C mintmark | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-2-dawn-service-c-mintmark-colour-albr-uncirc-coin
-    id: shop:coinsandcollectables.com.au:47911657799925 · key: et6zep
-    description read: Each year on 25 April, Australians across the country gather in the quiet stillness before sunrise for an enduring Anzac Day tradition: the dawn service. These solemn ceremonies invite us to reflect upon the many courageous and dedicated Australians who have served their country – from the Anzacs who landed at Gallipoli in 1915, through to service personnel in the present day.. Held across the country and attended by Australians from all walks of life, the services typically begin in near darkness, evoking the conditions of the landing at Gallipoli on 25 April 1915. Category: Base Metal Coin, *A, Soldout.
-- no sales yet | $20 | 2026 50c They Shall Grow Not Old BU Coin | shop:Coins & Collectables Victoria | read as: coin 2026 50c unc | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-50c-anzac-day-they-shall-grow-not-old-bu-coin
-    id: shop:coinsandcollectables.com.au:47918457815285 · key: ta6eaj
-    description read: The design features vivid red poppies set against barbed wire, alongside the inscription “They Shall Grow Not Old” and the date 25 April, marking the day of remembrance observed across Australia and New Zealand.. Finished in black nickel with colour print, the contrast of the dark finish and bright poppies creates a striking visual tribute. The obverse features the effigy of King Charles III, confirming its status as a Solomon Islands legal tender coin with a 50 cents denomination.. Finished to a proof-like standard, each coin is presented in a themed display card that reflects the symbolism of remembrance. Category: Base Metal Coin, *A, New release.
-- no sales yet | $20 | 2026 50c Battle of Kapyong 75th Anniversary Uncirc Coin Card | shop:Coins & Collectables Victoria | read as: coin 2026 50c | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-50c-battle-of-kapyong-75th-anniversary-uncirc-coin-card
-    id: shop:coinsandcollectables.com.au:47923028164853 · key: 1ox3hji
-    description read: Honouring a key chapter in Australia’s involvement in the 1950-53 Korean War, this unique, one-year-only Australian legal tender type marks the 75th anniversary of the Battle of Kapyong.. Beyond its obvious attraction as an affordable, powerful military commemorative, this official legal tender coin will naturally be targeted by passionate decimal collectors. Because, not to be issued for circulation and never to be found in change, the Battle of Kapyong 75th Anniversary 2026 50c Cupro-Nickel Uncirculated Coin is a must-have for a complete collection!. Category: Base Metal Coin, *A.
-- no sales yet | $37 | 2026 $1 Peppa Pig PNC | shop:Coins & Collectables Victoria | read as: pnc 2026 $1 | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-1-peppa-pig-pnc
-    id: shop:coinsandcollectables.com.au:47925954871541 · key: gtvd8p
-    description read: Category: PNC, *A.
-- no sales yet | $245 | 2026 1oz Australian Kangaroo Silver Proof High Relief Coloured Coin | shop:Coins & Collectables Victoria | read as: bullion 2026 1oz silver proof | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-1oz-australian-kangaroo-silver-proof-high-relief-coloured-coin
-    id: shop:coinsandcollectables.com.au:48061061791989 · key: ga0tkw
-    description read: The Perth Mint is pleased to present the Australian Kangaroo 2026 1oz Silver Proof High Relief Coloured Coin.. A privy mark with the number 40, pays tribute to the 40th anniversary of the Australian Nugget, the first official Australian legal tender gold coin series. Included within the design is the inscription ‘KANGAROO’ and The Perth Mint’s ‘P’ mintmark, along with the coin’s weight, purity and 2026 year-date.. The coin’s high relief reverse and obverse are minted on concave surfaces to ensure the optimum flow of metal is achieved by the strike of the die.. Category: Silver Coin, *A, 1oz, 2026, PM_May26, ST_0626, ST_Q4_26.
-- no sales yet | $190 | 2026 0.5g Australian Kangaroo Mini Roo Gold Proof Coin Card | shop:Coins & Collectables Victoria | read as: coin 2026 gold proof | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-0-5g-australian-kangaroo-mini-roo-gold-proof-coin-in-card
-    id: shop:coinsandcollectables.com.au:48061083287797 · key: rd71ko
-    description read: The Perth Mint is pleased to present the popular Australian Kangaroo known aka Mini Roo 2026 0.5g Gold Proof Coin in Card.. A privy mark with the number 40, pays tribute to the 40th anniversary of the Australian Nugget, the first official Australian legal tender gold coin series. Included within the design is the inscription ‘KANGAROO’ and The Perth Mint’s ‘P’ mintmark, along with the coin’s weight, purity and 2026 year-date.. This highly affordable gold coin would make a wonderful gift or treasured keepsake.. Category: Gold Coin, *A, 0.5g, 2026, Gold, PM_May26.
-- no sales yet | $200 | 2026 1oz Australian Wedge-tailed Eagle Silver Coloured Coin in Card | shop:Coins & Collectables Victoria | read as: bullion 2026 1oz silver | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-1oz-australian-wedge-tailed-eagle-silver-coloured-coin-in-card
-    id: shop:coinsandcollectables.com.au:48061111042293 · key: 1n3hof3
-    description read: The Perth Mint is pleased to present the Australian Wedge-tailed Eagle 2026 1oz Silver Coloured Coin.. As well as the inscription ‘AUSTRALIAN WEDGE-TAILED EAGLE’ and The Perth Mint’s ‘P’ mintmark, the reverse also includes the coin’s weight, fineness and its 2026 year-date.. Category: Silver Coin, *A, PM_May26.
-- no sales yet | $40 | 2026 $2 Bluey 5 Coin Folder and Tube Set | shop:Coins & Collectables Victoria | read as: set 2026 $2 | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-2-bluey-5-coin-folder-and-tube-set
-    id: shop:coinsandcollectables.com.au:48131166437621 · key: k2mmk1
-    description read: Includes 5 x $2 Bluey coin designs in the tube, along with a collector folder made to hold the full 7-coin set.. Category: Base Metal Coin, $2, *A, 2026.
-- no sales yet | $40 | 2020 $2 Firefighters C Mintmark Coloured Uncirculated Coin Card | shop:Coins & Collectables Victoria | read as: coin 2020 $2 C mintmark unc | AI: not read | price not confirmed | https://collectablesemporium.au/products/2020-2-firefighters-c-mintmark-coloured-uncirculated-coin-card
-    id: shop:coinsandcollectables.com.au:48153626738933 · key: hld4b7
-    description read: Twelve months on from the devastating bushfires that swept the country, the Royal Australian Mint has released a coloured $2 coin a poignant reminder of the bravery and sacrifice of Australia's firefighters. Category: Base Metal Coin, $2, *A, 2020.
-- 68% over | $15 vs usual $8.94, 2 sales, low | 2022 $1 Centenary of the Country Women's Association Uncirculated Coin Card | shop:Coins & Collectables Victoria | read as: coin 2022 $1 unc | AI: not read | price not confirmed | https://collectablesemporium.au/products/2022-1-centenary-of-the-country-womens-association-uncirculated-coin-card
-    id: shop:coinsandcollectables.com.au:48158587683061 · key: 1uzzise
-    description read: In 2022, the Country Women's Association (CWA) will proudly celebrate 100 years. Category: Base Metal Coin, $1, *A, 2022.
-- no sales yet | $20 | 2026 20c 1941 Service Amid Strife Greece & Crete Coloured Uncirculated Coin Card | shop:Coins & Collectables Victoria | read as: coin 2026 20c unc | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-20c-1941-service-amid-strife-greece-crete-coloured-uncirculated-coin-card
-    id: shop:coinsandcollectables.com.au:48166514688245 · key: 89vykh
-    description read: One of very few Australian 20c coins featuring full-colour, the WWII 2026 20c Greece & Crete Colour Uncirculated Coin honours the valiant efforts of the Allies to hold Greece during the early days of the Second World War.. Bearing a full-colour motif inspired by the national colours of Greece, the WWII 2026 20c Greece & Crete Colour Uncirculated Coin forms an important tribute to Australia’s role in this famous campaign. Not issued for circulation and never found in change, this unique, one-year-only Australian legal tender type is essential to those seeking to maintain a complete collection!. Category: Base Metal Coin, *A, 2026, 20c, New release.
-- no sales yet | $20 | 2026 20c 1941 Service Amid Strife North Africa & Middle East Coloured Uncirculated Coin Card | shop:Coins & Collectables Victoria | read as: coin 2026 20c unc | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-20c-1941-service-amid-strife-north-africa-middle-east-coloured-uncirculated-coin-card
-    id: shop:coinsandcollectables.com.au:48166526419189 · key: 199gkpw
-    description read: A powerful tribute to Australia’s role in North Africa & the Middle East in WWII, and one of very few Australian legal tender 20c coins featuring full-colour, this issue from the Royal Australian Mint is a must-have for military buff and coin collector alike!. Although the Germans recaptured most of the ground the Italians had lost, the Allies did hold Tobruk and its crucial harbour. Seeking to prevent Nazi occupation of Lebanon, the Allies invaded in June 1941, capturing most of the region by the middle of July.. Bearing a richly symbolic design distinguished by the colours of the Africa Star, awarded for service in North Africa (1940-43) and Syria (1941), this Australian legal tender issue
-- no sales yet | $20 | 2026 20c 1941 Service Amid Strife Women’s Services Coloured Uncirculated Coin Card | shop:Coins & Collectables Victoria | read as: coin 2026 20c unc | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-20c-1941-service-amid-strife-women-s-services-coloured-uncirculated-coin-card
-    id: shop:coinsandcollectables.com.au:48167563067637 · key: 1ftx8uz
-    description read: Honouring the vital but often neglected role of Australian women during the Second World War, and one of very few full-colour 20c issues, we are delighted to present the WWII 2026 20c Women’s Services Colour Uncirculated Coin!. Distinguished by a full-colour motif inspired by the uniform of the WAAAF – the first and largest of Australia’s Women’s Services in WWII – this unique, one-year-only type is a must-have for all decimal collectors. Category: Base Metal Coin, *A, 2026, 20c, Last One, New release.
-- no sales yet | $215 | 2026 0.5g Australian Kookaburra Gold Proof Coin Card | shop:Coins & Collectables Victoria | read as: coin 2026 gold proof | AI: not read | page/description: {"metal":"gold","metal_by":"purity"} | price not confirmed | https://collectablesemporium.au/products/2026-0-5g-kookaburra-gold-proof-coin-card
-    id: shop:coinsandcollectables.com.au:48220510388469 · key: 1ly4o7p
-    description read: Struck from 0.5g of 99.99% pure gold, this premium collectable captures the timeless spirit of the iconic Australian kookaburra.. Second 0.5g gold release in series. Proof quality 99.99% pure gold. Australian legal tender. Category: Gold Coin, *A, 0.5g, 2026, New release, PM_Jun26.
-- no sales yet | $255 | 2026 1oz Australian Opal Wings Meadow Argus Opal Insert Silver Proof Coin | shop:Coins & Collectables Victoria | read as: bullion 2026 1oz silver proof | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-1oz-australian-opal-wings-meadow-argus-opal-insert-silver-proof-coin
-    id: shop:coinsandcollectables.com.au:48327435026677 · key: 1os60kn
-    description read: Presenting a new coin series, the 2026 Australian Opal Wings Meadow Argus 1oz Silver Proof Coin captures the elegance and colour of one of Australia’s most recognisable butterfly species and celebrates the delicate beauty of Australia’s native butterflies.. Struck in 1oz of silver to a stunning proof finish, this collectible coin features the Meadow Argus butterfly, admired for its warm earthy tones and distinctive eye-like wing patterns. The combination of finely detailed silver artistry and luminous opal makes this release a standout piece for collectors of Australian wildlife, opal-themed coins and premium proof issues.. No more than 1,000 of the 2026 Australian Opal Wings Meadow Argus 1o
-- no sales yet | $45 | 2026 $1 ANDA Brisbane Money Expo Ford XA PNC | shop:Coins & Collectables Victoria | read as: pnc 2026 $1 | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-anda-brisbane-money-expo-1-ford-xa-pnc
-    id: shop:coinsandcollectables.com.au:48399319695605 · key: x09h6x
-- no sales yet | $185 | 2026 1oz Australia Koala with Liberty Bell Privy Silver Coloured Coin - ANA Coin Show Special | shop:Coins & Collectables Victoria | read as: bullion 2026 1oz silver | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-1oz-australia-koala-with-liberty-bell-privy-silver-coloured-coin-ana-coin-show-special
-    id: shop:coinsandcollectables.com.au:48474469957877 · key: ajy258
-    description read: The design features a privy mark of the Liberty Bell, a powerful symbol of freedom and independence. The design includes the inscriptions ‘KOALA’ and The Perth Mint’s ‘P’ mintmark, as well as the coin’s weight, purity and 2026 year-date. The coin’s obverse bears the Dan Thorne effigy of His Majesty King Charles III, and the monetary denomination.. Category: Silver Coin, *A, 1oz, 2026, ANA Coin Show, Last One, New release, PM Loyalty, PM_Aug26.
-- no sales yet | $230 | 2026 1oz Wonders of Australia The Outback Silver Proof Coin | shop:Coins & Collectables Victoria | read as: bullion 2026 1oz silver proof | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-1oz-wonders-of-australia-the-outback-silver-proof-coin
-    id: shop:coinsandcollectables.com.au:48474505314549 · key: na2arb
-    description read: The Perth Mint is delighted to present the silver proof coin in the Wonders of Australia Series.. The design includes The Perth Mint’s ‘P’ mintmark and 2026 year-date.. The obverse bears the Dan Thorne effigy of His Majesty King Charles III, and the coin’s weight, fineness and monetary denomination. Category: Silver Coin, *A, 1oz, 2026, PM Loyalty, PM_Aug26, Soldout.
-- no sales yet | $1045 | 2026 5oz Australian Koala Silver Proof High Relief Gilded Coin | shop:Coins & Collectables Victoria | read as: bullion 2026 5oz silver proof | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-5oz-australian-koala-silver-proof-high-relief-gilded-coin
-    id: shop:coinsandcollectables.com.au:48474629308661 · key: qmn8wd
-    description read: The Perth Mint is pleased to present the beautifully crafted Australian Koala 2026 5oz Silver Proof High Relief Gilded Coin in flawless proof quality with rose gold gilding.. Admired for its plush fur and distinctive features, koalas hold a special place in Australian wildlife and culture.. Included on the reverse are the inscriptions ‘KOALA’ and The Perth Mint’s ‘P’ mintmark, as well as the coin’s weight, purity and 2026 year-date.. The obverse bears the Dan Thorne effigy of His Majesty King Charles III, and the coin’s monetary denomination.. Category: Silver Coin, *A, *Sale, 2026, 5oz, Last One, PM Loyalty, PM_Aug26.
-- no sales yet | $180 | 2026 1oz Sundowner Red Kangaroo Silver Coloured Coin Card | shop:Coins & Collectables Victoria | read as: bullion 2026 1oz silver | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-1oz-sundowner-red-kangaroo-silver-coloured-coin-card
-    id: shop:coinsandcollectables.com.au:48474647658741 · key: 1e3tgk2
-    description read: The Perth Mint is delighted to present the Sundowner Red Kangaroo 2026 1oz Silver Coloured Coin.. The design includes The Perth Mint’s ‘P’ mintmark, the inscription ‘AUSTRALIAN KANGAROO’, along with the coin’s weight, purity and 2026 year-date featured on a pattern of undulating lines.. Category: Silver Coin, *A, 1oz, 2026, New release, PM Loyalty, PM_Aug26.
-- no sales yet | $299 | 2026 1oz Australian Opal Wings Blue Triangle Opal Insert Silver Proof Coin | shop:Coins & Collectables Victoria | read as: bullion 2026 1oz silver proof | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-1oz-australian-opal-wings-blue-triangle-opal-insert-silver-proof-coin
-    id: shop:coinsandcollectables.com.au:48534693839093 · key: 1yxnxrn
-    description read: Presenting a new coin series, the 2026 Australian Opal Wings Blue Triangle 1oz Silver Proof Coin captures the elegance and colour of one of Australia’s most recognisable butterfly species and celebrates the delicate beauty of Australia’s native butterflies.. Struck in 1oz of silver to a stunning proof finish, this collectible coin features the Blue Triangle butterfly, celebrated for its brilliant colouration and graceful form. The combination of finely detailed silver artistry and luminous opal makes this release a standout piece for collectors of Australian wildlife, opal-themed coins and premium proof issues.. No more than 1,000 of the 2026 Australian Opal Wings Blue Triangle 1oz Silver Pr
-- no sales yet | $195 | 2026 1oz Lunar Horse Silver Bullion Coloured Minted Rectangular Coin Card | shop:Coins & Collectables Victoria | read as: bullion 2026 1oz silver | AI: not read | page/description: {"metal":"silver","metal_by":"purity"} | price not confirmed | https://collectablesemporium.au/products/2026-1oz-lunar-horse-silver-bullion-coloured-minted-rectangular-coin-card
-    id: shop:coinsandcollectables.com.au:48602081755381 · key: 1goqzev
-    description read: Celebrate the Year of the Horse with this 1oz minted rectangular coin, crafted from 99.99% pure silver, combining cultural significance with investment value.. In Chinese astrology, each of the twelve zodiac animals is believed to impart its defining traits to individuals born during its designated year. People born in Horse years—such as 2026, 2014, 2002, 1990, and every 12th preceding year, are traditionally seen as energetic, independent, and charismatic, often possessing a natural charm and a love for adventure.. This carefully crafted pure silver rectangle coin features a minted coloured impression of a majestic horse with beautiful mane. Included in the design is the inscription ‘YEAR 
-- no sales yet | $230 | 2027 1oz Year of the Goat Australian Lunar Series III Silver Proof Coin | shop:Coins & Collectables Victoria | read as: bullion 2027 1oz silver proof | AI: not read | price not confirmed | https://collectablesemporium.au/products/2027-1oz-year-of-the-goat-australian-lunar-series-iii-silver-proof-coin
-    id: shop:coinsandcollectables.com.au:48825805799669 · key: vfm2yu
-    description read: This stunning 2027 Year of the Goat 1oz silver proof coin will be an impressive addition to any collection or an ideal gift for anyone born in this prosperous lunar year.. Category: Silver Coin, *A, Last One, Lunar, Lunar_Goat, Soldout.
-- no sales yet | $99 | 2026 $2 Matildas Coloured AlBr Proof Coin | shop:Coins & Collectables Victoria | read as: coin 2026 $2 proof | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-2-matildas-coloured-albr-proof-coin
-    id: shop:coinsandcollectables.com.au:48884857503989 · key: 40s0p8
-    description read: Struck to celebrate Australia's national women’s football team as they return to home soil, it features mirror-polished proof fields and a vibrant green-and-gold theme.. Category: Base Metal Coin, *A.
-- no sales yet | $300 | 2026 1oz Swan Coloured Silver Coin | shop:Coins & Collectables Victoria | read as: bullion 2026 1oz silver | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-1oz-swan-coloured-silver-coin
-    id: shop:coinsandcollectables.com.au:48887039131893 · key: 1lzrrbg
-- no sales yet | $290 | 2026 $20 Nature's Delight The Spider Fine Silver Coin | shop:Coins & Collectables Victoria | read as: coin 2026 $20 silver proof | AI: not read | page/description: {"metal":"silver","metal_by":"label","year":2026,"denom":"$20","finish":"proof"} | price not confirmed | https://collectablesemporium.au/products/2026-20-natures-delight-the-spider-fine-silver-coin
-    id: shop:coinsandcollectables.com.au:50429644603637 · key: 8knptg
-    description read: The follow-up to 2025’s Nature’s Delight: Honey Bee, this hexagon-shaped 99.99% pure silver coin presents a gold-plated close-up of a spider poised atop its silvery, dew-dotted web, a lattice of natural geometry that glistens like fine Art Deco filigree in the early morning sunlight. Argiope trifasciata is plated with yellow gold to echo its natural pale-yellow tones, and to capture the warm glow of morning light.. Crafted in 1 oz. 99.99% pure silver with a reverse proof (frosted field, brilliant relief) finish.. Metal: 99.99% Pure Silver with Yellow Gold Plating. Finish: Reverse Proof. Diameter: 42mm. Denomination: 20 Dollars. Year: 2026. The 2026 $20 Fine Silver Coin - Nature's Delight: Th
-- no sales yet | $290 | 2026 1oz $20 The Eagle Fine Silver Coin | shop:Coins & Collectables Victoria | read as: coin 2026 $20 1oz silver circulated | AI: not read | page/description: {"metal":"silver","metal_by":"purity","weight_oz":1,"year":2026,"denom":"$20"} | price not confirmed | https://collectablesemporium.au/products/2026-1oz-20-the-eagle-fine-silver-coin
-    id: shop:coinsandcollectables.com.au:50429658169589 · key: phgdc3
-    description read: This 1 oz. 99.99% pure silver coin features a striking Eagle rendered in the Northwest Coast formline style, set against a sky darkened by black rhodium plating that heightens its presence and emphasizes its revered status. Metal: 99.99% Pure Silver with Selective Rhodium Plating. Finish: Matte Proof. Diameter: 38mm. Denomination: 20 Dollars. Year: 2026. The 2026 $20 Fine Silver Coin - The Eagle of 5,500 coins.. Category: Silver Coin, *A, 2026, New release.
-- no sales yet | $230 | 2027 1oz Year of the Goat Silver Proof Coloured Coin - Australian Lunar Series III | shop:Coins & Collectables Victoria | read as: bullion 2027 1oz silver proof | AI: not read | price not confirmed | https://collectablesemporium.au/products/2027-1oz-year-of-the-goat-silver-proof-coloured-coin-australian-lunar-series-iii
-    id: shop:coinsandcollectables.com.au:67574249029877 · key: 14p12jc
-    description read: The Perth Mint is pleased to present a beautifully crafted 1oz silver proof coloured coin, celebrating the Year of the Goat.. As the finish line drew near, the trio joined forces to navigate a wide, rushing river. Those born under the sign of the Chinese lunar Goat in 2027, 2015, 2003, 1991, 1979 and every 12th preceding year are said to be gentle souls with a natural gift for creativity and compassion. Also included in the design is the Chinese character for ‘Goat’, the inscription ‘GOAT 2027’, and The Perth Mint’s ‘P’ mintmark.. Category: Silver Coin, *A, 2026, Last One, Lunar, Lunar_Goat, PM_Oct26.
-- no sales yet | $30 | 2026 50c Colours of Christmas Unc Coin Card - Individual | shop:Coins & Collectables Victoria | read as: coin 2026 50c unc | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-50c-colours-of-christmas-unc-coin-card-individual
-    id: shop:coinsandcollectables.com.au:67695594930421 · key: kwyolj
-    description read: Each uncirculated coin is presented in the centre of a stunning, large decoration card, alive with swirls of colour and gold foil highlights. Category: Base Metal Coin, *A.
-- no sales yet | $17.5 | 2027 $1 Australian Citizenship Coin In Card | shop:Coins & Collectables Victoria | read as: coin 2027 $1 | AI: not read | price not confirmed | https://collectablesemporium.au/products/2027-1-australian-citizenship-coin-in-card
-    id: shop:coinsandcollectables.com.au:67899502002421 · key: 614eq0
-    description read: The 2027 Australian Citizenship coin portrays the Commonwealth Coat of Arms, accompanied by the words AUSTRALIAN and CITIZENSHIP, and year-date. The design also incorporates The Perth Mint’s traditional ‘P’ mintmark.. The coin’s obverse bears the Dan Thorne effigy of His Majesty King Charles III, and the monetary denomination. This coin is issued as legal tender under the Australian Currency Act 1965 and has an unlimited mintage.. Category: Base Metal Coin, $1, *A, Base Metal, PM_Oct26.
-- no sales yet | $30 | 2026 $2 The Last Post C Mintmark Coloured Unc Card | shop:Coins & Collectables Victoria | read as: coin 2026 $2 C mintmark unc | AI: coin base  (1) 2026 $2 Last Post coloured C mintmark unc | price not confirmed | https://collectablesemporium.au/products/2026-2-the-last-post-c-mintmark-coloured-unc-card
-    id: shop:coinsandcollectables.com.au:68006469370101 · key: fs96m4 · Claude: verified 2026-11-30
-    description read: This striking $2 coloured coin commemorates the Last Post, and the Australian soldiers who have made the ultimate sacrifice in service of their country.
-- no sales yet | $120 | 2026 $2 The Last Post Coloured Coin Roll | shop:Coins & Collectables Victoria | read as: roll 2026 $2 | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-2-the-last-post-coloured-coin-roll
-    id: shop:coinsandcollectables.com.au:68006619087093 · key: 18ya4fo
-    description read: This striking $2 coloured coin commemorates the Last Post, and the Australian soldiers who have made the ultimate sacrifice in service of their country.
-- no sales yet | $36 | 2026 $1 Our Animals Our Country 5 Coin Folder & Tube Set | shop:Coins & Collectables Victoria | read as: set 2026 $1 | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-1-our-animals-our-country-5-coin-folder-tube-set
-    id: shop:coinsandcollectables.com.au:68195035250933 · key: 11l6woj
-    description read: Part of Our Animals, Our Country, this folder and coin tube set celebrates the Gudanji language during the UNESCO’s International Decade of Indigenous Languages, a global initiative dedicated to preserving, revitalising and promoting First Nations languages around the world. Through art, storytelling and shared knowledge, this pack invites Australians to engage with the living languages that have shaped culture and connection to Country for tens of thousands of years. Our Animals, Our Country features artwork by acclaimed Gudanji, Wakaja and Kalkadoon artist Ryhia Dank, aka nardurna, whose distinctive style captures the movement, spirit and significance of animals in Aboriginal culture. Each
-- no sales yet | $10 | 2026 $2 Our Animals Our Country Goanna Coloured Coin in Holder | shop:Coins & Collectables Victoria | read as: coin 2026 $2 | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-2-our-animals-our-country-goanna-coloured-coin-in-holder
-    id: shop:coinsandcollectables.com.au:68200622948597 · key: huozvj
-    description read: Part of Our Animals, Our Country, this coin celebrates the Gudanji language during the UNESCO’s International Decade of Indigenous Languages, a global initiative dedicated to preserving, revitalising and promoting First Nations languages around the world..
-- no sales yet | $75 | 2026 1/1000th Gold Diwali Coin | shop:Coins & Collectables Victoria | read as: coin 2026 gold | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-1-1000th-gold-diwali-coin
-    id: shop:coinsandcollectables.com.au:68499332006133 · key: 1jfmhdj
-- no sales yet | $15 | 2026 The Official FIFA World Cup BU Coin | shop:Coins & Collectables Victoria | read as: coin 2026 unc | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-the-official-fifa-world-cup-bu-coin
-    id: shop:coinsandcollectables.com.au:68499352453365 · key: 16c3esd
-- no sales yet | $75 | 2026 1/1000th Honey Bee Gold Coin | shop:Coins & Collectables Victoria | read as: coin 2026 gold | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-1-1000th-gold-honey-coin
-    id: shop:coinsandcollectables.com.au:68499352649973 · key: f9myva
-- no sales yet | $22 | 2026 $1 Peppa Pig Merry Christmas Collector Coin | shop:Coins & Collectables Victoria | read as: coin 2026 $1 | AI: not read | price not confirmed | https://collectablesemporium.au/products/2026-1-peppa-pig-merry-christmas-collector-coin
-    id: shop:coinsandcollectables.com.au:68554660053237 · key: 1h5p87p
-    description read: Category: Base Metal Coin, *A, Christmas, Last One.
 
-## Last 3 days by source (63 steps)
-- 29 shops: every step worked, 10931 kept
+## Last 3 days by source (77 steps)
+- 30 shops: every step worked, 10963 kept
+- gumtree: 0/1 worked, 0 kept
+    1× Error: 403 from https://www.gumtree.com.au/s-1969+1c/k0?sort=date (the site asked for a bot check – try again later)
 - claude: 0/6 worked, 0 kept
     5× removed by Claude's check: Tuvalu issue, not Australian
     1× removed by Claude's check: book (coin pocket guide), not a coin
-- ebay_active: 11/11 worked, 421 kept
-- ebay_sold_sweep: 15/15 worked, 885 kept
+- facebook: 1/1 worked, 0 kept
+- ebay_active: 12/12 worked, 477 kept
+- ebay_sold_sweep: 22/22 worked, 1284 kept
 
 ## Log, newest first (last 150 steps)
+2026-12-12T09:01:02Z | shop | Great Southland Bullion | 26
+2026-12-12T09:00:56Z | facebook | 1969 1c | 0 | 1 found, none kept (not coins, or no price)
+2026-12-12T09:00:54Z | gumtree | 1969 1c | 0 | Error: 403 from https://www.gumtree.com.au/s-1969+1c/k0?sort=date (the site asked for a bot check – try again later)
+2026-12-12T09:00:40Z | ebay_active | 1969 1c | 56
+2026-12-12T08:59:54Z | ebay_sold_sweep | Australian decimal coins $30–$50 · page 1 | 58 | 60 on the page, 0 new, 5 matched a catalogue coin
+2026-12-12T08:59:05Z | ebay_sold_sweep | Australian decimal coins $20–$30 · page 2 | 57 | 60 on the page, 0 new, 5 matched a catalogue coin · eBay repeated the last page (end of results)
+2026-12-12T08:58:08Z | ebay_sold_sweep | Australian decimal coins $20–$30 · page 1 | 57 | 60 on the page, 0 new, 5 matched a catalogue coin
+2026-12-12T08:57:12Z | ebay_sold_sweep | Australian decimal coins $15–$20 · page 4 | 57 | 60 on the page, 0 new, 5 matched a catalogue coin · eBay repeated the last page (end of results)
+2026-12-12T08:56:16Z | shop | Guy Stuff | 6
+2026-12-12T08:56:16Z | shop | Prospect Stamps & Coins | 0
+2026-12-12T08:56:16Z | ebay_sold_sweep | Australian decimal coins $15–$20 · page 3 | 58 | 60 on the page, 32 new, 5 matched a catalogue coin
+2026-12-12T08:39:58Z | shop | Edlins | 0
+2026-12-12T08:39:58Z | ebay_sold_sweep | Australian decimal coins $15–$20 · page 2 | 58 | 59 on the page, 10 new, 13 matched a catalogue coin
+2026-12-12T07:50:57Z | ebay_sold_sweep | Australian decimal coins $15–$20 · page 1 | 54 | 57 on the page, 25 new, 11 matched a catalogue coin
 2026-12-12T07:30:58Z | shop | KJC Bullion | 10
 2026-12-12T07:30:42Z | ebay_active | 1986 1c | 24
 2026-12-12T07:30:29Z | ebay_active | 1991 1c | 30
