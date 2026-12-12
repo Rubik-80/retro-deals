@@ -1,25 +1,25 @@
 # Coin Hound 2.70 refresh report
-Written 2026-12-11T22:05:19Z (12 Dec, 9:05 am Sydney) · refresh slice started 2026-12-11T21:57:51Z, took 448 s
-Totals: {"ebay_sold_sweep":330,"shops":7845,"ebay_active":49,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":473,"claude_removed":6,"collection_sold":1021,"alerts":1,"sold_prices":"319 coins, 637 sales"}
-Time taken (seconds): searching 410 · pricing 14 · reading pages 2 · checks and alerts 18
-Stored: 7887 live · 1087 sold
+Written 2026-12-12T00:04:09Z (12 Dec, 11:04 am Sydney) · refresh slice started 2026-12-11T23:56:59Z, took 431 s
+Totals: {"ebay_sold_sweep":330,"shops":8999,"ebay_active":103,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":473,"claude_removed":6,"collection_sold":1022,"alerts":1,"sold_prices":"318 coins, 634 sales"}
+Time taken (seconds): searching 393 · pricing 15 · reading pages 1 · checks and alerts 17
+Stored: 9095 live · 1085 sold
 Sources on: ebay_sold, ebay_active, ebay_auctions, cashconverters, shops, auction_houses, lloyds
 eBay: not paused
 eBay developer keys: none (reading eBay's pages)
 Quick checks: every 30 min · last none yet
-Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 2 of 19 searches done, 17 left · 5 pages read · 330 sales found, 66 new, 108 matched a catalogue coin
+Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 2 of 19 searches done, 17 left · 5 pages read · 330 sales found, 65 new, 100 matched a catalogue coin
 Linked collection: 1960 wanted, 691 owned, catalogue 3006
-Sold prices shared with the collection app: 319 coins, 637 matched sales (99 coins with a confident price), last checked 2026-12-11T22:05:18.988Z
-eBay sales from the collection app: 1041 sales in its file (saved 2026-11-23T06:01:05.000Z), 1021 added
-Claude's checks: last applied 2026-12-11T22:05:00Z (file from 2026-12-11T19:39:32Z) – 473 applied, 6 removed, 32 corrected, 435 verified
+Sold prices shared with the collection app: 318 coins, 634 matched sales (98 coins with a confident price), last checked 2026-12-12T00:04:09.711Z
+eBay sales from the collection app: 1041 sales in its file (saved 2026-11-23T06:01:05.000Z), 1022 added
+Claude's checks: last applied 2026-12-12T00:03:52Z (file from 2026-12-11T19:39:32Z) – 473 applied, 6 removed, 33 corrected, 434 verified
 
 ## Sold sweep
-Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 2 of 19 searches done, 17 left · 5 pages read · 330 sales found, 66 new, 108 matched a catalogue coin
+Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 2 of 19 searches done, 17 left · 5 pages read · 330 sales found, 65 new, 100 matched a catalogue coin
 Fast backfill (charging and on Wi-Fi, app open): not used yet
-Sales matched to catalogue coins (all sold prices, last 365 days): 319 of 2651 catalogue coins have matched sales (637 sales); 67 have 3 or more, 99 a confident price
-- Australian decimal coins $0–$1: ? results · 2 pages · 132 sales, 65 new, 44 matched (33%) · eBay repeated the last page (end of results) · newest sale 2026-12-11
-- Australian decimal coins $1–$2: ? results · 2 pages · 132 sales, 1 new, 43 matched (33%) · eBay repeated the last page (end of results) · newest sale 2026-12-11
-- Australian decimal coins $2–$3: ? results · 1 pages · 66 sales, 0 new, 21 matched (32%) · next page 2 · newest sale 2026-12-11
+Sales matched to catalogue coins (all sold prices, last 365 days): 318 of 2651 catalogue coins have matched sales (634 sales); 66 have 3 or more, 98 a confident price
+- Australian decimal coins $0–$1: ? results · 2 pages · 132 sales, 65 new, 40 matched (30%) · eBay repeated the last page (end of results) · newest sale 2026-12-11
+- Australian decimal coins $1–$2: ? results · 2 pages · 132 sales, 0 new, 40 matched (30%) · eBay repeated the last page (end of results) · newest sale 2026-12-11
+- Australian decimal coins $2–$3: ? results · 1 pages · 66 sales, 0 new, 20 matched (30%) · next page 2 · newest sale 2026-12-12
 - Australian decimal coins $3–$5: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
 - Australian decimal coins $5–$7.50: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
 - Australian decimal coins $7.50–$10: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
@@ -37,10 +37,10 @@ Sales matched to catalogue coins (all sold prices, last 365 days): 319 of 2651 c
 - Coins, notes & bullion “perth mint”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
 - Coins, notes & bullion “australian bullion”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
 
-## This refresh: 26 steps, 6 with problems
+## This refresh: 28 steps, 6 with problems
 claude: 0/6 worked, 0 kept
-ebay_active: 3/3 worked, 49 kept
-shops: 12/12 worked, 7845 kept
+ebay_active: 4/4 worked, 103 kept
+shops: 13/13 worked, 8999 kept
 ebay_sold_sweep: 5/5 worked, 325 kept
 
 ### Problems this refresh
@@ -51,7 +51,7 @@ ebay_sold_sweep: 5/5 worked, 325 kept
 - claude | Perth Mint 2026 Season 1 STRANGER THINGS 1oz Silver Rectangular Coloured Coin | removed by Claude's check: Tuvalu issue, not Australian
 - claude | NEW 2014 Pocket Guide to Australian Coins & Banknotes 21st Edt Greg McDonald | removed by Claude's check: book (coin pocket guide), not a coin
 
-## Shops: 53 on · 11 working · 1 read but nothing found · 0 no online shop · 0 failing · 0 website gone · 41 not read yet
+## Shops: 53 on · 12 working · 1 read but nothing found · 0 no online shop · 0 failing · 0 website gone · 40 not read yet
 - Edlins (edlins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages (15 pages) · read 15 pages but found no priced products
       page: / 33291ch · h1 “EDLINS” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 menu-item-623×1 menu-item-home×1
       page: /?page_id=476 42910ch · h1 “Auction Catalogue” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 current-menu-item×1 page_item×1
@@ -62,27 +62,27 @@ ebay_sold_sweep: 5/5 worked, 325 kept
       page: /?page_id=34 34747ch · h1 “Gold and Silver Bullion” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 menu-item-623×1 menu-item-home×1
       page: /?page_id=674 33353ch · h1 “Company Profile” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 menu-item-623×1 menu-item-home×1
       page: /?page_id=42 35884ch · h1 “Location” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 menu-item-623×1 menu-item-home×1
-      page: /?page_id=686 32703ch · h1 “Contact Information” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 menu-item-623×1 menu-item-home×1 · last tried 2026-12-11T21:58:40Z · last worked 2026-12-11T21:58:40Z
+      page: /?page_id=686 32703ch · h1 “Contact Information” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 menu-item-623×1 menu-item-home×1 · last tried 2026-12-11T23:57:42Z · last worked 2026-12-11T23:57:42Z
 - Cockatoo Coins (cockatoocoins.com.au): not read yet
-- Coins Australia (coinsaustralia.com.au): ok – 2 kept of 11 found, read through its site map, page by page (33 pages) · moved to https://www.coinsaustralia.com.au · last tried 2026-12-11T22:00:03Z · last worked 2026-12-11T22:00:03Z
-- Guy Stuff (guystuff.com.au): ok – 10 kept of 168 found, read through browsing its pages in the hidden browser (8 pages) · read in the hidden browser · last tried 2026-12-11T21:59:31Z · last worked 2026-12-11T21:59:31Z
-- Heritage Numismatics (heritagenumismatics.com.au): ok – 25 kept of 55 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · last tried 2026-12-11T21:58:54Z · last worked 2026-12-11T21:58:54Z
+- Coins Australia (coinsaustralia.com.au): ok – 0 kept of 9 found, read through its site map, page by page (31 pages) · 9 priced products found, none kept (not Australian coins, or filtered out) · moved to https://www.coinsaustralia.com.au · last tried 2026-12-11T23:59:05Z · last worked 2026-12-11T23:59:05Z
+- Guy Stuff (guystuff.com.au): ok – 10 kept of 168 found, read through browsing its pages in the hidden browser (8 pages) · read in the hidden browser · last tried 2026-12-11T23:58:23Z · last worked 2026-12-11T23:58:23Z
+- Heritage Numismatics (heritagenumismatics.com.au): ok – 25 kept of 55 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · last tried 2026-12-11T23:57:54Z · last worked 2026-12-11T23:57:54Z
 - I.S. Wright (iswright.com.au): not read yet
 - Newcastle Coins (newcastlecoins.com.au): not read yet
-- Online Coins & Collectables (onlinecoinsandcollectables.com.au): ok – 364 kept of 4459 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · moved to https://www.onlinecoinsandcollectables.com.au · last tried 2026-12-11T22:00:31Z · last worked 2026-12-11T22:00:31Z
+- Online Coins & Collectables (onlinecoinsandcollectables.com.au): ok – 364 kept of 4459 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · moved to https://www.onlinecoinsandcollectables.com.au · last tried 2026-12-11T23:59:25Z · last worked 2026-12-11T23:59:25Z
 - Prospect Stamps & Coins (prospectstampsandcoins.com.au): not read yet
-- Sydney Coins & Jewellery (sydneycoins.com.au): ok – 121 kept of 157 found, read through its Shopify product feed · last tried 2026-12-11T21:59:36Z · last worked 2026-12-11T21:59:36Z
-- Town Hall Coins (townhallcoins.com): ok – 1757 kept of 2357 found, read through its Shopify product feed · last tried 2026-12-11T22:00:31Z · last worked 2026-12-11T22:00:31Z
-- Wynyard Coin Centre (wynyardcoins.com.au): ok – 2020 kept of 4578 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 5 left out until their page is read · last tried 2026-12-11T22:02:38Z · last worked 2026-12-11T22:02:38Z
+- Sydney Coins & Jewellery (sydneycoins.com.au): ok – 121 kept of 157 found, read through its Shopify product feed · last tried 2026-12-11T23:58:30Z · last worked 2026-12-11T23:58:30Z
+- Town Hall Coins (townhallcoins.com): ok – 1756 kept of 2356 found, read through its Shopify product feed · last tried 2026-12-11T23:59:25Z · last worked 2026-12-11T23:59:25Z
+- Wynyard Coin Centre (wynyardcoins.com.au): ok – 2021 kept of 4579 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 5 left out until their page is read · last tried 2026-12-12T00:01:22Z · last worked 2026-12-12T00:01:22Z
 - John Platts Stamps & Coins (jpsnc.com.au): not read yet
-- Loose Change Coins (loosechangecoins.com.au): ok – 483 kept of 1114 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 387 left out until their page is read · last tried 2026-12-11T22:02:54Z · last worked 2026-12-11T22:02:54Z
+- Loose Change Coins (loosechangecoins.com.au): ok – 483 kept of 1114 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 387 left out until their page is read · last tried 2026-12-12T00:01:53Z · last worked 2026-12-12T00:01:53Z
 - Peter Strich Stamps & Coins (peterstrich.com.au): not read yet
 - The Coin Collection (coincollect.com.au): not read yet
 - Adelaide Exchange (adelaide-exchange.com.au): not read yet
-- The Purple Penny (thepurplepenny.com): ok – 489 kept of 1198 found, read through its WooCommerce product feed · moved to https://www.thepurplepenny.com · last tried 2026-12-11T22:03:17Z · last worked 2026-12-11T22:03:17Z
-- Tasmanian Numismatics (tasmaniannumismatics.com.au): ok – 2574 kept of 3047 found, read through its WooCommerce product feed · last tried 2026-12-11T22:04:35Z · last worked 2026-12-11T22:04:35Z
-- The Coin & Stamp Place (thestampplace.com): ok – 0 kept of 13 found, read through its WooCommerce product feed · 13 priced products found, none kept (not Australian coins, or filtered out) · last tried 2026-12-11T22:02:59Z · last worked 2026-12-11T22:02:59Z
-- Downies (www.downies.com): not read yet
+- The Purple Penny (thepurplepenny.com): ok – 489 kept of 1198 found, read through its WooCommerce product feed · moved to https://www.thepurplepenny.com · last tried 2026-12-12T00:02:06Z · last worked 2026-12-12T00:02:06Z
+- Tasmanian Numismatics (tasmaniannumismatics.com.au): ok – 2574 kept of 3047 found, read through its WooCommerce product feed · last tried 2026-12-12T00:03:25Z · last worked 2026-12-12T00:03:25Z
+- The Coin & Stamp Place (thestampplace.com): ok – 0 kept of 13 found, read through its WooCommerce product feed · 13 priced products found, none kept (not Australian coins, or filtered out) · last tried 2026-12-12T00:01:56Z · last worked 2026-12-12T00:01:56Z
+- Downies (www.downies.com): ok – 1156 kept of 2664 found, read through its Shopify product feed · last tried 2026-12-12T00:02:51Z · last worked 2026-12-12T00:02:51Z
 - Max Stern & Co (maxstern.com.au): not read yet
 - Melbourne Coins & Collectables (melbournecoinco.com): not read yet
 - Mint Coin Shop (mintcoinshop.com.au): not read yet
@@ -116,7 +116,7 @@ ebay_sold_sweep: 5/5 worked, 325 kept
 - Ceylon Exchange (ceylonexchange.com.au): not read yet
 - SA Gold Traders (sagoldtraders.com.au): not read yet
 
-## Top 8 deals as the app shows them (best first)
+## Top 5 deals as the app shows them (best first)
 - 47% under | $12 vs usual $22.5, 2 sales, low | 2015 $1 ANZAC Centenary 'M' Counterstamp Uncirculated Coin | shop:Town Hall Coins | read as: coin 2015 $1 M mintmark unc | AI: coin base  (1) 2015 $1 ANZAC Centenary M counterstamp unc | price not confirmed | https://townhallcoins.com/products/2015-1-anzac-centenary-m-counterstamp-uncirculated-coin
     id: shop:townhallcoins.com:46862549549296 · key: 1l9mneg · Claude: verified 2026-11-30
 - 28% under | $35 vs usual $48.4, 2 sales, low | 2016 $5 50th Anniversary of The Battle of Long Tan Uncirculated Coin | shop:Town Hall Coins | read as: coin 2016 $5 unc | AI: coin base  (1) 2016 $5 50th Anniversary of The Battle of Long Tan Uncirculated Coin | price not confirmed | https://townhallcoins.com/products/2016-5-50th-anniversary-of-the-battle-of-long-tan-uncirculated-coin
@@ -124,14 +124,6 @@ ebay_sold_sweep: 5/5 worked, 325 kept
 - 20% under | $12 vs usual $15, 2 sales, low | Australia 2009 20c Australia Remembers Service Nurses Uncirculated in Card | shop:The Purple Penny | read as: coin 2009 20c unc | AI: coin base  (1) 2009 20c Australia Remembers Service Nurses unc in card | price not confirmed | https://www.thepurplepenny.com/product/2009-australia-remembers-service-nurses-20c-uncirculated/
     id: shop:thepurplepenny.com:12643 · key: 15fc1nd · Claude: verified 2026-11-30
     description read: *Note this is a stock image of this product from the Royal Australian Mint, we may have multiples available..
-- 14% under | $27.5 vs usual $32, 2 sales, low | 2026 Royal Australian Mint $2 C Mintmark Coloured Uncirculated Carded Coin - The Last Post | shop:Online Coins & Collectables | read as: coin 2026 $2 C mintmark unc | AI: coin base  (1) 2026 $2 Last Post coloured C mintmark unc | page/description: {"denom":"$2","finish":"unc"} | price not confirmed | https://www.onlinecoinsandcollectables.com.au/products/2026-royal-australian-mint-2-c-mintmark-coloured-uncirculated-carded-coin-the-last-post
-    id: shop:onlinecoinsandcollectables.com.au:50827535679744 · key: 1b71bsl · Claude: verified 2026-11-30
-    description read: Australian legal tender.. Denomination: $2. Metal Content: AlBr. Diameter: 20.50mm. Finish: Uncirculated. Few traditions hold the same emotional weight as the Last Post. Memorial steps cut across the composition, grounding the design in the physical spaces where remembrance takes place. Subtle details complete the piece, including the designer’s initials 'LA' (Lydia Ashe) near the rim, and the 'C' mintmark featured on the uncirculated and proof editions..
-- 14% under | $27.5 vs usual $32, 2 sales, low | Australia 2026 The Last Post $2 C Mintmark Coloured Uncirculated Coin on Card | shop:Tasmanian Numismatics | read as: coin 2026 $2 C mintmark unc | AI: coin base  (1) 2026 $2 Last Post coloured C mintmark unc | page/description: {"metal":null,"metal_by":"label","finish":"unc"} | price not confirmed | https://tasmaniannumismatics.com.au/product/australia-2026-the-last-post-2-c-mintmark-coloured-uncirculated-coin-on-card/
-    id: shop:tasmaniannumismatics.com.au:83363 · key: 1igmppw · Claude: verified 2026-11-30
-    description read: The Australia The Last Post 2026 $2 C Mintmark Colour Uncirculated Coin combines a powerful remembrance theme with an official Royal Australian Mint release, making it a standout collectable coin for Australian collectors. Featuring a stunning coloured design and desirable Canberra Mintmark, this limited-edition issue offers lasting appeal for both collectors and gift buyers.. Popular Canberra “C” Mintmark. Premium Uncirculated finish. Australian legal tender $2 coin. Highly sought-after addition to the $2 Mintmark series. Metal: Aluminium-Bronze. Finish: Uncirculated. Legal Tender: $2. Mintmark: Canberra “C” Mintmark. Pay tribute to one of Australia’s most powerful symbols of remembrance wi
-- 14% under | $27.5 vs usual $32, 2 sales, low | 2026 $2 The Last Post 'C' Mintmark Coloured Uncirculated Coin | shop:Town Hall Coins | read as: coin 2026 $2 C mintmark unc | AI: coin base  (1) 2026 $2 Last Post coloured C mintmark unc | price not confirmed | https://townhallcoins.com/products/2026-2-the-last-post-c-mintmark-coloured-uncirculated-coin
-    id: shop:townhallcoins.com:67837005922356 · key: nb4059 · Claude: verified 2026-11-30
 - 10% under | $22.5 vs usual $24.95, 4 sales, medium | 2c 2017 Stuart Devlin - Revisiting A Vision UNC | shop:Wynyard Coin Centre | read as: coin 2017 2c unc | AI: coin base  (1) 2017 2c Stuart Devlin Revisiting a Vision unc | price not confirmed | https://wynyardcoins.com.au/products/2c-2017-stuart-devlin-unc
     id: shop:wynyardcoins.com.au:36538870464680 · key: cfvhx9 · Claude: verified 2026-11-30
     description read: This never before struck Australian 2017 bronze 21mm two cent "Kangaroo and Joey" is based on Mr Stuart Devlin's original 1966 design concept and this unique type has been issued by the Royal Australian Mint.. Available only in uncirculated quality in original Royal Australian Mint packaging..
@@ -889,38 +881,40 @@ ebay_sold_sweep: 5/5 worked, 325 kept
     id: shop:tasmaniannumismatics.com.au:38270 · key: 1b7ybcv
     description read: Graded by PCGS and is covered by their guarantee of grade and authenticity for life.. ** Please note that the image is for illustration purposes as there may be more than one coin available at this grade and the coin serial number may also vary**.
 
-## Last 3 days by source (26 steps)
-- 12 shops: every step worked, 7845 kept
+## Last 3 days by source (28 steps)
+- 13 shops: every step worked, 8999 kept
 - claude: 0/6 worked, 0 kept
     5× removed by Claude's check: Tuvalu issue, not Australian
     1× removed by Claude's check: book (coin pocket guide), not a coin
-- ebay_active: 3/3 worked, 49 kept
+- ebay_active: 4/4 worked, 103 kept
 - ebay_sold_sweep: 5/5 worked, 325 kept
 
 ## Log, newest first (last 150 steps)
-2026-12-11T22:05:00Z | claude | Perth Mint 2026 Season 5 STRANGER THINGS 1oz Silver Rectangular Coloured Coin | -1 | removed by Claude's check: Tuvalu issue, not Australian
-2026-12-11T22:05:00Z | claude | Perth Mint 2026 Season 4 STRANGER THINGS 1oz Silver Rectangular Coloured Coin | -1 | removed by Claude's check: Tuvalu issue, not Australian
-2026-12-11T22:05:00Z | claude | Perth Mint 2026 Season 3 STRANGER THINGS 1oz Silver Rectangular Coloured Coin | -1 | removed by Claude's check: Tuvalu issue, not Australian
-2026-12-11T22:05:00Z | claude | Perth Mint 2026 Season 2 STRANGER THINGS 1oz Silver Rectangular Coloured Coin | -1 | removed by Claude's check: Tuvalu issue, not Australian
-2026-12-11T22:05:00Z | claude | Perth Mint 2026 Season 1 STRANGER THINGS 1oz Silver Rectangular Coloured Coin | -1 | removed by Claude's check: Tuvalu issue, not Australian
-2026-12-11T22:05:00Z | claude | NEW 2014 Pocket Guide to Australian Coins & Banknotes 21st Edt Greg McDonald | -1 | removed by Claude's check: book (coin pocket guide), not a coin
-2026-12-11T22:02:56Z | ebay_active | 1981 1c Llantrisant | 0
-2026-12-11T22:02:54Z | shop | The Coin & Stamp Place | 0
-2026-12-11T22:02:40Z | ebay_active | 1966 1c | 44
-2026-12-11T22:02:38Z | shop | Tasmanian Numismatics | 2574
-2026-12-11T22:02:37Z | shop | The Purple Penny | 489
-2026-12-11T22:02:20Z | ebay_active | 1966 1c Melbourne | 5
-2026-12-11T22:01:15Z | ebay_sold_sweep | Australian decimal coins $2–$3 · page 1 | 65 | 66 on the page, 0 new, 21 matched a catalogue coin
-2026-12-11T22:00:31Z | shop | Loose Change Coins | 483
-2026-12-11T22:00:31Z | ebay_sold_sweep | Australian decimal coins $1–$2 · page 2 | 65 | 66 on the page, 1 new, 21 matched a catalogue coin · eBay repeated the last page (end of results)
-2026-12-11T22:00:03Z | shop | Wynyard Coin Centre | 2020
-2026-12-11T21:59:50Z | ebay_sold_sweep | Australian decimal coins $1–$2 · page 1 | 65 | 66 on the page, 0 new, 22 matched a catalogue coin
-2026-12-11T21:59:36Z | shop | Town Hall Coins | 1757
-2026-12-11T21:59:31Z | shop | Sydney Coins & Jewellery | 121
-2026-12-11T21:59:21Z | shop | Online Coins & Collectables | 364
-2026-12-11T21:58:58Z | ebay_sold_sweep | Australian decimal coins $0–$1 · page 2 | 65 | 66 on the page, 0 new, 22 matched a catalogue coin · eBay repeated the last page (end of results)
-2026-12-11T21:58:40Z | shop | Heritage Numismatics | 25
-2026-12-11T21:58:00Z | shop | Coins Australia | 2
-2026-12-11T21:58:00Z | shop | Guy Stuff | 10
-2026-12-11T21:58:00Z | shop | Edlins | 0
-2026-12-11T21:58:00Z | ebay_sold_sweep | Australian decimal coins $0–$1 · page 1 | 65 | 66 on the page, 65 new, 22 matched a catalogue coin
+2026-12-12T00:03:52Z | claude | Perth Mint 2026 Season 5 STRANGER THINGS 1oz Silver Rectangular Coloured Coin | -1 | removed by Claude's check: Tuvalu issue, not Australian
+2026-12-12T00:03:52Z | claude | Perth Mint 2026 Season 4 STRANGER THINGS 1oz Silver Rectangular Coloured Coin | -1 | removed by Claude's check: Tuvalu issue, not Australian
+2026-12-12T00:03:52Z | claude | Perth Mint 2026 Season 3 STRANGER THINGS 1oz Silver Rectangular Coloured Coin | -1 | removed by Claude's check: Tuvalu issue, not Australian
+2026-12-12T00:03:52Z | claude | Perth Mint 2026 Season 2 STRANGER THINGS 1oz Silver Rectangular Coloured Coin | -1 | removed by Claude's check: Tuvalu issue, not Australian
+2026-12-12T00:03:52Z | claude | Perth Mint 2026 Season 1 STRANGER THINGS 1oz Silver Rectangular Coloured Coin | -1 | removed by Claude's check: Tuvalu issue, not Australian
+2026-12-12T00:03:52Z | claude | NEW 2014 Pocket Guide to Australian Coins & Banknotes 21st Edt Greg McDonald | -1 | removed by Claude's check: book (coin pocket guide), not a coin
+2026-12-12T00:02:05Z | ebay_active | 1984 1c | 54
+2026-12-12T00:01:57Z | shop | Downies | 1156
+2026-12-12T00:01:55Z | ebay_active | 1981 1c Llantrisant | 0
+2026-12-12T00:01:53Z | shop | The Coin & Stamp Place | 0
+2026-12-12T00:01:43Z | ebay_active | 1966 1c | 44
+2026-12-12T00:01:31Z | ebay_active | 1966 1c Melbourne | 5
+2026-12-12T00:01:22Z | shop | Tasmanian Numismatics | 2574
+2026-12-12T00:01:21Z | shop | The Purple Penny | 489
+2026-12-12T00:00:25Z | ebay_sold_sweep | Australian decimal coins $2–$3 · page 1 | 65 | 66 on the page, 0 new, 20 matched a catalogue coin
+2026-12-11T23:59:35Z | ebay_sold_sweep | Australian decimal coins $1–$2 · page 2 | 65 | 66 on the page, 0 new, 20 matched a catalogue coin · eBay repeated the last page (end of results)
+2026-12-11T23:59:25Z | shop | Loose Change Coins | 483
+2026-12-11T23:59:05Z | shop | Wynyard Coin Centre | 2021
+2026-12-11T23:58:47Z | ebay_sold_sweep | Australian decimal coins $1–$2 · page 1 | 65 | 66 on the page, 0 new, 20 matched a catalogue coin
+2026-12-11T23:58:30Z | shop | Town Hall Coins | 1756
+2026-12-11T23:58:26Z | shop | Sydney Coins & Jewellery | 121
+2026-12-11T23:58:23Z | shop | Online Coins & Collectables | 364
+2026-12-11T23:57:59Z | ebay_sold_sweep | Australian decimal coins $0–$1 · page 2 | 65 | 66 on the page, 0 new, 20 matched a catalogue coin · eBay repeated the last page (end of results)
+2026-12-11T23:57:42Z | shop | Heritage Numismatics | 25
+2026-12-11T23:57:05Z | shop | Coins Australia | 0
+2026-12-11T23:57:05Z | shop | Guy Stuff | 10
+2026-12-11T23:57:05Z | shop | Edlins | 0
+2026-12-11T23:57:05Z | ebay_sold_sweep | Australian decimal coins $0–$1 · page 1 | 65 | 66 on the page, 65 new, 20 matched a catalogue coin
