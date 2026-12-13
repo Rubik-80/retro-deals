@@ -1,20 +1,21 @@
 # Coin Hound 2.70 refresh report
-Written 2026-12-13T11:22:50Z (13 Dec, 10:22 pm Sydney) · refresh slice started 2026-12-13T11:14:21Z, took 509 s
-Totals: {"ebay_sold_sweep":900,"shops":495,"ebay_active":251,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":0,"claude_removed":0,"alerts":6}
-Time taken (seconds): searching 491 · pricing 3 · reading pages 2 · checks and alerts 12
-Stored: 13134 live · 6399 sold
+Written 2026-12-13T12:20:55Z (13 Dec, 11:20 pm Sydney) · refresh slice started 2026-12-13T12:12:33Z, took 503 s
+Totals: {"ebay_sold_sweep":460,"shops":2558,"ebay_active":651,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":6,"claude_removed":0,"alerts":7}
+Time taken (seconds): searching 480 · pricing 3 · reading pages 2 · checks and alerts 16
+Last problem: sold sweep: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+Stored: 13643 live · 6747 sold
 Sources on: ebay_sold, ebay_active, ebay_auctions, cashconverters, shops, auction_houses, lloyds
 eBay: not paused
 eBay developer keys: none (reading eBay's pages)
 Quick checks: every 30 min · last none yet
-Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 16 of 20 searches done, 4 left · 73 pages read · 9,815 sales found, 5,461 new, 660 matched a catalogue coin · last error 2026-12-13T02:07:01Z: Mint & proof sets “australian” · page 6: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 16 of 20 searches done, 4 left · 75 pages read · 10,275 sales found, 5,816 new, 662 matched a catalogue coin · last error 2026-12-13T12:14:26Z: Coins, notes & bullion “australian banknote” · page 29: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
 Linked collection: 1956 wanted, 695 owned, catalogue 3006
 Sold prices shared with the collection app: 412 coins, 835 matched sales (132 coins with a confident price), last checked 2026-12-13T08:04:00.610Z
 eBay sales from the collection app: 1041 sales in its file (saved 2026-11-23T06:01:05.000Z), 1022 added
-Claude's checks: last applied 2026-12-13T11:22:41Z (file from 2026-12-12T19:40:22Z) – 0 applied, 0 removed, 0 corrected, 0 verified
+Claude's checks: last applied 2026-12-13T12:20:44Z (file from 2026-12-12T19:40:22Z) – 6 applied, 0 removed, 2 corrected, 4 verified
 
 ## Sold sweep
-Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 16 of 20 searches done, 4 left · 73 pages read · 9,815 sales found, 5,461 new, 660 matched a catalogue coin · last error 2026-12-13T02:07:01Z: Mint & proof sets “australian” · page 6: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 16 of 20 searches done, 4 left · 75 pages read · 10,275 sales found, 5,816 new, 662 matched a catalogue coin · last error 2026-12-13T12:14:26Z: Coins, notes & bullion “australian banknote” · page 29: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
 Fast backfill (charging and on Wi-Fi, app open): not running · last 2026-12-12T21:31:07Z · stopped: conditions · 1 pages this session
 Sales matched to catalogue coins (all sold prices, last 365 days): 412 of 2651 catalogue coins have matched sales (835 sales); 91 have 3 or more, 132 a confident price
 - Australian decimal coins $0–$0.50: ? results · 2 pages · 132 sales, 65 new, 16 matched (12%) · eBay repeated the last page (end of results) · newest sale 2026-12-12
@@ -33,16 +34,19 @@ Sales matched to catalogue coins (all sold prices, last 365 days): 412 of 2651 c
 - Australian decimal coins $250+: ? results · 2 pages · 120 sales, 0 new, 17 matched (14%) · eBay repeated the last page (end of results) · newest sale 2026-12-12
 - Mint & proof sets “australia”: 897 results · 5 pages · 917 sales, 650 new, 142 matched (15%) · eBay repeated the last page (end of results) · newest sale 2026-12-13
 - Mint & proof sets “australian”: ? results · 14 pages · 1733 sales, 570 new, 270 matched (16%) · eBay repeated the last page (end of results) · newest sale 2026-12-13
-- Coins, notes & bullion “australian banknote”: ? results · 26 pages · 5431 sales, 4149 new, 21 matched (0%) · next page 27 · newest sale 2026-12-13
+- Coins, notes & bullion “australian banknote”: ? results · 28 pages · 5891 sales, 4504 new, 23 matched (0%) · next page 29 · newest sale 2026-12-13
 - Coins, notes & bullion “australia note polymer”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
 - Coins, notes & bullion “perth mint”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
 - Coins, notes & bullion “australian bullion”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
 Categories eBay offered on these pages: Jo-Anne's Australian Stampshop (23851)
 
-## This refresh: 12 steps, 0 with problems
-ebay_active: 4/4 worked, 251 kept
-shops: 4/4 worked, 495 kept
-ebay_sold_sweep: 4/4 worked, 704 kept
+## This refresh: 19 steps, 1 with problems
+ebay_active: 13/13 worked, 651 kept
+shops: 3/3 worked, 2558 kept
+ebay_sold_sweep: 2/3 worked, 366 kept
+
+### Problems this refresh
+- ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 29 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
 
 ## Shops: 53 on · 31 working · 3 read but nothing found · 0 no online shop · 0 failing · 0 website gone · 19 not read yet
 - Edlins (edlins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages (15 pages) · read 15 pages but found no priced products
@@ -58,7 +62,7 @@ ebay_sold_sweep: 4/4 worked, 704 kept
       page: /?page_id=686 32703ch · h1 “Contact Information” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 menu-item-623×1 menu-item-home×1 · last tried 2026-12-12T15:47:07Z · last worked 2026-12-12T15:47:07Z
 - Cockatoo Coins (cockatoocoins.com.au): not read yet
 - Coins Australia (coinsaustralia.com.au): ok – 0 kept of 1 found, read through its site map, page by page (2 pages) · 1 priced products found, none kept (not Australian coins, or filtered out) · moved to https://www.coinsaustralia.com.au · last tried 2026-12-13T04:17:10Z · last worked 2026-12-13T04:17:10Z
-- Guy Stuff (guystuff.com.au): ok – 6 kept of 72 found, read through browsing its pages in the hidden browser (4 pages) · read in the hidden browser · last tried 2026-12-13T11:16:05Z · last worked 2026-12-13T11:16:05Z
+- Guy Stuff (guystuff.com.au): ok – 6 kept of 72 found, read through browsing its pages in the hidden browser (4 pages) · read in the hidden browser · last tried 2026-12-13T12:13:50Z · last worked 2026-12-13T12:13:50Z
 - Heritage Numismatics (heritagenumismatics.com.au): ok – 25 kept of 55 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · last tried 2026-12-13T04:16:48Z · last worked 2026-12-13T04:16:48Z
 - I.S. Wright (iswright.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages in the hidden browser (3 pages) · read 3 pages but found no priced products · moved to https://www.iswright.com.au · read in the hidden browser
       page: / 17447ch · h1 “” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0
@@ -75,7 +79,7 @@ ebay_sold_sweep: 4/4 worked, 704 kept
 - Online Coins & Collectables (onlinecoinsandcollectables.com.au): ok – 364 kept of 4441 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · moved to https://www.onlinecoinsandcollectables.com.au · last tried 2026-12-13T08:01:35Z · last worked 2026-12-13T08:01:35Z
 - Prospect Stamps & Coins (prospectstampsandcoins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages in the hidden browser (3 pages) · read 3 pages but found no priced products · read in the hidden browser
       page: / 287202ch · h1 “Categories” · $ amounts 44 · price elements 154 · buy buttons 0 · cards read 0 · classes ty-menu__item×138 ty-menu__item-link×138 cm-menu-item-responsive×136 ty-menu__submenu-item-header×128 ty-menu__item-link--vertical×128 ty-price-num×52
-      page: /top-menu/help/product-limits.html 71992ch · h1 “Product Limits” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
+      page: /top-menu/help/product-limits.html 71993ch · h1 “Product Limits” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
       page: /top-menu/shop-location.html 71129ch · h1 “Shop Location” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
       page: /index.php?dispatch=product_features.compare: hidden browser: this refresh's pages are used up – more next refresh
       page: /coin-accessories-and-catalogues/album-and-binder-pages/renniks-premier-australia-two-dollar-2-coin-album.html: hidden browser: this refresh's pages are used up – more next refresh
@@ -83,7 +87,7 @@ ebay_sold_sweep: 4/4 worked, 704 kept
       page: /the-perth-mint/2012-products/: hidden browser: this refresh's pages are used up – more next refresh
       page: /coin-accessories-and-catalogues/: hidden browser: this refresh's pages are used up – more next refresh
       page: /coin-accessories-and-catalogues/australian-coin-size-guide/: hidden browser: this refresh's pages are used up – more next refresh
-      page: /coin-accessories-and-catalogues/album-and-binder-pages/: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-12-13T11:15:53Z · last worked 2026-12-13T11:15:53Z
+      page: /coin-accessories-and-catalogues/album-and-binder-pages/: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-12-13T12:13:38Z · last worked 2026-12-13T12:13:38Z
 - Sydney Coins & Jewellery (sydneycoins.com.au): ok – 121 kept of 157 found, read through its Shopify product feed · last tried 2026-12-13T04:16:59Z · last worked 2026-12-13T04:16:59Z
 - Town Hall Coins (townhallcoins.com): ok – 1754 kept of 2354 found, read through its Shopify product feed · last tried 2026-12-13T08:10:00Z · last worked 2026-12-13T08:10:00Z
 - Wynyard Coin Centre (wynyardcoins.com.au): ok – 2036 kept of 4613 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 5 left out until their page is read · last tried 2026-12-13T09:20:09Z · last worked 2026-12-13T09:20:09Z
@@ -93,7 +97,7 @@ ebay_sold_sweep: 4/4 worked, 704 kept
 - The Coin Collection (coincollect.com.au): not read yet
 - Adelaide Exchange (adelaide-exchange.com.au): not read yet
 - The Purple Penny (thepurplepenny.com): ok – 489 kept of 1198 found, read through its WooCommerce product feed · moved to https://www.thepurplepenny.com · last tried 2026-12-13T11:19:51Z · last worked 2026-12-13T11:19:51Z
-- Tasmanian Numismatics (tasmaniannumismatics.com.au): ok – 2565 kept of 3037 found, read through its WooCommerce product feed · last tried 2026-12-12T15:53:13Z · last worked 2026-12-12T15:53:13Z
+- Tasmanian Numismatics (tasmaniannumismatics.com.au): ok – 2552 kept of 3030 found, read through its WooCommerce product feed · last tried 2026-12-13T12:19:07Z · last worked 2026-12-13T12:19:07Z
 - The Coin & Stamp Place (thestampplace.com): ok – 0 kept of 13 found, read through its WooCommerce product feed · 13 priced products found, none kept (not Australian coins, or filtered out) · last tried 2026-12-13T11:19:06Z · last worked 2026-12-13T11:19:06Z
 - Downies (www.downies.com): ok – 1155 kept of 2658 found, read through its Shopify product feed · last tried 2026-12-12T16:44:45Z · last worked 2026-12-12T16:44:45Z
 - Max Stern & Co (maxstern.com.au): ok – 6 kept of 18 found, read through its site map, page by page (19 pages) · moved to https://www.maxstern.com.au · last tried 2026-12-12T16:45:49Z · last worked 2026-12-12T16:45:49Z
@@ -129,13 +133,19 @@ ebay_sold_sweep: 4/4 worked, 704 kept
 - Ceylon Exchange (ceylonexchange.com.au): not read yet
 - SA Gold Traders (sagoldtraders.com.au): not read yet
 
-## Top 16 deals as the app shows them (best first)
+## Top 20 deals as the app shows them (best first)
 - 47% under | $12 vs usual $22.5, 2 sales, low | 2015 $1 ANZAC Centenary 'M' Counterstamp Uncirculated Coin | shop:Town Hall Coins | read as: coin 2015 $1 M mintmark unc | AI: coin base  (1) 2015 $1 ANZAC Centenary M counterstamp unc | price confirmed | https://townhallcoins.com/products/2015-1-anzac-centenary-m-counterstamp-uncirculated-coin
     id: shop:townhallcoins.com:46862549549296 · key: 1l9mneg · Claude: verified 2026-11-30
+- 42% under | $50.01 vs usual $86.74, 2 sales, low | Royal Australian Mint 1986 Proof Set $1 50c 20c 10c 5c Australia | ebay | read as: proof_set 1986 $1 proof | AI: proof_set base  (1) 1986 RAM proof set in case | price not confirmed | https://www.ebay.com.au/itm/840046344528
+    id: ebay:840046344528 · key: a8s2k · Claude: verified 2026-11-30
 - 36% under | $16 vs usual $24.95, 4 sales, medium | 2017 2c Stuart Devlin - Revisiting a Vision | shop:Newcastle Coins | read as: coin 2017 2c unc | AI: coin base  (1) 2017 2c Stuart Devlin Revisiting a Vision | price not confirmed | http://newcastlecoins.com.au/index.php?route=product/product&path=59_92&product_id=938
     id: shop:newcastlecoins.com.au:ba1512c6c1495c71 · key: 1wnc1h3 · Claude: verified 2026-12-01
+- 33% under | $58.51 vs usual $86.74, 2 sales, low | Royal Australian Mint 1986 Proof Set $1 50c 20c 10c 5c in Case | ebay | read as: proof_set 1986 $1 proof | AI: proof_set base  (1) 1986 RAM proof set in case | price not confirmed | https://www.ebay.com.au/itm/137769000451
+    id: ebay:137769000451 · key: jd5w43 · Claude: verified 2026-11-30
 - 28% under | $35 vs usual $48.4, 2 sales, low | 2016 $5 50th Anniversary of The Battle of Long Tan Uncirculated Coin | shop:Town Hall Coins | read as: coin 2016 $5 unc | AI: coin base  (1) 2016 $5 50th Anniversary of The Battle of Long Tan Uncirculated Coin | price confirmed | https://townhallcoins.com/products/2016-5-50th-anniversary-of-the-battle-of-long-tan-uncirculated-coin
     id: shop:townhallcoins.com:46862516781296 · key: ncph3i · Claude: verified 2026-12-11
+- 27% under | $63.26 vs usual $86.74, 2 sales, low | Royal Australian Mint 1986 Australia Proof Coin Set $1 50c 20c 10c 5c Case | ebay | read as: proof_set 1986 $1 proof | AI: proof_set base  (1) 1986 RAM proof set in case | price not confirmed | https://www.ebay.com.au/itm/128149677672
+    id: ebay:128149677672 · key: 196909b · Claude: verified 2026-11-30
 - 22% under | $32.95 vs usual $42.05, 3 sales, low | 1987 Royal Australian Mint 7 Coin Uncirculated Year Set Original Folder RAM | ebay | read as: mint_set 1987 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227658200034
     id: ebay:227658200034 · key: 1djt4a6
 - 20% under | $12 vs usual $15, 4 sales, low | $1 2022 Dinosaurs 4 Coin UNC Set | shop:Wynyard Coin Centre | read as: mint_set 2022 $1 unc | AI: not read | price not confirmed | https://wynyardcoins.com.au/products/1-2022-dinosaurs-4-coin-unc-set
@@ -149,7 +159,7 @@ ebay_sold_sweep: 4/4 worked, 704 kept
     description read: FEATURES: Presented in a beautiful card, Mintage: 100,000 Coin reverse features an artistic representation of the Last Post, including colour print Coin obverse features the Daniel Thorne effigy of His Majesty King Charles III Australian legal tender. Denomination: $2 Metal Content: AlBr Mass: 6.60g Diameter: 20.50mm Finish: Uncirculated DETAILS: Few traditions hold the same emotional weight as the Last Post. The rests also reflect the Last Post’s role in signifying that our fallen soldiers have gone to their final rest.Memorial steps cut across the composition, grounding the design in the physical spaces where remembrance takes place. The central print features dusky oranges and deep purple
 - 14% under | $27.5 vs usual $32, 2 sales, low | 2026 $2 The Last Post 'C' Mintmark Coloured Uncirculated Coin | shop:Town Hall Coins | read as: coin 2026 $2 C mintmark unc | AI: coin base  (1) 2026 $2 Last Post coloured C mintmark unc | price not confirmed | https://townhallcoins.com/products/2026-2-the-last-post-c-mintmark-coloured-uncirculated-coin
     id: shop:townhallcoins.com:67837005922356 · key: nb4059 · Claude: verified 2026-11-30
-- 13% under | $9.5 vs usual $10.95, 2 sales, low | 1982 Australian 1 Dollar Note - Johnston/Stone - R78 - Uncirculated | shop:Loose Change Coins | read as: note 1982 $1 unc | AI: banknote   (1) 1982 $1 paper note Johnston/Stone R78 unc | page/description: {"year":1982,"finish":"unc","banknote":true} | price not confirmed | https://loosechangecoins.com.au/products/1982-australian-1-dollar-note-johnston-stone-r78-uncirculated-multiple-prefix-numbers-available
+- 13% under | $9.5 vs usual $10.95, 4 sales, medium | 1982 Australian 1 Dollar Note - Johnston/Stone - R78 - Uncirculated | shop:Loose Change Coins | read as: note 1982 $1 unc | AI: banknote   (1) 1982 $1 paper note Johnston/Stone R78 unc | page/description: {"year":1982,"finish":"unc","banknote":true} | price not confirmed | https://loosechangecoins.com.au/products/1982-australian-1-dollar-note-johnston-stone-r78-uncirculated-multiple-prefix-numbers-available
     id: shop:loosechangecoins.com.au:49475884646647 · key: wmbkql · Claude: verified 2026-11-30
     description read: 1982 Australian $1 Note - Johnston/Stone - R78 - Uncirculated. Own a crisp piece of Australian history with this Uncirculated 1982 $1 note featuring the signatures of R.A. This is the final paper one dollar note issue, making it a highly collectible piece of currency history.. Year: 1982 (Final Paper $1 Note Issue). Condition: Uncirculated.. Presentation: Supplied in a brand-new Lighthouse Basic Bank Note Sleeve for protection.. Category: Banknotes, 1 Dollar Note, 1982, Australian Paper Banknote, Paper Note.
 - 10% under | $22.5 vs usual $24.95, 4 sales, medium | 2c 2017 Stuart Devlin - Revisiting A Vision UNC | shop:Wynyard Coin Centre | read as: coin 2017 2c unc | AI: coin base  (1) 2017 2c Stuart Devlin Revisiting a Vision unc | price not confirmed | https://wynyardcoins.com.au/products/2c-2017-stuart-devlin-unc
@@ -158,7 +168,9 @@ ebay_sold_sweep: 4/4 worked, 704 kept
 - 9% under | $15 vs usual $16.42, 9 sales, high | 1984 $1 Proof Coin -First Dollar Coin | shop:The Purple Penny | read as: coin 1984 $1 proof | AI: not read | price not confirmed | https://www.thepurplepenny.com/product/1984-one-dollar-proof-coin/
     id: shop:thepurplepenny.com:6184 · key: f6mz1y
     description read: Issued for the release of the dollar coin in 1984 are these single proof dollars in an attractive case. Category: $1 Coins, Proof Singles and Sets.
-- 8% under | $29.5 vs usual $32, 2 sales, low | Australia 2026 The Last Post $2 C Mintmark Coloured Uncirculated Coin on Card | shop:Tasmanian Numismatics | read as: coin 2026 $2 C mintmark unc | AI: coin base  (1) 2026 $2 Last Post coloured C mintmark AlBr unc on card | page/description: {"metal":null,"metal_by":"label","year":2026,"denom":"$2","mintmark":"C","finish":"unc"} | price confirmed | https://tasmaniannumismatics.com.au/product/australia-2026-the-last-post-2-c-mintmark-coloured-uncirculated-coin-on-card/
+- 8% under | $127.8 vs usual $139.45, 4 sales, medium | 2006 RAM 40 Years of Decimal Currency 8 Coin Proof Set - Free Post! | ebay | read as: proof_set 2006 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327496094796
+    id: ebay:327496094796 · key: g6004f
+- 8% under | $29.5 vs usual $32, 2 sales, low | Australia 2026 The Last Post $2 C Mintmark Coloured Uncirculated Coin on Card | shop:Tasmanian Numismatics | read as: coin 2026 $2 C mintmark unc | AI: coin base  (1) 2026 $2 Last Post coloured C mintmark AlBr unc on card | page/description: {"metal":null,"metal_by":"label","finish":"unc","year":2026,"denom":"$2","mintmark":"C"} | price confirmed | https://tasmaniannumismatics.com.au/product/australia-2026-the-last-post-2-c-mintmark-coloured-uncirculated-coin-on-card/
     id: shop:tasmaniannumismatics.com.au:83363 · key: 1szf0ht · Claude: verified 2026-12-12
     description read: Material: AlBr. Mintmark: C. Face Value: $2. Year: 2026. Type: Coloured, Uncirculated. New Release – A Meaningful Collectable Honouring Australia's Heroes *Limit 2pp The Australia The Last Post 2026 $2 C Mintmark Colour Uncirculated Coin combines a powerful remembrance theme with an official Royal Australian Mint release, making it a standout collectable coin for Australian collectors Featuring a stunning coloured design and desirable Canberra Mintmark, this limited-edition issue offers lasting appeal for both collectors and gift buyers. Exclusive Highlights Official Royal Australian Mint release Popular Canberra "C" Mintmark Striking full-colour commemorative design Premium Uncirculated fin
 - 7% under | $60 vs usual $64.3, 8 sales, high | 2022 $2 Australian Honey Bee Coloured C Mintmark Uncirculated Coin in RAM Card | shop:Coin City | read as: coin 2022 $2 C mintmark unc | AI: coin base  (1) 2022 $2 Honey Bee coloured C mintmark unc | page/description: {"metal":null,"metal_by":"label","denom":"$2","finish":"unc"} | price not confirmed | https://coincity.com.au/products/2022-2-australian-honey-bee-coloured-c-mintmark-uncirculated-coin-in-ram-card
@@ -176,516 +188,516 @@ ebay_sold_sweep: 4/4 worked, 704 kept
 ## Needs checking: 0 listings held back as too cheap to be real
 
 ## 250 most recent listings (newest first)
-- no sales yet | $3.5 | 1982 Ex Mint Roll Uncirculated Two Cent .2c, Frilled Neck Lizard, FREE POST | ebay | read as: roll 1982 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/116458229322
-    id: ebay:116458229322 · key: n4lgjy
-- no sales yet | $9.99 | 1982 2c 2 CENT PROOF COIN REMOVED RAM SET NEW UNCIRCULATED READY 4 GRADING | ebay | read as: proof_set 1982 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/116538490838
-    id: ebay:116538490838 · key: jj3pc9
-- no sales yet | $3.09 | 1982 AUSTRALIA 2c TWO CENT COIN + GRADE ANALYSIS REPORT | ebay | read as: coin 1982 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117329114701
-    id: ebay:117329114701 · key: 1hjmjfl
-- no sales yet | $19.95 | Encapsulated 1982 Australian Proof Two Cent .2c coin - Frilled Neck Lizard #1002 | ebay | read as: coin 1982 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127676303638
-    id: ebay:127676303638 · key: jlmnq0
-- no sales yet | $8.99 | 1982 2c Two Cent Coin - AUNC Condition - This Exact Coin | ebay | read as: coin 1982 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127928823772
-    id: ebay:127928823772 · key: eg1qmp
-- no sales yet | $5.7 | 2 cent (2c) 1982 coin australia | ebay | read as: coin 1982 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127932137070
-    id: ebay:127932137070 · key: w2myuu
-- no sales yet | $16.99 | 1982 Proof 2 Cent 2c Coin in 2x2 Holder | ebay | read as: coin 1982 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128028812237
-    id: ebay:128028812237 · key: lnzer6
-- no sales yet | $51.95 | Royal Australian Mint 1982 XII Commonwealth Games Brisbane Proof Set 50c 20c | ebay | read as: proof_set 1982 50c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147696625951
-    id: ebay:147696625951 · key: 1ywq1o4
-- no sales yet | $2.9 | 1982 Australian 2c coin - Circulated - AD2C14 | ebay | read as: coin 1982 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168388675868
-    id: ebay:168388675868 · key: ctec1o
-- no sales yet | $30.16 | 1982 Royal Australian Mint XII Commonwealth Games Brisbane Coin Set 2c-50c | ebay | read as: set 1982 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168696638560
-    id: ebay:168696638560 · key: huzc0m
-- no sales yet | $19.25 | 1982 Canberra & Perth Mint Varieties 2c. Choice UNC (2 coins) | ebay | read as: coin 1982 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/186703091726
-    id: ebay:186703091726 · key: zft08x
-- no sales yet | $5.2 | 1982 2 Cent 2c Coin Choice UNC coin from a broken mint roll | ebay | read as: roll 1982 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/196624375915
-    id: ebay:196624375915 · key: 1tztgg0
-- no sales yet | $2 | 10 x 1982 2c.Lightly Circulated.Plenty of Lustre.2 cent coins(LotE525p) | ebay | read as: coin 1982 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227079893865
-    id: ebay:227079893865 · key: 1ijkmnb
-- no sales yet | $4.95 | 1982 2c.Uncirculated.From a Mint Roll.2 cent coin(Lot3E425p) | ebay | read as: roll 1982 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080034547
-    id: ebay:227080034547 · key: 1i7wsdj
-- no sales yet | $9.95 | 1982 2c.Upset to 11o'clock.Error/Variety.Uncirculated.2 cent coin(Lot1E425p) | ebay | read as: coin 1982 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080036697
-    id: ebay:227080036697 · key: wpj2le
-- no sales yet | $4.95 | 1982 2c.Uncirculated.From a Mint Roll.2 cent coin(Lot1E425p) | ebay | read as: roll 1982 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080036719
-    id: ebay:227080036719 · key: z5x1w1
-- no sales yet | $9.95 | 1982 2c.Upset to 11o'clock.Error/Variety.Uncirculated.2 cent coin(Lot2E425p) | ebay | read as: coin 1982 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227459768195
-    id: ebay:227459768195 · key: 1atkncr
-- no sales yet | $760 | Perth Mint 9 silver coins 1982 to 2005 $10-$5-$2-$1-50c-20c-10c-5c-2c-see pic | ebay | read as: coin 2005 $10 silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257289299051
-    id: ebay:257289299051 · key: 2nabkl
-- no sales yet | $43.26 | 1982 Royal Australian Mint Proof Coin Set XII Commonwealth Games Brisbane | ebay | read as: proof_set 1982 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257819795559
-    id: ebay:257819795559 · key: ew0ata
-- no sales yet | $4.95 | Australia QEII 1982 Frillneck Lizard 2c Coin - aUnc | ebay | read as: coin 1982 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267096715877
-    id: ebay:267096715877 · key: ern5el
-- no sales yet | $4.95 | 1982 2c.Uncirculated.From a Mint Roll.2 cent coin(Lot2E425p) | ebay | read as: roll 1982 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474511749
-    id: ebay:267474511749 · key: 3cx8zw
-- no sales yet | $14.95 | 4 x 1982 2c.Uncirculated.From a Mint Roll.2 cent coins(LotE425p) | ebay | read as: roll 1982 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474513240
-    id: ebay:267474513240 · key: 650g0x
-- no sales yet | $9.95 | 1982 2c.Upset to 11o'clock.Error/Variety.Uncirculated.2 cent coin(Lot3E425p) | ebay | read as: coin 1982 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474513324
-    id: ebay:267474513324 · key: 1np01m8
-- no sales yet | $18.1 | 1982 Australian 2 Cent Coin Proof - Low Mintage Australia Decimal 2c Piece | ebay | read as: coin 1982 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/286662775908
-    id: ebay:286662775908 · key: a9loow
-- no sales yet | $87 | 1982 Australia 2c Two Cent Proof Coin - Elizabeth II-PCGS PR69DCAM.(GOLD SHIELD) | ebay | read as: coin 1982 2c gold proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/297589159398
-    id: ebay:297589159398 · key: 17699e0
-- no sales yet | $53.5 | 1982 Australia 2c Two Cent Coin PCGS MS66+RD | ebay | read as: coin 1982 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/306816343248
-    id: ebay:306816343248 · key: egt4bt
-- no sales yet | $53.5 | 1982 Australia 2c Two Cent Coin PCGS MS66RD | ebay | read as: coin 1982 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/306899591809
-    id: ebay:306899591809 · key: uxpt2g
-- no sales yet | $48.5 | 1982 Australia Proof 2c Two Cent Coin - PCGS PR69DCAM | ebay | read as: coin 1982 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307233624936
-    id: ebay:307233624936 · key: 1kii7ij
-- no sales yet | $3.25 | 1982 2 Cent Coin - Uncirculated - ex Mint roll - Two Cent 2c - comes in 2x2 | ebay | read as: roll 1982 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/318657525685
-    id: ebay:318657525685 · key: 1o5ggxo
-- no sales yet | $27 | Royal Australian Mint 1982 XII Commonwealth Games Brisbane Coin Set 50c-2c | ebay | read as: set 1982 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/318872963176
-    id: ebay:318872963176 · key: 11rpmvi
-- no sales yet | $8 | 1982 Australia Uncirculated 2c Two Cent Coin | ebay | read as: coin 1982 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327087856353
-    id: ebay:327087856353 · key: hwr7d6
-- no sales yet | $51.36 | Royal Australian Mint 1982 Brisbane XII Commonwealth Games Proof Set 2c-50c | ebay | read as: proof_set 1982 50c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336934261041
-    id: ebay:336934261041 · key: 1e3o4nh
-- no sales yet | $40 | Australia 1982 Two Cents 2c Coin PCGS MS66RD | ebay | read as: coin 1982 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/357898760729
-    id: ebay:357898760729 · key: qnvy29
-- no sales yet | $50 | 1982 Australia 2c Two Cent Proof Coin - PCGS PR69DCAM | ebay | read as: coin 1982 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/357898791056
-    id: ebay:357898791056 · key: 21s5lr
-- no sales yet | $58.25 | 1982 Australia 2c Decimal Proof Bronze Coin PCGS PR69RD DCAM | ebay | read as: coin 1982 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377470743743
-    id: ebay:377470743743 · key: hdp2m5
-- no sales yet | $5.3 | Australia 1982 2 cent "Frilled Neck Dragon lizard" UNC - 2c proof - #PS0282 26 | ebay | read as: coin 1982 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377702983445
-    id: ebay:377702983445 · key: 10eznry
-- no sales yet | $5 | 2 cent coin ~ 1982~ Uncirculated ~ From RAM roll ~2c unc Australia coin | ebay | read as: roll 1982 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/389899183883
-    id: ebay:389899183883 · key: 1kqkbvu
-- no sales yet | $5 | 1982 2C COIN IN 2X2 HOLDER UNC EX MINT SET | ebay | read as: coin 1982 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407009824983
-    id: ebay:407009824983 · key: 1k6jd49
-- no sales yet | $49 | Australia 1982 2c PCGS MS65RD | ebay | read as: coin 1982 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800593998997
-    id: ebay:800593998997 · key: mg9llo
-- no sales yet | $99.28 | AUSTRALIA COLLECT A Rare Find GEM 1982 Proof 2 Cent 2c Coin in 2x2 Holder | ebay | read as: coin 1982 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800595389855
-    id: ebay:800595389855 · key: h6clbh
-- no sales yet | $5.95 | 1982 Australia Two Cent Choice Unc, 2c coin in 2x2 coin holder, ex Mint Set | ebay | read as: coin 1982 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/860111684673
-    id: ebay:860111684673 · key: 11hz4wh
-- no sales yet | $4.7 | Australia 1982 Two Cents 2c Elizabeth II - Toned -Luster -Uncirculated | ebay | read as: coin 1982 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900111030527
-    id: ebay:900111030527 · key: 1hfniyk
-- no sales yet | $41.82 | Royal Australian Mint 1982 Brisbane XII Commonwealth Games Proof Set | ebay | read as: proof_set 1982 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/920000738529
-    id: ebay:920000738529 · key: i7ro7f
-- no sales yet | $49.9 | Australia 1982 Two Cents 2c Coin PCGS MS66RD (Regular Strike) | ebay | read as: coin 1982 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/920111315793
-    id: ebay:920111315793 · key: 1s0uak6
-- no sales yet | $18.5 | 1980 Australian Proof Two Cent .2c coin - EX PROOF SET - Encapsulated. #1802b | ebay | read as: coin 1980 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117042898505
-    id: ebay:117042898505 · key: y8ktvn
-- no sales yet | $29.05 | Australia 1980 2c Elizabeth II Decimal Bronze Proof and Mint set UNC coin duo. | ebay | read as: proof_set 1980 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128040303600
-    id: ebay:128040303600 · key: 1f26o4l
-- no sales yet | $55 | 1980 Australia Proof 2c Coin PCGS PR69DCAM | ebay | read as: coin 1980 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128099340526
-    id: ebay:128099340526 · key: xz5jum
-- no sales yet | $3.85 | 1 X 1980 UNC 2c Piece Ex Mint Roll In 2x2 | ebay | read as: roll 1980 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/136359375025
-    id: ebay:136359375025 · key: 1kpxaki
-- no sales yet | $7.56 | Australia 1980 Two Cents 2c Elizabeth II - Choice Uncirculated Ram 2x2 Holder | ebay | read as: coin 1980 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/136927635873
-    id: ebay:136927635873 · key: 7ponsy
-- no sales yet | $6.99 | 1980s Australia 2 Cent 2c Coin Bundle Lot (6) Circulated Different Years | ebay | read as: coin 1980 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147311262496
-    id: ebay:147311262496 · key: 7r7p5p
-- no sales yet | $53.8 | 1980 Australian 2c Two Cent Coin UNC - Royal Australian Mint Roll - H/T | ebay | read as: roll 1980 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/158359695588
-    id: ebay:158359695588 · key: a6eyrg
-- no sales yet | $2.9 | 1980 Australian 2c coin - Circulated - AD2C12 | ebay | read as: coin 1980 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168388684481
-    id: ebay:168388684481 · key: 1xsru04
-- no sales yet | $4.2 | 2c Coins 1980 Unc ex Mint Set. | ebay | read as: coin 1980 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168597642378
-    id: ebay:168597642378 · key: 121sz5t
-- no sales yet | $14.25 | 1980 Canberra & Perth Mint Varieties 2c. Brilliant UNC (2 coins) | ebay | read as: coin 1980 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/186703090433
-    id: ebay:186703090433 · key: u06kox
-- no sales yet | $9.5 | 1980 2c Two 2 Cent Proof Coin UNC Ex Proof Set | ebay | read as: coin 1980 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227319640074
-    id: ebay:227319640074 · key: ze3po6
-- no sales yet | $39.95 | 1980 2c.SC instead of SD Variety.UNC.RARE!!2 cent coin(LotE323p) | ebay | read as: coin 1980 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227465555036
-    id: ebay:227465555036 · key: 1hch4w
-- no sales yet | $4 | 10 x 1980 2c.Scarcer Perth Mint Variety.Av. Circ.2 cent coins(LotE1225p) | ebay | read as: coin 1980 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227465555490
-    id: ebay:227465555490 · key: 6jhtiy
-- no sales yet | $5.3 | Australia QEII 1980 Frillneck Lizard 2c Coin - Unc | ebay | read as: coin 1980 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267096676437
-    id: ebay:267096676437 · key: 1mpqfc6
-- no sales yet | $3.95 | 1980 2c.Almost Uncirculated.2 cent coin.(LotE526p) | ebay | read as: coin 1980 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267750163067
-    id: ebay:267750163067 · key: ujgxx4
-- no sales yet | $35.46 | Royal Australian Mint 1980 Australia Decimal Coin Set 2c-50c in Red Holder | ebay | read as: set 1980 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267842262906
-    id: ebay:267842262906 · key: 1fhbhju
-- no sales yet | $35.99 | 1980 2c Two Cent Mint Roll Reserve Bank of Australian Mint Roll x 1 | ebay | read as: roll 1980 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/277496693147
-    id: ebay:277496693147 · key: m1b5hq
-- no sales yet | $6.4 | AU 1980 2 cent proof Frilled Neck Dragon UNC 2c specimen X P/set - #PS0280 26 | ebay | read as: set 1980 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287779189062
-    id: ebay:287779189062 · key: xfbhma
-- no sales yet | $56.5 | 1980 Australian 2c Two Cent Coin UNC - Royal Australian Mint Roll - H/T | ebay | read as: roll 1980 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/297690126388
-    id: ebay:297690126388 · key: a6eyrg
-- no sales yet | $43.5 | 1980 Australia 2c Two Cent Coin - PCGS MS65RD | ebay | read as: coin 1980 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298064186477
-    id: ebay:298064186477 · key: 12c12ok
-- no sales yet | $4.46 | 1980 2 Cent Coin Frilled Neck Lizard- circulated - Comes In 2x2 coin holder #75 | ebay | read as: coin 1980 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298555380519
-    id: ebay:298555380519 · key: 17prg3v
-- no sales yet | $3 | 1980 2 Cent Coin - Uncirculated - Ex RAM Roll - Comes In 2x2 | ebay | read as: roll 1980 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/317962384016
-    id: ebay:317962384016 · key: 1ut5lxi
-- no sales yet | $33.24 | 1980 UNC 2c RAM Mint Roll Of 50 Coins | ebay | read as: roll 1980 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/326855722482
-    id: ebay:326855722482 · key: 7fd6jp
-- no sales yet | $40 | 1980 2c RAM Royal Australian Mint Sealed Roll Of 50 Coins Heads/Tails | ebay | read as: roll 1980 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327459323298
-    id: ebay:327459323298 · key: 1q5p62l
-- no sales yet | $7.9 | 1980 Australia 2 Cent Coin 2c QEII 🇦🇺 in 2x2 Holder - Circulated 🔥 | ebay | read as: coin 1980 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/358623830217
-    id: ebay:358623830217 · key: 1kxor1j
-- no sales yet | $4.7 | Australia 1980 2 cent Frilled-Neck Lizard - UNC 2c mint set coin - #MS0280 26 | ebay | read as: mint_set 1980 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377281938281
-    id: ebay:377281938281 · key: 1teh790
-- no sales yet | $5 | 2 cent coin ~ 1980 ~ Uncirculated ~ From RAM roll ~2c unc Australia coin | ebay | read as: roll 1980 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/389899183880
-    id: ebay:389899183880 · key: 2ebvlk
-- no sales yet | $5.5 | 1980 ~ 2 cent coin ~ Uncirculated ~ From RAM roll ~2c unc Australia coin | ebay | read as: roll 1980 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/389899183889
-    id: ebay:389899183889 · key: 1cb3r9a
-- no sales yet | $67.89 | 1980 2c Coin Roll Royal Australian Mint Original Roll $1 Face Value Unopened | ebay | read as: roll 1980 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/397837942665
-    id: ebay:397837942665 · key: c9bsjc
-- no sales yet | $4.95 | 1980 2C COIN IN 2X2 HOLDER UNC EX MINT SET | ebay | read as: coin 1980 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/406858011394
-    id: ebay:406858011394 · key: 1ghhn0r
-- no sales yet | $49 | Australia 1980 2c PCGS MS65RD | ebay | read as: coin 1980 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800593940044
-    id: ebay:800593940044 · key: 1x4xshi
-- no sales yet | $104 | Australia 1980 2c PCGS MS66RD | ebay | read as: coin 1980 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800593955398
-    id: ebay:800593955398 · key: up3cqn
-- no sales yet | $174 | Australia 1980 2c PCGS MS67RD | ebay | read as: coin 1980 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800593961486
-    id: ebay:800593961486 · key: n6h0y8
-- no sales yet | $4.5 | Australia 1980 Two Cents 2c Elizabeth II - Toned -Luster -Uncirculated | ebay | read as: coin 1980 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900111027285
-    id: ebay:900111027285 · key: uut2cm
-- no sales yet | $24 | Australia 1980 2c, 5c and 10c Elizabeth II - Proof (943) | ebay | read as: coin 1980 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/920234039840
-    id: ebay:920234039840 · key: 16k0m5z
-- no sales yet | $61.96 | 1980 Australian mint coin proof set | ebay | read as: proof_set 1980 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940069129610
-    id: ebay:940069129610 · key: 1eo5a06
-- no sales yet | $5.7 | 2 cent (2c) 1979 coin australia | ebay | read as: coin 1979 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127932133263
-    id: ebay:127932133263 · key: 6xz03o
-- no sales yet | $60.25 | 1979 2C ERROR STRUCK OUT OF COLLAR OFF CENTRE STRIKE MIS STRUCK RAINBOW TONED | ebay | read as: coin 1979 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/145427809999
-    id: ebay:145427809999 · key: 2a3jdr
-- no sales yet | $2.9 | 1979 Australian 2c coin - Circulated - AD2C11 | ebay | read as: coin 1979 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168388680618
-    id: ebay:168388680618 · key: 6172ch
-- no sales yet | $16.75 | 1979 Canberra & Perth Varieties 2c. Choice UNC (2 coins) | ebay | read as: coin 1979 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/175053535492
-    id: ebay:175053535492 · key: 1oqepmb
-- no sales yet | $40.5 | 2c. 1979 RAM Roll (Head/Tails) (50 coins) Choice UNC - GEM UNC. | ebay | read as: roll 1979 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/177403874298
-    id: ebay:177403874298 · key: r5f9kr
-- no sales yet | $47.5 | 2c. 1979 RAM Roll (Head/Tails) (50 coins) Choice UNC - GEM UNC. | ebay | read as: roll 1979 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/177886824830
-    id: ebay:177886824830 · key: r5f9kr
-- no sales yet | $3.75 | 1979 2c 2 Cent Coin in 2x2 Holder - Unc | ebay | read as: coin 1979 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/194466544586
-    id: ebay:194466544586 · key: gmu7xb
-- no sales yet | $5.2 | 1979 2 Cent 2c Coin Choice UNC coin from a broken mint roll | ebay | read as: roll 1979 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/196624438346
-    id: ebay:196624438346 · key: j5niny
-- no sales yet | $9.9 | 1979 Australia 2 Cent Coin 2c QEII 🇦🇺 in 2x2 Holder - Cir- Good Condition 🔥 | ebay | read as: coin 1979 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/204699900768
-    id: ebay:204699900768 · key: wzfdt6
-- no sales yet | $8.95 | 1979 2c.UNC.Error/Variety.Claw Doubling.2 cent coin(Lot3E722509) | ebay | read as: coin 1979 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080036771
-    id: ebay:227080036771 · key: 1fuu884
-- no sales yet | $6.95 | 1979 2c.Error/Variety.Small Dot Behind Neck.UNC.2 cent coin(LotE2232cr) | ebay | read as: coin 1979 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080053967
-    id: ebay:227080053967 · key: 8u5mg8
-- no sales yet | $3.95 | 1979 2c.UNC.Directly from a Mint Roll.2 cent coin(Lot4E12222cr) | ebay | read as: roll 1979 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080054031
-    id: ebay:227080054031 · key: 1tydkp6
-- no sales yet | $3.95 | 1979 2c.UNC.Directly from a Mint Roll.2 cent coin(Lot1E12222cr) | ebay | read as: roll 1979 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080057556
-    id: ebay:227080057556 · key: d2ut6v
-- no sales yet | $19.95 | 1979 2c.Obv. Struck Through Oil or Grease Error.UNC.2 cent coin(Lot1E126p) | ebay | read as: coin 1979 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227182740901
-    id: ebay:227182740901 · key: 159v8yc
-- no sales yet | $19.95 | 1979 2c.Obv. Struck Through Oil or Grease Error.UNC.2 cent coin(Lot3E126p) | ebay | read as: coin 1979 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227182742670
-    id: ebay:227182742670 · key: cg5mhq
-- no sales yet | $21.95 | 1979 2c.Obv. Struck Through Oil or Grease Error.UNC.2 cent coin(Lot2E126p) | ebay | read as: coin 1979 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227461120352
-    id: ebay:227461120352 · key: uvcuf5
-- no sales yet | $4 | 1979 Australia Two Cent Coin 2c - Circulated Vintage coin | ebay | read as: coin 1979 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/235083799146
-    id: ebay:235083799146 · key: 19ch6yx
-- no sales yet | $49.5 | Australia 1979 Two Cents 2c Coin PCGS MS66RD #6457 | ebay | read as: coin 1979 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/235411752867
-    id: ebay:235411752867 · key: 1b6e8u4
-- no sales yet | $71 | Royal Australia Mint 1979 1c Roll of 50 coins+1982 2c Two RAM Roll of 50 coin | ebay | read as: roll 1979 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/256006096405
-    id: ebay:256006096405 · key: 7wj8vb
-- no sales yet | $5.3 | Australia QEII 1979 Frillneck Lizard 2c Coin - Unc | ebay | read as: coin 1979 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267096673071
-    id: ebay:267096673071 · key: fkcn22
-- no sales yet | $6.95 | 1979 2c.UNC.Error/Variety.Claw Doubling.2 cent coin(Lot2E722509) | ebay | read as: coin 1979 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267342966919
-    id: ebay:267342966919 · key: 1pxfjl3
-- no sales yet | $2.95 | 1979 2c.VF.2 cent coin(LotW521p) | ebay | read as: coin 1979 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474513283
-    id: ebay:267474513283 · key: 4z0odm
-- no sales yet | $3.95 | 1979 2c.Uncirculated(Attractive Toning)2 cent coin(LotE1226174115BALB) | ebay | read as: coin 1979 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474526113
-    id: ebay:267474526113 · key: 1lc4klv
-- no sales yet | $8.95 | 1979 2c.UNC.Error/Variety.Claw Doubling.2 cent coin(Lot1E722509) | ebay | read as: coin 1979 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474528079
-    id: ebay:267474528079 · key: 1nifgry
-- no sales yet | $19.95 | 1979 2c.Obv. Struck Through Oil or Grease Error.UNC.2 cent coin(Lot4E126p) | ebay | read as: coin 1979 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267744318100
-    id: ebay:267744318100 · key: 1jpizw3
-- no sales yet | $53.99 | Australia 1979 2C PCGS MS67RD | ebay | read as: coin 1979 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/285729866616
-    id: ebay:285729866616 · key: swsis8
-- no sales yet | $70.9 | 1979 2c Coin Roll,Reserve Bank Of Australia roll of 50 coins, UNC | ebay | read as: roll 1979 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/285972567786
-    id: ebay:285972567786 · key: cks9ue
-- no sales yet | $4.5 | 1979 Australia 2c Two Cent Coin - Uncirculated | ebay | read as: coin 1979 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/295791451527
-    id: ebay:295791451527 · key: mo0a5b
-- no sales yet | $36 | 1979 Australia 2c 2 Cents Coins (13) QEII BU Red | ebay | read as: coin 1979 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298058278395
-    id: ebay:298058278395 · key: zh9rg
-- no sales yet | $4.7 | Australia 1979 Two Cents 2c Elizabeth II - Toned -Luster -Uncirculated | ebay | read as: coin 1979 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307294571301
-    id: ebay:307294571301 · key: 8a88n2
-- no sales yet | $7.9 | 1979 Australia 2 Cent Coin 2c QEII 🇦🇺 in 2x2 Holder - Circulated 🔥 | ebay | read as: coin 1979 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/355555137311
-    id: ebay:355555137311 · key: 1mrjvdn
-- no sales yet | $6.9 | 1979 Australia 2 Cent Coin 2c QEII 🇦🇺 in 2x2 Holder - Circulated 🔥#1 | ebay | read as: coin 1979 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/356180401933
-    id: ebay:356180401933 · key: 8nh61n
-- no sales yet | $8.93 | Australia 1979 2 cent proof Frilled Neck Dragon AU 2c X proof set | ebay | read as: proof_set 1979 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/365520948542
-    id: ebay:365520948542 · key: 16rp0xa
-- no sales yet | $21.9 | Australia 1979 2 cent proof Frilled Neck Dragon AU 2c X proof set | ebay | read as: proof_set 1979 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/365521001574
-    id: ebay:365521001574 · key: 16rp0xa
-- no sales yet | $72.56 | Royal Australian Mint 1979 Coin Set Multi-colour Australia 50c 20c 10c 5c 2c | ebay | read as: mint_set 1979 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366821381524
-    id: ebay:366821381524 · key: 1xnt80z
-- no sales yet | $7.45 | 2 cent coin ~ 1979~ Uncirculated ~ From RAM roll ~ 2c unc Australia ~ 2x2 holder | ebay | read as: roll 1979 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/388656656385
-    id: ebay:388656656385 · key: 1ed8lqh
-- no sales yet | $62.28 | 1979 Australia 2C PR69DCAM – Deep Cameo Coin, Premium #57503403 | ebay | read as: coin 1979 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/389515547170
-    id: ebay:389515547170 · key: i9wwi2
-- no sales yet | $5 | 1979 2C COIN IN 2X2 HOLDER UNC EX MINT SET | ebay | read as: coin 1979 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/406858006049
-    id: ebay:406858006049 · key: 1tguwtz
-- no sales yet | $11.1 | Australia 1979 PROOF two cent 2c ex RAM set | ebay | read as: proof_set 1979 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407000661436
-    id: ebay:407000661436 · key: uv1835
-- no sales yet | $49 | Australia 1979 2c PCGS MS65RD | ebay | read as: coin 1979 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800593889354
-    id: ebay:800593889354 · key: ob8y72
-- no sales yet | $194 | Australia 1979 2c PCGS MS67RD | ebay | read as: coin 1979 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800593895627
-    id: ebay:800593895627 · key: 17xq81k
-- no sales yet | $6 | 1979 Australia Two Cents Unc Coin, 2c Frill-Necked Lizard Design | ebay | read as: coin 1979 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/860220267587
-    id: ebay:860220267587 · key: 1hna6ts
-- no sales yet | $4.31 | 1979 2 Cent Coin - Uncirculated - Two Cent - 2c - comes in 2x2 | ebay | read as: coin 1979 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900017386090
-    id: ebay:900017386090 · key: ft2y00
-- no sales yet | $3.04 | 1978 AUSTRALIA 2c 2 CENT BRONZE COIN GRADE ANALYSIS REPORT | ebay | read as: coin 1978 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/116780976570
-    id: ebay:116780976570 · key: p734yh
-- no sales yet | $3.49 | 1978 AUSTRALIA 2c TWO CENT COIN + GRADE ANALYSIS REPORT MINT STATE UNCIRCULATED | ebay | read as: coin 1978 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117435860814
-    id: ebay:117435860814 · key: 17l7i30
-- no sales yet | $3.49 | 1978 AUSTRALIA 2c TWO CENT COIN + GRADE ANALYSIS REPORT MINT STATE UNCIRCULATED | ebay | read as: coin 1978 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117435866080
-    id: ebay:117435866080 · key: 17l7i30
-- no sales yet | $3.49 | 1978 AUSTRALIA 2c TWO CENT COIN + GRADE ANALYSIS REPORT MINT STATE UNCIRCULATED | ebay | read as: coin 1978 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117435888036
-    id: ebay:117435888036 · key: 17l7i30
-- no sales yet | $3.49 | 1978 AUSTRALIA 2c TWO CENT COIN + GRADE ANALYSIS REPORT MINT STATE UNCIRCULATED | ebay | read as: coin 1978 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117435895833
-    id: ebay:117435895833 · key: 17l7i30
-- no sales yet | $40.95 | 1978 Royal Australian Mint 2c Two Cent Coin Roll - Heads/Tails roll. RAM | ebay | read as: roll 1978 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/145866180625
-    id: ebay:145866180625 · key: 1gjnrdl
-- no sales yet | $21 | 1978 Australia 2 Cents 2c Proof Coin - RAM; GEM FDC | ebay | read as: coin 1978 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147725711874
-    id: ebay:147725711874 · key: km56n7
-- no sales yet | $2.9 | 1978 Australian 2c coin - Circulated - AD2C10 | ebay | read as: coin 1978 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168388716142
-    id: ebay:168388716142 · key: 18rdomz
-- no sales yet | $4.2 | 2c Coins 1978 Unc ex Mint Set. | ebay | read as: coin 1978 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168597640688
-    id: ebay:168597640688 · key: 1cs2ec4
-- no sales yet | $14.25 | 1978 Canberra & Perth Mint Varieties 2c. Brilliant UNC (2 coins) | ebay | read as: coin 1978 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/186703087684
-    id: ebay:186703087684 · key: 1836zo6
-- no sales yet | $77.5 | 2c. 1978 RAM Roll (Head/Tails) (50 coins) Choice UNC - GEM UNC. | ebay | read as: roll 1978 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/188087164990
-    id: ebay:188087164990 · key: 1dbu42a
-- no sales yet | $5.2 | 1978 2 Cent 2c Coin Choice UNC coin from a broken mint roll | ebay | read as: roll 1978 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/196624445239
-    id: ebay:196624445239 · key: 1sevc2v
-- no sales yet | $9.9 | 1978 Australia 2 Cent Coin 2c QEII 🇦🇺 in 2x2 Holder - Cir- Good Condition 🔥 | ebay | read as: coin 1978 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/204699899201
-    id: ebay:204699899201 · key: 1gwfz7p
-- no sales yet | $1242.71 | UNC 1978 Royal Australian Mint 2c Two Cent - Lot 50 Rolls Original RAM Box | ebay | read as: roll 1978 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/226727868897
-    id: ebay:226727868897 · key: 1bhithj
-- no sales yet | $2.75 | 1978 2c Average Circulated 2 cent coin(Lot3E824p) | ebay | read as: coin 1978 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080054038
-    id: ebay:227080054038 · key: srwfvh
-- no sales yet | $4 | 1978 Australia Two Cent Coin 2c - Circulated Vintage coin | ebay | read as: coin 1978 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/236676551385
-    id: ebay:236676551385 · key: 1gl44ao
-- no sales yet | $4.95 | Australia QEII 1978 Frillneck Lizard 2c Coin - EF | ebay | read as: coin 1978 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267096671674
-    id: ebay:267096671674 · key: 1bzokfe
-- no sales yet | $2.75 | 1978 2c Average Circulated 2 cent coin(Lot4E824p) | ebay | read as: coin 1978 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474511791
-    id: ebay:267474511791 · key: 18lsl3o
-- no sales yet | $2.75 | 1978 2c Average Circulated 2 cent coin(Lot2E824p) | ebay | read as: coin 1978 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474513320
-    id: ebay:267474513320 · key: 3c55si
-- no sales yet | $8.95 | 1978 2c Thin Rims Variety.EF.2 cent(LotE624p) | ebay | read as: coin 1978 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474526135
-    id: ebay:267474526135 · key: 1vofn9j
-- no sales yet | $9.95 | 1978 2c.Rev.Planchet Flaw.Error/Variety.Av.Circ.2 cent coin(LotE626p) | ebay | read as: coin 1978 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267743564407
-    id: ebay:267743564407 · key: 15yneca
-- no sales yet | $540.3 | 1978 Australian Two Cent Coin 2c | ebay | read as: coin 1978 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/276571566809
-    id: ebay:276571566809 · key: xw5q1s
-- no sales yet | $28 | 1978 & 1979 Australia 2c 2 Cents Proof Coins (2) QEII | ebay | read as: coin 1979 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298058381320
-    id: ebay:298058381320 · key: 1cj3lqv
-- no sales yet | $61.5 | 1978 Australian 2c Two Cent UNC COIN RAM Roll - Heads/Tails | ebay | read as: roll 1978 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298097042621
-    id: ebay:298097042621 · key: 1rz4k4l
-- no sales yet | $56 | 1978 Australia 2c Two Cent Coin - PCGS Graded MS66RD | ebay | read as: coin 1978 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298262449857
-    id: ebay:298262449857 · key: 1bh98jv
-- no sales yet | $43.1 | 1978 Australia 2c Two Cent Coin - PCGS Graded MS66RD | ebay | read as: coin 1978 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298660673345
-    id: ebay:298660673345 · key: 1bh98jv
-- no sales yet | $58.5 | 1978 Australia 2c Two Cent Coin - PCGS Graded MS66RD | ebay | read as: coin 1978 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/306907279144
-    id: ebay:306907279144 · key: 1bh98jv
-- no sales yet | $3.25 | 1978 2 Cent Coin - Uncirculated - Ex RAM roll Two Cent - comes in 2x2 | ebay | read as: roll 1978 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/318649276235
-    id: ebay:318649276235 · key: 13gef0h
-- no sales yet | $7.5 | Australia 1978 2c Decimal Coin-QEII-high grade#158 | ebay | read as: coin 1978 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336789989963
-    id: ebay:336789989963 · key: 1vql4ej
-- no sales yet | $40 | Australia 1978 Two Cents 2c Coin PCGS MS65RD | ebay | read as: coin 1978 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/358248633224
-    id: ebay:358248633224 · key: 6imrkh
-- no sales yet | $108.94 | 1978 Australian 1 Cent Coin - PCGS MS67 Graded + 1982 2c coin | ebay | read as: coin 1982 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/375670561171
-    id: ebay:375670561171 · key: 17bk8cd
-- no sales yet | $23.65 | 1978 Australian 2c Coin | ebay | read as: coin 1978 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/375996770906
-    id: ebay:375996770906 · key: uthnjg
-- no sales yet | $10.4 | 1978 2c 2 Cent Proof Coin Australia Ex RAM Set Frill Necked Lizard 2x2 Holder | ebay | read as: proof_set 1978 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377611538772
-    id: ebay:377611538772 · key: 90656s
-- no sales yet | $7.45 | 2 cent coin ~ 1978~ Uncirculated ~ From RAM roll ~ 2c unc Australia ~ 2x2 holder | ebay | read as: roll 1978 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/388318369415
-    id: ebay:388318369415 · key: 1gjixcq
-- no sales yet | $7.45 | 1978 ~2 cent coin ~ Uncirculated ~ From RAM roll ~ 2c unc Australia ~ 2x2 holder | ebay | read as: roll 1978 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/389930292587
-    id: ebay:389930292587 · key: up0kwe
-- no sales yet | $3 | 1978 2C COIN TONED IN 2X2 HOLDER UNC EX MINT SET | ebay | read as: coin 1978 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/406855129371
-    id: ebay:406855129371 · key: 1ypobnw
-- no sales yet | $49 | Australia 1978 2c PCGS MS65RD | ebay | read as: coin 1978 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800590013982
-    id: ebay:800590013982 · key: 1wsqpwb
-- no sales yet | $104 | Australia 1978 2c PCGS MS66RD | ebay | read as: coin 1978 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800593877918
-    id: ebay:800593877918 · key: 1ofl4n6
-- no sales yet | $104 | Australia 1978 2c PCGS MS66RD | ebay | read as: coin 1978 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800593880878
-    id: ebay:800593880878 · key: 1ofl4n6
-- no sales yet | $4.7 | Australia 1978 Two Cents 2c Elizabeth II - Toned -Luster -Uncirculated | ebay | read as: coin 1978 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900111031306
-    id: ebay:900111031306 · key: 1g1pfct
-- no sales yet | $58.26 | Royal Australian Mint 2c Ram Roll 1978 Australian Decimal 50 Coins Uncirculated | ebay | read as: roll 1978 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960190228694
-    id: ebay:960190228694 · key: 1der3ie
-- no sales yet | $3.04 | 1977 AUSTRALIA 2c TWO CENT BRONZE COIN + GRADE ANALYSIS REPORT | ebay | read as: coin 1977 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117347505685
-    id: ebay:117347505685 · key: lgibn5
-- no sales yet | $136.16 | RAM 1982 Proof Set XII Commonwlth Games Brisbane & 1977 Silver Jubilee Proof Set | ebay | read as: proof_set 1977 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137743789101
-    id: ebay:137743789101 · key: ij3i3h
-- no sales yet | $22 | 1977 Australia 2 Cents 2c Proof Coin - RAM; GEM FDC | ebay | read as: coin 1977 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147725633316
-    id: ebay:147725633316 · key: 1c99kzo
-- no sales yet | $8 | 1977 Australia 2c Two Cents #170517-04 = in a 2x2 = | ebay | read as: coin 1977 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/154204838194
-    id: ebay:154204838194 · key: 29ztya
-- no sales yet | $14.25 | 1977 Canberra & Perth Mint Varieties 2c. Brilliant UNC (2 coins) | ebay | read as: coin 1977 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/176597180255
-    id: ebay:176597180255 · key: xvwb1b
-- no sales yet | $53.75 | 1977 Canberra & Perth Varieties 2c. Choice UNC (2 coins) | ebay | read as: coin 1977 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/185202634439
-    id: ebay:185202634439 · key: 35voh
-- no sales yet | $4.45 | 1977 2c 2 Cent Coin in 2x2 Holder - Unc | ebay | read as: coin 1977 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/204059149683
-    id: ebay:204059149683 · key: 1ftiqix
-- no sales yet | $9.9 | 1977 Australia 2 Cent Coin 2c QEII 🇦🇺 in 2x2 Holder - Cir- Good Condition 🔥 | ebay | read as: coin 1977 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/204699894775
-    id: ebay:204699894775 · key: 8odls
-- no sales yet | $49.95 | 1977 2c 2 Cent Coin Roll RAM - Unc - Heads Heads - 50 Coins | ebay | read as: roll 1977 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/204965346689
-    id: ebay:204965346689 · key: xwo2yu
-- no sales yet | $58.5 | 1977 Australian Proof Graded PCGS PR69DCAM FDC a rare graded 2c coin, Free Post | ebay | read as: coin 1977 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227027359995
-    id: ebay:227027359995 · key: pwegqy
-- no sales yet | $49.95 | 1977 2c coin.APCGS.Certified,Graded&Slabbed.MS66.2 cent(LotO1114p) | ebay | read as: coin 1977 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080034503
-    id: ebay:227080034503 · key: urhffg
-- no sales yet | $17.5 | 1977 Australia 2c Two Cent Proof Coin | ebay | read as: coin 1977 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227370672405
-    id: ebay:227370672405 · key: 3j2pvx
-- no sales yet | $49.5 | Australia 1977 Two Cents 2c Coin PCGS MS66RD #6455 | ebay | read as: coin 1977 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/235411752576
-    id: ebay:235411752576 · key: vf5d9g
-- no sales yet | $4 | 1977 Australia Two Cent Coin 2c - Circulated Vintage coin | ebay | read as: coin 1977 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237091082339
-    id: ebay:237091082339 · key: pnim4f
-- no sales yet | $202.5 | Australia 1977 Mint Red 2c Coin PCGS MS67RD Eq Top Pop 9/0 #5263 | ebay | read as: coin 1977 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/266259891203
-    id: ebay:266259891203 · key: 12c682x
-- no sales yet | $77.15 | 1977 PCGS PR69RD DCAM Australian two cent 2c | ebay | read as: coin 1977 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/266339202059
-    id: ebay:266339202059 · key: w8x43r
-- no sales yet | $266.2 | 1977 PCGS PR70DCAM Australian two cent 2c | ebay | read as: coin 1977 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/266339203040
-    id: ebay:266339203040 · key: o7myb9
-- no sales yet | $5.3 | Australia QEII 1977 Frillneck Lizard 2c Coin - aUnc | ebay | read as: coin 1977 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267096669759
-    id: ebay:267096669759 · key: 1skkkph
-- no sales yet | $1.6 | 10 x 1977 2c.Lightly Circulated.Plenty of Lustre.2 cent coins(LotE525p) | ebay | read as: coin 1977 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474422421
-    id: ebay:267474422421 · key: pctn0z
-- no sales yet | $4.5 | 1977 Australia 2c Uncirculated Two Cent Coin - Taken from RAM Coin Roll | ebay | read as: roll 1977 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/295791426296
-    id: ebay:295791426296 · key: 1l4ab06
-- no sales yet | $23 | 1977 Australia 2c 2 Cents Coins (6) QEII Unc - Red (5) | ebay | read as: coin 1977 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298058276230
-    id: ebay:298058276230 · key: 1igzfyy
-- no sales yet | $53.5 | 1977 Australia 2c Two Cent Coin PCGS MS66+RD | ebay | read as: coin 1977 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298064190103
-    id: ebay:298064190103 · key: zhj281
-- no sales yet | $48.5 | 1977 Australia 2c Two Cent Coin PCGS MS66RD | ebay | read as: coin 1977 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298112298613
-    id: ebay:298112298613 · key: 16u7ezk
-- no sales yet | $4.7 | Australia 1977 Two Cents 2c Elizabeth II - Toned -Luster -Uncirculated | ebay | read as: coin 1977 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307294572583
-    id: ebay:307294572583 · key: 1oe50tk
-- no sales yet | $3.95 | 1977 2 Cent Coin - Uncirculated - Two Cent Coin - 2c - comes in 2x2 | ebay | read as: coin 1977 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/317622221448
-    id: ebay:317622221448 · key: 14hrw2x
-- no sales yet | $40.5 | 1977 Australia 2c Coin PCGS MS66RD #3150 | ebay | read as: coin 1977 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/334507969933
-    id: ebay:334507969933 · key: 1aldj14
-- no sales yet | $45 | Australia 1977 2c Proof Coin PCGS PR69DCAM #5583 | ebay | read as: coin 1977 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/334937675318
-    id: ebay:334937675318 · key: 1bfhgrm
-- no sales yet | $295 | Australia 2017 Planetary Venus 2c Coloured Coin PCGS MS69RD #1977 | ebay | read as: coin 2017 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336936613183
-    id: ebay:336936613183 · key: p54n5u
-- no sales yet | $25 | 1977 Austr'n 2c coin, multiple errors both sides & rim, Ref 3722, NOW FREE POST | ebay | read as: coin 1977 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/355504354616
-    id: ebay:355504354616 · key: jleqns
-- no sales yet | $7.9 | 1977 Australia 2 Cent Coin 2c QEII 🇦🇺 in 2x2 Holder - Circulated 🔥 | ebay | read as: coin 1977 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/355555133517
-    id: ebay:355555133517 · key: 14daun5
-- no sales yet | $19.2 | 1977 AUSTRALIA PROOF TWO CENT (2c) COIN FROM SET. | ebay | read as: proof_set 1977 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/365521886426
-    id: ebay:365521886426 · key: pnysl6
-- no sales yet | $43.95 | 1977 2c Coin Mint Roll from RAM, Head/Tail, 50 Two Cent Coins, Glider Design | ebay | read as: roll 1977 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366871518921
-    id: ebay:366871518921 · key: pjptt1
-- no sales yet | $249.5 | 1977 PCGS PR70 proof 2 cent (2C) coin. The best and scarce. Top population 37/0. | ebay | read as: coin 1977 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366873935356
-    id: ebay:366873935356 · key: 7tg6k2
-- no sales yet | $51.24 | Royal Australian Mint 1977 Australian Coin Set 20c 50c 10c 5c 2c | ebay | read as: set 1977 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377688196291
-    id: ebay:377688196291 · key: dbkfhd
-- no sales yet | $1.2 | 10 x 1977 Australian Two Cents 2c RAM Uncirculated to Mint Coins (Bagged) Reg 4 | ebay | read as: coin 1977 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/388774302733
-    id: ebay:388774302733 · key: my7ryr
-- no sales yet | $5.5 | 1977 ~ 2 cent coin ~ Uncirculated ~ From RAM roll ~2c unc Australia coin | ebay | read as: roll 1977 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/389899183891
-    id: ebay:389899183891 · key: 1nybvrs
-- no sales yet | $49 | Australia 1977 2c PCGS MS65RD | ebay | read as: coin 1977 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800589930171
-    id: ebay:800589930171 · key: 1da4oo0
-- no sales yet | $104 | Australia 1977 2c PCGS MS66RD | ebay | read as: coin 1977 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800589932049
-    id: ebay:800589932049 · key: auy99x
-- no sales yet | $46.06 | Royal Australian Mint 1977 Silver Jubilee Uncirculated Mint Set 50c-2c | ebay | read as: mint_set 1977 50c silver unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940107263837
-    id: ebay:940107263837 · key: x94o26
-- no sales yet | $5.75 | RARE Australian 2c cent 1976 coin | ebay | read as: coin 1976 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/115961867773
-    id: ebay:115961867773 · key: nh9g8s
-- no sales yet | $6.78 | Australia 1976 2c Coin - Personal Collection, actual coin pictured | ebay | read as: coin 1976 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127988445552
-    id: ebay:127988445552 · key: 6ct8gg
-- no sales yet | $58.25 | RARE Australian 2c cent 1976 coin | ebay | read as: coin 1976 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/145427809257
-    id: ebay:145427809257 · key: nh9g8s
-- no sales yet | $4.2 | Australia 1976 Two Cents 2c Elizabeth II Coin Luster Uncirculated | ebay | read as: coin 1976 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147210160973
-    id: ebay:147210160973 · key: 679paz
-- no sales yet | $15.5 | 1976 Australia 2c Two Cents ** ERROR DELAMINATION ** BB1807-30 | ebay | read as: coin 1976 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/154656130714
-    id: ebay:154656130714 · key: 5d6od3
-- no sales yet | $108.5 | 1976 Australia Proof 2c Two Cents HUTT PNC FDC RARE #MH2305-58 | ebay | read as: pnc 1976 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/155939946424
-    id: ebay:155939946424 · key: 13vu7ch
-- no sales yet | $50.6 | 1976 2c Australian Proof Coin PCGS PR69DCAM | ebay | read as: coin 1976 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/156507382244
-    id: ebay:156507382244 · key: wblgkz
-- no sales yet | $10.2 | 2 cent coin 2c High Lustrous coins 1966, 1974, 1976, 1978 1980 Lightly Circ | ebay | read as: coin 1980 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/163589177731
-    id: ebay:163589177731 · key: 5nqhgt
-- no sales yet | $10.2 | 2 cent coin 2c High Lustrous coins 1966, 1974, 1976, 1978 1982 Lightly Circ L1 | ebay | read as: coin 1982 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/163589177737
-    id: ebay:163589177737 · key: ly2a2q
-- no sales yet | $101 | 1976 2C ERROR STRUCK OUT OF COLLAR WITH FISH TAILING NICE HIGH GRADE EXAMPLE | ebay | read as: coin 1976 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/165229387415
-    id: ebay:165229387415 · key: 1nx1mc9
-- no sales yet | $2.9 | 1977 Australian 2c coin - Circulated - AD2C9 | ebay | read as: coin 1977 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168388719198
-    id: ebay:168388719198 · key: qhtxio
-- no sales yet | $2.9 | 1976 Australian 2c coin - Circulated - AD2C8 | ebay | read as: coin 1976 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168388733236
-    id: ebay:168388733236 · key: 1gpod0s
-- no sales yet | $0.42 | 2 cent coin 2c any 10 coins for $4 - 1975,1976,1978,1980,1981,1982,1983 | ebay | read as: coin 1983 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168440135964
-    id: ebay:168440135964 · key: 13l3oey
-- no sales yet | $49.75 | 1976 Canberra & Perth Varieties 2c. Choice UNC (2 coins) | ebay | read as: coin 1976 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/175053544851
-    id: ebay:175053544851 · key: 2jm7e
-- no sales yet | $87.5 | 2c. 1976 RAM Roll (Head/Tail) (50 coins). Scarce Roll Choice UNC. - GEM UNC. | ebay | read as: roll 1976 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/176378400047
-    id: ebay:176378400047 · key: 13qik41
-- no sales yet | $14.25 | 1976 Canberra & Perth Mint Varieties 2c. Brilliant UNC (2 coins) | ebay | read as: coin 1976 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/186703083247
-    id: ebay:186703083247 · key: wtdssg
-- no sales yet | $9.9 | 1976 Australia 2 Cent Coin 2c QEII 🇦🇺 in 2x2 Holder - Cir- Good Condition 🔥 | ebay | read as: coin 1976 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/204699884888
-    id: ebay:204699884888 · key: 1gqkgor
-- no sales yet | $48 | 1976 Australian 2c Coin - PCGS PR69DCAM | ebay | read as: coin 1976 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206693377021
-    id: ebay:206693377021 · key: 1dseot8
-- no sales yet | $195 | 1976 2c.Misstrike Error.Railroad Rims. Unc.2 cent coin(LotE611) | ebay | read as: coin 1976 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/226875725746
-    id: ebay:226875725746 · key: ik6uxb
-- no sales yet | $49.5 | Australia 1976 Two Cents 2c Coin PCGS MS66RD #6454 | ebay | read as: coin 1976 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/235411752464
-    id: ebay:235411752464 · key: 1oxl8nk
-- no sales yet | $3.8 | 1976 Australia Two Cent Coin 2c - Circulated Vintage coin | ebay | read as: coin 1976 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/236109810182
-    id: ebay:236109810182 · key: jjwcim
-- no sales yet | $57.15 | 1976 PCGS PR69DCAM Australian two cent 2c | ebay | read as: coin 1976 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/266344819936
-    id: ebay:266344819936 · key: 171pphq
-- no sales yet | $4.95 | Australia QEII 1976 Frillneck Lizard 2c Coin - EF | ebay | read as: coin 1976 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267096668275
-    id: ebay:267096668275 · key: b4czdc
-- no sales yet | $3.95 | 1976 2c.Very Fine.2 cent coin.(LotE526p) | ebay | read as: coin 1976 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267750163075
-    id: ebay:267750163075 · key: arsjuo
-- no sales yet | $5 | 1976 Australia Uncirculated 2c Two Cent Coin - Taken from RAM Coin Roll | ebay | read as: roll 1976 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/295791344525
-    id: ebay:295791344525 · key: 11kof3r
-- no sales yet | $36 | 1976 & 1977 Australia 2c 2 Cents Proof Coins (2) QEII | ebay | read as: coin 1977 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298058378427
-    id: ebay:298058378427 · key: 1cifz6r
-- no sales yet | $40.75 | 1976 Two Cent (2c) Circulated Australian Decimal Coin | ebay | read as: coin 1976 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/306500546602
-    id: ebay:306500546602 · key: 1c03be
-- no sales yet | $7.9 | 1976 Australia 2 Cent Coin 2c QEII 🇦🇺 in 2x2 Holder - Circulated 🔥 | ebay | read as: coin 1976 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/355555127582
-    id: ebay:355555127582 · key: 1lm2z3o
-- no sales yet | $15.42 | 1976 AUSTRALIA PROOF TWO CENT (2c) COIN ex RAM set | ebay | read as: set 1976 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407000660016
-    id: ebay:407000660016 · key: 54863i
-- no sales yet | $49 | Australia 1976 2c PCGS MS65RD | ebay | read as: coin 1976 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800589902339
-    id: ebay:800589902339 · key: po2odh
-- no sales yet | $104 | Australia 1976 2c PCGS MS66RD | ebay | read as: coin 1976 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800589923056
-    id: ebay:800589923056 · key: 1l625xs
-- no sales yet | $3.95 | 1976 2 Cent Coin - Uncirculated - Two Cent 2c - comes in 2x2 | ebay | read as: coin 1976 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/860160805108
-    id: ebay:860160805108 · key: vb3axq
-- no sales yet | $4.7 | Australia 1976 Two Cents 2c Elizabeth II - Toned -Luster -Uncirculated | ebay | read as: coin 1976 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900111031670
-    id: ebay:900111031670 · key: 1ohj2lb
-- no sales yet | $45 | 1975 Proof 2c Coin PCGS PR69DCAM #6847 | ebay | read as: coin 1975 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/115468979647
-    id: ebay:115468979647 · key: 5emgnm
-- no sales yet | $3.04 | 1975 AUSTRALIA 2c 2 CENT BRONZE COIN GRADE ANALYSIS REPORT | ebay | read as: coin 1975 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/116790118177
-    id: ebay:116790118177 · key: f58gxa
-- no sales yet | $95 | 1975 2C STRUCK OUT OF COLLAR ERROR OFF CENTRE CHUNC PLUS TONED MIS STRIKE | ebay | read as: coin 1975 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/154491036024
-    id: ebay:154491036024 · key: dh54vo
-- no sales yet | $108.5 | 1975 Australia Proof 2c Two Cents HUTT PNC FDC RARE #MH2305-44 | ebay | read as: pnc 1975 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/155939959188
-    id: ebay:155939959188 · key: rdujil
-- no sales yet | $108.5 | 1975 Australia Uncirciulated 2c Two Cents HUTT PNC FDC RARE #MH2305-51 | ebay | read as: pnc 1975 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/155939962903
-    id: ebay:155939962903 · key: o8013n
-- no sales yet | $10.2 | 2 cent coin 2c High Lustrous coins 1966, 1974, 1975, 1976, 1977 Lightly Circ L1 | ebay | read as: coin 1977 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/163589177745
-    id: ebay:163589177745 · key: 1xiv3av
-- no sales yet | $10.2 | 2 cent coin 2c High Lustrous coins 1966, 1974, 1975, 1976, 1978 Lightly Circ | ebay | read as: coin 1978 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/163594595821
-    id: ebay:163594595821 · key: 1pk620r
-- no sales yet | $37.9 | 1975 2 C Coin Uncirculated Frilled Necked Dragon Lizard Australian ex. Mint Roll | ebay | read as: roll 1975 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/164541729985
-    id: ebay:164541729985 · key: uuoqiv
-- no sales yet | $175 | 1975 2C INDENT ERROR PLUS STRUCK PART OUT OF COLLAR SCARCE THIS GRADE | ebay | read as: coin 1975 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/165107460988
-    id: ebay:165107460988 · key: l693l5
-- no sales yet | $2.9 | 1975 Australian 2c coin - Circulated - AD2C7 | ebay | read as: coin 1975 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168388748248
-    id: ebay:168388748248 · key: x4kgvw
-- no sales yet | $44.75 | 1975 Canberra & Perth Varieties 2c. Choice UNC (2 coins) | ebay | read as: coin 1975 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/175053517932
-    id: ebay:175053517932 · key: 1j2zblz
-- no sales yet | $19.25 | 1975 Canberra & Perth Mint Varieties 2c. Brilliant UNC (2 coins) | ebay | read as: coin 1975 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/186703081434
-    id: ebay:186703081434 · key: 9yzp5
-- no sales yet | $4.45 | 1975 2c 2 Cent Coin in 2x2 Holder - Unc | ebay | read as: coin 1975 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/204360750354
-    id: ebay:204360750354 · key: n61lyb
-- no sales yet | $9.9 | 1975 Australia 2 Cent Coin 2c QEII 🇦🇺 in 2x2 Holder - Cir- Good Condition 🔥 | ebay | read as: coin 1975 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/204699880109
-    id: ebay:204699880109 · key: qfq9ly
+- no sales yet | $33.95 | AUSTRALIAN PNC COVER: 2022 50 CENT CHRISTMAS IN AUSTRALIA COIN #M3237 | ebay | read as: pnc 2022 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117551868562
+    id: ebay:117551868562 · key: 18mg4a9
+- no sales yet | $35.95 | AUSTRALIAN PNC COVER: 2024 $1 PARALYMPICS TEAM PARIS SUMMER OLYMPICS COIN #M4237 | ebay | read as: pnc 2024 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117557862320
+    id: ebay:117557862320 · key: 5mdrif
+- no sales yet | $209.95 | Bluey: The Heelers Silver Proof Limited-Edition Postal Numismatic Cover (PNC) | ebay | read as: pnc silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128227104753
+    id: ebay:128227104753 · key: gu7eid
+- no sales yet | $229.6 | Bluey: Bingo $1 and $2 Limited-Edt 2-Coin Postal Numismatic Cover (PNC) 074/150 | ebay | read as: pnc $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128232878414
+    id: ebay:128232878414 · key: 14tb3jn
+- no sales yet | $61.94 | 2020 ANDA Perth Money Expo Year of the Rat $1 Coin PNC Cover, Xmas Island Stamps | ebay | read as: pnc 2020 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128237489724
+    id: ebay:128237489724 · key: 1ur51qm
+- no sales yet | $242.16 | Bluey $1 and $2 Limited-Edition 2-Coin Postal Numismatic Cover (PNC) 011/150 | ebay | read as: pnc $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147725025933
+    id: ebay:147725025933 · key: mm01s2
+- no sales yet | $1220.24 | Australia Post PNC 2000 Australia Decimal $1 + $2 Covers 25 Years/Remembrance | ebay | read as: pnc 2000 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147726891632
+    id: ebay:147726891632 · key: 5w0t6c
+- no sales yet | $149 | 2026 $2 The Last Post Remembrance Day Limited Edition PNC coin cover 609/1111 | ebay | read as: pnc 2026 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168909052843
+    id: ebay:168909052843 · key: l41u4q
+- no sales yet | $287.55 | 2026 Bluey The Heelers $2 Silver Proof Postal Numismatic Cover (PNC) | ebay | read as: pnc 2026 $2 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168919461827
+    id: ebay:168919461827 · key: k66e4a
+- no sales yet | $45 | 2011 Perth Mint Centenary of Navy Unc Postal Cover (PNC) | ebay | read as: pnc 2011 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198839281029
+    id: ebay:198839281029 · key: 16b5q96
+- no sales yet | $55 | 2014 Perth Mint 100th Red Cross $1 Unc Coin & Stamp Cover PNC | ebay | read as: pnc 2014 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198839854961
+    id: ebay:198839854961 · key: 1h25twy
+- no sales yet | $30 | 2009 RAM 200 Years $1 Unc Coin & Stamp Cover PNC | ebay | read as: pnc 2009 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198842209324
+    id: ebay:198842209324 · key: 1oy1575
+- no sales yet | $30 | 2007 Perth Mint 50th Anniversary $1 Unc Coin & Stamp Cover PNC | ebay | read as: pnc 2007 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198842246198
+    id: ebay:198842246198 · key: pztd37
+- no sales yet | $30 | 2005 Australian Open Tennis Stamp and Coin Cover PNC | ebay | read as: pnc 2005 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198853682754
+    id: ebay:198853682754 · key: r51qo6
+- no sales yet | $27 | 2008 RAM World Youth Day Stamp and Coin Cover PNC | ebay | read as: pnc 2008 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198856247478
+    id: ebay:198856247478 · key: 116hell
+- no sales yet | $149.99 | 2026 $2 The Last Post Remembrance Day Limited Edition PNC coin cover 0642/1111 | ebay | read as: pnc 2026 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198857719734
+    id: ebay:198857719734 · key: qr2bi1
+- no sales yet | $19.99 | Australia 2018 Macquarie Lighthouse 200 Years Stamp & $1 UNC Coin Cover - PNC | ebay | read as: pnc 2018 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227647191665
+    id: ebay:227647191665 · key: 62fwse
+- no sales yet | $231.56 | Bluey: The Heelers Silver Proof Limited-Edition Postal Numismatic Cover (PNC) | ebay | read as: pnc silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227649063930
+    id: ebay:227649063930 · key: gu7eid
+- no sales yet | $252.76 | Bluey: The Heelers Silver Proof Limited-Edition Postal Numismatic Cover (PNC) | ebay | read as: pnc silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237218928130
+    id: ebay:237218928130 · key: gu7eid
+- no sales yet | $27.05 | Australia 2014 Royal Christening HRH Prince George 50c Coin & Stamp Cover PNC | ebay | read as: pnc 2014 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237234078489
+    id: ebay:237234078489 · key: hdt6vx
+- no sales yet | $93.64 | Australia PMC/PNC Covers Mix Wedding, Parliament House, Tax & others, RRP $154.6 | ebay | read as: pnc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237234645094
+    id: ebay:237234645094 · key: s5tura
+- no sales yet | $16.9 | 2007 $1 Bounding Kangaroos PNC - Mintage: 37,100 PNC COVER AUSTRALIAN : | ebay | read as: pnc 2007 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237236386345
+    id: ebay:237236386345 · key: pqb5xm
+- no sales yet | $225.22 | Bluey The Heelers Silver Proof Limited-Edition Postal Numismatic Cover (PNC) | ebay | read as: pnc silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257890366657
+    id: ebay:257890366657 · key: tbtoqb
+- no sales yet | $85 | Frank Hurley A Journey of Survival PNC Cover 1132/1916 LIMIT EDITION | ebay | read as: pnc 1916 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267863842895
+    id: ebay:267863842895 · key: 1gwrbwo
+- no sales yet | $74.9 | 2026 Australian Bluey and Bingo $2 Coloured Coin PNC - Stamp & Coin Cover | ebay | read as: pnc 2026 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307320656335
+    id: ebay:307320656335 · key: 1mros69
+- no sales yet | $53.47 | 2024 Australia Paris 24 Set Of 2 Limited Edition PNC Covers - STD Issue Covers | ebay | read as: pnc 2024 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336935335480
+    id: ebay:336935335480 · key: 1njftd9
+- no sales yet | $52.45 | THE QUEEN'S 80th BIRTHDAY AUSTRALIA PNC COVER: 2006 50 CENT COIN | ebay | read as: pnc 2006 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366855109911
+    id: ebay:366855109911 · key: c17rld
+- no sales yet | $29.52 | AUSTRALIAN PNC COVER: 2021 $1 150 YEARS OF RSPCA COLOURD COIN - HORSE | ebay | read as: pnc 2021 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407411548311
+    id: ebay:407411548311 · key: 1r1z7do
+- no sales yet | $23.74 | ON YOUR WEDDING DAY. PNC $1 COIN COVER. LIMITED EDITION OF 5000 | ebay | read as: pnc $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407411617949
+    id: ebay:407411617949 · key: 68jiqr
+- no sales yet | $22.6 | 2022 DARELL LEA CHOCOLATE 9TH MAY AUSTRALIAN COIN COVER PNC 1 DOLLAR | ebay | read as: pnc 2022 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407411627774
+    id: ebay:407411627774 · key: i3alzf
+- no sales yet | $26.92 | 2022 Great Aussie Coin Hunt - Luna Park - $1 Coin PNC - Stamp & Coin Cover | ebay | read as: pnc 2022 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407411628398
+    id: ebay:407411628398 · key: 1s0ilml
+- no sales yet | $28 | 2023 Aussie Big Things - The Big Pineapple - $1 Coin PNC - Stamp & Coin Cover | ebay | read as: pnc 2023 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407411888160
+    id: ebay:407411888160 · key: 1y5enn3
+- no sales yet | $28 | AUSTRALIAN PNC COVER: 2021 $1 150 YEARS OF RSPCA COLOURD COIN - HORSE | ebay | read as: pnc 2021 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407412032708
+    id: ebay:407412032708 · key: 1r1z7do
+- no sales yet | $40 | AUSTRALIAN PNC COVER: 2020 $1 COIN YEAR OF THE RAT *0000117S7 | ebay | read as: pnc 2020 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407415921188
+    id: ebay:407415921188 · key: 77rn60
+- no sales yet | $35 | AUSTRALIAN PNC COVER: 2020 $1 MERRY CHRISTMAS COLOURED COIN + STAMPS *0000119S7 | ebay | read as: pnc 2020 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407416086855
+    id: ebay:407416086855 · key: 1lhomtx
+- no sales yet | $50.6 | 1999 PNC ~ International Year of Older Persons - Philatelic Numismatic Cover ~$1 | ebay | read as: pnc 1999 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801013980753
+    id: ebay:801013980753 · key: wv8ngi
+- no sales yet | $100.6 | 2000 PNC ~ Olympic Sports ~ Aquatics ~ Philatelic Numismatic Cover ~ Large $5 | ebay | read as: pnc 2000 $5 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801014012205
+    id: ebay:801014012205 · key: 16j95k1
+- no sales yet | $100.6 | 2000 PNC ~ Olympic Sports ~ Athletics ~ Philatelic Numismatic Cover ~ Large $5 | ebay | read as: pnc 2000 $5 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801014016092
+    id: ebay:801014016092 · key: 186hcs9
+- no sales yet | $140.6 | 2001 PNC ~ 100 Years of Service ~ Army ~ Philatelic Numismatic Cover ~ $1 | ebay | read as: pnc 2001 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801014024910
+    id: ebay:801014024910 · key: 134bu6y
+- no sales yet | $82.8 | 2001-2002 PNC ~ Eire Farewell Cover ~ Philatelic Numismatic Cover ~ 190 x 130 mm | ebay | read as: pnc 2001 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801014049158
+    id: ebay:801014049158 · key: 168o11e
+- no sales yet | $255.6 | 2002 PNC ~ Golden Jubilee of Accession ~ Philatelic Numismatic Cover ~ 50 cent | ebay | read as: pnc 2002 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801014126213
+    id: ebay:801014126213 · key: 19g5igz
+- no sales yet | $82.8 | 2002 PNC ~ Eire Cover ~ Philatelic Numismatic Cover ~ 190 x 130 mm | ebay | read as: pnc 2002 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801014150916
+    id: ebay:801014150916 · key: fnjxe
+- no sales yet | $200.6 | 2007 PNC ~ Howzat, Australia Wins the Ashes ~ Philatelic Numismatic Cover #4856 | ebay | read as: pnc 2007 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801014199148
+    id: ebay:801014199148 · key: 18hlqqs
+- no sales yet | $50.6 | 2004 PNC ~ 150th Anniversary of Eureka Stockade ~ Philatelic Numismatic Cover | ebay | read as: pnc 2004 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801033621694
+    id: ebay:801033621694 · key: 1a2iwbg
+- no sales yet | $50.6 | 2005 PNC ~ Queen's Baton Relay ~ Philatelic Numismatic Cover ~ 2006 $5 coin | ebay | read as: pnc 2005 $5 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801033640840
+    id: ebay:801033640840 · key: 5ksm44
+- no sales yet | $50.6 | 2006 PNC ~ XVIII Commonwealth Games ~ Philatelic Numismatic Cover ~ $5 coin | ebay | read as: pnc 2006 $5 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801033646117
+    id: ebay:801033646117 · key: 1ldjjwc
+- no sales yet | $40.6 | 2006 PNC ~ Queen's Birthday ~ Annigoni Portrait ~ Philatelic Numismatic Cover | ebay | read as: pnc 2006 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801033673433
+    id: ebay:801033673433 · key: 1ynclkj
+- no sales yet | $42.99 | 2020 ELF ON THE SHELF PNC $1 COIN COVER. | ebay | read as: pnc 2020 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801036355780
+    id: ebay:801036355780 · key: ebgz0g
+- no sales yet | $205 | Bluey The Heelers Silver Proof Limited-Edition Postal Numismatic Cover (PNC) | ebay | read as: pnc silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/860193520727
+    id: ebay:860193520727 · key: tbtoqb
+- no sales yet | $240 | Bluey: The Heelers Silver Proof Limited-Edition Postal Numismatic Cover (PNC) | ebay | read as: pnc silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/880167766146
+    id: ebay:880167766146 · key: gu7eid
+- no sales yet | $225 | 2026 Bluey: Bingo $1 and $2 Limited-Edition 2-Coin Postal Numismatic Cover (PNC) | ebay | read as: pnc 2026 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/880167772035
+    id: ebay:880167772035 · key: 107af3y
+- no sales yet | $249.95 | Bluey The Heelers Silver Proof Postal Numismatic Cover (PNC) 2026 /700 ✅IN HAND✅ | ebay | read as: pnc 2026 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/920226569671
+    id: ebay:920226569671 · key: 1cct1he
+- no sales yet | $247.26 | Bluey: The Heelers $2 Silver Proof Limited-Edition Postal Numismatic Cover (PNC) | ebay | read as: pnc $2 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960273084164
+    id: ebay:960273084164 · key: 1o0oox
+- no sales yet | $29.95 | Australia 2004 Lyrebird 10 cent Silver Proof Coin Fine Silver Set | ebay | read as: proof_set 2004 10c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117557240761
+    id: ebay:117557240761 · key: ex3862
+- no sales yet | $29.95 | Australia 2004 Echidna 5 cent Silver Proof Coin Fine Silver Set | ebay | read as: proof_set 2004 5c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117557241484
+    id: ebay:117557241484 · key: 15j93wl
+- no sales yet | $9.95 | 1986 PROOF 20 Cent coin UNC From PROOF set Only Issued in PROOF Sets | ebay | read as: coin 1986 20c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128226726483
+    id: ebay:128226726483 · key: 1uveron
+- no sales yet | $225 | 2027 Australia Coloured $1 Bluey Cricket Silver Proof & Uncirculated Coin Set ✅ | ebay | read as: proof_set 2027 $1 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128239324123
+    id: ebay:128239324123 · key: 1x4cazu
+- no sales yet | $720.94 | Fine Silver Proof Six Coin Set 2019 last by RAM to bear the Ian Rank-Broadley | ebay | read as: proof_set 2019 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128248070276
+    id: ebay:128248070276 · key: y7xou7
+- no sales yet | $215.66 | 2013 Australia Black Caviar $1 Silver Proof Coin 0.999 Fine Set+Black Caviar Pnc | ebay | read as: pnc 2013 $1 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137996970453
+    id: ebay:137996970453 · key: 12j0at
+- no sales yet | $194.46 | 2027 Australia Coloured $1 Bluey Cricket Silver Proof & Uncirculated Coin Set | ebay | read as: proof_set 2027 $1 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147719894972
+    id: ebay:147719894972 · key: 1ygfjnd
+- no sales yet | $64.61 | 2012 RAM Australian Wheat Fields of Gold 2-Coin Proof Year Set | ebay | read as: proof_set 2012 gold proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147723379479
+    id: ebay:147723379479 · key: ii7xku
+- no sales yet | $1059.26 | Royal Australian Mint Birds of Australia $10 Silver Proof Coin Set 1989-1994 | ebay | read as: proof_set 1989 $10 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168906083570
+    id: ebay:168906083570 · key: 1ewhpft
+- no sales yet | $165.3 | 1999 Millennium Coin Series The Past Proof Coin Set .999 Fine Silver & Copper | ebay | read as: proof_set 1999 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168906920038
+    id: ebay:168906920038 · key: pia23e
+- no sales yet | $538.96 | 2026 Bluey $2 Fine Silver Multi-Colour Proof Coin Proof Set Australia | ebay | read as: proof_set 2026 $2 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198863186864
+    id: ebay:198863186864 · key: j4av30
+- no sales yet | $1994.96 | COA number 006 Royal Australian Mint 2021 Great Aussie Coin Hunt 2 silver set | ebay | read as: set 2021 silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206759684187
+    id: ebay:206759684187 · key: ul1nd7
+- no sales yet | $619.1 | 2007-2009 RAM Kangaroo 1oz Silver Gold Plated Proof 3 Individual Coin Set. | ebay | read as: proof_set 2007 1oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227655076356
+    id: ebay:227655076356 · key: j9st1i
+- no sales yet | $109.66 | Royal Australian Mint 1994 Birds of Australia $10 Silver Proof Set Coin | ebay | read as: proof_set 1994 $10 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227655421517
+    id: ebay:227655421517 · key: 32rv8z
+- no sales yet | $93.76 | 1993 Australia $10 Silver Proof Set Coin - The Birds of Australia | ebay | read as: proof_set 1993 $10 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227655423432
+    id: ebay:227655423432 · key: 1qf7u1f
+- no sales yet | $194.6 | Perth Mint 2004 Australia’s First Steam Train Proof .999 Silver Coin Set | ebay | read as: proof_set 2004 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267864692338
+    id: ebay:267864692338 · key: h0lssz
+- no sales yet | $283.5 | Australia 2012 $1 Diamond Jubilee 1oz Silver Proof 2 Coin Set | ebay | read as: proof_set 2012 $1 1oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267864898151
+    id: ebay:267864898151 · key: 1klv8lz
+- no sales yet | $180.68 | Australia 2011 1c & 2c Fine Silver Proof 2 Coin Set | ebay | read as: proof_set 2011 2c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267871293789
+    id: ebay:267871293789 · key: 1rjp4eo
+- no sales yet | $214.6 | Australia 2011 50c Royal Engagement/Wedding Gold Plated Silver Proof 2 Coin Set | ebay | read as: proof_set 2011 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267871294805
+    id: ebay:267871294805 · key: oeakc2
+- no sales yet | $295.16 | Australia 2009 1966 Decimal Pattern Silver Proof 5 Coin Set | ebay | read as: proof_set 1966 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267871296553
+    id: ebay:267871296553 · key: 6wrja8
+- no sales yet | $323.78 | Australia 2006 50c Royal Collection Gold Plated Silver Proof 2 Coin Set | ebay | read as: proof_set 2006 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267871380812
+    id: ebay:267871380812 · key: u5k8gi
+- no sales yet | $2750 | 2009-2011 Discover Australia 15 x Coin 1oz Silver Coloured Coins Proof Set | ebay | read as: proof_set 2009 1oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307321806882
+    id: ebay:307321806882 · key: f8kanr
+- no sales yet | $235.51 | 1997 Australia Kookaburra $1 1oz 99.9% Silver Proof Coin Set in Folder | ebay | read as: proof_set 1997 $1 1oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307331128966
+    id: ebay:307331128966 · key: 8nawd4
+- no sales yet | $380 | 2006 Australia 50c XVIII Commonwealth Games Proof Set PCGS Graded (5 Coins) | ebay | read as: proof_set 2006 50c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327493500463
+    id: ebay:327493500463 · key: cgg6yz
+- 8% under | $127.8 vs usual $139.45, 4 sales, medium | 2006 RAM 40 Years of Decimal Currency 8 Coin Proof Set - Free Post! | ebay | read as: proof_set 2006 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327496094796
+    id: ebay:327496094796 · key: g6004f
+- no sales yet | $432.96 | 1 dollar coins Australia rare silver kangaroo 1 ounce pure silver 2004 proof set | ebay | read as: proof_set 2004 $1 1oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327496210641
+    id: ebay:327496210641 · key: 112y64r
+- no sales yet | $167.96 | PCGS PR70DCAM 2013 Australia 5c Set Decimal Coin Proof Strike Silver | ebay | read as: set 2013 5c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336936396715
+    id: ebay:336936396715 · key: 192z95t
+- no sales yet | $157.36 | RAM 2020 Australia Afghan Cameleers 50c 0.999 Fine Silver Proof Coin Set | ebay | read as: proof_set 2020 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377713342501
+    id: ebay:377713342501 · key: 1rumyo8
+- no sales yet | $27.2 | 1994 Fifty 50 Cent Family Coin - Ex Proof Set - Elizabeth II Australia | ebay | read as: coin 1994 50c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407411182439
+    id: ebay:407411182439 · key: kd537n
+- no sales yet | $1750 | 1996 2 oz Silver Kookaburra's - 4 Coin Set... Gold Inset Proclamation Privys | ebay | read as: set 1996 2oz silver S mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407423159949
+    id: ebay:407423159949 · key: dpm3xk
+- no sales yet | $563.44 | Tuvalu 2006 Great Maritime Explorers Australia Silver Proof Set 4x $1 .999 | ebay | read as: proof_set 2006 $1 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801001550878
+    id: ebay:801001550878 · key: uiv09g
+- no sales yet | $3219.95 | RARE Australian Lunar Series III 2021 Year of the Ox Silver Proof Three-Coin Set | ebay | read as: proof_set 2021 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801018655930
+    id: ebay:801018655930 · key: zlarqn
+- no sales yet | $407.5 | 2004 Masterpieces in Silver $1 6 Coin Proof Set RAM 20 Years Dollar | ebay | read as: proof_set 2004 $1 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801019592363
+    id: ebay:801019592363 · key: 1aldp5y
+- no sales yet | $369.95 | 2019 Lunar Series II Year of the Pig Silver Proof 1Oz & 1/2Oz Coin Set with COA | ebay | read as: proof_set 2019 1oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801036486969
+    id: ebay:801036486969 · key: clp2lp
+- no sales yet | $72.99 | Aus PROOF 20c Twenty Cent Coin Set - Platypus, Years 1998 Through 2001 (4 coins) | ebay | read as: proof_set 1998 20c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/820447422477
+    id: ebay:820447422477 · key: 1mafy1m
+- no sales yet | $66.99 | Aus PROOF 20c Twenty Cent Coin Set - Platypus, Years 1999 Through 2002 (4 coins) | ebay | read as: proof_set 1999 20c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/820451412475
+    id: ebay:820451412475 · key: xk2eoa
+- no sales yet | $69.95 | Charles and Diana 50c Proof - 92.50% Silver - ex 1989 Masterpieces in Silver Set | ebay | read as: set 1989 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840192573603
+    id: ebay:840192573603 · key: 1yqjcq2
+- no sales yet | $636.15 | 2024 Change Of Monarch Silver Proof Year Set + Bonus Uncirculated Set - In stock | ebay | read as: proof_set 2024 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840197962376
+    id: ebay:840197962376 · key: 1g3ve4z
+- no sales yet | $1310.7 | 2024 Australian Year of the Dragon Quadrant 1oz Silver Proof Coloured 4-Coin Set | ebay | read as: proof_set 2024 1oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840198075364
+    id: ebay:840198075364 · key: 1ub9cnx
+- no sales yet | $4.95 | 1990 10 Cent PROOF coin Uncirculated From Proof Set Australia | ebay | read as: coin 1990 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840216766815
+    id: ebay:840216766815 · key: mw9mhd
+- no sales yet | $90.26 | Royal Australian Mint 1991 Australia $10 Silver Proof Set Coin 20g 92.5% silver | ebay | read as: proof_set 1991 $10 0.643oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/860205533412
+    id: ebay:860205533412 · key: 1s7yjuy
+- no sales yet | $77.86 | Royal Australian Mint 1977 Australia Silver Jubilee Proof Set 5c-$1 Silver | ebay | read as: proof_set 1977 $1 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/860229570825
+    id: ebay:860229570825 · key: 19lrilg
+- no sales yet | $167.96 | 2018 Australia Armistice 100 Years On Proof Set Silver 0.925 $1 50c 20c 10c 5c | ebay | read as: proof_set 2018 $1 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/880188554060
+    id: ebay:880188554060 · key: 1d7b0o4
+- no sales yet | $648.14 | ✅ 2026 Bluey $2 Coloured Silver & AlBr Proof Coin & Privy Mark UNC & PNC Set ✅ | ebay | read as: pnc 2026 $2 silver UNC mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/920220411891
+    id: ebay:920220411891 · key: 83zsxy
+- no sales yet | $71 | Australia 2004 MOR Mob of Roos 1 Dollar Silver Proof Coin Fine Silver Set | ebay | read as: proof_set 2004 $1 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960274337779
+    id: ebay:960274337779 · key: tp6uvn
+- no sales yet | $76 | Australia 2004 Coat of Arms COA 50 cent Silver Proof Coin Fine Silver Set | ebay | read as: proof_set 2004 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960274341529
+    id: ebay:960274341529 · key: oop7s5
+- no sales yet | $75.95 | 2027 Australia's Baby Uncirculated Coin Mint Set - Aussie Bubs | ebay | read as: mint_set 2027 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128217302508
+    id: ebay:128217302508 · key: asgxdp
+- no sales yet | $168.26 | Royal Australian Mint 2014 Baby Set 5c-$1 Uncirculated Mint Set AU | ebay | read as: mint_set 2014 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128231467549
+    id: ebay:128231467549 · key: dk3mn4
+- no sales yet | $83.16 | Royal Australian Mint Baby Coins 2023 Decimal Uncirculated Year Set 6 Coins | ebay | read as: mint_set 2023 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128244825259
+    id: ebay:128244825259 · key: 1qz5bay
+- no sales yet | $42.02 | 2009 Blinky Bill Uncirculated (UNC) 6 coin Baby Mint Set UNQIUE Dorothy Wall $1 | ebay | read as: mint_set 2009 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128248579445
+    id: ebay:128248579445 · key: 14glpds
+- no sales yet | $83.16 | Australian Mint 2023 Baby Coins Uncirculated Set 6-Coin Set with tooth fairy set | ebay | read as: mint_set 2023 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137974353417
+    id: ebay:137974353417 · key: rs63pk
+- no sales yet | $77.86 | Royal Australian Mint 2022 Baby Coins Uncirculated Year Set Australia | ebay | read as: mint_set 2022 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137974354769
+    id: ebay:137974354769 · key: 18sjkus
+- no sales yet | $100 | 1998 Royal Australian Mint (6-Coin RAM) Uncirculated Koala Series Baby Coin Set | ebay | read as: mint_set 1998 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137986734096
+    id: ebay:137986734096 · key: 4kcvj9
+- no sales yet | $61.85 | 2007 $1- The Magic Pudding - Norman Lindsay UNCIRCULATED Coin from Baby Mint Set | ebay | read as: mint_set 2007 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147696404963
+    id: ebay:147696404963 · key: u8jgrb
+- no sales yet | $41.85 | 2008 $1- The Magic Pudding - Norman Lindsay UNCIRCULATED Coin from Baby Mint Set | ebay | read as: mint_set 2008 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147696439173
+    id: ebay:147696439173 · key: bw9uae
+- no sales yet | $51.36 | Australia's Coins 2008 Baby Coin Set The Magic Pudding Mint Set | ebay | read as: mint_set 2008 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147720788391
+    id: ebay:147720788391 · key: v9hc7v
+- no sales yet | $89.6 | 2022 Baby Mint Year Coin Set - Royal Australian Mint - Six Uncirculated Coins | ebay | read as: mint_set 2022 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168914201461
+    id: ebay:168914201461 · key: zl03fp
+- no sales yet | $26 | 🇦🇺 2023 10 Cents BABY LYREBIRD Choice UNC Coin ex Mint Set in 2x2 CoinHolder👑 | ebay | read as: coin 2023 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198845941277
+    id: ebay:198845941277 · key: vgp9oe
+- no sales yet | $60 | 2022 Baby UNC Coin Set Royal Australian Mint - NO $2 coin | ebay | read as: mint_set 2022 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227631319635
+    id: ebay:227631319635 · key: 1h3o052
+- no sales yet | $71.89 | 2027 AUSTRALIA BABY UNCIRCULATED MINT COIN SET - ROYAL AUST MINT - AUSSIE BUBS | ebay | read as: mint_set 2027 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227632309208
+    id: ebay:227632309208 · key: 11ufyx2
+- no sales yet | $84.5 | Royal Australian Mint 2022 Baby Coins Uncirculated Mint Set 5c-$1 | ebay | read as: mint_set 2022 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227653643261
+    id: ebay:227653643261 · key: 1r6dgcv
+- no sales yet | $130.99 | 2021 7 Coin Set - Baby Coins Uncirculated Set - Royal Australian Mint | ebay | read as: mint_set 2021 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257867044448
+    id: ebay:257867044448 · key: 1psdkfk
+- no sales yet | $45.99 | 2009 Royal Australian Mint Baby UNC Coin Set Blinky Bill | ebay | read as: mint_set 2009 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257871545171
+    id: ebay:257871545171 · key: trpb00
+- no sales yet | $499 | 1994 ERROR 1993 $2 Coin Gumnut Baby Mint Set Uncirculated 6 Coin Collection RAM | ebay | read as: mint_set 1993 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307272523951
+    id: ebay:307272523951 · key: 1msqxij
+- no sales yet | $70.5 | 2027 Baby Mint Set - Uncirculated Set | ebay | read as: mint_set 2027 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307298261972
+    id: ebay:307298261972 · key: 1kq12zw
+- no sales yet | $70.98 | 2027 AUSTRALIA AUSSIE BUBS - BABY UNCIRCULATED MINT COIN SET - ROYAL AUST MINT | ebay | read as: mint_set 2027 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327477141018
+    id: ebay:327477141018 · key: 2mp5q
+- no sales yet | $65 | 1995 AUSTRALIAN BABY MINT COIN SET | ebay | read as: mint_set 1995 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336925288752
+    id: ebay:336925288752 · key: l8h6vg
+- no sales yet | $128.25 | 1996 Australian RAM Mint Year Baby Coin Set. Gumnut 6 Unc coins RARE | ebay | read as: mint_set 1996 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366843350178
+    id: ebay:366843350178 · key: 1jhtk64
+- no sales yet | $51.36 | 2026 Australia Bluey Mint Set - Camping Baby Race Granny Mobile Rain Sleepytime | ebay | read as: mint_set 2026 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366846000384
+    id: ebay:366846000384 · key: jrdxr5
+- no sales yet | $49.25 | 2009 Australian RAM Mint Year Baby Coin Set. Blinky Bill 6 Unc coins | ebay | read as: mint_set 2009 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366851387830
+    id: ebay:366851387830 · key: 1icf42w
+- no sales yet | $62.35 | 2008 Australian Baby Mint Set - MAgic Pudding - 6 UNC Coin RAM Set. | ebay | read as: mint_set 2008 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366877835312
+    id: ebay:366877835312 · key: yopy68
+- no sales yet | $83.16 | The Perth Mint Australia 2011 $1 Bush Babies 3-Coin Set Aluminium Bronze RB | ebay | read as: set 2011 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377685761163
+    id: ebay:377685761163 · key: ogvdka
+- no sales yet | $68.6 | Royal Australian Mint 2022 Baby Coins Uncirculated Year Set Mint Set | ebay | read as: mint_set 2022 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407409728444
+    id: ebay:407409728444 · key: qhwaf6
+- no sales yet | $54.38 | 2008 Australia Royal Australian Mint Baby Set The Magic Pudding Unc | ebay | read as: mint_set 2008 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/860178165474
+    id: ebay:860178165474 · key: 1dhkbab
+- no sales yet | $50 | 1994 - Australian Baby Mint Coin Set | ebay | read as: mint_set 1994 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/880154412875
+    id: ebay:880154412875 · key: 68w8nk
+- no sales yet | $88.46 | 2021 Baby Coin Set Royal Australian Mint 6 Coin Uncirculated Year Set | ebay | read as: mint_set 2021 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940121584964
+    id: ebay:940121584964 · key: uyvkpx
+- no sales yet | $230.52 | Royal Australian Mint 2009 Australia's Coins Baby Coin Set Blinky Bill Mint Set | ebay | read as: mint_set 2009 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940150821684
+    id: ebay:940150821684 · key: r2b2tw
+- no sales yet | $45.45 | 2008 Australian Baby Mint Set The Magic Pudding Coin Set Uncirculated | ebay | read as: mint_set 2008 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940150867610
+    id: ebay:940150867610 · key: 1wiq5p6
+- no sales yet | $52.95 | 2006 Australian Baby Mint Set The Magic Pudding Presentation Pack Uncirculated | ebay | read as: mint_set 2006 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940150868095
+    id: ebay:940150868095 · key: proiqg
+- no sales yet | $53.26 | 2007 Australian Baby Mint Set 6 Coin Set The Magic Pudding Uncirculated | ebay | read as: mint_set 2007 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940150868692
+    id: ebay:940150868692 · key: 15i46w5
+- no sales yet | $55.76 | 2004 Australia Baby Mint Set $1 $2 50c 20c 10c 5c Packaged Coin Set | ebay | read as: mint_set 2004 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940150891713
+    id: ebay:940150891713 · key: g7yn6
+- no sales yet | $59.95 | 2003 Baby Mint Set Koala 6 Coins Uncirculated DecimalRAM Australian | ebay | read as: mint_set 2003 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940151543306
+    id: ebay:940151543306 · key: v0b4m2
+- no sales yet | $128.95 | 2025 Royal Australian Mint Baby UNC Coin Set Aussie Bubs | ebay | read as: mint_set 2025 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960243772227
+    id: ebay:960243772227 · key: 158pkyo
+- no sales yet | $83.16 | Royal Australian Mint 2024 Baby Coins Uncirculated 6-Coin Mint Set 5c-$1 | ebay | read as: mint_set 2024 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960278818461
+    id: ebay:960278818461 · key: 1s65yn
+- no sales yet | $12.02 | 2002 10c 10 Cent Proof Coin Australia Ex RAM Koala Baby Set Lyrebird Capsule | ebay | read as: mint_set 2002 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117542355692
+    id: ebay:117542355692 · key: 15gg04c
+- no sales yet | $95 | AUSTRALIAN PROOF: 2021 BABY $1 MOB OF ROOS COIN EX BABY PROOF SET #PL436 | ebay | read as: proof_set 2021 $1 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117567169613
+    id: ebay:117567169613 · key: kqx5b7
+- no sales yet | $125.75 | 2012 Dot and the Kangaroo Baby PROOF Set. Excellent Condition. | ebay | read as: proof_set 2012 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128186703874
+    id: ebay:128186703874 · key: 1kwcvnc
+- no sales yet | $179.9 | 2011 Proof Blinky Bill Baby Coin Set RAM | ebay | read as: proof_set 2011 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128248108398
+    id: ebay:128248108398 · key: jyyyz0
+- no sales yet | $186.5 | Royal Australian Mint 2011 Blinky Bill Australia's Coins Baby Proof Set | ebay | read as: proof_set 2011 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/138004410932
+    id: ebay:138004410932 · key: dck7hu
+- no sales yet | $407.5 | Royal Australian Mint 1999 Baby Coin Proof Set 5c,10c,20c,50c,$1 Australia | ebay | read as: proof_set 1999 $1 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/138004794051
+    id: ebay:138004794051 · key: g22vlv
+- no sales yet | $348.16 | 2000 Australia Baby Proof Coin Set - Mixed Composition Multi-colour Proof Set | ebay | read as: proof_set 2000 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147661402470
+    id: ebay:147661402470 · key: 2hkxea
+- no sales yet | $360.7 | 2018 Possum Magic Baby Set 6 Coin Collection Proof Coin Set | ebay | read as: proof_set 2018 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168892746438
+    id: ebay:168892746438 · key: 1y2qeno
+- no sales yet | $190 | 2027 Aussie Bubs Proof Six Coin Baby Year Set | ebay | read as: proof_set 2027 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198823901258
+    id: ebay:198823901258 · key: c3hhay
+- no sales yet | $358.26 | 2000 Royal Australian Mint Baby Proof 6 Coin Set Colour 50c Millennium | ebay | read as: proof_set 2000 50c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198848570857
+    id: ebay:198848570857 · key: 1c6ccjx
+- no sales yet | $180.95 | Australia: 2027 Baby Proof Set - Aussie Bubs | ebay | read as: proof_set 2027 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206727423727
+    id: ebay:206727423727 · key: xo0n2v
+- no sales yet | $101.4 | Australia: The Magic Pudding, 2008 Baby 7 Coin Set | ebay | read as: mint_set 2008 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206755191718
+    id: ebay:206755191718 · key: 1epv4z4
+- no sales yet | $236.86 | 1999 Australian Baby Proof Coin Set with Box | ebay | read as: proof_set 1999 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237170975831
+    id: ebay:237170975831 · key: y7z6hd
+- no sales yet | $549.8 | Collection of five Australian Bush Babies 1/2oz silver proof coins limited editi | ebay | read as: bullion 0.5oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307292576051
+    id: ebay:307292576051 · key: 1o6svjt
+- no sales yet | $170 | 2027 Baby Proof Set | ebay | read as: proof_set 2027 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307298264340
+    id: ebay:307298264340 · key: 9at14m
+- no sales yet | $180.69 | 2027 BABY PROOF COIN SET AUSTRALIA -ROYAL AUSTRALIAN MINT ALL WITH SPECIAL COINS | ebay | read as: proof_set 2027 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327477016462
+    id: ebay:327477016462 · key: c5ri97
+- no sales yet | $22.5 | 2023 AUSTRALIA BABY PROOF 5 CENT COIN FROM PROOF SET. | ebay | read as: coin 2023 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336907012409
+    id: ebay:336907012409 · key: 1wzpfs8
+- no sales yet | $25.5 | 2023 AUSTRALIA BABY PROOF 10 CENT COIN FROM PROOF SET. | ebay | read as: coin 2023 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336907014708
+    id: ebay:336907014708 · key: 1ugxlbm
+- no sales yet | $25.5 | 2023 AUSTRALIA BABY PROOF 20 CENT COIN FROM PROOF SET. | ebay | read as: coin 2023 20c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336907016148
+    id: ebay:336907016148 · key: j34fbh
+- no sales yet | $45.5 | 2023 AUSTRALIA BABY PROOF 50 CENT COIN FROM PROOF SET. | ebay | read as: coin 2023 50c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336907025033
+    id: ebay:336907025033 · key: z4h4sm
+- no sales yet | $55.5 | 2023 AUSTRALIA BABY PROOF 50 CENT COIN FROM PROOF SET. | ebay | read as: coin 2023 50c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336907047982
+    id: ebay:336907047982 · key: z4h4sm
+- no sales yet | $85.5 | 2023 AUSTRALIA BABY PROOF 2 DOLLAR COIN FROM PROOF SET. | ebay | read as: coin 2023 $2 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336907078984
+    id: ebay:336907078984 · key: 1q55jhd
+- no sales yet | $164.5 | 2023 Baby Coin Proof Set | ebay | read as: proof_set 2023 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336919197333
+    id: ebay:336919197333 · key: 1n20aoz
+- no sales yet | $189.95 | 2027 Baby Proof Coin Set, RAM - Unique $2, $1, 50c, 20c, 10c, 5c Coins | ebay | read as: proof_set 2027 $2 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366836519215
+    id: ebay:366836519215 · key: m9i8kx
+- no sales yet | $198 | 2023 Australia Baby Proof Coin Set | ebay | read as: proof_set 2023 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377646470818
+    id: ebay:377646470818 · key: f20k7x
+- no sales yet | $12.02 | 2002 5c 5 Cent Proof Coin Australia Ex RAM Koala Baby Set Echidna Capsule | ebay | read as: mint_set 2002 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377674611013
+    id: ebay:377674611013 · key: 1118rnp
+- no sales yet | $16.5 | 2002 20c 20 Cent Proof Coin Australia Ex RAM Koala Baby Set Platypus Capsule | ebay | read as: mint_set 2002 20c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377677239793
+    id: ebay:377677239793 · key: w3almp
+- no sales yet | $189.18 | 2027 Aussie Bubs Proof Six Coin Baby Year Set | ebay | read as: proof_set 2027 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377714448772
+    id: ebay:377714448772 · key: c3hhay
+- no sales yet | $283.39 | Royal Australian Mint 2018 Possum Magic Baby Proof Coin Set 5c-$1 (6 Coins) UNC | ebay | read as: proof_set 2018 $1 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407407185459
+    id: ebay:407407185459 · key: c665vf
+- no sales yet | $53.48 | 2023 Baby COA 50c Coin - Fifty Cent - Ex Year Set proof Australia | ebay | read as: coin 2023 50c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407411254521
+    id: ebay:407411254521 · key: 8b766s
+- no sales yet | $93.76 | Australia 2015 Coat of Arms 50 cent Proof Coin ex baby set | ebay | read as: coin 2015 50c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407411350793
+    id: ebay:407411350793 · key: zzoyrx
+- no sales yet | $160 | Royal Australian Mint 2012 Baby Proof Set - 5c to $2 Australian Proof Coins | ebay | read as: proof_set 2012 $2 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407416058294
+    id: ebay:407416058294 · key: nutsc1
+- no sales yet | $140 | Royal Australian Mint 2014 Baby Proof Set - 5c to $2 Australian Proof Coins | ebay | read as: proof_set 2014 $2 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407416092713
+    id: ebay:407416092713 · key: phci87
+- no sales yet | $141.46 | Royal Australian Mint 2023 Baby Coins Proof Year Set Australian Government | ebay | read as: proof_set 2023 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801018167722
+    id: ebay:801018167722 · key: 12mnwh7
+- no sales yet | $105.02 | Royal Aust Mint 2023 Baby Coins Proof Yr Set Proof Coin Set, No Outter Cover | ebay | read as: proof_set 2023 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/820417431873
+    id: ebay:820417431873 · key: 14k6jdj
+- no sales yet | $251 | 2021 AUSTRALIA BABY PROOF COIN SET - ROYAL AUSTRALIAN MINT ISSUE | ebay | read as: proof_set 2021 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/820439545496
+    id: ebay:820439545496 · key: fh2k08
+- no sales yet | $115.24 | 2005 Australia Baby Proof Set Box Bush Koala | ebay | read as: proof_set 2005 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840123195114
+    id: ebay:840123195114 · key: h2gl0n
+- no sales yet | $326.96 | 2010 Perth Mint Australia Bush Babies Kangaroo Proof Set 1/2oz Silver 0.999 | ebay | read as: proof_set 2010 0.5oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/860147312318
+    id: ebay:860147312318 · key: xnyx7w
+- no sales yet | $117.8 | Perth Mint 2010 Australia Bush Babies Sugar Glider .999 Silver Proof Coin | ebay | read as: coin 2010 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/860147960233
+    id: ebay:860147960233 · key: 9irsph
+- no sales yet | $117.8 | Perth Mint 2011 Australia Bush Babies Koala 1/2oz .999 Silver Proof Coin | ebay | read as: bullion 2011 0.5oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/860147974059
+    id: ebay:860147974059 · key: fuse5w
+- no sales yet | $96.66 | Perth Mint 2011 Australia Bush Babies Dingo 1/2oz .999 Silver Proof Coin | ebay | read as: coin 2011 50c 0.5oz silver proof | AI: coin silver 0.5 (1) 2011 Bush Babies Dingo 1/2oz silver proof coloured | price not confirmed | https://www.ebay.com.au/itm/860147991339
+    id: ebay:860147991339 · key: sut52l · Claude: corrected 2026-12-07
+- no sales yet | $255 | 2015 RAM BABY PROOF 6 COIN SET - ALPHABET SERIES - NEW - FREE EXPRESS POST +SIGN | ebay | read as: proof_set 2015 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900052963953
+    id: ebay:900052963953 · key: gwctk5
+- no sales yet | $104.36 | 2023 Australian 10c Proof Coin - Marionette Lyrebird, Baby Set - PCGS PR70DCAM | ebay | read as: mint_set 2023 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/920125026567
+    id: ebay:920125026567 · key: v6ba5j
+- no sales yet | $567.62 | Collection of five Australian Bush Babies 1/2oz silver proof coins limited editi | ebay | read as: bullion 0.5oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/920165447952
+    id: ebay:920165447952 · key: 1o6svjt
+- no sales yet | $204.28 | 2003 VOLUNTEERS BABY PROOF SET WITH COLOUR $1 AND VOLUNTEERS 20C AND 50C COINS | ebay | read as: proof_set 2003 $1 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940146383272
+    id: ebay:940146383272 · key: unxud6
+- no sales yet | $146.76 | Royal Australian Mint 2022 Baby Coins Proof Year Set Proof Set | ebay | read as: proof_set 2022 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940148280667
+    id: ebay:940148280667 · key: ljucph
+- no sales yet | $177.52 | Royal Australian Mint 2008 Baby Coin Set Magic Pudding Silver Proof | ebay | read as: mint_set 2008 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940152930515
+    id: ebay:940152930515 · key: vl1rts
+- no sales yet | $273.96 | 2012 RAM Six Coin Uncirculated Set - Coloured 50 cent | ebay | read as: mint_set 2012 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/138004010662
+    id: ebay:138004010662 · key: prb32n
+- no sales yet | $110.3 | 1996 Australia $1 Sir Henry Parkes A B C M S Mintmark Set of 5 UNC RAM Folders | ebay | read as: set 1996 $1 S mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/138004984174
+    id: ebay:138004984174 · key: p28qgh
+- 23% over | $37 vs usual $30.16, 2 sales, low | 2002 Year of the Outback 6 coin unc. set RAM | ebay | read as: mint_set 2002 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168909976534
+    id: ebay:168909976534 · key: 12d0adw
+- no sales yet | $30.7 | 2009 International Year of Astronomy 2 coin unc set | ebay | read as: mint_set 2009 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168910035744
+    id: ebay:168910035744 · key: 1xtf4bn
+- no sales yet | $40 | 2012 Australian Wheat Fields of Gold 2 coin unc set | ebay | read as: mint_set 2012 gold unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168910039695
+    id: ebay:168910039695 · key: msfrsg
+- no sales yet | $45 | 2013 Australian Mining 2 coin unc set | ebay | read as: mint_set 2013 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168910043455
+    id: ebay:168910043455 · key: 1xtj20q
+- no sales yet | $35 | 2012 Wheat Sheaf Dollar 4 coin unc privy mark set | ebay | read as: mint_set 2012 SET mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168910053096
+    id: ebay:168910053096 · key: 15w59eu
+- no sales yet | $38 | 2004 Australian uncirculated RAM coin set | ebay | read as: mint_set 2004 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168917766913
+    id: ebay:168917766913 · key: 14hy4fv
+- no sales yet | $33 | 2003 Uncirculated RAM Year Coin Set Australia Volunteers | ebay | read as: mint_set 2003 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168917781783
+    id: ebay:168917781783 · key: 13p4dmq
+- no sales yet | $67.26 | The Wiggles 30 Years 2021 30c Coloured Uncirculated Two-Coin Set RAM | ebay | read as: mint_set 2021 30c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206756679712
+    id: ebay:206756679712 · key: 19ud5w0
+- no sales yet | $142.87 | AUSTRALIA 2008 ONE DOLLAR $1 LAND SERIES SET 6 UNCIRCULATED COINS ON RAM CARD | ebay | read as: set 2008 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227650381103
+    id: ebay:227650381103 · key: 1ak6vsy
+- no sales yet | $56.22 | 1985 Royal Australian Mint 7 Coin Uncirculated Set – Original RAM Packaging | ebay | read as: mint_set 1985 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257888697620
+    id: ebay:257888697620 · key: 9amho3
+- no sales yet | $109 | 2013 Centenary Of Australia Banknotes 3 Coin Uncirculated Set | RAM MINT UNC | ebay | read as: note 2013 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307299040012
+    id: ebay:307299040012 · key: 8lujbr
+- no sales yet | $129 | 2019 Effigies Over Time 6 Coin Uncirculated Year Set | RAM MINT UNC EFFIGY | ebay | read as: mint_set 2019 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307299041941
+    id: ebay:307299041941 · key: 1v5t6a9
+- no sales yet | $149 | SHERWOOD 1972 Australian Decimal Uncirculated 6 Coin Mint Set | RAM UNC | ebay | read as: mint_set 1972 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307299043209
+    id: ebay:307299043209 · key: 3czszm
+- no sales yet | $189 | 2014 Dot and the Kangaroo Baby Mint Set | Ethel C Pedley $1 Dollar Coin UNC RAM | ebay | read as: mint_set 2014 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307299056209
+    id: ebay:307299056209 · key: b65ee3
+- no sales yet | $249 | 1966 Australian Uncirculated Mint Set DOUBLE BAR Round Silver 50 Cent Coin | RAM | ebay | read as: mint_set 1966 50c silver unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307299057205
+    id: ebay:307299057205 · key: e935hn
+- no sales yet | $49 | 2006 Royal Australian Mint 8 Coin Uncirculated Mint Set Decimal Anniversary RAM | ebay | read as: mint_set 2006 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307299057486
+    id: ebay:307299057486 · key: y9g97l
+- no sales yet | $99 | 1971 Royal Australian Mint 6 Coin Uncirculated Mint Set #3 | RED WALLET RAM UNC | ebay | read as: mint_set 1971 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307299057675
+    id: ebay:307299057675 · key: 1mx68sq
+- no sales yet | $29 | 1993 $1 One Dollar Landcare Mintmark C,S,M Uncirculated Coin Set | RAM MINT | ebay | read as: mint_set 1993 $1 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307322221395
+    id: ebay:307322221395 · key: 1otv8a0
+- no sales yet | $109 | 2019 Queen Elizabeth II NEW Portrait JODY CLARK Year Set FIRST YEAR OF ISSUE RAM | ebay | read as: mint_set 2019 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307322517851
+    id: ebay:307322517851 · key: 1hcb9td
+- no sales yet | $61.91 | 2024 Australian Unc Coin Set His Majesty King Charles III RAM 5,1020,50c $1 $2 | ebay | read as: mint_set 2024 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327495071216
+    id: ebay:327495071216 · key: 1l1kqou
+- no sales yet | $77.86 | 2024 Australian Uncirculated 6 Coin Set RAM Baby Coins 5c 10c 20c 50c $1 $2 | ebay | read as: mint_set 2024 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327495084142
+    id: ebay:327495084142 · key: 5slfs9
+- no sales yet | $43.89 | 2026 $1 - 60th Anniv of Decimal Currency "Making Change" set 5 cards ... RAM | ebay | read as: set 2026 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327500974994
+    id: ebay:327500974994 · key: ba2ja7
+- 51% over | $48.25 vs usual $31.9, 2 sales, low | 1978 Proof Year Coin Set - Royal Australian Mint RAM Date Set New Uncirculated | ebay | read as: proof_set 1978 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366872228872
+    id: ebay:366872228872 · key: 1h4mvxj
+- no sales yet | $90 | ✅ PRE SALE ✅2027 Six-Coin Uncirculated Year Set - RAM | ebay | read as: mint_set 2027 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366877045963
+    id: ebay:366877045963 · key: 19110ep
+- no sales yet | $90 | ✅ PRE SALE ✅2027 Six-Coin Uncirculated Year Set - RAM | ebay | read as: mint_set 2027 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366877062028
+    id: ebay:366877062028 · key: 19110ep
+- no sales yet | $146.76 | RAM 2019 Centenary Great Air Race England to Australia $1 8 Coin Set UNC | ebay | read as: set 2019 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377713418198
+    id: ebay:377713418198 · key: 1xnbku
+- no sales yet | $80.28 | 2027 RAM Aussie Bubs Uncirculated Six-Coin Baby Year Set | ebay | read as: mint_set 2027 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377714456402
+    id: ebay:377714456402 · key: 1yx2y0g
+- no sales yet | $230 | 2014 Six Coin Uncirculated Year Mint Set, Special Edition $1. RAM. *0000121S7 | ebay | read as: mint_set 2014 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407415829945
+    id: ebay:407415829945 · key: snu5vz
+- no sales yet | $64.08 | 2024 CHANGE OF MONARCH UNCIRCULATED 6 COIN SET RAM BOXED | ebay | read as: mint_set 2024 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407428607742
+    id: ebay:407428607742 · key: 1ignh42
+- no sales yet | $32.81 | 2022 RAM Dinosaurs Down Under $1 Uncirculated 4 Coin Mintmark Privy Set | ebay | read as: set 2022 $1 SET mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407429891472
+    id: ebay:407429891472 · key: g4b50d
+- no sales yet | $59.31 | 2024 Australian Uncirculated 6-Coin Set His Majesty King Charles III RAM 5c - $2 | ebay | read as: mint_set 2024 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801009942603
+    id: ebay:801009942603 · key: m3quk4
+- no sales yet | $72.51 | 2024 Australian Uncirculated RAM 6-Coin Set - Baby Coins 5c 10c 20c 50c $1 $2 | ebay | read as: mint_set 2024 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801009971915
+    id: ebay:801009971915 · key: 1j146d
+- 28% over | $38.25 vs usual $30, 2 sales, low | 2020 $1 Lunar Year of the Rat 2 Coin Uncirculated Set Royal Australian Mint RAM | ebay | read as: mint_set 2020 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/820454892111
+    id: ebay:820454892111 · key: 19sp075
+- no sales yet | $30.16 | 2025 Wallabies & Wallaroos $2 Coloured Coin Set – RAM Uncirculated 2 Coin Set | ebay | read as: mint_set 2025 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/820473468851
+    id: ebay:820473468851 · key: 1fc0l0h
+- no sales yet | $74.6 | 2022 Uncirculated RAM mint Baby Year Coins Set | ebay | read as: mint_set 2022 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840199270714
+    id: ebay:840199270714 · key: p7d5fz
+- no sales yet | $51.36 | 2020 RAM Camels of the Goldfields Eureka $1 Four Coin Set | ebay | read as: set 2020 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840205382130
+    id: ebay:840205382130 · key: kq3m5i
+- no sales yet | $48.18 | 2021 RAM $1 Heroes of the Sky RAAF Centenary Len Waters 4-Coin Set C B M S UNC | ebay | read as: set 2021 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840208508164
+    id: ebay:840208508164 · key: 15tst15
+- no sales yet | $72.56 | 2020 RAM 50c Banjo Paterson Treasured Australian Poetry 3-Coin Uncirculated Set | ebay | read as: mint_set 2020 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840210470666
+    id: ebay:840210470666 · key: wbfd95
+- no sales yet | $156.9 | Australia 2019 Coin Set Uncirculated RAM Folder LIMITED ISSUE | ebay | read as: set 2019 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840215769793
+    id: ebay:840215769793 · key: zspfgy
+- no sales yet | $29.95 | 1999 $1 Dollar The Last Anzacs + Year Of Older Persons Dual Coin Set | RAM MINT | ebay | read as: set 1999 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840215860701
+    id: ebay:840215860701 · key: 1mqiyaf
+- no sales yet | $46.06 | 2020 Australian Olympic Team $2 Coloured 5 Coin Collection Set RAM Surfing Roo | ebay | read as: set 2020 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840216255527
+    id: ebay:840216255527 · key: th1hpm
+- no sales yet | $81.85 | ✅ PRE ORDER ✅2027 Six-Coin Uncirculated Year Set- RAM | ebay | read as: mint_set 2027 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/860227325616
+    id: ebay:860227325616 · key: 11jmebs
+- no sales yet | $81.85 | ✅ PRE ORDER ✅2027 Six-Coin Uncirculated Year Set- RAM | ebay | read as: mint_set 2027 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/860227335249
+    id: ebay:860227335249 · key: 11jmebs
+- no sales yet | $98.44 | 2023 AFL $1 Coin RAM Mint Set With 2 Colour Coins Inc Folder&Tube | ebay | read as: mint_set 2023 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940150866596
+    id: ebay:940150866596 · key: 1kx2i9b
+- no sales yet | $68.25 | 2023 100 Years Of Vegemite 6 Coin Mint RAM Set Includes Colour $1 Uncirculated | ebay | read as: mint_set 2023 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940150867304
+    id: ebay:940150867304 · key: guujwo
+- no sales yet | $24.95 | 18 Australian Coins Lot 5c 10c 20c 50c Commemorative 1966-2011 FREE POSTAGE | ebay | read as: coin 2011 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117354462002
+    id: ebay:117354462002 · key: 1em0158
+- no sales yet | $12.75 | 1966 5c Five Cent Australian Coin Vintage Rare First Year Issue *Circulated* | ebay | read as: coin 1966 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/136246322872
+    id: ebay:136246322872 · key: 1rvmhny
+- 269% over | $36 vs usual $9.75, 4 sales, medium | AUSTRALIAN 5 CENT COIN - 5c - NICE CONDITION - VINTAGE 1966 1969 1972 | ebay | read as: coin 1972 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/157548251815
+    id: ebay:157548251815 · key: 29017a
+- no sales yet | $8 | 1966 5c Almost Uncirculated 5 Five Cent Coin Australian Decimal aUNC | ebay | read as: coin 1966 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/167670790646
+    id: ebay:167670790646 · key: 1sp4g0s
+- no sales yet | $10.59 | 1966 - 5c Coin - "London Minted" | ebay | read as: coin 1966 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168446522778
+    id: ebay:168446522778 · key: fq0dgb
+- no sales yet | $555.9 | 1966 5c 5 Cent Coin RAM Roll - Head / Tail - 40 Coins | ebay | read as: roll 1966 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206467515986
+    id: ebay:206467515986 · key: 1336znv
+- no sales yet | $3 | 10 x 1966 Canberra 5c.Average Circulated.5 cent coins(LotE122510204558) | ebay | read as: coin 1966 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227455752702
+    id: ebay:227455752702 · key: 1y1omsc
+- no sales yet | $59.95 | 1966 5c.London Mint.Die Clash Error. Uncirculated.5 cent coin(Lot1E821p) | ebay | read as: coin 1966 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227464304802
+    id: ebay:227464304802 · key: 1dlu3m8
+- no sales yet | $7 | one 1966 uncirculated 5c coin from R.A.M. roll | ebay | read as: roll 1966 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237239674197
+    id: ebay:237239674197 · key: 15y4z5o
+- no sales yet | $55.92 | Australia 2016 5c Decimal Coin - Changeover 50 Years 1966–2016 Card Holder | ebay | read as: coin 2016 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267832630713
+    id: ebay:267832630713 · key: 1tbulq
+- no sales yet | $39.95 | 1966-2021 5c.Circulated Set.Incl 1972.54x5 cent coins(LotE722p) | ebay | read as: set 1966 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267866299726
+    id: ebay:267866299726 · key: 6jtfi0
+- no sales yet | $51 | 10 Rolls X 5c UNOPENED COIN ROLL 1966~2025 Random Selection 40 Coins Each Roll | ebay | read as: roll 1966 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/277099525754
+    id: ebay:277099525754 · key: 57o560
+- no sales yet | $50.5 | 10 Rolls X 5c UNOPENED COIN ROLL 1966~2024 Random Selection 40 Coins Each Roll | ebay | read as: roll 1966 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/277101657310
+    id: ebay:277101657310 · key: stn5fj
+- no sales yet | $167.96 | 1966 Australian 5 Cent Proof Coin QEII Stunning Coin Decimal 5c Piece | ebay | read as: coin 1966 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/277153469652
+    id: ebay:277153469652 · key: w42uj9
+- no sales yet | $28.9 | 1966 Uncirculated Australian 5 Cent Coin - Australia Decimal 5c Piece | ebay | read as: coin 1966 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/277217403566
+    id: ebay:277217403566 · key: 1f8wbu0
+- no sales yet | $3.3 | 1974 AUSTRALIAN 5 CENT COIN - 5c - Circulated CONDITION. Refer To Photos | ebay | read as: coin 1974 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/277301968736
+    id: ebay:277301968736 · key: gyngv5
+- no sales yet | $3.3 | 1976 AUSTRALIAN 5 CENT COIN - 5c - NICE CONDITION - Refer To Photos | ebay | read as: coin 1976 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/277301974520
+    id: ebay:277301974520 · key: 1mgsvn3
+- no sales yet | $3.3 | 1977 AUSTRALIAN 5 CENT COIN - 5c - NICE CONDITION - VINTAGE Free Post | ebay | read as: coin 1977 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/277301976893
+    id: ebay:277301976893 · key: 18oux40
+- no sales yet | $3.6 | 1979 AUSTRALIAN 5 CENT COIN - 5c - NICE CONDITION - Refer To Photos | ebay | read as: coin 1979 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/277301980194
+    id: ebay:277301980194 · key: 1y8nfu0
 
-## Last 3 days by source (241 steps)
-- 34 shops: every step worked, 16384 kept
+## Last 3 days by source (260 steps)
+- 34 shops: every step worked, 18942 kept
 - claude: 0/11 worked, 0 kept
     5× removed by Claude's check: Tuvalu issue, not Australian
     1× removed by Claude's check: shop category page, not a listing
     1× removed by Claude's check: shop news page, not a listing
-- ebay_sold_sweep: 74/80 worked, 8667 kept
-    6× eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-- ebay_active: 70/73 worked, 2774 kept
+- ebay_sold_sweep: 76/83 worked, 9033 kept
+    7× eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+- ebay_active: 83/86 worked, 3425 kept
     2× Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
     1× Error: eBay keeps sending its error page (it limits how fast one visitor can search) – pausing eBay for 30 minutes, until <time>
 - lloyds: 1/1 worked, 0 kept
@@ -694,6 +706,25 @@ ebay_sold_sweep: 4/4 worked, 704 kept
 - collection: 1/1 worked, 0 kept
 
 ## Log, newest first (last 150 steps)
+2026-12-13T12:17:28Z | ebay_active | pnc coin cover | 59
+2026-12-13T12:17:15Z | ebay_active | silver proof set australia | 59
+2026-12-13T12:17:05Z | shop | Tasmanian Numismatics | 2552
+2026-12-13T12:17:02Z | ebay_active | baby mint set | 61
+2026-12-13T12:16:43Z | ebay_active | baby proof set | 57
+2026-12-13T12:16:28Z | ebay_active | ram uncirculated set | 64
+2026-12-13T12:16:14Z | ebay_active | 1966 5c | 58
+2026-12-13T12:16:01Z | ebay_active | 1986 5c | 26
+2026-12-13T12:15:47Z | ebay_active | 1985 5c | 35
+2026-12-13T12:15:35Z | ebay_active | 2023 5c | 64
+2026-12-13T12:15:21Z | ebay_active | 2026 2c | 66
+2026-12-13T12:15:10Z | ebay_active | 2016 2c | 3
+2026-12-13T12:14:57Z | ebay_active | 2006 2c | 35
+2026-12-13T12:14:44Z | ebay_active | 1983 2c | 64
+2026-12-13T12:14:26Z | ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 29 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+2026-12-13T12:13:30Z | ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 28 | 183 | 227 on the page, 177 new, 1 matched a catalogue coin
+2026-12-13T12:12:37Z | shop | Guy Stuff | 6
+2026-12-13T12:12:37Z | shop | Prospect Stamps & Coins | 0
+2026-12-13T12:12:37Z | ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 27 | 183 | 233 on the page, 178 new, 1 matched a catalogue coin
 2026-12-13T11:19:15Z | ebay_active | 1982 2c | 64
 2026-12-13T11:19:11Z | shop | The Purple Penny | 489
 2026-12-13T11:19:00Z | ebay_active | 1980 2c | 62
@@ -825,22 +856,3 @@ ebay_sold_sweep: 4/4 worked, 704 kept
 2026-12-12T21:15:06Z | ebay_sold_sweep | Australian decimal coins $100–$250 · page 1 | 58 | 60 on the page, 0 new, 9 matched a catalogue coin
 2026-12-12T21:14:11Z | ebay_sold_sweep | Australian decimal coins $50–$100 · page 2 | 58 | 60 on the page, 2 new, 9 matched a catalogue coin · eBay repeated the last page (end of results)
 2026-12-12T21:13:20Z | shop | Guy Stuff | 6
-2026-12-12T21:13:20Z | shop | I.S. Wright | 0
-2026-12-12T21:13:20Z | ebay_sold_sweep | Australian decimal coins $50–$100 · page 1 | 58 | 60 on the page, 6 new, 8 matched a catalogue coin
-2026-12-12T20:18:32Z | claude | Sterling & Currency ∣ Categories In Our Online Store ∣ Perth Rare Coin Dealer | -1 | removed by Claude's check: shop category page, not a listing
-2026-12-12T20:18:32Z | claude | Rare Coin and Banknote News + Research ∣ Sterling & Currency | -1 | removed by Claude's check: shop news page, not a listing
-2026-12-12T20:18:32Z | claude | ✨1972 US LM 1 C Coin - Multi Error - DDO, DDR, Off-Center Strike - 3.1g Copper | -1 | removed by Claude's check: US issue, not Australian
-2026-12-12T20:18:32Z | claude | 3 x 1972, 1974 Salvador Coins 1c, 2c, 3c WORN CIRC DIRTY Space Fillers Only! | -1 | removed by Claude's check: El Salvador issue, not Australian
-2026-12-12T20:18:32Z | claude | 5x COINS PILIPINAS 1972, 80, 82, 2011 10 Piso Jose Rizal #1c | -1 | removed by Claude's check: Philippines issue, not Australian
-2026-12-12T20:15:58Z | ebay_active | australian mint set | 59
-2026-12-12T20:15:55Z | shop | KJC Bullion | 0
-2026-12-12T20:15:44Z | ebay_active | australian proof set | 61
-2026-12-12T20:15:32Z | ebay_active | 2014 1c | 59
-2026-12-12T20:15:18Z | ebay_active | 2013 1c | 3
-2026-12-12T20:14:59Z | ebay_active | 2012 1c | 4
-2026-12-12T20:14:41Z | ebay_active | 2011 1c | 11
-2026-12-12T20:14:19Z | ebay_active | 2010 1c | 3
-2026-12-12T20:13:46Z | ebay_active | 2006 1c | 25
-2026-12-12T20:12:16Z | ebay_active | 1983 1c | 56
-2026-12-12T20:12:06Z | ebay_active | 1982 1c | 55
-2026-12-12T20:11:52Z | ebay_sold_sweep | Australian decimal coins $50–$100 · page 1 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
