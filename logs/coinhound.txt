@@ -1,20 +1,21 @@
 # Coin Hound 2.70 refresh report
-Written 2026-12-13T17:20:12Z (14 Dec, 4:20 am Sydney) · refresh slice started 2026-12-13T17:12:32Z, took 461 s
-Totals: {"ebay_sold_sweep":1047,"shops":161,"ebay_active":178,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":1,"claude_removed":0,"alerts":7}
-Time taken (seconds): searching 438 · pricing 3 · reading pages 2 · checks and alerts 17
-Stored: 14433 live · 10102 sold
+Written 2026-12-13T18:19:47Z (14 Dec, 5:19 am Sydney) · refresh slice started 2026-12-13T18:11:47Z, took 481 s
+Totals: {"ebay_sold_sweep":1070,"shops":8,"ebay_active":123,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":0,"claude_removed":0,"alerts":3}
+Time taken (seconds): searching 461 · pricing 2 · reading pages 2 · checks and alerts 15
+Last problem: ebay_active (1993 5c): Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+Stored: 14535 live · 10991 sold
 Sources on: ebay_sold, ebay_active, ebay_auctions, cashconverters, shops, auction_houses, lloyds
 eBay: not paused
 eBay developer keys: none (reading eBay's pages)
 Quick checks: every 30 min · last none yet
-Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 18 of 20 searches done, 2 left · 99 pages read · 15,318 sales found, 9,216 new, 680 matched a catalogue coin · last error 2026-12-13T12:14:26Z: Coins, notes & bullion “australian banknote” · page 29: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 18 of 20 searches done, 2 left · 104 pages read · 16,388 sales found, 10,111 new, 683 matched a catalogue coin · last error 2026-12-13T12:14:26Z: Coins, notes & bullion “australian banknote” · page 29: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
 Linked collection: 1956 wanted, 695 owned, catalogue 3695
 Sold prices shared with the collection app: 416 coins, 857 matched sales (138 coins with a confident price), last checked 2026-12-13T14:20:49.185Z
 eBay sales from the collection app: 1041 sales in its file (saved 2026-11-23T06:01:05.000Z), 1022 added
-Claude's checks: last applied 2026-12-13T17:20:00Z (file from 2026-12-12T19:40:22Z) – 1 applied, 0 removed, 0 corrected, 1 verified
+Claude's checks: last applied 2026-12-13T18:19:37Z (file from 2026-12-12T19:40:22Z) – 0 applied, 0 removed, 0 corrected, 0 verified
 
 ## Sold sweep
-Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 18 of 20 searches done, 2 left · 99 pages read · 15,318 sales found, 9,216 new, 680 matched a catalogue coin · last error 2026-12-13T12:14:26Z: Coins, notes & bullion “australian banknote” · page 29: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 18 of 20 searches done, 2 left · 104 pages read · 16,388 sales found, 10,111 new, 683 matched a catalogue coin · last error 2026-12-13T12:14:26Z: Coins, notes & bullion “australian banknote” · page 29: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
 Fast backfill (charging and on Wi-Fi, app open): not running · last 2026-12-12T21:31:07Z · stopped: conditions · 1 pages this session
 Sales matched to catalogue coins (all sold prices, last 365 days): 416 of 2651 catalogue coins have matched sales (857 sales); 96 have 3 or more, 138 a confident price
 - Australian decimal coins $0–$0.50: ? results · 2 pages · 132 sales, 65 new, 16 matched (12%) · eBay repeated the last page (end of results) · newest sale 2026-12-12
@@ -35,14 +36,17 @@ Sales matched to catalogue coins (all sold prices, last 365 days): 416 of 2651 c
 - Mint & proof sets “australian”: ? results · 14 pages · 1733 sales, 570 new, 270 matched (16%) · eBay repeated the last page (end of results) · newest sale 2026-12-13
 - Coins, notes & bullion “australian banknote”: ? results · 40 pages · 8483 sales, 6573 new, 26 matched (0%) · eBay repeated the last page (end of results) · newest sale 2026-12-13
 - Coins, notes & bullion “australia note polymer”: 899 results · 5 pages · 974 sales, 103 new, 0 matched (0%) · every page read · newest sale 2026-12-13
-- Coins, notes & bullion “perth mint”: ? results · 7 pages · 1477 sales, 1228 new, 15 matched (1%) · next page 8 · newest sale 2026-12-14
+- Coins, notes & bullion “perth mint”: ? results · 12 pages · 2547 sales, 2123 new, 18 matched (1%) · next page 13 · newest sale 2026-12-14
 - Coins, notes & bullion “australian bullion”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
 Categories eBay offered on these pages: Jo-Anne's Australian Stampshop (23851)
 
-## This refresh: 13 steps, 0 with problems
-ebay_active: 3/3 worked, 178 kept
-shops: 5/5 worked, 161 kept
-ebay_sold_sweep: 5/5 worked, 923 kept
+## This refresh: 11 steps, 1 with problems
+ebay_active: 2/3 worked, 123 kept
+shops: 3/3 worked, 8 kept
+ebay_sold_sweep: 5/5 worked, 930 kept
+
+### Problems this refresh
+- ebay_active | 1993 5c | Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
 
 ## Shops: 53 on · 30 working · 4 read but nothing found · 0 no online shop · 0 failing · 0 website gone · 19 not read yet
 - Edlins (edlins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages (15 pages) · read 15 pages but found no priced products
@@ -58,7 +62,7 @@ ebay_sold_sweep: 5/5 worked, 923 kept
       page: /?page_id=686 32703ch · h1 “Contact Information” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 menu-item-623×1 menu-item-home×1 · last tried 2026-12-12T15:47:07Z · last worked 2026-12-12T15:47:07Z
 - Cockatoo Coins (cockatoocoins.com.au): not read yet
 - Coins Australia (coinsaustralia.com.au): ok – 0 kept of 1 found, read through its site map, page by page (2 pages) · 1 priced products found, none kept (not Australian coins, or filtered out) · moved to https://www.coinsaustralia.com.au · last tried 2026-12-13T04:17:10Z · last worked 2026-12-13T04:17:10Z
-- Guy Stuff (guystuff.com.au): ok – 5 kept of 48 found, read through browsing its pages in the hidden browser (3 pages) · read in the hidden browser · last tried 2026-12-13T17:13:38Z · last worked 2026-12-13T17:13:38Z
+- Guy Stuff (guystuff.com.au): ok – 6 kept of 72 found, read through browsing its pages in the hidden browser (4 pages) · read in the hidden browser · last tried 2026-12-13T18:13:05Z · last worked 2026-12-13T18:13:05Z
 - Heritage Numismatics (heritagenumismatics.com.au): ok – 25 kept of 55 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · last tried 2026-12-13T04:16:48Z · last worked 2026-12-13T04:16:48Z
 - I.S. Wright (iswright.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages in the hidden browser (3 pages) · read 3 pages but found no priced products · moved to https://www.iswright.com.au · read in the hidden browser
       page: / 17447ch · h1 “” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0
@@ -73,17 +77,17 @@ ebay_sold_sweep: 5/5 worked, 923 kept
       page: /?s=coin&post_type=product: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-12-12T23:59:25Z · last worked 2026-12-12T23:59:25Z
 - Newcastle Coins (newcastlecoins.com.au): ok – 243 kept of 252 found, read through browsing its pages (40 pages) · last tried 2026-12-13T00:18:03Z · last worked 2026-12-13T00:18:03Z
 - Online Coins & Collectables (onlinecoinsandcollectables.com.au): ok – 364 kept of 4441 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · moved to https://www.onlinecoinsandcollectables.com.au · last tried 2026-12-13T08:01:35Z · last worked 2026-12-13T08:01:35Z
-- Prospect Stamps & Coins (prospectstampsandcoins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages in the hidden browser (4 pages) · read 4 pages but found no priced products · read in the hidden browser
-      page: / 286110ch · h1 “Categories” · $ amounts 44 · price elements 154 · buy buttons 0 · cards read 0 · classes ty-menu__item×138 ty-menu__item-link×138 cm-menu-item-responsive×136 ty-menu__submenu-item-header×128 ty-menu__item-link--vertical×128 ty-price-num×52
-      page: /top-menu/help/product-limits.html 71993ch · h1 “Product Limits” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
-      page: /top-menu/shop-location.html 71129ch · h1 “Shop Location” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
-      page: /index.php?dispatch=product_features.compare 69120ch · h1 “Compare” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-cs-controller-product_features×27 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8
-      page: /index.php?dispatch=auth.login_form&return_url=index.php%3Fdispatch%3Dproduct_features.compare: hidden browser: this refresh's pages are used up – more next refresh
+- Prospect Stamps & Coins (prospectstampsandcoins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages in the hidden browser (3 pages) · read 3 pages but found no priced products · read in the hidden browser
+      page: / 286934ch · h1 “Categories” · $ amounts 44 · price elements 154 · buy buttons 0 · cards read 0 · classes ty-menu__item×138 ty-menu__item-link×138 cm-menu-item-responsive×136 ty-menu__submenu-item-header×128 ty-menu__item-link--vertical×128 ty-price-num×52
+      page: /top-menu/help/product-limits.html 71883ch · h1 “Product Limits” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
+      page: /top-menu/shop-location.html 71019ch · h1 “Shop Location” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
+      page: /index.php?dispatch=product_features.compare: hidden browser: this refresh's pages are used up – more next refresh
       page: /coin-accessories-and-catalogues/album-and-binder-pages/renniks-premier-australia-two-dollar-2-coin-album.html: hidden browser: this refresh's pages are used up – more next refresh
       page: /stamp-accessories-and-catalogues/stamp-catalogues/renniks-stamps-of-australia-18th-edition-the-stamp-collector-reference-stamp-catalogue.html: hidden browser: this refresh's pages are used up – more next refresh
       page: /the-perth-mint/2012-products/: hidden browser: this refresh's pages are used up – more next refresh
       page: /coin-accessories-and-catalogues/: hidden browser: this refresh's pages are used up – more next refresh
-      page: /coin-accessories-and-catalogues/australian-coin-size-guide/: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-12-13T17:13:45Z · last worked 2026-12-13T17:13:45Z
+      page: /coin-accessories-and-catalogues/australian-coin-size-guide/: hidden browser: this refresh's pages are used up – more next refresh
+      page: /coin-accessories-and-catalogues/album-and-binder-pages/: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-12-13T18:12:50Z · last worked 2026-12-13T18:12:50Z
 - Sydney Coins & Jewellery (sydneycoins.com.au): ok – 121 kept of 157 found, read through its Shopify product feed · last tried 2026-12-13T04:16:59Z · last worked 2026-12-13T04:16:59Z
 - Town Hall Coins (townhallcoins.com): ok – 1754 kept of 2354 found, read through its Shopify product feed · last tried 2026-12-13T08:10:00Z · last worked 2026-12-13T08:10:00Z
 - Wynyard Coin Centre (wynyardcoins.com.au): ok – 2036 kept of 4613 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 5 left out until their page is read · last tried 2026-12-13T09:20:09Z · last worked 2026-12-13T09:20:09Z
@@ -109,7 +113,7 @@ ebay_sold_sweep: 5/5 worked, 923 kept
 - Royal Australian Mint eShop (eshop.ramint.gov.au): not read yet
 - Coinworks (coinworks.com.au): ok – 0 kept of 1 found, read through its site map, page by page (46 pages) · 1 priced products found, none kept (not Australian coins, or filtered out) · last tried 2026-12-12T22:15:49Z · last worked 2026-12-12T22:15:49Z
 - Drake Sterling Numismatics (www.drakesterling.com): not read yet
-- Sterling & Currency (www.sterlingcurrency.com.au): ok – 15 kept of 30 found, read through its site map, page by page (30 pages) · last tried 2026-12-12T17:47:43Z · last worked 2026-12-12T17:47:43Z
+- Sterling & Currency (www.sterlingcurrency.com.au): ok – 2 kept of 9 found, read through its site map, page by page (9 pages) · last tried 2026-12-13T18:16:56Z · last worked 2026-12-13T18:16:56Z
 - Vintage Coins & Banknotes (vintagecoinsandbanknotes.com.au): ok – 23 kept of 613 found, read through its Shopify product feed · moved to https://www.vintagecoinsandnotes.com.au · last tried 2026-12-13T17:17:06Z · last worked 2026-12-13T17:17:06Z
 - Coins & Collectables Victoria (coinsandcollectables.com.au): ok – 93 kept of 261 found, read through its Shopify product feed · 1 stand-in price replaced from the product page · moved to https://collectablesemporium.au · last tried 2026-12-13T17:17:18Z · last worked 2026-12-13T17:17:18Z
 - Imperial Numismatics (imperialnumismatics.com.au): ok – 40 kept of 511 found, read through its WooCommerce product feed · last tried 2026-12-13T17:17:51Z · last worked 2026-12-13T17:17:51Z
@@ -167,8 +171,14 @@ ebay_sold_sweep: 5/5 worked, 923 kept
 - 9% under | $15 vs usual $16.42, 9 sales, high | 1984 $1 Proof Coin -First Dollar Coin | shop:The Purple Penny | read as: coin 1984 $1 proof | AI: not read | price not confirmed | https://www.thepurplepenny.com/product/1984-one-dollar-proof-coin/
     id: shop:thepurplepenny.com:6184 · key: f6mz1y
     description read: Issued for the release of the dollar coin in 1984 are these single proof dollars in an attractive case. Category: $1 Coins, Proof Singles and Sets.
+- 9% under | $2454.64 vs usual $2683.5, 3 sales, low | 1KG Perth Mint Silver Cast Bar | shop:Bullion Money | read as: bar 32.1507oz silver | AI: bar silver 32.1507 (1) Perth Mint 1kg silver cast bar | page/description: {"metal":"silver","metal_by":"label"} | price not confirmed | https://bullionmoney.com.au/product/1kg-perth-mint-silver-bar/
+    id: shop:bullionmoney.com.au:291 · key: z2rnzd · Claude: verified 2026-12-01
+    description read: The 1kg Perth Mint Silver Cast Bar contains 1 kilogram of 99.9% pure silver and is produced by Australia’s internationally recognised Perth Mint. Featuring a classic cast finish, it is a trusted choice for long-term silver investors.. The 1kg Perth Mint Silver Cast Bar is a premium investment-grade bullion bar containing 1 kilogram of 99.99% pure silver. Each bar is individually cast and stamped with The Perth Mint’s Swan logo, together with its weight and 99.99% purity. Natural variations in finish, texture and appearance are characteristic of cast bullion bars and reflect the traditional manufacturing process.. As an LBMA-accredited refiner, Perth Mint silver bars are trusted by investors 
 - 8% under | $127.8 vs usual $139.45, 4 sales, medium | 2006 RAM 40 Years of Decimal Currency 8 Coin Proof Set - Free Post! | ebay | read as: proof_set 2006 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327496094796
     id: ebay:327496094796 · key: g6004f
+- 8% under | $2468.23 vs usual $2683.5, 3 sales, low | Perth Mint:  Silver Bullion Cast Bar-1kg | shop:Great Southland Bullion | read as: bar 32.1507oz silver | AI: bar silver 32.1507 (1) Perth Mint 1kg silver cast bar | page/description: {"metal":"silver","metal_by":"purity","weight_oz":32.1507} | price not confirmed | https://greatsouthlandbullion.au/product/the-perth-mint-1-kilo-silver-cast-bar/
+    id: shop:greatsouthlandbullion.com.au:4684 · key: 1sm1nrd · Claude: verified 2026-11-30
+    description read: Perth Mint: Silver Bullion Cast Bar-1kg. 99.99% pure silver. Category: Silver Bullion Bars.
 - 8% under | $29.5 vs usual $32, 2 sales, low | Australia 2026 The Last Post $2 C Mintmark Coloured Uncirculated Coin on Card | shop:Tasmanian Numismatics | read as: coin 2026 $2 C mintmark unc | AI: coin base  (1) 2026 $2 Last Post coloured C mintmark AlBr unc on card | page/description: {"metal":null,"metal_by":"label","finish":"unc","year":2026,"denom":"$2","mintmark":"C"} | price confirmed | https://tasmaniannumismatics.com.au/product/australia-2026-the-last-post-2-c-mintmark-coloured-uncirculated-coin-on-card/
     id: shop:tasmaniannumismatics.com.au:83363 · key: 1szf0ht · Claude: verified 2026-12-12
     description read: Material: AlBr. Mintmark: C. Face Value: $2. Year: 2026. Type: Coloured, Uncirculated. New Release – A Meaningful Collectable Honouring Australia's Heroes *Limit 2pp The Australia The Last Post 2026 $2 C Mintmark Colour Uncirculated Coin combines a powerful remembrance theme with an official Royal Australian Mint release, making it a standout collectable coin for Australian collectors Featuring a stunning coloured design and desirable Canberra Mintmark, this limited-edition issue offers lasting appeal for both collectors and gift buyers. Exclusive Highlights Official Royal Australian Mint release Popular Canberra "C" Mintmark Striking full-colour commemorative design Premium Uncirculated fin
@@ -178,12 +188,6 @@ ebay_sold_sweep: 5/5 worked, 923 kept
 - 6% under | $30 vs usual $32, 2 sales, low | 2026 $2 The Last Post C Mintmark Coloured Unc Card | shop:Coins & Collectables Victoria | read as: coin 2026 $2 C mintmark unc | AI: coin base  (1) 2026 $2 Last Post coloured C mintmark unc | price not confirmed | https://collectablesemporium.au/products/2026-2-the-last-post-c-mintmark-coloured-unc-card
     id: shop:coinsandcollectables.com.au:68006469370101 · key: fs96m4 · Claude: verified 2026-11-30
     description read: This striking $2 coloured coin commemorates the Last Post, and the Australian soldiers who have made the ultimate sacrifice in service of their country.
-- 6% under | $2454.64 vs usual $2600.3, 2 sales, low | 1KG Perth Mint Silver Cast Bar | shop:Bullion Money | read as: bar 32.1507oz silver | AI: bar silver 32.1507 (1) Perth Mint 1kg silver cast bar | page/description: {"metal":"silver","metal_by":"label"} | price not confirmed | https://bullionmoney.com.au/product/1kg-perth-mint-silver-bar/
-    id: shop:bullionmoney.com.au:291 · key: z2rnzd · Claude: verified 2026-12-01
-    description read: The 1kg Perth Mint Silver Cast Bar contains 1 kilogram of 99.9% pure silver and is produced by Australia’s internationally recognised Perth Mint. Featuring a classic cast finish, it is a trusted choice for long-term silver investors.. The 1kg Perth Mint Silver Cast Bar is a premium investment-grade bullion bar containing 1 kilogram of 99.99% pure silver. Each bar is individually cast and stamped with The Perth Mint’s Swan logo, together with its weight and 99.99% purity. Natural variations in finish, texture and appearance are characteristic of cast bullion bars and reflect the traditional manufacturing process.. As an LBMA-accredited refiner, Perth Mint silver bars are trusted by investors 
-- 5% under | $2468.23 vs usual $2600.3, 2 sales, low | Perth Mint:  Silver Bullion Cast Bar-1kg | shop:Great Southland Bullion | read as: bar 32.1507oz silver | AI: bar silver 32.1507 (1) Perth Mint 1kg silver cast bar | page/description: {"metal":"silver","metal_by":"purity","weight_oz":32.1507} | price not confirmed | https://greatsouthlandbullion.au/product/the-perth-mint-1-kilo-silver-cast-bar/
-    id: shop:greatsouthlandbullion.com.au:4684 · key: 1sm1nrd · Claude: verified 2026-11-30
-    description read: Perth Mint: Silver Bullion Cast Bar-1kg. 99.99% pure silver. Category: Silver Bullion Bars.
 - 4% under | $70 vs usual $73.06, 2 sales, low | Royal Australian Mint 1977 Queen Elizabeth II Silver Jubilee Proof Coin Set | ebay | read as: proof_set 1977 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237240913012
     id: ebay:237240913012 · key: 1ers8ge
 - 3% under | $17.5 vs usual $17.95, 3 sales, low | 50c 2023 Sydney Opera House 50th Anniversary - Al/Bronze UNC | shop:Wynyard Coin Centre | read as: coin 2023 50c unc | AI: coin base  (1) 2023 50c Sydney Opera House 50th Al-Br unc | price not confirmed | https://wynyardcoins.com.au/products/50c-2023-sydney-opera-house-50th-anniversary-unc
@@ -193,6 +197,212 @@ ebay_sold_sweep: 5/5 worked, 923 kept
 ## Needs checking: 0 listings held back as too cheap to be real
 
 ## 250 most recent listings (newest first)
+- no sales yet | $250 | 1988 2 Dollar RAM Roll of 25 Coins Heads / Tails | shop:Sterling & Currency | read as: roll 1988 $2 | AI: not read | page/description: {"metal":null,"metal_by":"label"} | price not confirmed | https://www.sterlingcurrency.com.au/coins/half-sovereigns/king-edwards/
+    id: shop:www.sterlingcurrency.com.au:4ee1c2c1780a9f55 · key: 1ejiifj
+    description read: 1988 2 Dollar RAM Roll of 25 Coins Heads / Tails Obverse: Elizabeth II to right, legend around Reverse: Indigenous elder with denomination Alloy: Aluminium bronze | Diameter: 20.62mm | Weight: 6.60g Mintage: 160,700,000 This is an intact roll of Aus 1984 200 Dollar Gold Unc Coin Koala Obverse: Machi Kennedy to the left, date below Reverse: Modified presidential seal Purity: 90.00% | Weight: 12.50g | Diameter: 30.61mm | ASW: 0.3616ozt Mintage: 277,254,766 Th These attractive gold coins were used as currency in Australia between 1902 and 1910. These attractive gold coins were used as currency in Australia between 1902 and 1910.
+- no sales yet | $75000 | 1916 Melbourne Specimen Silver 4 Coin Set in Presentation Case PCGS SP64 ~ SP67+ | shop:Sterling & Currency | read as: set 1916 silver | AI: not read | price not confirmed | https://www.sterlingcurrency.com.au/coins/pre-decimal-specimen-pattern-and-proof-coins/
+    id: shop:www.sterlingcurrency.com.au:889f70f02cf3f838 · key: 4jh04n
+    description read: 1916 Melbourne Specimen Silver 4 Coin Set in Presentation Case Florin : PCGS SP67+ (Cert: 43419410 ) | Shilling : PCGS SP66+ (Cert: 43419409 ) Sixpence : PCGS SP66 (Cert: 43419408 ) | Threepence : PCGS SP64 (Cert: 43419407 ) Mintage Figure: 60 | Sets D 1956 Perth Proof Penny Obverse : Bust of Elizab Category: Home / Home / / Coins / Coins / / Pre-decimal Specimen Pattern and Proof coins / Pre-decimal Specimen Pattern and Proof coins.
+- no sales yet | $7.2 | Australian 1992 Five Cent Coin In Holder Uncirculated Unc .5c Ex Mint Set Coins | ebay | read as: coin 1992 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/122469303979
+    id: ebay:122469303979 · key: jg3i6c
+- no sales yet | $3.95 | Uncirculated 1992 Australian Five Cent 5c Coin-Year Date, QEII & Echidna Type | ebay | read as: coin 1992 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/126301611892
+    id: ebay:126301611892 · key: 7id2mc
+- no sales yet | $6.98 | 1992 Australian Five 5c Cent PROOF Coin Ex RAM Proof Set | ebay | read as: proof_set 1992 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127119315166
+    id: ebay:127119315166 · key: pnt58k
+- no sales yet | $58 | Australian 1992 Five Cents 5c Coin PCGS MS66 | ebay | read as: coin 1992 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127828967274
+    id: ebay:127828967274 · key: 1oqsznd
+- no sales yet | $1.46 | Australia 5c Decimal Coin 1992 Aluminium Bronze in Capsules - Lot of 6 | ebay | read as: coin 1992 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128228557631
+    id: ebay:128228557631 · key: 1oe3w8n
+- no sales yet | $7.55 | 1992 Australian Year Set Coins 5c - 10c- $ 2- ( 3 Circulated Coin Set) | ebay | read as: mint_set 1992 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137862294472
+    id: ebay:137862294472 · key: uyinlp
+- no sales yet | $6.9 | 1992 SPECIMEN 5c " Echidna " FIVE CENT UNC EX Mint set VERY SCARCE IN 2X2 | ebay | read as: coin 1992 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/142903560233
+    id: ebay:142903560233 · key: 1p84mqt
+- no sales yet | $7.99 | 1992 5c Proof Coin Ex Proof Set to a 2x 2 holder | ebay | read as: coin 1992 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/145722917380
+    id: ebay:145722917380 · key: 3geym2
+- no sales yet | $8.5 | 1992 Australia 5c Five Cent UNCIRCULATED FROM MINT SET | ebay | read as: coin 1992 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/152369314430
+    id: ebay:152369314430 · key: m0qy9x
+- no sales yet | $36.5 | 1992 5c Australian Proof Coin PCGS PR69DCAM | ebay | read as: coin 1992 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/156499568925
+    id: ebay:156499568925 · key: kwrwne
+- no sales yet | $4.2 | 1 x 1992 5 cent Australian 5c hard to find | ebay | read as: coin 1992 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/163569370289
+    id: ebay:163569370289 · key: 1gojei1
+- no sales yet | $5.2 | Any 3 5c 1988, 1989, 1990, 1992, 1993, 1994, 1995, 1996 Australian 5 cent for $5 | ebay | read as: coin 1996 $5 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/163594595819
+    id: ebay:163594595819 · key: 182zc3o
+- no sales yet | $7.7 | 1 x 1992 5 cent Australian 5c Lightly Circulated | ebay | read as: coin 1992 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/163607340134
+    id: ebay:163607340134 · key: 1s2y8zb
+- no sales yet | $4.2 | 5c Coins 1992 Unc ex Mint Set. | ebay | read as: coin 1992 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168597578299
+    id: ebay:168597578299 · key: brxczb
+- no sales yet | $3 | 1992 Five Cent Coin – 5c Echidna ex RAM Mint Set – Uncirculated Coin – MS9205-1 | ebay | read as: mint_set 1992 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/178365888380
+    id: ebay:178365888380 · key: ycsy0n
+- no sales yet | $3.95 | 1992 5c 5 Cent Coin in 2x2 Holder - Ex mint Set Choice Unc | ebay | read as: coin 1992 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/194296759774
+    id: ebay:194296759774 · key: 15f7tey
+- no sales yet | $5.45 | 1992 Proof 5c 5 Cent Coin in 2x2 Holder | ebay | read as: coin 1992 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/197600091651
+    id: ebay:197600091651 · key: 18x0eh1
+- no sales yet | $9 | 1992 5c.Almost Uncirculated.Large SD Variety.5 cent coin(Lot3E1021616) | ebay | read as: coin 1992 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227079877750
+    id: ebay:227079877750 · key: 1oa9h06
+- no sales yet | $2.95 | 1992 5c.Extremely Fine.5 cent coin(Lot4E1024616) | ebay | read as: coin 1992 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080039608
+    id: ebay:227080039608 · key: 1wlt0y
+- no sales yet | $2.95 | 1992 5c.Extremely Fine.5 cent coin(Lot1E1024616) | ebay | read as: coin 1992 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080039624
+    id: ebay:227080039624 · key: a97ba3
+- no sales yet | $5.65 | 1992 Australian Five 5c Cent PROOF Coin Ex RAM Proof Set | ebay | read as: proof_set 1992 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227330478658
+    id: ebay:227330478658 · key: pnt58k
+- no sales yet | $12.49 | 4 x 1992 5c.Scarcer Large SD Variety.EF/aUNC.5 cent coins(LotE1020616) | ebay | read as: coin 1992 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227455757729
+    id: ebay:227455757729 · key: 1o36kk4
+- no sales yet | $29.95 | 1992 5c.Variety.Large SD+Thin Date.aUnc.5 cent coin(LotE322616) | ebay | read as: coin 1992 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227459752001
+    id: ebay:227459752001 · key: xplrpu
+- no sales yet | $2.4 | 10 x 1992 5c.Scarcer Large SD variety.5 cent coins(LotE423p) | ebay | read as: coin 1992 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227461120469
+    id: ebay:227461120469 · key: zp2zuv
+- no sales yet | $4.5 | 1992 Australian Five cent 5c coin - Echidna - UNC ex mint set | ebay | read as: coin 1992 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/235229415942
+    id: ebay:235229415942 · key: 8p63aw
+- no sales yet | $27.19 | 1992 & 1995🔸️scratched off hair🔸️Australia Five Cent QEII Coin 5c 🔸️ Vintage | ebay | read as: coin 1995 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/235688121552
+    id: ebay:235688121552 · key: fppsxj
+- no sales yet | $4 | 1992 Australia Five Cent Coin 5c - Circulated Vintage coin. | ebay | read as: coin 1992 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237159278794
+    id: ebay:237159278794 · key: 4voo1x
+- no sales yet | $77.86 | Royal Australian Mint 1992 Olympic Proof Set $1–5c Coins in Presentation Pack | ebay | read as: proof_set 1992 $1 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237170947834
+    id: ebay:237170947834 · key: ma3ugo
+- no sales yet | $4.75 | 1992 5c Vintage Australian Coin - Circulated - 5 Cents | ebay | read as: coin 1992 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/264793632811
+    id: ebay:264793632811 · key: 2jgag9
+- no sales yet | $29.95 | 1992 5c.Uncirculated.Large SD Variety.5 cent coin(Lot1E1021616) | ebay | read as: coin 1992 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267315679145
+    id: ebay:267315679145 · key: 1c4aih2
+- no sales yet | $2.95 | 1992 5c.Extremely Fine.5 cent coin(Lot2E1024616) | ebay | read as: coin 1992 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474440353
+    id: ebay:267474440353 · key: 14lqh3k
+- no sales yet | $2.95 | 1992 5c.Extremely Fine.5 cent coin(Lot3E1024616) | ebay | read as: coin 1992 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474516767
+    id: ebay:267474516767 · key: 12i8r6l
+- no sales yet | $9.95 | 1992 5c.Almost Uncirculated.Large SD Variety.5 cent coin(Lot2E1021616) | ebay | read as: coin 1992 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267743564401
+    id: ebay:267743564401 · key: mtqmu7
+- no sales yet | $3.3 | 1992 AUSTRALIAN 5 CENT COIN - VINTAGE 5c - nice coin | ebay | read as: coin 1992 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/276774210277
+    id: ebay:276774210277 · key: 1f1ghwy
+- no sales yet | $3.1 | 1992 5c vintage coin. five cent coin in good condition | ebay | read as: coin 1992 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/277302025146
+    id: ebay:277302025146 · key: 1kwvn7b
+- no sales yet | $22 | 1992- S Jefferson 5c PROOF 70 Full Strike. | ebay | read as: coin 1992 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/286100743190
+    id: ebay:286100743190 · key: 13v5zku
+- no sales yet | $28.9 | 1992 Australian 5 Cent Coin - Australia Decimal 5c Piece | ebay | read as: coin 1992 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/286659781896
+    id: ebay:286659781896 · key: 695io8
+- no sales yet | $5.85 | Australia 1992 5 Cent Echidna Proof UNC - AU 5c from proof set - # MS0592 26 | ebay | read as: coin 1992 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287554346973
+    id: ebay:287554346973 · key: hg3fia
+- no sales yet | $4.5 | 1992 Australia 5c Five Cent Specimen Coin - Ex Mint Set Choice Uncirculated Gem | ebay | read as: coin 1992 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/296008456109
+    id: ebay:296008456109 · key: 6noik
+- no sales yet | $4.33 | Australia 5c 5 Cents Proof Coins (x6) QEII GEM 1992 (2), 2004, 2006 (2) & 2007 | ebay | read as: coin 2007 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298076741050
+    id: ebay:298076741050 · key: l92xf3
+- no sales yet | $3.2 | 1992 Australian Five Cent 5c Coin-Year Date, QEII & Echidna Type | ebay | read as: coin 1992 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307328846763
+    id: ebay:307328846763 · key: 1palrmx
+- no sales yet | $55 | 1992 AUSTRALIAN RAM OLYMPIC UNC 6 COIN SET - 5c to $2 - FREE AU TRACKED POST ! | ebay | read as: mint_set 1992 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/315141997296
+    id: ebay:315141997296 · key: 80wzv0
+- no sales yet | $53.7 | 50 cents australian coins - Silver Jubilee, 1992 Mabo, Elizabeth II 50 Years(5c) | ebay | read as: coin 1992 50c silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/326521819785
+    id: ebay:326521819785 · key: mq1fxv
+- no sales yet | $28.5 | 1992 Uncirculated 5c 5 Cent Coin Large SD & Thin Date | ebay | read as: coin 1992 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377022179698
+    id: ebay:377022179698 · key: jpgkdc
+- no sales yet | $4.7 | Australia 1992 5 cent Echidna MS UNC - AU 5c Mint set - Brillant - # MS0592 26 | ebay | read as: mint_set 1992 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377275491271
+    id: ebay:377275491271 · key: jdhjhd
+- no sales yet | $9 | 1992 Australian Proof Five Cent (5c) Coin | ebay | read as: coin 1992 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/383867291443
+    id: ebay:383867291443 · key: 1o611q8
+- no sales yet | $13.26 | 1992 Australian Five Cent 5c PROOF Coin Ex RAM Proof Set | ebay | read as: proof_set 1992 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/387964824998
+    id: ebay:387964824998 · key: m04ewc
+- no sales yet | $3.2 | 1992 AUSTRALIAN 5 CENT COIN - VINTAGE 5c - IN 2X2 COVER | ebay | read as: coin 1992 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/404388549424
+    id: ebay:404388549424 · key: dv5r1o
+- no sales yet | $83.16 | Royal Australian Mint 1992 5c 10 20-50c $1 $2 Olympic Games Coin | ebay | read as: coin 1992 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407262739522
+    id: ebay:407262739522 · key: rntyoj
+- no sales yet | $5.95 | 1992 ~10 cent coin ~Uncirculated ~ ONLY ISSUED IN MINT SETS~ Australia 5c | ebay | read as: mint_set 1992 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800015461369
+    id: ebay:800015461369 · key: ihxkz0
+- no sales yet | $84 | Australia 1992 5c PCGS MS67 | ebay | read as: coin 1992 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800615413419
+    id: ebay:800615413419 · key: 1xx6cr4
+- no sales yet | $7 | Large SD 5c 1992 5 cent Reverse Die SD Initials Variety coin | ebay | read as: coin 1992 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800788501324
+    id: ebay:800788501324 · key: fdx8ra
+- no sales yet | $7.95 | Australian 1991 Five Cent Coin In Holder Uncirculated Unc .5c Ex Mint Set Coins | ebay | read as: coin 1991 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/122468158855
+    id: ebay:122468158855 · key: 1abdd25
+- no sales yet | $48 | Australian 1991 Five Cents 5c Coin PCGS MS66+ | ebay | read as: coin 1991 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127828966392
+    id: ebay:127828966392 · key: 122gjoj
+- no sales yet | $13 | 1991 5c Echidna Five Cent coin choice UNC ex mint set | ebay | read as: coin 1991 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127982521539
+    id: ebay:127982521539 · key: a20za6
+- no sales yet | $4.99 | 1991 Australia 5c Five Cent Coin - Ex Mint Set Uncirculated | ebay | read as: coin 1991 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128026506076
+    id: ebay:128026506076 · key: 9kcl15
+- no sales yet | $1.93 | Australia 5c Decimal Coin 1991 Business Strike in Capsules - Lot of 4 | ebay | read as: coin 1991 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128228556412
+    id: ebay:128228556412 · key: 6d0r53
+- no sales yet | $17.26 | ERROR 1991 Australia 5c 5 Cents Coin Large SD Initials Variety VF | ebay | read as: coin 1991 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147280194812
+    id: ebay:147280194812 · key: 1ignnxt
+- no sales yet | $7.45 | 1991 Australia 5c Five Cents ** FROM MINT SET ** #SM91-05 =GEM UNC= | ebay | read as: coin 1991 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/152191460224
+    id: ebay:152191460224 · key: uk6w1w
+- no sales yet | $11.5 | 1991 Australia 5c Five Cent UNCIRCULATED FROM MINT SET | ebay | read as: coin 1991 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/152369248434
+    id: ebay:152369248434 · key: 1f90gwo
+- no sales yet | $35.5 | 1991 5c Australian Proof Coin PCGS PR69DCAM | ebay | read as: coin 1991 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/156499564175
+    id: ebay:156499564175 · key: 5p1b9l
+- no sales yet | $180.19 | 1991 Australia 5c Silver Jubilee Masterpieces PCGS PR70DCAM Proof Coin Top pop | ebay | read as: coin 1991 5c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/158127933317
+    id: ebay:158127933317 · key: dyhtrx
+- no sales yet | $5.2 | 1 x 1991 5 cent Australian 5c hard to find | ebay | read as: coin 1991 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/163569370292
+    id: ebay:163569370292 · key: qh1yvg
+- no sales yet | $2.42 | SALE 10 x 5c 1991 Australian 5 cent Bulk | ebay | read as: coin 1991 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/163607339651
+    id: ebay:163607339651 · key: 19i47kw
+- no sales yet | $17.6 | 1991 - 5c Coin - Mint Set Coin Only - Uncirculated | ebay | read as: mint_set 1991 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168463255354
+    id: ebay:168463255354 · key: 1ko0d9j
+- no sales yet | $19.25 | 1991 Canberra Mint 5c. SD Variety examples. SCARCE. Choice UNC. (2 Coins) | ebay | read as: coin 1991 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/185202701654
+    id: ebay:185202701654 · key: 1otqpe6
+- no sales yet | $141.34 | 1991 Australian Mint Silver Proof 1c 2c 5c Coin Trio Bundle | ebay | read as: coin 1991 5c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/188561679932
+    id: ebay:188561679932 · key: w2y3jw
+- no sales yet | $37.99 | Australia 1991 5c Silver Proof masterpiece Coin Cat $45 Scarce . in capsule. | ebay | read as: coin 1991 5c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198496637775
+    id: ebay:198496637775 · key: ldvsuf
+- no sales yet | $3.95 | 1991 5c 5 Cent Coin in 2x2 Holder - Ex Mint Set Choice Unc | ebay | read as: coin 1991 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/203544812894
+    id: ebay:203544812894 · key: 1lrijk7
+- no sales yet | $6.45 | 1991 Proof 5c 5 Cent Coin in 2x2 Holder | ebay | read as: coin 1991 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/205763417258
+    id: ebay:205763417258 · key: j4xosy
+- no sales yet | $5.95 | 1991 Five Cent Coin – 5c Standard Echidna Design – Uncirculated Coin | ebay | read as: coin 1991 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206571395223
+    id: ebay:206571395223 · key: hzqmtd
+- no sales yet | $3.95 | 1991 5c.Extremely Fine.5 cent coin(Lot2E1024616) | ebay | read as: coin 1991 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080039594
+    id: ebay:227080039594 · key: g0a6rd
+- no sales yet | $14.95 | 1991 5c.aUnc.Large SD Variety.5 cent coin(Lot1E1021616) | ebay | read as: coin 1991 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080055878
+    id: ebay:227080055878 · key: v2z0sd
+- no sales yet | $6.9 | 1991 SPECIMEN 5c " Echidna " FIVE CENT UNC EX Mint set VERY SCARCE IN 2X2 | ebay | read as: coin 1991 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/231589228252
+    id: ebay:231589228252 · key: 1r6ypay
+- no sales yet | $5 | 1991 Australia Five Cent Coin 5c - Circulated Vintage coin. | ebay | read as: coin 1991 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/236356723955
+    id: ebay:236356723955 · key: arfy7u
+- no sales yet | $3.95 | 1991 5c.Extremely Fine.5 cent coin(Lot4E1024616) | ebay | read as: coin 1991 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474516722
+    id: ebay:267474516722 · key: 1ifihln
+- no sales yet | $3.95 | 1991 5c.Extremely Fine.5 cent coin(Lot1E1024616) | ebay | read as: coin 1991 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474516729
+    id: ebay:267474516729 · key: 1a2urqq
+- no sales yet | $3.95 | 1991 5c.Extremely Fine.5 cent coin(Lot3E1024616) | ebay | read as: coin 1991 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474516749
+    id: ebay:267474516749 · key: 1anyfss
+- no sales yet | $14.95 | 1991 5c.aUnc.Large SD Variety.5 cent coin(Lot2E1021616) | ebay | read as: coin 1991 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474518758
+    id: ebay:267474518758 · key: 1vzsyvq
+- no sales yet | $14.95 | 1991 5c.aUnc.Large SD Variety.5 cent coin(Lot3E1021616) | ebay | read as: coin 1991 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474520163
+    id: ebay:267474520163 · key: uj7x3z
+- no sales yet | $39.95 | 1991,1992,1993,1994 5c.Scarcer Large SD Variety.5 cent coins(LotE223p) | ebay | read as: coin 1994 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267746030827
+    id: ebay:267746030827 · key: 1qwvdtn
+- no sales yet | $12.92 | 1991 5c Proof coin - X RAM 25 Years Decimal Currency Proof Set | ebay | read as: proof_set 1991 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267768585153
+    id: ebay:267768585153 · key: cqqkn0
+- no sales yet | $9.2 | Australia QEII 1991 Echidna 5c Coin - Proof | ebay | read as: coin 1991 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267797405559
+    id: ebay:267797405559 · key: bnwvu1
+- no sales yet | $5.5 | Australia QEII 1991 Echidna 5c Coin - Unc | ebay | read as: coin 1991 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267797407103
+    id: ebay:267797407103 · key: 14jokaj
+- no sales yet | $3.3 | 1991 5c vintage coin. five cent coin in good condition | ebay | read as: coin 1991 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/277302022983
+    id: ebay:277302022983 · key: 1l13u3a
+- no sales yet | $28.9 | 1991 Australian 5 Cent Coin - Australia Decimal 5c Piece | ebay | read as: coin 1991 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/286659803113
+    id: ebay:286659803113 · key: 1ewpugt
+- no sales yet | $6.65 | AU 1991 5 cent proof Echidna UNC - AU 5c specimen coin X/proof set - #PS0591 26 | ebay | read as: proof_set 1991 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287554346963
+    id: ebay:287554346963 · key: 8j9ull
+- no sales yet | $4.5 | 1991 Australia 5c Five Cent Specimen Coin - Ex Mint Set Choice Uncirculated Gem | ebay | read as: coin 1991 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/302738117524
+    id: ebay:302738117524 · key: 17unl0z
+- no sales yet | $149.69 | 1991 Australia Five Cent - 5c Silver Proof PCGS Graded - PR70DCAM | ebay | read as: coin 1991 5c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/304760973167
+    id: ebay:304760973167 · key: hgl718
+- no sales yet | $114.5 | 1991 PCGS PR70 silver 5 cent (5C) proof coin. The very best. Top pop 112/0. | ebay | read as: coin 1991 5c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/363428517638
+    id: ebay:363428517638 · key: lip20r
+- no sales yet | $57.85 | 1991 Royal Australian Mint 5c Echidna Silver Proof Coin _Ex Masterpieces in S... | ebay | read as: coin 1991 5c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366607116757
+    id: ebay:366607116757 · key: lydy2b
+- no sales yet | $167.96 | Royal Australian Mint 1991 Mint Set 5c 10c 20c 50c $1 Australia | ebay | read as: mint_set 1991 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366821527910
+    id: ebay:366821527910 · key: 1p3d1os
+- no sales yet | $5.45 | Australia 1991 5 cent Echidna - UNC - AU 5c X/Mint set - #MS0591 26 | ebay | read as: mint_set 1991 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377645344173
+    id: ebay:377645344173 · key: oskdxm
+- no sales yet | $11.1 | 1991 Australian Five Cent (5c) PROOF Coin Ex RAM Proof Set | ebay | read as: proof_set 1991 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/387963509150
+    id: ebay:387963509150 · key: 1pqt82q
+- no sales yet | $3.35 | 1991 AUSTRALIAN 5 CENT COIN - VINTAGE 5c - IN 2X2 COVER | ebay | read as: coin 1991 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/404374839928
+    id: ebay:404374839928 · key: 1ds792r
+- no sales yet | $147.04 | 1991 5c Large SD Choice Unc from RAM bag, In 2x2 Actual Coin For Sale | ebay | read as: coin 1991 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/404449307880
+    id: ebay:404449307880 · key: 12a5w5i
+- no sales yet | $9.95 | AUS. 1991 COMMEMORATIVE 5c PROOF COIN. FROM SET -:- VERY NICE CLEAN CONDITION. | ebay | read as: proof_set 1991 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/405404424734
+    id: ebay:405404424734 · key: 1jip5he
+- no sales yet | $7.95 | AUS. 1991 COMMEMORATIVE 5c PROOF COIN. FROM SET -:- VERY NICE CLEAN CONDITION. | ebay | read as: proof_set 1991 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/406167938409
+    id: ebay:406167938409 · key: 1jip5he
+- no sales yet | $14.45 | 1991 ~ 5 cent coin ~Uncirculated ~ removed from MINT SET ~ Australia 5c | ebay | read as: coin 1991 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800075527400
+    id: ebay:800075527400 · key: h9nl2m
+- no sales yet | $7 | Large SD 5c 1991 5 cent Reverse Die SD Initials Variety coin | ebay | read as: coin 1991 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800788501204
+    id: ebay:800788501204 · key: 173jg0f
 - no sales yet | $50 | 1990 Proof Five Cent 5c Australia PCGS PR69DCAM. Free postage. | ebay | read as: coin 1990 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/116452737185
     id: ebay:116452737185 · key: 183spli
 - no sales yet | $12.95 | Archived & Gift Packed - 1990 Australian Proof Five Cent .5c coin - EX-PROOF SET | ebay | read as: proof_set 1990 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117553095541
@@ -489,221 +699,17 @@ ebay_sold_sweep: 5/5 worked, 923 kept
     id: ebay:257815989423 · key: 721ms2
 - no sales yet | $4.95 | 1987 5c.Almost Uncirculated.5 cent coin(Lot1E623616) | ebay | read as: coin 1987 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474420130
     id: ebay:267474420130 · key: 15jl091
-- no sales yet | $3.95 | 1987 5c.Almost Uncirculated.5 cent coin(Lot5E623616) | ebay | read as: coin 1987 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474520189
-    id: ebay:267474520189 · key: er7stl
-- no sales yet | $7.95 | 1987 5c.Uncirculated Mint Set 5 cent Coin(LotE1225p) | ebay | read as: mint_set 1987 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267514238335
-    id: ebay:267514238335 · key: hnouq2
-- no sales yet | $6.95 | 1987,1990,1998,1999 5c.Average Circulated.5 cent coins(Lot3E424616) | ebay | read as: coin 1999 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267746953728
-    id: ebay:267746953728 · key: 1ahpinf
-- no sales yet | $2.4 | 10 x 1987 5c.Average Circulated.5 cent coins(LotE525616) | ebay | read as: coin 1987 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267746958889
-    id: ebay:267746958889 · key: 4rf2jp
-- no sales yet | $7.23 | Lot of 4 Australian 5 Cent Coins 1987 to 1993 Australia Decimal 5c Piece | ebay | read as: coin 1993 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/277232393854
-    id: ebay:277232393854 · key: p7ttd7
-- no sales yet | $3.3 | 1987 5c Five Cent vintage coin In Good Condition | ebay | read as: coin 1987 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/277302003880
-    id: ebay:277302003880 · key: 1lnzet6
-- no sales yet | $7.23 | Lot of 4 Australian 5 Cent Coins 1987 - 1992 Australia Decimal 5c Piece | ebay | read as: coin 1992 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/286672997794
-    id: ebay:286672997794 · key: m1pdl2
-- no sales yet | $5 | Australia 1987 5 cent Echidna M/Set UNC - AU 5c X M/set specimen - #MS0587 26 | ebay | read as: mint_set 1987 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287403358786
-    id: ebay:287403358786 · key: 1cdypp0
-- no sales yet | $97.5 | 1987 Australia 5c Five Cent Coin - Low Echidna - PCGS MS68 | ebay | read as: coin 1987 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/296927904132
-    id: ebay:296927904132 · key: 37e5lm
-- no sales yet | $30 | 1987, 1988, & 1989 Australia 5c 5 Cents Coins QEII Proof GEM | ebay | read as: coin 1989 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298061173203
-    id: ebay:298061173203 · key: qh6c0i
-- no sales yet | $4.5 | 1987 5 c Five Cent Coin - Uncirculated | ebay | read as: coin 1987 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298504180879
-    id: ebay:298504180879 · key: cjr8t9
-- no sales yet | $3.25 | 1987 5 Cent Coin - Choice Uncirculated 5c - Ex Mint Set Coin - Five Cent | ebay | read as: coin 1987 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/317594657890
-    id: ebay:317594657890 · key: 1fih0n1
-- no sales yet | $2.95 | 1987 5 Cent Coin - Uncirculated - 5c Echidna - Five Cent - comes in 2x2 | ebay | read as: coin 1987 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/317594657953
-    id: ebay:317594657953 · key: 1wbdvrz
-- 70% over | $83.16 vs usual $48.97, 3 sales, low | Royal Australian Mint 1987 Proof Coin Set $1 50c 20c 10c 5c Australia. | ebay | read as: proof_set 1987 $1 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/318797915821
-    id: ebay:318797915821 · key: 1hob4gy
-- no sales yet | $68.4 | 1987 Australia 5C Proof Coin PCGS - PR68DCAM 5c 1987 | ebay | read as: coin 1987 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336002382139
-    id: ebay:336002382139 · key: se3bnv
-- no sales yet | $5.8 | Australia 1987 5 cent Echidna proof UNC - AU 5c X P/set specimen - #PS0587 26 | ebay | read as: proof_set 1987 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377325442816
-    id: ebay:377325442816 · key: tbm4la
-- no sales yet | $4.7 | Australia 1987 5 cent Echidna M/Roll UNC - AU 5c x/Roll Brilliant - #MS0587 26 | ebay | read as: roll 1987 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377432377986
-    id: ebay:377432377986 · key: 1nkfbdg
-- no sales yet | $16.45 | AUSTRALIA COLLECT SET OF SIX COINS 5 QE II 5c 1987 - 1991 + 2024 KC III 10c UNC | ebay | read as: set 1987 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/387636414372
-    id: ebay:387636414372 · key: 1jw42gn
-- no sales yet | $16.45 | AUSTRALIA COLLECT SET OF SIX COINS 5 QE II 5c 1987 - 1991 + 2024 KC III 10c UNC | ebay | read as: set 1987 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/387637190467
-    id: ebay:387637190467 · key: 1jw42gn
-- no sales yet | $8.94 | 1987 Australian Five Cent (5c) PROOF Coin Ex RAM Proof Set | ebay | read as: proof_set 1987 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/387963498826
-    id: ebay:387963498826 · key: 106evsh
-- no sales yet | $10.85 | 1987 5c 'Echidna' Proof Coin: Removed from Proof Coin Set:Unc | ebay | read as: proof_set 1987 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/396175891308
-    id: ebay:396175891308 · key: x4vbvs
-- no sales yet | $3.35 | 1987 AUSTRALIAN 5 CENT COIN - VINTAGE 5c - HTF - IN 2X2 COVER | ebay | read as: coin 1987 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/404330115303
-    id: ebay:404330115303 · key: 16dx7o5
-- no sales yet | $12.45 | 1987 ~ 5 cent coin ~Uncirculated ~ Australia 5c | ebay | read as: coin 1987 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800157575816
-    id: ebay:800157575816 · key: 1pwx7l9
-- no sales yet | $84 | Australia 1987 5c Low Echidna PCGS MS67 | ebay | read as: coin 1987 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800615339526
-    id: ebay:800615339526 · key: 1e35wyk
-- no sales yet | $184 | Australia 1987 5c Low Echidna PCGS MS68 | ebay | read as: coin 1987 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800615349190
-    id: ebay:800615349190 · key: 1rh7lll
-- no sales yet | $8.95 | Australian 1987 Proof 5c Coin - Ex Proof Set - Perfect Condition - Scarce | ebay | read as: coin 1987 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840166476148
-    id: ebay:840166476148 · key: z98xy8
-- 26% over | $61.83 vs usual $48.97, 3 sales, low | Royal Australian Mint 1987 Australian Proof Coin Proof Set $1–5c (6 Coins) | ebay | read as: proof_set 1987 $1 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/920162714057
-    id: ebay:920162714057 · key: 1buipbd
-- no sales yet | $8.65 | 1984 Australian Five cent 5c coin Echidna ex RAM mint set UNC | ebay | read as: mint_set 1984 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/115574520582
-    id: ebay:115574520582 · key: 1w78ev5
-- no sales yet | $7.2 | Australian 1984 Five Cent Coin In Holder Uncirculated Unc .5c Ex Mint Set Coins | ebay | read as: coin 1984 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/122460783115
-    id: ebay:122460783115 · key: k9gefj
-- no sales yet | $42.35 | 1984 GRADED SLAB RAM UNC 5c Coin. Echidna | ebay | read as: coin 1984 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127883454972
-    id: ebay:127883454972 · key: 1w89qkl
-- no sales yet | $47.5 | Australia 1984 Five Cents 5c Coin PCGS MS66 | ebay | read as: coin 1984 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137676842088
-    id: ebay:137676842088 · key: 1wl30i0
-- no sales yet | $6.9 | 1984 5 CENT BU UNCIRCULATED DECIMAL SCARCE EX MINT SET COIN PLATYPUS 5c | ebay | read as: mint_set 1984 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/142632649949
-    id: ebay:142632649949 · key: 113tg0c
-- no sales yet | $7.9 | 1984 AUSTRALIAN 5 Cent PROOF COIN X MINT SET "AUSTRALIAN Five CENT 5c 2x2 HOLDER | ebay | read as: proof_set 1984 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/143988677065
-    id: ebay:143988677065 · key: 1jeroyj
-- no sales yet | $44.95 | Royal Australian Mint 1984 Australia Mint Set $1 $2 20c 10c 5c | ebay | read as: mint_set 1984 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147661372252
-    id: ebay:147661372252 · key: 1is0q8q
-- no sales yet | $23.45 | 1984 Australia 5c Five Cents #170803-51 ** Uncirculated ** | ebay | read as: coin 1984 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/156627891973
-    id: ebay:156627891973 · key: 1uqkkde
-- no sales yet | $4.2 | 1 x 1984 5 cent Australian 5c hard to find | ebay | read as: coin 1984 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/163569370290
-    id: ebay:163569370290 · key: hloly2
-- no sales yet | $7.2 | 1 x 1984 5 cent Australian 5c Lightly Circulated | ebay | read as: coin 1984 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/163607339594
-    id: ebay:163607339594 · key: jbmca0
-- no sales yet | $1.42 | 10 x 5c 1984 Australian 5 cent Bulk | ebay | read as: coin 1984 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/163607341775
-    id: ebay:163607341775 · key: 2aeiwf
-- no sales yet | $4.2 | 5c Coins 1984 Unc ex Mint Set. | ebay | read as: coin 1984 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168597571623
-    id: ebay:168597571623 · key: wmcu22
-- no sales yet | $9.25 | 1987 Low Echidna & 1984 High Echidna 5c. Variety Examples UNC (2 Coins). Scarce | ebay | read as: coin 1987 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/175053626784
-    id: ebay:175053626784 · key: 14ba0ml
-- no sales yet | $114.96 | Australia 1984 Mint Set $1 50c 20c 10c 5c First Australian One Dollar Coin | ebay | read as: mint_set 1984 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/178438408548
-    id: ebay:178438408548 · key: ad7ylg
-- no sales yet | $72.25 | 1984 Rare Low Echidna 5c. Variety with Comparison coin UNC (2 Coins) | ebay | read as: coin 1984 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/185202700182
-    id: ebay:185202700182 · key: 10o5c5i
-- no sales yet | $102.25 | 1984 Rare Low Echidna 5c. Variety with Comparison Coin Choice UNC (2 Coins) | ebay | read as: coin 1984 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/185202700195
-    id: ebay:185202700195 · key: l81m2r
-- no sales yet | $4.25 | 1984 5c 5 Cent Coin in 2x2 Holder - Ex Mint Set Choice Unc | ebay | read as: coin 1984 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/195260142082
-    id: ebay:195260142082 · key: iklb81
-- no sales yet | $9.5 | 1984 RAM Proof 5c Five Cent Coin - 5c Proof Coin | ebay | read as: coin 1984 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227336843049
-    id: ebay:227336843049 · key: fa4gte
-- no sales yet | $2.4 | 10 x 1984 5c.Average Circulated.5 cent coins(LotE525616) | ebay | read as: coin 1984 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227461133561
-    id: ebay:227461133561 · key: efatme
-- no sales yet | $49.5 | Australia 1984 Five Cents 5c Coin PCGS MS67 #6492 | ebay | read as: coin 1984 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/235411775718
-    id: ebay:235411775718 · key: r372ov
-- no sales yet | $5 | 1984 5 CENT UNC DECIMAL SCARCE EX MINT SET COIN PLATYPUS 5c | ebay | read as: coin 1984 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257713682894
-    id: ebay:257713682894 · key: zvtoya
-- no sales yet | $16.5 | 1984 5c Error Double Rim Australian Coin - Circulated - 5 Cents | ebay | read as: coin 1984 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/265421641857
-    id: ebay:265421641857 · key: 1g5pefr
-- no sales yet | $4.75 | 1984 5c Australian Vintage Coin - 5 Cents | ebay | read as: coin 1984 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/265952456390
-    id: ebay:265952456390 · key: 16n2awh
-- no sales yet | $19.95 | 1984 5c. Scarce Large/Low Echidna Variety.VF.5 cent coin(LotE7211020) | ebay | read as: coin 1984 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474451819
-    id: ebay:267474451819 · key: 5fkb0g
-- no sales yet | $3.3 | 1984 5c vintage coin. five cent coin in A Good Condition | ebay | read as: coin 1984 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/277301999132
-    id: ebay:277301999132 · key: 1d4owuh
-- no sales yet | $31.45 | 1979 1980 1981 1982 1983 1984 5c collection Unc or better 5 cent ex RAM roll | ebay | read as: roll 1979 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/284209453013
-    id: ebay:284209453013 · key: 10r9gv5
-- no sales yet | $7.23 | Lot of 4 Australian 5 Cent Coins 1968 to 1984 Australia Decimal 5c Piece | ebay | read as: coin 1984 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/286672911410
-    id: ebay:286672911410 · key: rdqbsq
-- no sales yet | $9.85 | 1984 Australia 5c Coin Ex Mint Set UNC | ebay | read as: coin 1984 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287538910151
-    id: ebay:287538910151 · key: 1n5luor
-- no sales yet | $12.57 | 1984 Australian 5c Decimal Coin UNC Ex Mint Set Business Strike Nickel. Lot B | ebay | read as: coin 1984 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287621343608
-    id: ebay:287621343608 · key: ow96df
-- no sales yet | $49.7 | 1984 Australia 5c Coin PCGS MS65 | ebay | read as: coin 1984 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/304769243833
-    id: ebay:304769243833 · key: 1x7dp0w
-- no sales yet | $5 | 1984 Australia Uncirculated 5c Five Cent Coin - Elizabeth II | ebay | read as: coin 1984 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/304813265641
-    id: ebay:304813265641 · key: u4vmww
-- no sales yet | $4.5 | 1984 5c.Scarce Low Echidna VF.5 cent coin | ebay | read as: coin 1984 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307328846764
-    id: ebay:307328846764 · key: 1adr1tc
-- no sales yet | $4.95 | 1984 Australia Five Cent Unc 5c Coin, Echidna Five Cents Coin in 2x2 | ebay | read as: coin 1984 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/362134739381
-    id: ebay:362134739381 · key: 1d638t5
-- no sales yet | $4 | Australia 1984 5c UNC from a RAM set | ebay | read as: mint_set 1984 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/375238457743
-    id: ebay:375238457743 · key: awf256
-- no sales yet | $4.8 | Australia 1984 5 cent Echidna M/set UNC - AU 5c XMint set specimen - #MS0584 26 | ebay | read as: mint_set 1984 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377432377984
-    id: ebay:377432377984 · key: 82o2m0
-- no sales yet | $4.6 | Australia 1984 5 cent Echidna coin Roll UNC - 5c from mint roll - #MR0584 26 | ebay | read as: roll 1984 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377435638443
-    id: ebay:377435638443 · key: eatxui
-- no sales yet | $5.85 | Australia 1984 5 cent proof Echidna - AU 5c X Proof set specimen - #PS0584 26 | ebay | read as: proof_set 1984 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377681411410
-    id: ebay:377681411410 · key: 7asf2f
-- no sales yet | $8.94 | 1984 Proof Five Cent 5c Australia Ex Mint Set | ebay | read as: coin 1984 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/387963482622
-    id: ebay:387963482622 · key: 3g85pw
-- no sales yet | $10.24 | Broadstrike Error 1984 5c Five Cent Cion Has No Rim On One Side Great Coin #269 | ebay | read as: coin 1984 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/406655972426
-    id: ebay:406655972426 · key: 5y4zyp
-- no sales yet | $59 | Australia 1984 5c PCGS MS66 | ebay | read as: coin 1984 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800615269486
-    id: ebay:800615269486 · key: 74p54i
-- no sales yet | $84 | Australia 1984 5c PCGS MS67 | ebay | read as: coin 1984 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800615270725
-    id: ebay:800615270725 · key: 11slkl1
-- no sales yet | $40.95 | 1984 5c Coin Roll from RAM, 40 Coins, Five Cent Echidna Design in 2x2 | ebay | read as: roll 1984 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/860220380181
-    id: ebay:860220380181 · key: 1099bkc
-- no sales yet | $45 | 1983 Proof Five Cent 5c Australia PCGS PR69DCAM. Free postage. | ebay | read as: coin 1983 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/116911689907
-    id: ebay:116911689907 · key: 1w3cs3m
-- no sales yet | $19.95 | Encapsulated 1983 Australian Proof Five Cent .5c coin - EX PROOF SET - FREE POST | ebay | read as: coin 1983 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127707714841
-    id: ebay:127707714841 · key: 163jryj
-- no sales yet | $28 | Australian 1983 Five Cents 5c Coin PCGS MS65 | ebay | read as: coin 1983 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127828957626
-    id: ebay:127828957626 · key: q8fvni
-- no sales yet | $2.74 | Australia 5c Decimal Coins 1983 UNC Cupro-nickel Business Strike - Lot of 4 | ebay | read as: coin 1983 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128228549337
-    id: ebay:128228549337 · key: ymhge4
-- no sales yet | $39.57 | Royal Australian Mint 1983 Australian Decimal Coin Set 5c-50c Cupro Nickel | ebay | read as: set 1983 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137986756584
-    id: ebay:137986756584 · key: ye1wnh
-- no sales yet | $15.95 | 1983 Australia 5 Cents 5c Proof Coin - GEM FDC, Royal Australian Mint RAM | ebay | read as: coin 1983 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147725593226
-    id: ebay:147725593226 · key: 136uxrf
-- no sales yet | $3 | 1983 AUSTRALIAN 5 CENT COIN - VINTAGE 5c - HTF - IN 2X2 COVER | ebay | read as: coin 1983 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/155577852883
-    id: ebay:155577852883 · key: 1wmlgj5
-- no sales yet | $4.2 | 5c Coins 1983 Unc ex Mint Set. | ebay | read as: coin 1983 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168597569744
-    id: ebay:168597569744 · key: 1ik5sk1
-- no sales yet | $10.4 | AUSTRALIA 1983 5c Coin – Five Cent | ebay | read as: coin 1983 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/175876240726
-    id: ebay:175876240726 · key: s9v596
-- no sales yet | $3 | 1983 Five Cent Coin – 5c Echidna ex RAM Mint Set – Uncirculated Coin – MS8305-1 | ebay | read as: mint_set 1983 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/178365879484
-    id: ebay:178365879484 · key: 16ke2yr
-- no sales yet | $33.75 | 1983 UNC 5c RAM Mint Roll Of Coins | ebay | read as: roll 1983 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227067809220
-    id: ebay:227067809220 · key: 13qamt4
-- no sales yet | $2.95 | 1983 5c.EF.5 cent coin(Lot1E1024616) | ebay | read as: coin 1983 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080055901
-    id: ebay:227080055901 · key: 1ooabbb
-- no sales yet | $2.95 | 1983 5c.EF.5 cent coin(Lot3E1024616) | ebay | read as: coin 1983 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080055930
-    id: ebay:227080055930 · key: kmudzt
-- no sales yet | $9.5 | 1983 RAM Proof 5c Five Cent Coin - 5c Proof Coin | ebay | read as: coin 1983 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227336822325
-    id: ebay:227336822325 · key: 1gvlg7f
-- no sales yet | $0.6 | Bulk 50 x 1983 5c.Average Circulated.5 cent(E11201020) | ebay | read as: coin 1983 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227455748709
-    id: ebay:227455748709 · key: 15bopps
-- no sales yet | $4.08 | Australian 1983 5c Coin Unc ex Mint Set in Flip with Description | ebay | read as: coin 1983 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/256320599866
-    id: ebay:256320599866 · key: 1pfarw6
-- no sales yet | $3.49 | 1983 5 c Five Cent Coin - Choice Uncirculated Ex Roll - Low Mintage Elizabeth II | ebay | read as: roll 1983 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/256523829263
-    id: ebay:256523829263 · key: 1974ay8
-- no sales yet | $7.95 | 1980, 1981, 1982, 1983 5c.UNC(toned).5 cent coins(LotE1118510c) | ebay | read as: coin 1983 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267415712516
-    id: ebay:267415712516 · key: 1cq20ji
-- no sales yet | $2.95 | 1983 5c.EF.5 cent coin(Lot2E1024616) | ebay | read as: coin 1983 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474513265
-    id: ebay:267474513265 · key: z66gpo
-- no sales yet | $3.4 | 1983 5c Five Cent Coin Uncirculated | ebay | read as: coin 1983 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267551371992
-    id: ebay:267551371992 · key: yif2ry
-- no sales yet | $2 | 10 x 1983 5c.Average Circulated.5 cent coins(LotRE525616) | ebay | read as: coin 1983 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267753196288
-    id: ebay:267753196288 · key: 1k79x8b
-- no sales yet | $17.9 | 1983 Five Cent 5c Proof Coin | ebay | read as: coin 1983 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267862109090
-    id: ebay:267862109090 · key: 1tlzlzb
-- no sales yet | $3.4 | 1983 AUSTRALIAN 5 CENT COIN - VINTAGE 5c - | ebay | read as: coin 1983 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/276770271063
-    id: ebay:276770271063 · key: emt9dq
-- no sales yet | $23.5 | 1983 Australian 5 Cent Coin Proof - Low Mintage Australia Decimal 5c Piece | ebay | read as: coin 1983 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/277217900255
-    id: ebay:277217900255 · key: 1irylgr
-- no sales yet | $3.1 | 1983 5c vintage coin. five cent Coin In A Good Circulated Condition | ebay | read as: coin 1983 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/277301996955
-    id: ebay:277301996955 · key: rzrk4c
-- no sales yet | $4.75 | 1983 5c and 10c Coins ChUNC and UNC Free Post | ebay | read as: coin 1983 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/286741364799
-    id: ebay:286741364799 · key: 1y62lfz
-- no sales yet | $10.7 | 1983 Australia 5c Decimal Coin UNC Ex Mint Set Nickel Business Strike. Lot C | ebay | read as: coin 1983 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287621337387
-    id: ebay:287621337387 · key: kvn9j1
-- no sales yet | $46.5 | 1983 Australian 5c Five Cent Uncirculated Coin RAM Roll H/T. | ebay | read as: roll 1983 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/295586060414
-    id: ebay:295586060414 · key: z3328k
-- no sales yet | $46.5 | 1983 Australian 5c Five Cent Uncirculated Coin RAM Roll H/H. | ebay | read as: roll 1983 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/296045863514
-    id: ebay:296045863514 · key: 11t9fv4
-- no sales yet | $70 | 1983 Australian 5c Coin PCGS PR69 | ebay | read as: coin 1983 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307313039640
-    id: ebay:307313039640 · key: 102fa35
-- no sales yet | $4.5 | 1983 5c. 5 cent coin | ebay | read as: coin 1983 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307328846697
-    id: ebay:307328846697 · key: 1odueg4
-- no sales yet | $7.7 | 1983 Australian 5c Coin [UNC] (x Mint Set) (Mounted & Labelled in 2x2 Flip) | ebay | read as: mint_set 1983 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/318293789999
-    id: ebay:318293789999 · key: 1my7key
-- no sales yet | $40.5 | Australia 1983 Five Cents 5c Coin PCGS MS66 #6491 | ebay | read as: coin 1983 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/335237308269
-    id: ebay:335237308269 · key: tq6lrq
 
-## Last 3 days by source (325 steps)
-- 34 shops: every step worked, 21749 kept
+## Last 3 days by source (336 steps)
+- 34 shops: every step worked, 21757 kept
 - claude: 0/11 worked, 0 kept
     5× removed by Claude's check: Tuvalu issue, not Australian
     1× removed by Claude's check: shop category page, not a listing
     1× removed by Claude's check: shop news page, not a listing
-- ebay_sold_sweep: 100/107 worked, 13503 kept
+- ebay_sold_sweep: 105/112 worked, 14433 kept
     7× eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-- ebay_active: 103/106 worked, 4465 kept
-    2× Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+- ebay_active: 105/109 worked, 4588 kept
+    3× Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
     1× Error: eBay keeps sending its error page (it limits how fast one visitor can search) – pausing eBay for 30 minutes, until <time>
 - lloyds: 1/1 worked, 0 kept
 - auction:noble: 1/1 worked, 0 kept
@@ -711,6 +717,17 @@ ebay_sold_sweep: 5/5 worked, 923 kept
 - collection: 1/1 worked, 0 kept
 
 ## Log, newest first (last 150 steps)
+2026-12-13T18:16:38Z | ebay_active | 1993 5c | 0 | Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+2026-12-13T18:16:24Z | ebay_active | 1992 5c | 63
+2026-12-13T18:16:12Z | ebay_active | 1991 5c | 60
+2026-12-13T18:16:09Z | shop | Sterling & Currency | 2
+2026-12-13T18:15:15Z | ebay_sold_sweep | Coins, notes & bullion “perth mint” · page 12 | 178 | 201 on the page, 169 new, 1 matched a catalogue coin
+2026-12-13T18:14:23Z | ebay_sold_sweep | Coins, notes & bullion “perth mint” · page 11 | 205 | 225 on the page, 198 new, 0 matched a catalogue coin
+2026-12-13T18:13:34Z | ebay_sold_sweep | Coins, notes & bullion “perth mint” · page 10 | 189 | 220 on the page, 183 new, 0 matched a catalogue coin
+2026-12-13T18:12:45Z | ebay_sold_sweep | Coins, notes & bullion “perth mint” · page 9 | 172 | 214 on the page, 164 new, 0 matched a catalogue coin
+2026-12-13T18:11:51Z | shop | Guy Stuff | 6
+2026-12-13T18:11:51Z | shop | Prospect Stamps & Coins | 0
+2026-12-13T18:11:51Z | ebay_sold_sweep | Coins, notes & bullion “perth mint” · page 8 | 186 | 210 on the page, 181 new, 2 matched a catalogue coin
 2026-12-13T17:17:33Z | ebay_active | 1990 5c | 57
 2026-12-13T17:17:20Z | ebay_active | 1989 5c | 57
 2026-12-13T17:17:19Z | shop | Imperial Numismatics | 40
@@ -850,14 +867,3 @@ ebay_sold_sweep: 5/5 worked, 923 kept
 2026-12-13T08:04:19Z | shop | Prospect Stamps & Coins | 0
 2026-12-13T08:04:19Z | ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 4 | 207 | 233 on the page, 202 new, 0 matched a catalogue coin
 2026-12-13T08:00:52Z | ebay_active | 1989 2c | 64
-2026-12-13T08:00:34Z | ebay_active | 1988 2c | 39
-2026-12-13T08:00:33Z | shop | Online Coins & Collectables | 364
-2026-12-13T07:59:39Z | ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 3 | 195 | 234 on the page, 191 new, 0 matched a catalogue coin
-2026-12-13T07:58:43Z | ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 2 | 187 | 225 on the page, 183 new, 0 matched a catalogue coin
-2026-12-13T07:57:50Z | ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 1 | 203 | 235 on the page, 200 new, 0 matched a catalogue coin
-2026-12-13T07:57:07Z | ebay_sold_sweep | Mint & proof sets “australian” · page 14 | 77 | 82 on the page, 1 new, 12 matched a catalogue coin · eBay repeated the last page (end of results)
-2026-12-13T07:56:11Z | shop | Guy Stuff | 6
-2026-12-13T07:56:11Z | shop | Prospect Stamps & Coins | 0
-2026-12-13T07:56:11Z | ebay_sold_sweep | Mint & proof sets “australian” · page 13 | 77 | 82 on the page, 1 new, 12 matched a catalogue coin
-2026-12-13T04:17:02Z | ebay_active | 1985 2c | 37
-2026-12-13T04:16:59Z | shop | Coins Australia | 0
