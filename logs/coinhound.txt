@@ -1,19 +1,18 @@
 # Coin Hound 2.70 refresh report
-Written 2026-12-14T16:20:38Z (15 Dec, 3:20 am Sydney) · refresh slice started 2026-12-14T16:12:14Z, took 505 s
-Totals: {"ebay_sold":36,"ebay_active":182,"shops":6,"cashconverters":140,"auction_houses":0,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":95,"claude_removed":0,"alerts":7}
-Time taken (seconds): searching 465 · pricing 15 · reading pages 3 · checks and alerts 21
-Last problem: auction:downies (Downies Auctions): Error: page took too long to load
-Stored: 17327 live · 13916 sold
+Written 2026-12-14T17:23:43Z (15 Dec, 4:23 am Sydney) · refresh slice started 2026-12-14T17:14:25Z, took 558 s
+Totals: {"ebay_sold":73,"ebay_active":278,"shops":6,"cashconverters":164,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":59,"claude_removed":0,"alerts":7}
+Time taken (seconds): searching 532 · pricing 3 · reading pages 3 · checks and alerts 21
+Stored: 17546 live · 13939 sold
 Sources on: ebay_sold, ebay_active, ebay_auctions, cashconverters, shops, auction_houses, lloyds
 eBay: not paused
 eBay developer keys: none (reading eBay's pages)
 Quick checks: every 30 min · last none yet
 Sold sweep (eBay sold listings, 240 a page): backfill finished 2026-12-14T08:12:24Z; pass 1 finished 2026-12-14T08:12:24Z · 130 pages read · 21,099 sales found, 12,304 new, 724 matched a catalogue coin · last error 2026-12-14T07:24:31Z: Coins, notes & bullion “australian bullion” · page 19: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-Past-sales scan (gap-filler: coins with under 3 sales after the sold sweep): 1 of 3927 searches done, 2 sales found (started 2026-12-14T08:12:30.317Z)
+Past-sales scan (gap-filler: coins with under 3 sales after the sold sweep): 1 of 3928 searches done, 2 sales found (started 2026-12-14T08:12:30.317Z)
 Linked collection: 2646 wanted, 701 owned, catalogue 3703
 Sold prices shared with the collection app: 437 coins, 931 matched sales (147 coins with a confident price), last checked 2026-12-14T12:20:11.803Z
 eBay sales from the collection app: 1041 sales in its file (saved 2026-11-23T06:01:05.000Z), 1022 added
-Claude's checks: last applied 2026-12-14T16:20:23Z (file from 2026-12-13T19:40:16Z) – 95 applied, 0 removed, 24 corrected, 71 verified
+Claude's checks: last applied 2026-12-14T17:23:28Z (file from 2026-12-13T19:40:16Z) – 59 applied, 0 removed, 10 corrected, 49 verified
 
 ## Sold sweep
 Sold sweep (eBay sold listings, 240 a page): backfill finished 2026-12-14T08:12:24Z; pass 1 finished 2026-12-14T08:12:24Z · 130 pages read · 21,099 sales found, 12,304 new, 724 matched a catalogue coin · last error 2026-12-14T07:24:31Z: Coins, notes & bullion “australian bullion” · page 19: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
@@ -41,15 +40,11 @@ Sales matched to catalogue coins (all sold prices, last 365 days): 437 of 3347 c
 - Coins, notes & bullion “australian bullion”: ? results · 19 pages · 3570 sales, 1398 new, 34 matched (1%) · eBay repeated the last page (end of results) · newest sale 2026-12-14
 Categories eBay offered on these pages: Jo-Anne's Australian Stampshop (23851)
 
-## This refresh: 10 steps, 1 with problems
-auction:downies: 0/1 worked, 0 kept
-cashconverters: 1/1 worked, 140 kept
-ebay_active: 3/3 worked, 182 kept
-ebay_sold: 3/3 worked, 36 kept
+## This refresh: 15 steps, 0 with problems
+cashconverters: 1/1 worked, 164 kept
+ebay_active: 6/6 worked, 278 kept
+ebay_sold: 6/6 worked, 73 kept
 shops: 2/2 worked, 6 kept
-
-### Problems this refresh
-- auction:downies | Downies Auctions | Error: page took too long to load
 
 ## Shops: 53 on · 30 working · 4 read but nothing found · 0 no online shop · 0 failing · 0 website gone · 19 not read yet
 - Edlins (edlins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages (15 pages) · read 15 pages but found no priced products
@@ -65,7 +60,7 @@ shops: 2/2 worked, 6 kept
       page: /?page_id=686 32703ch · h1 “Contact Information” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 menu-item-623×1 menu-item-home×1 · last tried 2026-12-12T15:47:07Z · last worked 2026-12-12T15:47:07Z
 - Cockatoo Coins (cockatoocoins.com.au): not read yet
 - Coins Australia (coinsaustralia.com.au): ok – 0 kept of 1 found, read through its site map, page by page (2 pages) · 1 priced products found, none kept (not Australian coins, or filtered out) · moved to https://www.coinsaustralia.com.au · last tried 2026-12-13T04:17:10Z · last worked 2026-12-13T04:17:10Z
-- Guy Stuff (guystuff.com.au): ok – 6 kept of 72 found, read through browsing its pages in the hidden browser (4 pages) · read in the hidden browser · last tried 2026-12-14T16:13:38Z · last worked 2026-12-14T16:13:38Z
+- Guy Stuff (guystuff.com.au): ok – 6 kept of 72 found, read through browsing its pages in the hidden browser (4 pages) · read in the hidden browser · last tried 2026-12-14T17:16:14Z · last worked 2026-12-14T17:16:14Z
 - Heritage Numismatics (heritagenumismatics.com.au): ok – 25 kept of 55 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · last tried 2026-12-13T04:16:48Z · last worked 2026-12-13T04:16:48Z
 - I.S. Wright (iswright.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages in the hidden browser (3 pages) · read 3 pages but found no priced products · moved to https://www.iswright.com.au · read in the hidden browser
       page: / 17447ch · h1 “” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0
@@ -81,7 +76,7 @@ shops: 2/2 worked, 6 kept
 - Newcastle Coins (newcastlecoins.com.au): ok – 243 kept of 252 found, read through browsing its pages (40 pages) · last tried 2026-12-13T00:18:03Z · last worked 2026-12-13T00:18:03Z
 - Online Coins & Collectables (onlinecoinsandcollectables.com.au): ok – 364 kept of 4441 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · moved to https://www.onlinecoinsandcollectables.com.au · last tried 2026-12-13T08:01:35Z · last worked 2026-12-13T08:01:35Z
 - Prospect Stamps & Coins (prospectstampsandcoins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages in the hidden browser (3 pages) · read 3 pages but found no priced products · read in the hidden browser
-      page: / 271862ch · h1 “Categories” · $ amounts 44 · price elements 154 · buy buttons 0 · cards read 0 · classes ty-menu__item×138 ty-menu__item-link×138 cm-menu-item-responsive×136 ty-menu__submenu-item-header×128 ty-menu__item-link--vertical×128 ty-price-num×52
+      page: / 272746ch · h1 “Categories” · $ amounts 44 · price elements 154 · buy buttons 0 · cards read 0 · classes ty-menu__item×138 ty-menu__item-link×138 cm-menu-item-responsive×136 ty-menu__submenu-item-header×128 ty-menu__item-link--vertical×128 ty-price-num×52
       page: /top-menu/help/product-limits.html 74224ch · h1 “Product Limits” · $ amounts 1 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
       page: /top-menu/shop-location.html 73360ch · h1 “Shop Location” · $ amounts 1 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
       page: /index.php?dispatch=product_features.compare: hidden browser: this refresh's pages are used up – more next refresh
@@ -90,7 +85,7 @@ shops: 2/2 worked, 6 kept
       page: /the-perth-mint/2012-products/: hidden browser: this refresh's pages are used up – more next refresh
       page: /coin-accessories-and-catalogues/: hidden browser: this refresh's pages are used up – more next refresh
       page: /coin-accessories-and-catalogues/australian-coin-size-guide/: hidden browser: this refresh's pages are used up – more next refresh
-      page: /coin-accessories-and-catalogues/album-and-binder-pages/: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-12-14T16:13:31Z · last worked 2026-12-14T16:13:31Z
+      page: /coin-accessories-and-catalogues/album-and-binder-pages/: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-12-14T17:16:00Z · last worked 2026-12-14T17:16:00Z
 - Sydney Coins & Jewellery (sydneycoins.com.au): ok – 121 kept of 157 found, read through its Shopify product feed · last tried 2026-12-13T04:16:59Z · last worked 2026-12-13T04:16:59Z
 - Town Hall Coins (townhallcoins.com): ok – 1754 kept of 2354 found, read through its Shopify product feed · last tried 2026-12-13T08:10:00Z · last worked 2026-12-13T08:10:00Z
 - Wynyard Coin Centre (wynyardcoins.com.au): ok – 2036 kept of 4613 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 5 left out until their page is read · last tried 2026-12-13T09:20:09Z · last worked 2026-12-13T09:20:09Z
@@ -136,7 +131,7 @@ shops: 2/2 worked, 6 kept
 - Ceylon Exchange (ceylonexchange.com.au): not read yet
 - SA Gold Traders (sagoldtraders.com.au): not read yet
 
-## Top 31 deals as the app shows them (best first)
+## Top 34 deals as the app shows them (best first)
 - 47% under | $12 vs usual $22.5, 2 sales, low | 2015 $1 ANZAC Centenary 'M' Counterstamp Uncirculated Coin | shop:Town Hall Coins | read as: coin 2015 $1 M mintmark unc | AI: coin base  (1) 2015 $1 ANZAC Centenary M counterstamp unc | price confirmed | https://townhallcoins.com/products/2015-1-anzac-centenary-m-counterstamp-uncirculated-coin
     id: shop:townhallcoins.com:46862549549296 · key: 1l9mneg · Claude: verified 2026-11-30
 - 42% under | $50.01 vs usual $86.74, 2 sales, low | Royal Australian Mint 1986 Proof Set $1 50c 20c 10c 5c Australia | ebay | read as: proof_set 1986 $1 proof | AI: proof_set base  (1) 1986 RAM proof set in case | price not confirmed | https://www.ebay.com.au/itm/840046344528
@@ -147,6 +142,8 @@ shops: 2/2 worked, 6 kept
     id: shop:newcastlecoins.com.au:ba1512c6c1495c71 · key: 1wnc1h3 · Claude: verified 2026-12-01
 - 33% under | $58.51 vs usual $86.74, 2 sales, low | Royal Australian Mint 1986 Proof Set $1 50c 20c 10c 5c in Case | ebay | read as: proof_set 1986 $1 proof | AI: proof_set base  (1) 1986 RAM proof set in case | price not confirmed | https://www.ebay.com.au/itm/137769000451
     id: ebay:137769000451 · key: jd5w43 · Claude: verified 2026-11-30
+- 29% under | $31.28 vs usual $43.92, 2 sales, low | 1993 Royal Australian Mint Uncirculated Coin Set – Water Is Life. | ebay | read as: mint_set 1993 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840204651447
+    id: ebay:840204651447 · key: 3alh2c
 - 28% under | $35 vs usual $48.4, 2 sales, low | 2016 $5 50th Anniversary of The Battle of Long Tan Uncirculated Coin | shop:Town Hall Coins | read as: coin 2016 $5 unc | AI: coin base  (1) 2016 $5 50th Anniversary of The Battle of Long Tan Uncirculated Coin | price confirmed | https://townhallcoins.com/products/2016-5-50th-anniversary-of-the-battle-of-long-tan-uncirculated-coin
     id: shop:townhallcoins.com:46862516781296 · key: ncph3i · Claude: verified 2026-12-11
 - 27% under | $63.26 vs usual $86.74, 2 sales, low | Royal Australian Mint 1986 Australia Proof Coin Set $1 50c 20c 10c 5c Case | ebay | read as: proof_set 1986 $1 proof | AI: proof_set base  (1) 1986 RAM proof set in case | price not confirmed | https://www.ebay.com.au/itm/128149677672
@@ -162,6 +159,8 @@ shops: 2/2 worked, 6 kept
     description read: The ABC Bullion 10oz Silver Cast Bar is produced from 99.9% pure silver and features a traditional cast finish. Combining trusted Australian refining with a popular investment size, it is an ideal choice for investors seeking physical silver bullion.. ABC Bullion 10oz Silver Cast Bar. The ABC Bullion 10oz Silver Cast Bar is a popular choice for investors seeking physical silver bullion from one of Australia’s most trusted refiners. Made from 99.9% pure silver, this investment-grade bar combines recognised quality with a traditional cast finish.. Produced by ABC Bullion, each 10oz Silver Cast Bar is manufactured to strict refining standards and stamped with the ABC Bullion logo, weight, and p
 - 19% under | $71.99 vs usual $88.95, 2 sales, low | 2023 Baby UNC Coin Set Royal Australian Mint - Unique $2, $1, 50c, 20c, 10c, 5c | ebay | read as: mint_set 2023 $2 unc | AI: mint_set base  (1) 2023 RAM baby six-coin unc year set – whole set, not a $2 | price not confirmed | https://www.ebay.com.au/itm/204984832790
     id: ebay:204984832790 · key: 1s564cy · Claude: corrected 2026-11-29
+- 17% under | $32.5 vs usual $39.32, 2 sales, low | 1998 Royal Australian Mint Australia Uncirculated Year Set (Bass & Flinders) | ebay | read as: mint_set 1998 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147557401419
+    id: ebay:147557401419 · key: 1wso8gg
 - 15% under | $23 vs usual $27, 2 sales, low | 2026 UNC 5c -3bags of 40 coins -unopened unsorted armaguard bags of 5cent coins | ebay | read as: bag 2026 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/920181073778
     id: ebay:920181073778 · key: ngcerb
 - 14% under | $27.5 vs usual $32, 2 sales, low | 2026 $2 The Last Post ‘C’ Mintmark Coloured Uncirculated Coin | shop:Direct Coins | read as: coin 2026 $2 C mintmark unc | AI: coin base  (1) 2026 $2 Last Post coloured C mintmark AlBr unc on card (not silver) | page/description: {"metal":"silver","metal_by":"label","denom":"$2"} | price confirmed | https://directcoins.com.au/products/2026-2-the-last-post-c-mintmark-coloured-uncirculated-coin
@@ -188,6 +187,8 @@ shops: 2/2 worked, 6 kept
     description read: The 1kg Perth Mint Silver Cast Bar contains 1 kilogram of 99.9% pure silver and is produced by Australia’s internationally recognised Perth Mint. Featuring a classic cast finish, it is a trusted choice for long-term silver investors.. The 1kg Perth Mint Silver Cast Bar is a premium investment-grade bullion bar containing 1 kilogram of 99.99% pure silver. Each bar is individually cast and stamped with The Perth Mint’s Swan logo, together with its weight and 99.99% purity. Natural variations in finish, texture and appearance are characteristic of cast bullion bars and reflect the traditional manufacturing process.. As an LBMA-accredited refiner, Perth Mint silver bars are trusted by investors 
 - 8% under | $127.8 vs usual $139.45, 4 sales, medium | 2006 RAM 40 Years of Decimal Currency 8 Coin Proof Set - Free Post! | ebay | read as: proof_set 2006 proof | AI: proof_set base  (1) 2006 RAM 40 Years of Decimal Currency 8-coin proof set | price not confirmed | https://www.ebay.com.au/itm/327496094796
     id: ebay:327496094796 · key: g6004f · Claude: verified 2026-12-13
+- 8% under | $4 vs usual $4.35, 3 sales, low | 1997 Australian 10c Coin Circulated - Scarce with very low Mintage | ebay | read as: coin 1997 10c circulated | AI: coin base  (1) 1997 10c circulated | price not confirmed | https://www.ebay.com.au/itm/327346903196
+    id: ebay:327346903196 · key: qo26m7 · Claude: verified 2026-11-30
 - 8% under | $2468.23 vs usual $2683.5, 3 sales, low | Perth Mint:  Silver Bullion Cast Bar-1kg | shop:Great Southland Bullion | read as: bar 32.1507oz silver | AI: bar silver 32.1507 (1) Perth Mint 1kg silver cast bar | page/description: {"metal":"silver","metal_by":"purity","weight_oz":32.1507} | price not confirmed | https://greatsouthlandbullion.au/product/the-perth-mint-1-kilo-silver-cast-bar/
     id: shop:greatsouthlandbullion.com.au:4684 · key: 1sm1nrd · Claude: verified 2026-11-30
     description read: Perth Mint: Silver Bullion Cast Bar-1kg. 99.99% pure silver. Category: Silver Bullion Bars.
@@ -217,6 +218,434 @@ shops: 2/2 worked, 6 kept
 ## Needs checking: 0 listings held back as too cheap to be real
 
 ## 250 most recent listings (newest first)
+- no sales yet | $0.49 | 1999 Australian 10c Ten Cent Lyrebird CIRCULATED Coins - Large & Small Head | ebay | read as: coin 1999 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127701890580
+    id: ebay:127701890580 · key: y8coj0
+- no sales yet | $7 | Error 1999 Australia 10c 10 Cents Queen Extra Large Head (Aust Close To Rim) VF | ebay | read as: coin 1999 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147255130990
+    id: ebay:147255130990 · key: 9qo0sp
+- no sales yet | $1585.7 | Extremely Rare Australian 1999 rotated/large head 10c | ebay | read as: coin 1999 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168061623823
+    id: ebay:168061623823 · key: 140576r
+- no sales yet | $4.99 | 📫FREE POST📫 1999 10 CENT COIN 10c LARGE & SMALL HEAD | ebay | read as: coin 1999 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/188848846040
+    id: ebay:188848846040 · key: 892j7p
+- no sales yet | $72.99 | Australia: 1999/1930 1d rev 10c ASW 0.275oz Silver Masterpiece | ebay | read as: coin 1999 penny 0.275oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206061215255
+    id: ebay:206061215255 · key: 1s7fry
+- no sales yet | $3.55 | 1999 10c Coin Error 4x cud error rare Cupro-Nickel Business Strike QEll | ebay | read as: coin 1999 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206527173915
+    id: ebay:206527173915 · key: 1ux8uni
+- no sales yet | $4.95 | 1999 10c.Cud.0.Error/Variety.Circulated.10 cent(Lot1E326p) | ebay | read as: coin 1999 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227455724624
+    id: ebay:227455724624 · key: uvjrx4
+- no sales yet | $4.95 | 1999 10c.Cud.0.Error/Variety.Circulated.10 cent(Lot2E326p) | ebay | read as: coin 1999 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227455724630
+    id: ebay:227455724630 · key: jdh739
+- no sales yet | $4.95 | 1999 10c.Feather Cud.Error/Variety.Circulated.10 cent(Lot3E326p) | ebay | read as: coin 1999 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227455724632
+    id: ebay:227455724632 · key: i9x6f3
+- no sales yet | $4.95 | 1999 10c.Reverse Rim Cud. Error/Variety.Circulated.10 cent(Lot2E326p) | ebay | read as: coin 1999 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227455724639
+    id: ebay:227455724639 · key: 1tii6bv
+- no sales yet | $4.95 | 1999 10c.Reverse Cuds Error.Lightly Circulated.10 cent(Lot2E326p) | ebay | read as: coin 1999 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227455724640
+    id: ebay:227455724640 · key: 1tlggkg
+- no sales yet | $29.95 | 1999 10c.Large Head Variety.aUnc.10 cent coin(LotE322616p) | ebay | read as: coin 1999 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227455729012
+    id: ebay:227455729012 · key: q70z5s
+- no sales yet | $8.65 | 1999 10 CENT COIN 10c LARGE HEAD SCARCE RARE CIRC | ebay | read as: coin 1999 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/236876035040
+    id: ebay:236876035040 · key: 1n7nfqg
+- no sales yet | $4 | 1999 Australia Ten Cent QEII Coin 10c - Circulated Vintage coin. | ebay | read as: coin 1999 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237159277241
+    id: ebay:237159277241 · key: 5iyozn
+- no sales yet | $7.95 | 1999 10c.Feather Cud.Error/Variety.Circulated.10 cent(LotR2E326p) | ebay | read as: coin 1999 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267605093243
+    id: ebay:267605093243 · key: 19tl5p8
+- no sales yet | $4.95 | 1999 10c.Reverse Cuds Error.Lightly Circulated.10 cent(Lot1E326p) | ebay | read as: coin 1999 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267743558345
+    id: ebay:267743558345 · key: 1sm7559
+- no sales yet | $4.95 | 1999 10c.Reverse Cud 1. Error.Lightly Circulated.10 cent(Lot3E326p) | ebay | read as: coin 1999 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267743558360
+    id: ebay:267743558360 · key: 1amywd5
+- no sales yet | $4.95 | 1999 10c.Feather Cud.Error/Variety.Circulated.10 cent(Lot1E326p) | ebay | read as: coin 1999 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267743558364
+    id: ebay:267743558364 · key: 5jwbmx
+- no sales yet | $4.95 | 1999 10c.Reverse Rim Cud. Error/Variety.Circulated.10 cent(Lot1E326p) | ebay | read as: coin 1999 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267743558368
+    id: ebay:267743558368 · key: 7w693e
+- no sales yet | $11.4 | Australia 1999 10 cent proof Lyrebird UNC - AU 10c XProof specimen -#PS1099 26 | ebay | read as: coin 1999 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287401093982
+    id: ebay:287401093982 · key: x1u0gw
+- no sales yet | $8.35 | Australia 1999 10 cent Lyrebird - UNC - 10c specimen from mint set - #MS1099 26 | ebay | read as: coin 1999 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287470092463
+    id: ebay:287470092463 · key: wygq3k
+- no sales yet | $6.99 | 1999 Australia 10 Cent Coin Large Head Variety in Holder 10c Decimal - Lot A | ebay | read as: coin 1999 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287497680469
+    id: ebay:287497680469 · key: wgslgv
+- no sales yet | $6.95 | 1999 Australia 10 Cent Coin Large Head Variety in Holder 10c Decimal - Lot B | ebay | read as: coin 1999 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287497681748
+    id: ebay:287497681748 · key: 1r4mtbm
+- no sales yet | $6.5 | 1999 Australia Uncirculated 10c Ten Cent Coin from Security Roll | ebay | read as: roll 1999 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/306909404683
+    id: ebay:306909404683 · key: 18uu7hj
+- no sales yet | $5.98 | 1999 10c coin - Extensive Die Chip Error between Feathers- #A48 | ebay | read as: coin 1999 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/306950461974
+    id: ebay:306950461974 · key: snnii9
+- no sales yet | $408.26 | Australia 10 Cents (10c) Decimal Coin Region of Origin Australia | ebay | read as: coin 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307200994575
+    id: ebay:307200994575 · key: 14r6p0z
+- no sales yet | $7.95 | 1999 10 Cent Coin - Choice Uncirculated - Ex Mint Set 10c - comes in 2x2 | ebay | read as: coin 1999 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/318921525169
+    id: ebay:318921525169 · key: 1j593s9
+- no sales yet | $8.76 | 1999 Australian 10 cent piece rare cud. Extra metal. | ebay | read as: coin 1999 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/318926146089
+    id: ebay:318926146089 · key: 1hx5znf
+- no sales yet | $4 | 1999 10 CENT COIN - 10c - LARGE HEAD - CIRCULATED - SCARCE RARE | ebay | read as: coin 1999 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327267852009
+    id: ebay:327267852009 · key: ob5tdp
+- no sales yet | $13.5 | 1999 10c Cent PROOF COIN Ex RAM Proof Set Comes in Coin Capsule MINT Unc | ebay | read as: proof_set 1999 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327378231549
+    id: ebay:327378231549 · key: vf4a9p
+- no sales yet | $4041 | 1999-2019 50c Mint Error Coin Struck on a 10c Planchet PCGS MS62 #6729 | ebay | read as: coin 2019 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336677823852
+    id: ebay:336677823852 · key: f544lw
+- no sales yet | $7.98 | 1999 Ten Cent Coin, Big Feather error CUD 10 Cent - 10c error CUD- circulated | ebay | read as: coin 1999 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377632076170
+    id: ebay:377632076170 · key: yzcstl
+- no sales yet | $4 | Australia 1999 10 Cents 10c Decimal Coin-Large Feather Cud | ebay | read as: coin 1999 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377722282780
+    id: ebay:377722282780 · key: 1rrh1pi
+- no sales yet | $11.1 | AUSTRALIAN PROOF: 1999 Ten CENT 10c COIN Ex RAM Set | ebay | read as: set 1999 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/389814584268
+    id: ebay:389814584268 · key: 1sxlf8w
+- no sales yet | $4.85 | 1999 10 CENT COIN - 10c - WITH FEATHER CUD ERROR - SCARE - IN 2X2 COVER (4) | ebay | read as: coin 1999 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407012689427
+    id: ebay:407012689427 · key: egee2j
+- no sales yet | $4.85 | 1999 10 CENT COIN - 10c - WITH FEATHER CUD ERROR - SCARE - IN 2X2 COVER (5) | ebay | read as: coin 1999 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407012692831
+    id: ebay:407012692831 · key: 1p8nu5q
+- no sales yet | $114 | Australia 1999 10c Small Head PCGS MS67 | ebay | read as: coin 1999 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800629129972
+    id: ebay:800629129972 · key: 1jtcnsu
+- no sales yet | $119 | Australia 1999 10c Large Head PCGS MS65 | ebay | read as: coin 1999 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800629131382
+    id: ebay:800629131382 · key: 1g5eidw
+- no sales yet | $5 | Australia 1999 - 10c Coin - Queen - Lyrebird - IRB -Circulated - 15 Degrees | ebay | read as: coin 1999 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/820249920702
+    id: ebay:820249920702 · key: 104ccuz
+- no sales yet | $4.46 | 1999 10 CENT COIN - 10c - LARGE HEAD VARIETY- CIRCULATED - RARE | ebay | read as: coin 1999 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/880085317095
+    id: ebay:880085317095 · key: 1wshftq
+- no sales yet | $2 | 1999 Australia 10c Decimal Coin - Large Head Variety | ebay | read as: coin 1999 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900111658828
+    id: ebay:900111658828 · key: 5og00z
+- no sales yet | $2.73 | Australia 1999 10c Ten Cent 3 x Cud Error Coin | ebay | read as: coin 1999 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/920213376234
+    id: ebay:920213376234 · key: g7lrzs
+- no sales yet | $3.85 | Australia 1999 10c Ten Cent x 2 Cud Errors Coin | ebay | read as: coin 1999 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/920213376549
+    id: ebay:920213376549 · key: 9cgco6
+- no sales yet | $7.2 | Australia 1999 10c Ten Cent Cud Error Coin | ebay | read as: coin 1999 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/920213382276
+    id: ebay:920213382276 · key: 14glrl7
+- no sales yet | $3.49 | Australian 1999 10c coin - Big Head - 10 Cents | ebay | read as: coin 1999 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287022038281
+    id: ebay:287022038281 · key: uwqtvq
+- no sales yet | $2.85 | 1999 Australian 10c Ten Cent Coin Normal Head Circulated | ebay | read as: coin 1999 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366423655299
+    id: ebay:366423655299 · key: k37f70
+- no sales yet | $3.95 | 1998 Ten Cent .10c Coin - Lyrebird & QEII Year Date, Archived, FREE POST | ebay | read as: coin 1998 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/116801798377
+    id: ebay:116801798377 · key: p9f1g1
+- no sales yet | $3 | 1998 Australia Ten Cent QEII Coin 10c - Circulated Vintage coin. | ebay | read as: coin 1998 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117104041377
+    id: ebay:117104041377 · key: 1sh8gx4
+- no sales yet | $3 | 1998 Australia Ten Cent QEII Coin 10c - Circulated Vintage coin. | ebay | read as: coin 1998 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117104667114
+    id: ebay:117104667114 · key: 1sh8gx4
+- no sales yet | $8.78 | 1998 10c 10 Cent Proof Coin Australia Ex RAM Set Superb Lyrebird 2x2 Holder | ebay | read as: proof_set 1998 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117541104042
+    id: ebay:117541104042 · key: 13uxrd3
+- no sales yet | $67.82 | Royal Australian Mint 1998 Bass & Flinders Bass Strait Bicentenary Proof Set | ebay | read as: proof_set 1998 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128071622940
+    id: ebay:128071622940 · key: 1xwpc2f
+- 17% under | $32.5 vs usual $39.32, 2 sales, low | 1998 Royal Australian Mint Australia Uncirculated Year Set (Bass & Flinders) | ebay | read as: mint_set 1998 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147557401419
+    id: ebay:147557401419 · key: 1wso8gg
+- no sales yet | $88.21 | 1998 Australian 6 Coin Proof Set – Bass & Flinders – Royal Australian Mint | ebay | read as: proof_set 1998 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147713060193
+    id: ebay:147713060193 · key: zqef6i
+- no sales yet | $8.5 | 1998 Australia 10c Ten Cent UNCIRCULATED FROM MINT SET | ebay | read as: coin 1998 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/152369328093
+    id: ebay:152369328093 · key: 1p3ayj6
+- no sales yet | $35 | 1998 10c Australian Proof Coin PCGS PR69DCAM | ebay | read as: coin 1998 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/156481695379
+    id: ebay:156481695379 · key: hrlhxq
+- no sales yet | $4.6 | Any 3 10c 1998, 1999, 2000, 2001, 2002, 2003, 2004 Australian 10 cent for $4.40 | ebay | read as: coin 2004 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/163561136799
+    id: ebay:163561136799 · key: 39g7i5
+- no sales yet | $7.7 | 1 x 1998 10 cent Australian 10c Lightly Circulated | ebay | read as: coin 1998 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/164279449562
+    id: ebay:164279449562 · key: koec1z
+- no sales yet | $19.99 | 1998 10c Cent Coin Australia AUNC Find #Qualitygrade Collectors Find 🌟 | ebay | read as: coin 1998 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/177310546019
+    id: ebay:177310546019 · key: bt3pao
+- no sales yet | $5.95 | 1998 10c 10 Cent Coin in 2x2 Holder - Unc | ebay | read as: coin 1998 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/203569737966
+    id: ebay:203569737966 · key: 1bn606m
+- no sales yet | $2.85 | 1998 Australian 10c Ten Cent Coin Circulated | ebay | read as: coin 1998 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227352423643
+    id: ebay:227352423643 · key: 161zbbi
+- no sales yet | $40.5 | 1998 Australia 10c Coin PCGS PR69DCAM #6682 | ebay | read as: coin 1998 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/234232938202
+    id: ebay:234232938202 · key: 17098rp
+- no sales yet | $4 | 1998 Australia Ten Cent QEII Coin 10c - Circulated Vintage coin. | ebay | read as: coin 1998 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/236132347697
+    id: ebay:236132347697 · key: 1sh8gx4
+- no sales yet | $4.75 | 1998 10c Australian Coin - 10 Cents | ebay | read as: coin 1998 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/266759940591
+    id: ebay:266759940591 · key: 1uuxhls
+- no sales yet | $6 | Australia QEII 1998 Lyrebird 10c Coin - aUnc | ebay | read as: coin 1998 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267796673604
+    id: ebay:267796673604 · key: 1w51o32
+- no sales yet | $3.3 | 1998 10c Vintage Australian coin - Circulated - 10 Cents free post | ebay | read as: coin 1998 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/276755124069
+    id: ebay:276755124069 · key: na20h
+- no sales yet | $1.73 | 3 X 1998 10c Vintage Australian coin - Circulated - 10 Cents free post | ebay | read as: coin 1998 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/276756011215
+    id: ebay:276756011215 · key: ucjs1u
+- no sales yet | $5.5 | 1998 Australia 10c Ten Cent Coin - Ex Mint Set - Elizabeth II - Choice Gem | ebay | read as: coin 1998 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/294603794380
+    id: ebay:294603794380 · key: 2xjg2y
+- no sales yet | $36 | 1998 Australia 10c 10 Cents Coins (8) QEII Unc/BU | ebay | read as: coin 1998 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298064522101
+    id: ebay:298064522101 · key: 47q2o9
+- no sales yet | $38.2 | 1998 to 2003 - Six Australia 10c Ten Cent Coins from RAM Mint Sets - 16b | ebay | read as: mint_set 1998 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/303120508792
+    id: ebay:303120508792 · key: 1td4dwn
+- no sales yet | $89.8 | Royal Australian Mint 1998 UNC Proof Coin Set George Bass & Matthew Flinders | ebay | read as: proof_set 1998 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307153434554
+    id: ebay:307153434554 · key: 1553xvv
+- no sales yet | $88.46 | Royal Australian Mint 1998 Bass & Flinders Proof Coin Set. Unopened. | ebay | read as: proof_set 1998 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/318798067519
+    id: ebay:318798067519 · key: 8frzzm
+- no sales yet | $88.46 | Australia 1998 Bass & Flinders Uncirculated Mint Set Business Strike 10c-$2 | ebay | read as: mint_set 1998 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336800833370
+    id: ebay:336800833370 · key: 1olk82g
+- no sales yet | $6.8 | 1998 Australia 10c Cent “ Feather Cud” error coin | ebay | read as: coin 1998 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366461324717
+    id: ebay:366461324717 · key: 107gs3h
+- no sales yet | $22.14 | 1998 Lyrebird 10 Cents / 10c - Ex Mint Set | ebay | read as: coin 1998 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366504401780
+    id: ebay:366504401780 · key: newfck
+- no sales yet | $79.2 | Royal Australian Mint 1998 Proof Set Cupro-Nickel & Aluminium Bronze 6 Coin Set. | ebay | read as: proof_set 1998 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366648112998
+    id: ebay:366648112998 · key: 130hw4n
+- no sales yet | $8.85 | Australia 1998 10 cent Lyrebird UNC - AU 10c specimen X Mint Set - #MS1098 26 | ebay | read as: mint_set 1998 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377331297358
+    id: ebay:377331297358 · key: 1axpeuh
+- no sales yet | $73.26 | 1998 Australia 10C PR69DCAM – Deep Cameo Coin, Premium Quality #57501268 | ebay | read as: coin 1998 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/389501377548
+    id: ebay:389501377548 · key: j9pnza
+- no sales yet | $3.2 | 1998 10 CENT COIN - 10c - NICE COIN - IN 2X2 COVER | ebay | read as: coin 1998 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/403410165457
+    id: ebay:403410165457 · key: 1x0u44h
+- no sales yet | $149 | Australia 1998 10c PCGS MS67 | ebay | read as: coin 1998 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800629124711
+    id: ebay:800629124711 · key: 14erbys
+- no sales yet | $359 | Australia 1998 10c PCGS MS68 | ebay | read as: coin 1998 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800629126407
+    id: ebay:800629126407 · key: 14h1535
+- no sales yet | $7.43 | 1998 Australia 10c Cent OFF CENTRE error coin CIRCULATED SPECIAL UNIQUE | ebay | read as: coin 1998 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800782151518
+    id: ebay:800782151518 · key: 1n8ufof
+- no sales yet | $9.62 | 1998 Australia 10c Cent THICK RIM CIRCULATED SPECIAL coin | ebay | read as: coin 1998 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800782197380
+    id: ebay:800782197380 · key: kf81kj
+- no sales yet | $9.62 | 1998 Australia 10c Cent YELLOW SHINE MARKS SPECIAL UNIQUE coin CIRCULATED | ebay | read as: coin 1998 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800782322395
+    id: ebay:800782322395 · key: 1frq4no
+- no sales yet | $162.5 | 1998 Australia 10c Proof Ten Cent Coin - Elizabeth II - PCGS PR70DCAM | ebay | read as: coin 1998 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900016394168
+    id: ebay:900016394168 · key: 1w66xxr
+- no sales yet | $24.55 | 1997 Australia 10c Ten Cent Coin - LYREBIRD - Rare taken from Mint set UNC | ebay | read as: coin 1997 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127853298951
+    id: ebay:127853298951 · key: qdbo7h
+- no sales yet | $133.5 | Royal Australian Mint 1997 Six Coin Proof Set $2 $1 50c 20c 10c Kingsford | ebay | read as: proof_set 1997 $2 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/138007253196
+    id: ebay:138007253196 · key: sphxi2
+- 70% over | $7.4 vs usual $4.35, 3 sales, low | 1997 10c Coin Very Fine Low Mintage Australian Ten Cents 10 Cent VF | ebay | read as: coin 1997 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/167586401196
+    id: ebay:167586401196 · key: ggk6r8
+- no sales yet | $334.6 | 1997 Australia Baby Coin Mint Set – Gumnut Babies – Perfect Unc (Key 10c Date) | ebay | read as: mint_set 1997 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168055921691
+    id: ebay:168055921691 · key: 1itnxs7
+- 15% over | $5 vs usual $4.35, 3 sales, low | 1997 10c Coin -Low Mintage CIRC *RARE* | ebay | read as: coin 1997 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/196473184249
+    id: ebay:196473184249 · key: 1gtq7iv
+- 0% under | $4.35 vs usual $4.35, 3 sales, low | 1997 Australian 10c Ten Cent Coin Circulated Low Mintage | ebay | read as: coin 1997 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227654886396
+    id: ebay:227654886396 · key: klr9vy
+- 20% over | $5.2 vs usual $4.35, 3 sales, low | 1997 Australia Ten Cent QEII Coin 10c - Circulated Vintage coin. | ebay | read as: coin 1997 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/235285412342
+    id: ebay:235285412342 · key: qi81h1
+- no sales yet | $4.95 | ⭐️ 1997 | Australian 10c COIN | Lyrebird 5.7m minted | Circ | Rare🪙 | ebay | read as: coin 1997 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/236444512371
+    id: ebay:236444512371 · key: cedg1i
+- no sales yet | $8.95 | 1997 10c.VF.10 cent(LotW421p) | ebay | read as: coin 1997 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267329707301
+    id: ebay:267329707301 · key: a80cyk
+- no sales yet | $69.95 | 1997 10c.Unc.10 cent(LotW421p) | ebay | read as: coin 1997 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474520101
+    id: ebay:267474520101 · key: 1mrhxoa
+- no sales yet | $19.95 | 1997 10c.EF.10 cent(LotW521p) | ebay | read as: coin 1997 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474520180
+    id: ebay:267474520180 · key: atobrw
+- no sales yet | $8 | 1997 10c Rare Low Mintage Vintage Australian coin - 10 Cents | ebay | read as: coin 1997 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267549261050
+    id: ebay:267549261050 · key: 4367ds
+- no sales yet | $40.6 | Australia QEII 1997 Lyrebird 10c Coin - aUnc | ebay | read as: coin 1997 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267796666594
+    id: ebay:267796666594 · key: awcrp9
+- no sales yet | $5.1 | 1997 50c Fifty Cent Coin | Great Circ condition - RARE low mintage | ebay | read as: coin 1997 50c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/276643577647
+    id: ebay:276643577647 · key: 30gi6v
+- no sales yet | $7.35 | 1997 - 2 Coin Set - 10c & 50c, and very good circulated condition low mintage | ebay | read as: set 1997 50c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287485195230
+    id: ebay:287485195230 · key: 2agaw
+- no sales yet | $23.95 | Australia 1997 10 Cent Lyrebird - UNC - AU 10c XMset low mintage - #MS1097 26 | ebay | read as: coin 1997 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287554346970
+    id: ebay:287554346970 · key: lzdltw
+- 136% over | $29.5 vs usual $12.5, 2 sales, low | 1997 Australia 10c Ten Cent Coin - Uncirculated Gem | ebay | read as: coin 1997 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298248081185
+    id: ebay:298248081185 · key: ajz6pu
+- no sales yet | $60.92 | 1997 10c Australian Proof Coin PCGS PR68 DCAM | ebay | read as: coin 1997 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298660701221
+    id: ebay:298660701221 · key: 1vlr59a
+- no sales yet | $11 | Australian 10c Coins 1997 - Set of 6- Low Mintage - FREE POSTAGE (ref# A86) | ebay | read as: set 1997 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307272518127
+    id: ebay:307272518127 · key: wecdfh
+- 100% over | $25 vs usual $12.5, 2 sales, low | 1997, A/Unc 1 X 10c Coin | ebay | read as: coin 1997 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/356696265497
+    id: ebay:356696265497 · key: c2g849
+- no sales yet | $5 | 2X 1997 10 Cent 10c Key Date Low Mintage Scarce " Circulated " | ebay | read as: coin 1997 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/358664984696
+    id: ebay:358664984696 · key: 1d2lvh5
+- no sales yet | $5 | 2X 1997 10 Cent 10c Key Date Low Mintage Scarce " Circulated " | ebay | read as: coin 1997 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/358798192865
+    id: ebay:358798192865 · key: 1d2lvh5
+- no sales yet | $7 | 10 Cent Coin 1997 Lyrebird Australian 10c Circulated Low Mintage scarce rare | ebay | read as: coin 1997 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/375649213920
+    id: ebay:375649213920 · key: o5gvza
+- no sales yet | $1050.7 | 1997 50c Fifty Cent Coin | Great Circ condition - RARE low mintage | ebay | read as: coin 1997 50c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/375798782049
+    id: ebay:375798782049 · key: 30gi6v
+- no sales yet | $29.35 | Australia 1997 10 cent proof Lyrebird P/S UNC- AU 10c X/proof set - #PS1097 26 | ebay | read as: proof_set 1997 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377492620956
+    id: ebay:377492620956 · key: 1ex4t7p
+- no sales yet | $14.29 | AUSTRALIA COLLECT SET OF SIX 5 CENT COINS QE II 1997 -2002 + 2024 KC III 10c UNC | ebay | read as: set 1997 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/387636235188
+    id: ebay:387636235188 · key: le90s2
+- no sales yet | $93.76 | Royal Australian Mint 1997 Australia Mint Set Uncirculated Kingsford | ebay | read as: mint_set 1997 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407262744546
+    id: ebay:407262744546 · key: 4t4iw
+- no sales yet | $134 | Australia 1997 10c PCGS MS67 | ebay | read as: coin 1997 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800628578108
+    id: ebay:800628578108 · key: 1gokbb9
+- no sales yet | $184 | Australia 1997 10c PCGS MS67 | ebay | read as: coin 1997 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800628581377
+    id: ebay:800628581377 · key: 1gokbb9
+- no sales yet | $5.82 | 2 x 10c 1999 with VERY LARGE IDENTICAL CUD ~ Circulated Coins 🪙 🪙 | ebay | read as: coin 1999 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801033815800
+    id: ebay:801033815800 · key: zw8irr
+- no sales yet | $6.36 | 2 x 10c 1999 with MULTI IDENTICAL CUDS ~ Nice Circulated Coins 🪙 🪙 | ebay | read as: coin 1999 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801033871090
+    id: ebay:801033871090 · key: 153levt
+- no sales yet | $3.88 | 3 x 1997 10c Australia ~ Very Low Mintage ~ Nice Circulated Coins 🪙 | ebay | read as: coin 1997 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801037499985
+    id: ebay:801037499985 · key: 1l7nis3
+- no sales yet | $5 | Australia 1997 Decimal 10c Coin - *LOW MINTAGE* - FREE POSTAGE | ebay | read as: coin 1997 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900162665956
+    id: ebay:900162665956 · key: 2tv8h5
+- 82% over | $7.9 vs usual $4.35, 3 sales, low | 1997 10 Cent 10c Key Date Low Mintage Scarce " Circulated " | ebay | read as: coin 1997 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/142479231877
+    id: ebay:142479231877 · key: i6oqa1
+- no sales yet | $5.25 | 1997 AUSTRALIAN 10 CENT COIN - 10c - KEY DATE - ONLY 5.7 MILL MINTAGE - SCARE | ebay | read as: coin 1997 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/157569588039
+    id: ebay:157569588039 · key: wjjoh3
+- 98% over | $8.62 vs usual $4.35, 3 sales, low | 1997 10c EF XF Coin Low Mintage Australian Ten 10 Cent Extremely Fine | ebay | read as: coin 1997 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/167729350362
+    id: ebay:167729350362 · key: i2kfz9
+- 96% over | $24.45 vs usual $12.5, 2 sales, low | 1997 10c 10 Cent Coin in 2x2 Holder - Ex Mint Set Choice Unc | ebay | read as: coin 1997 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/194301338385
+    id: ebay:194301338385 · key: kti23t
+- no sales yet | $3.95 | 1994 Ten Cent .10c Coin - Lyrebird & QEII Year Date, Archived, FREE POST | ebay | read as: coin 1994 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/116801795334
+    id: ebay:116801795334 · key: 1t1324d
+- no sales yet | $7.95 | Australian 1994 Ten Cents Coin In Holder Uncirculated .10c Ex Mint Set Coins | ebay | read as: coin 1994 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/132172430336
+    id: ebay:132172430336 · key: 5l5e8w
+- no sales yet | $3.35 | 1994 10 CENT COIN - 10c - NICE COIN - IN 2X2 COVER | ebay | read as: coin 1994 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/154795029810
+    id: ebay:154795029810 · key: jkvtv9
+- no sales yet | $5.7 | 10c Coins 1994 Unc ex Mint Set. | ebay | read as: coin 1994 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168597609527
+    id: ebay:168597609527 · key: 9dhk0d
+- no sales yet | $5.75 | 1994 10c 10 Cent Coin in 2x2 Holder - Ex Mint Set Choice Unc | ebay | read as: coin 1994 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/203949688186
+    id: ebay:203949688186 · key: 1c9ox38
+- 0% under | $2.85 vs usual $2.85, 2 sales, low | 1994 Australian 10c Ten Cent Coin Circulated | ebay | read as: coin 1994 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227620744226
+    id: ebay:227620744226 · key: 7rh0mi
+- no sales yet | $11.9 | 1994 AUSTRALIAN 10c PROOF COIN EX MINT SET "AUSTRALIAN Ten Cent 10c 2x2 HOLDER | ebay | read as: coin 1994 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/231255865998
+    id: ebay:231255865998 · key: 1lceag3
+- 47% over | $4.2 vs usual $2.85, 2 sales, low | 1994 Australia Ten Cent QEII Coin 10c - Circulated Vintage coin. | ebay | read as: coin 1994 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/236739609258
+    id: ebay:236739609258 · key: fjgd4c
+- no sales yet | $5 | 1994 10c Australian coin - 10 Cents | ebay | read as: coin 1994 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/266290494894
+    id: ebay:266290494894 · key: 22aewc
+- no sales yet | $23.85 | Australia 1994 10 Cents Lyrebird proof - UNC AU 10c proof - | ebay | read as: coin 1994 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/274888186696
+    id: ebay:274888186696 · key: 11a46dr
+- no sales yet | $5.9 | Australia 1994 10 cent Lyrebird coin UNC 10c Mint set specimen - #MS1094 26 | ebay | read as: mint_set 1994 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287441884179
+    id: ebay:287441884179 · key: 10182xz
+- no sales yet | $57.26 | Royal Australian Mint 1994 Australia Proof Coin Set. | ebay | read as: proof_set 1994 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287691054920
+    id: ebay:287691054920 · key: jgp0ye
+- no sales yet | $6 | 1994 Australia 10c Ten Cent Coin - Ex Mint Set - Elizabeth II - Choice Gem | ebay | read as: coin 1994 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/292469439575
+    id: ebay:292469439575 · key: bqbiuu
+- no sales yet | $40.5 | 1994 Australia 10c Coin PCGS PR69DCAM #6671 | ebay | read as: coin 1994 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/334179488176
+    id: ebay:334179488176 · key: q5ddg7
+- no sales yet | $7.15 | Australia 1994 10 Cent Lyrebird proof - UNC AU 10c specimen proof - #PS1094 26 | ebay | read as: coin 1994 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377306756089
+    id: ebay:377306756089 · key: 159x7b0
+- no sales yet | $66 | Australia, 1994 10C PCGS MS68 | ebay | read as: coin 1994 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/385925987132
+    id: ebay:385925987132 · key: 16wnp07
+- no sales yet | $116 | Australia, 1994 10C PCGS MS68 Australia | ebay | read as: coin 1994 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/385925994533
+    id: ebay:385925994533 · key: 1k8xdax
+- no sales yet | $11.1 | 1994 Australia 10c Ten Cent PROOF Coin ex Set | ebay | read as: proof_set 1994 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/386324599370
+    id: ebay:386324599370 · key: 8gtd9l
+- no sales yet | $204.6 | 1994 Australia 10C PR70DCAM – Deep Cameo Coin, Premium Quality #57501228 | ebay | read as: coin 1994 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/389505418290
+    id: ebay:389505418290 · key: cnci2g
+- no sales yet | $74 | Australia 1994 10c PCGS MS67 | ebay | read as: coin 1994 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800625098763
+    id: ebay:800625098763 · key: ifpojk
+- no sales yet | $194 | Australia 1994 10c PCGS MS68 | ebay | read as: coin 1994 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800625106073
+    id: ebay:800625106073 · key: 1p0wc7p
+- no sales yet | $389 | Australia 1994 10c PCGS MS69 | ebay | read as: coin 1994 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800625109699
+    id: ebay:800625109699 · key: uczwr6
+- no sales yet | $4.95 | 1994 10 Cent Coin - Uncirculated - Ten Cent 10c - comes in 2x2 | ebay | read as: coin 1994 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/860207057042
+    id: ebay:860207057042 · key: 1dihlu5
+- no sales yet | $7.7 | 1 x 1994 10 cent Australian 10c Lightly Circulated | ebay | read as: coin 1994 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/164279448819
+    id: ebay:164279448819 · key: fs6u4b
+- no sales yet | $212.7 | 1993 Proof Ten Cent 10c Australia PCGS PR70DCAM FDC UNC | ebay | read as: coin 1993 10c proof | AI: coin base  (1) 1993 10c proof PCGS PR70DCAM | price not confirmed | https://www.ebay.com.au/itm/116703836042
+    id: ebay:116703836042 · key: fyv6l4 · Claude: verified 2026-12-07
+- no sales yet | $3.95 | 1993 Ten Cent .10c Coin - Lyrebird & QEII Year Date, Archived, FREE POST | ebay | read as: coin 1993 10c | AI: coin base  (1) 1993 10c single coin | price not confirmed | https://www.ebay.com.au/itm/116801792285
+    id: ebay:116801792285 · key: gmyds8 · Claude: verified 2026-12-07
+- no sales yet | $9.9 | Australian 1993 Ten Cents Coin In Holder Uncirculated .10c Ex Mint Set Coins | ebay | read as: coin 1993 10c unc | AI: coin base  (1) 1993 10c unc ex mint set | price not confirmed | https://www.ebay.com.au/itm/132172203608
+    id: ebay:132172203608 · key: 1554kiv · Claude: verified 2026-12-07
+- 117% over | $111.2 vs usual $51.36, 3 sales, low | Royal Australian Mint 1993 Australia Six Coin Proof Set 5c 10c 20c 50c $1 | ebay | read as: proof_set 1993 $1 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/138007201375
+    id: ebay:138007201375 · key: 166entt
+- no sales yet | $68.21 | Royal Australian Mint 1993 Australia Uncirculated Mint Set 5c 10c 20c 50c $1 | ebay | read as: mint_set 1993 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/138007204594
+    id: ebay:138007204594 · key: 142i8tl
+- no sales yet | $8.45 | 1993 Australia 10c Ten Cents ** UNCIRCULATED ** #PW1707-63 | ebay | read as: coin 1993 10c unc | AI: coin base  (1) 1993 10c unc | price not confirmed | https://www.ebay.com.au/itm/154656138871
+    id: ebay:154656138871 · key: 4zdze5 · Claude: verified 2026-12-07
+- no sales yet | $3.2 | 1993 10 CENT COIN - 10c - NICE COIN - IN 2X2 COVER | ebay | read as: coin 1993 10c | AI: coin base  (1) 1993 10c in 2x2 | price not confirmed | https://www.ebay.com.au/itm/154795028807
+    id: ebay:154795028807 · key: qt5ixc · Claude: verified 2026-12-07
+- no sales yet | $35 | 1993 10c Australian Proof Coin PCGS PR69DCAM | ebay | read as: coin 1993 10c proof | AI: coin base  (1) 1993 10c proof PCGS PR69DCAM | price not confirmed | https://www.ebay.com.au/itm/156481676559
+    id: ebay:156481676559 · key: awotvr · Claude: verified 2026-12-07
+- no sales yet | $8.2 | 1 x 1993 10 cent Australian 10c Lightly Circulated | ebay | read as: coin 1993 10c circulated | AI: coin base  (1) 1993 10c lightly circulated | price not confirmed | https://www.ebay.com.au/itm/164279446482
+    id: ebay:164279446482 · key: nz8rry · Claude: verified 2026-12-07
+- no sales yet | $50.17 | 1993 Royal Australian Mint Uncirculated 6-Coin Set Landcare $1 Set-Only 20c | ebay | read as: mint_set 1993 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168924665240
+    id: ebay:168924665240 · key: mc5gvm
+- no sales yet | $95 | 1993 Australia Proof Coin Set 6 Coins Royal Australian Mint Landcare Water Life | ebay | read as: proof_set 1993 proof | AI: proof_set base  (1) 1993 six-coin proof set | price not confirmed | https://www.ebay.com.au/itm/178514959311
+    id: ebay:178514959311 · key: 1oi6uxg · Claude: verified 2026-12-07
+- no sales yet | $7.45 | 1993 10c 10 Cent Coin in 2x2 Holder - Proof - Unc | ebay | read as: coin 1993 10c proof | AI: coin base  (1) 1993 10c proof in 2x2 | price not confirmed | https://www.ebay.com.au/itm/195559659680
+    id: ebay:195559659680 · key: 1vpyo0o · Claude: verified 2026-12-07
+- no sales yet | $4.75 | 1993 10c 10 Cent Coin in 2x2 Holder - Ex Mint Set Choice Unc | ebay | read as: coin 1993 10c unc | AI: coin base  (1) 1993 10c unc ex mint set | price not confirmed | https://www.ebay.com.au/itm/203569653863
+    id: ebay:203569653863 · key: eu7yg5 · Claude: verified 2026-12-07
+- no sales yet | $2.85 | 1993 Australian 10c Ten Cent Coin Circulated | ebay | read as: coin 1993 10c circulated | AI: coin base  (1) 1993 10c circulated | price not confirmed | https://www.ebay.com.au/itm/227620743171
+    id: ebay:227620743171 · key: 1psy27j · Claude: verified 2026-12-07
+- no sales yet | $5.6 | 1993 Australia 10c Ten Cent UNC Coin ex mint set | ebay | read as: coin 1993 10c unc | AI: coin base  (1) 1993 10c unc ex mint set | price not confirmed | https://www.ebay.com.au/itm/256005445811
+    id: ebay:256005445811 · key: 125076g · Claude: verified 2026-12-07
+- no sales yet | $40.5 | 1993 Australia 10c Coin PCGS PR69DCAM #6668 | ebay | read as: coin 1993 10c proof | AI: coin base  (1) 1993 10c proof PCGS PR69DCAM | price not confirmed | https://www.ebay.com.au/itm/265358563158
+    id: ebay:265358563158 · key: 1l5bf8e · Claude: verified 2026-12-07
+- no sales yet | $40.5 | Australia 1993 Ten Cents 10c Coin PCGS MS66 #2736 | ebay | read as: coin 1993 10c unc | AI: coin base  (1) 1993 10c PCGS MS66 | price not confirmed | https://www.ebay.com.au/itm/266647622802
+    id: ebay:266647622802 · key: 18un6ti · Claude: verified 2026-12-07
+- no sales yet | $5.95 | 1993 10c.aUnc.10 cent(LotW521p) | ebay | read as: coin 1993 10c unc | AI: coin base  (1) 1993 10c about unc | price not confirmed | https://www.ebay.com.au/itm/267656421425
+    id: ebay:267656421425 · key: 9wq3ya · Claude: verified 2026-12-07
+- no sales yet | $15.06 | 1993 Australia 10c Ten Cent Proof Coin | ebay | read as: coin 1993 10c proof | AI: coin base  (1) 1993 10c proof | price not confirmed | https://www.ebay.com.au/itm/275317329010
+    id: ebay:275317329010 · key: 1jeidyt · Claude: verified 2026-12-07
+- no sales yet | $15.06 | 1993 Australia 10c Ten Cent Proof Coin | ebay | read as: coin 1993 10c proof | AI: coin base  (1) 1993 10c proof | price not confirmed | https://www.ebay.com.au/itm/275317342320
+    id: ebay:275317342320 · key: 1jeidyt · Claude: verified 2026-12-07
+- no sales yet | $6.15 | Australia 1993 10 cent Lyrebird Proof UNC - AU 10c specimen xProof -#PS1093 26 | ebay | read as: coin 1993 10c proof | AI: coin base  (1) 1993 10c proof ex set | price not confirmed | https://www.ebay.com.au/itm/287371592015
+    id: ebay:287371592015 · key: f31rc0 · Claude: verified 2026-12-07
+- no sales yet | $5.6 | Australia 1993 10 cent Lyrebird scarce UNC AU 10c X Mint set coin - #MS2093 26 | ebay | read as: coin 1993 10c unc | AI: coin base  (1) 1993 10c single coin ex mint set | price not confirmed | https://www.ebay.com.au/itm/287528607305
+    id: ebay:287528607305 · key: 1tk957l · Claude: corrected 2026-12-07
+- no sales yet | $157.5 | 1993 Australia 10c Ten Cent Proof Coin - Elizabeth II - PCGS PR70DCAM | ebay | read as: coin 1993 10c proof | AI: coin base  (1) 1993 10c proof PCGS PR70DCAM | price not confirmed | https://www.ebay.com.au/itm/307310148073
+    id: ebay:307310148073 · key: u2q4tk · Claude: verified 2026-12-07
+- no sales yet | $175.5 | 1993 Australia 10c Coin PCGS PR70DCAM Top Pop 25/0 #6669 | ebay | read as: coin 1993 10c proof | AI: coin base  (1) 1993 10c proof PCGS PR70DCAM | price not confirmed | https://www.ebay.com.au/itm/334179484479
+    id: ebay:334179484479 · key: 1kxckqz · Claude: verified 2026-12-07
+- no sales yet | $179.5 | 1993 PCGS PR70 proof 10 cent (10C) coin. Scarce coin. Top population 58/0. | ebay | read as: coin 1993 10c proof | AI: coin base  (1) 1993 10c proof PCGS PR70 | price not confirmed | https://www.ebay.com.au/itm/364709913755
+    id: ebay:364709913755 · key: tef87i · Claude: verified 2026-12-07
+- no sales yet | $7.7 | 1993 10c 10 Cent Proof Coin Australia Ex RAM Set Superb Lyrebird 2x2 Holder | ebay | read as: coin 1993 10c proof | AI: coin base  (1) 1993 10c single proof coin ex set | price not confirmed | https://www.ebay.com.au/itm/377674691035
+    id: ebay:377674691035 · key: 16uxv1w · Claude: corrected 2026-12-07
+- no sales yet | $11.1 | 1993 Australia 10c Ten Cent PROOF Coin ex Set | ebay | read as: coin 1993 10c proof | AI: coin base  (1) 1993 10c single proof coin ex set | price not confirmed | https://www.ebay.com.au/itm/386324597452
+    id: ebay:386324597452 · key: 14wusri · Claude: corrected 2026-12-07
+- no sales yet | $63.26 | 1993 Australia 10C PR69DCAM – Deep Cameo Coin, Premium Quality #57501561 | ebay | read as: coin 1993 10c proof | AI: coin base  (1) 1993 10c PR69DCAM | price not confirmed | https://www.ebay.com.au/itm/389501513994
+    id: ebay:389501513994 · key: 1t4tj9h · Claude: verified 2026-12-07
+- no sales yet | $149 | Australia 1993 10c PCGS MS67 | ebay | read as: coin 1993 10c unc | AI: coin base  (1) 1993 10c PCGS MS67 | price not confirmed | https://www.ebay.com.au/itm/800625048532
+    id: ebay:800625048532 · key: 1wy4td · Claude: verified 2026-12-07
+- no sales yet | $299 | Australia 1993 10c PCGS MS68 | ebay | read as: coin 1993 10c unc | AI: coin base  (1) 1993 10c PCGS MS68 | price not confirmed | https://www.ebay.com.au/itm/800625065729
+    id: ebay:800625065729 · key: 15x6wk · Claude: verified 2026-12-07
+- 29% under | $31.28 vs usual $43.92, 2 sales, low | 1993 Royal Australian Mint Uncirculated Coin Set – Water Is Life. | ebay | read as: mint_set 1993 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840204651447
+    id: ebay:840204651447 · key: 3alh2c
+- no sales yet | $5.5 | 1993 10c Lyre Bird - Proof Ten Cent Coin – Brilliant RAM Proof – PC9310-10 | ebay | read as: coin 1993 10c proof | AI: coin base  (1) 1993 10c proof | price not confirmed | https://www.ebay.com.au/itm/880046316673
+    id: ebay:880046316673 · key: 1lx0ciy · Claude: verified 2026-12-07
+- no sales yet | $7.95 | Australian 1992 Ten Cents Coin In Holder Uncirculated .10c Ex Mint Set Coins | ebay | read as: coin 1992 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/122469305498
+    id: ebay:122469305498 · key: 8n8q5y
+- no sales yet | $107.49 | Royal Australian Mint 1992 Six Coin Proof Set 5c 10c 20c 50c $1 Olympics | ebay | read as: proof_set 1992 $1 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/138005156202
+    id: ebay:138005156202 · key: 17se7ta
+- no sales yet | $67.26 | 1992 Australia Uncirculated 6 Coin Mint Set Barcelona Olympics $1 RAM Sealed | ebay | read as: mint_set 1992 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/138005172661
+    id: ebay:138005172661 · key: wjic74
+- no sales yet | $78 | 1992 Australia Olympic Games Uncirculated Mint Set ($2,$1,50c,20c,10c) | ebay | read as: mint_set 1992 $2 unc | AI: mint_set base  (1) 1992 Olympic unc mint set | price not confirmed | https://www.ebay.com.au/itm/147528068442
+    id: ebay:147528068442 · key: bc1yjs · Claude: verified 2026-12-07
+- no sales yet | $7.2 | 1 x 1992 10 cent Australian 10c Lightly Circulated | ebay | read as: coin 1992 10c circulated | AI: coin base  (1) 1992 10c lightly circulated | price not confirmed | https://www.ebay.com.au/itm/164279443021
+    id: ebay:164279443021 · key: 1blc6l · Claude: verified 2026-12-07
+- no sales yet | $4.5 | 10c Coins 1992 Unc ex Mint Set. | ebay | read as: coin 1992 10c unc | AI: coin base  (1) 1992 10c unc ex mint set | price not confirmed | https://www.ebay.com.au/itm/168597608893
+    id: ebay:168597608893 · key: 1mwdn17 · Claude: verified 2026-12-07
+- no sales yet | $5.75 | 1992 10c Lyre Bird - Proof Ten Cent Coin – Brilliant RAM Proof – PC9210-1 | ebay | read as: coin 1992 10c proof | AI: coin base  (1) 1992 10c proof | price not confirmed | https://www.ebay.com.au/itm/177970769966
+    id: ebay:177970769966 · key: fye1ok · Claude: verified 2026-12-07
+- no sales yet | $7.5 | 1992 10c Australian Ten Cent Coin - UNC - This coin - Ex Mint Set | ebay | read as: coin 1992 10c unc | AI: coin base  (1) 1992 10c unc ex mint set | price not confirmed | https://www.ebay.com.au/itm/185823871106
+    id: ebay:185823871106 · key: kol08r · Claude: verified 2026-12-07
+- no sales yet | $4.45 | 1992 10c 10 Cent Coin in 2x2 Holder - Ex Mint Set Choice Unc | ebay | read as: coin 1992 10c unc | AI: coin base  (1) 1992 10c unc | price not confirmed | https://www.ebay.com.au/itm/194466631211
+    id: ebay:194466631211 · key: jyp6ci · Claude: verified 2026-12-07
+- no sales yet | $7.5 | 1992 Australia 10c Ten Cent Proof Coin | ebay | read as: coin 1992 10c proof | AI: coin base  (1) 1992 10c proof | price not confirmed | https://www.ebay.com.au/itm/227330478336
+    id: ebay:227330478336 · key: yk33ou · Claude: verified 2026-12-07
+- no sales yet | $80 | 1992 AUSTRALIA 10 CENTS UNC PROOF COIN GRADE PCGS 69 DCAM | ebay | read as: coin 1992 10c proof | AI: coin base  (1) 1992 10c proof PCGS graded | price not confirmed | https://www.ebay.com.au/itm/227476894494
+    id: ebay:227476894494 · key: 1y29kl3 · Claude: verified 2026-12-07
+- no sales yet | $6.9 | 1992 10c SPECIMEN " Lyrebird " UNCIRCULATED Condition in 2x2 holder (NCLT) | ebay | read as: coin 1992 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/231589228813
+    id: ebay:231589228813 · key: 1fy3xye
+- no sales yet | $40.5 | 1992 Australia 10c Coin PCGS PR69DCAM #6664 | ebay | read as: coin 1992 10c proof | AI: coin base  (1) 1992 10c proof PCGS graded | price not confirmed | https://www.ebay.com.au/itm/234232935572
+    id: ebay:234232935572 · key: 1fja5uj · Claude: verified 2026-12-07
+- no sales yet | $4.12 | 1992 10c Lyrebird UNC Coin SET OF 8 | ebay | read as: coin 1992 10c unc | AI: coin base  (1) eight 1992 10c unc coins, not a mint set | price not confirmed | https://www.ebay.com.au/itm/235360989250
+    id: ebay:235360989250 · key: p8ia1l · Claude: corrected 2026-12-07
+- no sales yet | $3.8 | 1992 Australia Ten Cent QEII Coin 10c - Circulated Vintage coin. | ebay | read as: coin 1992 10c circulated | AI: coin base  (1) 1992 10c circulated | price not confirmed | https://www.ebay.com.au/itm/235931873431
+    id: ebay:235931873431 · key: nl5e2e · Claude: verified 2026-12-07
+- no sales yet | $3.95 | 1992 10c.VF.10 cent(LotW421p) | ebay | read as: coin 1992 10c circulated | AI: coin base  (1) 1992 10c circulated | price not confirmed | https://www.ebay.com.au/itm/267474520169
+    id: ebay:267474520169 · key: kpzalt · Claude: verified 2026-12-07
+- no sales yet | $5.2 | 1992 10c Vintage Australian coin - 10 Cents | ebay | read as: coin 1992 10c | AI: coin base  (1) 1992 10c | price not confirmed | https://www.ebay.com.au/itm/267549253133
+    id: ebay:267549253133 · key: 6cahrg · Claude: verified 2026-12-07
+- no sales yet | $6.4 | Australia QEII 1992 Lyrebird 10c Coin - Unc | ebay | read as: coin 1992 10c unc | AI: coin base  (1) 1992 10c unc | price not confirmed | https://www.ebay.com.au/itm/267795875878
+    id: ebay:267795875878 · key: 1tjz0m7 · Claude: verified 2026-12-07
+- no sales yet | $4.5 | Australia 1992 - 10c Coin - Queen - Lyrebird - RDM -Circulated | ebay | read as: coin 1992 10c circulated | AI: coin base  (1) 1992 10c circulated | price not confirmed | https://www.ebay.com.au/itm/267816510585
+    id: ebay:267816510585 · key: jtolq4 · Claude: verified 2026-12-07
+- no sales yet | $4.5 | Australia 1994 - 10c Coin - Queen - Lyrebird - RDM -Circulated | ebay | read as: coin 1994 10c circulated | AI: coin base  (1) 1994 10c circulated | price not confirmed | https://www.ebay.com.au/itm/267816510938
+    id: ebay:267816510938 · key: lwvspu · Claude: verified 2026-12-07
+- no sales yet | $5 | Australia 1992 10 cent Lyrebird MS UNC - AU 10c M/set specimen - # MS1092 26 | ebay | read as: coin 1992 10c unc | AI: coin base  (1) single 1992 10c ex mint set | price not confirmed | https://www.ebay.com.au/itm/287706975042
+    id: ebay:287706975042 · key: 12gwz2h · Claude: corrected 2026-12-07
+- no sales yet | $6 | 1992 Australia 10c Ten Cent Coin - Ex Mint Set - Elizabeth II - Choice Gem | ebay | read as: coin 1992 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/302657378274
+    id: ebay:302657378274 · key: 1jcah3s
+- no sales yet | $15 | 1992 1993 1994 Australia 10c Ten Cent Coins - Ex Mint Sets - Elizabeth II - 69 | ebay | read as: coin 1994 10c unc | AI: coin base  (1) 10c ex mint set, buyer picks 1992, 1993 or 1994 | price not confirmed | https://www.ebay.com.au/itm/307264436009
+    id: ebay:307264436009 · key: 193xw6q · Claude: corrected 2026-12-08
+- no sales yet | $9.95 | 1992 Australia 10c Ten Cent Proof Coin | ebay | read as: coin 1992 10c proof | AI: coin base  (1) 1992 10c proof | price not confirmed | https://www.ebay.com.au/itm/312703887276
+    id: ebay:312703887276 · key: yk33ou · Claude: verified 2026-12-07
+- no sales yet | $167.96 | PCGS PR70DCAM 1992 Australia 10c Decimal Coin Proof Copper-Nickel | ebay | read as: coin 1992 10c proof | AI: coin base  (1) 1992 10c proof PCGS graded | price not confirmed | https://www.ebay.com.au/itm/336849732177
+    id: ebay:336849732177 · key: 1cn27sj · Claude: verified 2026-12-07
+- no sales yet | $6.2 | Australia 1992 10 Cent proof Lyrebird UNC - AU 10c proof specimen -#PS1092 26 | ebay | read as: coin 1992 10c proof | AI: coin base  (1) 1992 10c proof | price not confirmed | https://www.ebay.com.au/itm/377264195697
+    id: ebay:377264195697 · key: 19se32o · Claude: verified 2026-12-07
+- no sales yet | $10 | Australia 1992 10c Ten Cent Proof Coin Ex-Proof Set | ebay | read as: coin 1992 10c proof | AI: coin base  (1) single 1992 10c proof ex proof set | price not confirmed | https://www.ebay.com.au/itm/383592311830
+    id: ebay:383592311830 · key: 1yca5w4 · Claude: corrected 2026-12-07
+- no sales yet | $11.1 | 1992 Australian ten Cent 10c PROOF Coin Ex RAM Proof Set | ebay | read as: coin 1992 10c proof | AI: coin base  (1) single 1992 10c proof ex proof set | price not confirmed | https://www.ebay.com.au/itm/386324596113
+    id: ebay:386324596113 · key: 2u1mqf · Claude: corrected 2026-12-07
+- no sales yet | $7.33 | 1992, 1993 & 1994 Australia 10c 10 Cents Coins (3) Proof QEII GEM | ebay | read as: coin 1994 10c proof | AI: coin base  (1) three 10c proofs 1992, 1993, 1994 | price not confirmed | https://www.ebay.com.au/itm/389666923313
+    id: ebay:389666923313 · key: fhutoq · Claude: corrected 2026-12-07
+- no sales yet | $11.85 | 1992 10c 'Lyrebird' Proof Coin:Unc | ebay | read as: coin 1992 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/391861939430
+    id: ebay:391861939430 · key: 10e1388
+- no sales yet | $3.35 | 1992 10 CENT COIN - 10c - NICE COIN - IN 2X2 COVER | ebay | read as: coin 1992 10c | AI: coin base  (1) 1992 10c | price not confirmed | https://www.ebay.com.au/itm/403410152892
+    id: ebay:403410152892 · key: 1bp3sxn · Claude: verified 2026-12-07
+- no sales yet | $51.26 | 1992 Australia 10c Proof Coin - PCGS PR69DCAM | ebay | read as: coin 1992 10c proof | AI: coin base  (1) 1992 10c proof PCGS graded | price not confirmed | https://www.ebay.com.au/itm/407267457055
+    id: ebay:407267457055 · key: 1174ztp · Claude: verified 2026-12-07
+- no sales yet | $69 | Australia 1992 10c PCGS MS66 | ebay | read as: coin 1992 10c unc | AI: coin base  (1) 1992 10c PCGS MS66 | price not confirmed | https://www.ebay.com.au/itm/800625037255
+    id: ebay:800625037255 · key: gj9zu9 · Claude: verified 2026-12-07
+- no sales yet | $112 | 1992 Australia Proof Set Royal Australian Mint – $1 Olympic Games Coin | ebay | read as: proof_set 1992 $1 proof | AI: proof_set base  (1) 1992 proof set with Olympic $1 | price not confirmed | https://www.ebay.com.au/itm/820253490291
+    id: ebay:820253490291 · key: 1xx8g4e · Claude: verified 2026-12-07
+- no sales yet | $79.2 | Royal Australian Mint 1992 Six Coin Proof Set Olympic Games | ebay | read as: proof_set 1992 proof | AI: proof_set base  (1) 1992 proof set with Olympic $1 | price not confirmed | https://www.ebay.com.au/itm/840054761149
+    id: ebay:840054761149 · key: 1e5lows · Claude: verified 2026-12-07
+- no sales yet | $3.15 | 1992 Australia Ten Cent QEII Coin 10c - Circulated Vintage coin.nice Coin | ebay | read as: coin 1992 10c circulated | AI: coin base  (1) 1992 10c circulated | price not confirmed | https://www.ebay.com.au/itm/860181447753
+    id: ebay:860181447753 · key: 1lp637g · Claude: verified 2026-12-07
+- no sales yet | $142 | 1992 Australia 10C Ten Cent Proof Coin Elizabeth II PR70DCAM. (GOLD SHIELD) | ebay | read as: coin 1992 10c proof | AI: coin base  (1) 1992 10c proof PCGS PR70DCAM, gold shield is the label not the metal | price not confirmed | https://www.ebay.com.au/itm/900014270091
+    id: ebay:900014270091 · key: 15kfgjy · Claude: corrected 2026-12-07
 - no sales yet | $29 | Royal Australian Mint Gold Coin Collection Wodonga Buys & Loans Centre, VIC | cashconverters | read as: coin gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/028300153939
     id: cashconverters:028300153939 · key: 42jcmd
 - no sales yet | $15 | Coin Collection Royal Australian Mint Coin Collection Morayfield, QLD | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/036800404552
@@ -289,437 +718,9 @@ shops: 2/2 worked, 6 kept
     id: ebay:276697114070 · key: 7j4h94 · Claude: verified 2026-12-07
 - no sales yet | $10.1 | Australia 1991 10 Cent proof Lyrebird UNC - AU 10c X/proof set - #PS1091 26 | ebay | read as: coin 1991 10c proof | AI: coin base  (1) single 1991 10c proof ex proof set | price not confirmed | https://www.ebay.com.au/itm/287718728989
     id: ebay:287718728989 · key: 15izogx · Claude: corrected 2026-12-07
-- no sales yet | $9.5 | 1991 Australia 10c Ten Cent Coin Elizabeth II - Ex Mint Set Choice Uncirculated | ebay | read as: coin 1991 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/292563092345
-    id: ebay:292563092345 · key: 4794w1
-- no sales yet | $97 | 1991 Australia 10c Ten Cents Proof Coin - Lyrebird - PCGS PR69DCAM- Low Mintage | ebay | read as: coin 1991 10c proof | AI: coin base  (1) 1991 10c proof PCGS PR69DCAM | price not confirmed | https://www.ebay.com.au/itm/297586696133
-    id: ebay:297586696133 · key: 1ht60m4 · Claude: verified 2026-12-07
-- no sales yet | $77.86 | Australia 1991 Ten Cent 10c Silver Proof PCGS PR69DCAM | ebay | read as: coin 1991 10c 0.168oz silver proof | AI: coin silver 0.168 (1) 1991 10c silver proof ex Masterpieces in Silver | price not confirmed | https://www.ebay.com.au/itm/298481164678
-    id: ebay:298481164678 · key: 1vyeve · Claude: verified 2026-12-07
-- no sales yet | $107 | 1991 Australia 10c Ten Cent Silver Proof Coin (Lyrebird) PCGS PR69DCAM. | ebay | read as: coin 1991 10c 0.168oz silver proof | AI: coin silver 0.168 (1) 1991 10c silver proof ex Masterpieces in Silver | price not confirmed | https://www.ebay.com.au/itm/298741860260
-    id: ebay:298741860260 · key: 1dttoxt · Claude: verified 2026-12-07
-- no sales yet | $139.69 | 1991 Australia Ten Cent - 10c Silver Proof PCGS Graded - PR70DCAM - None Higher | ebay | read as: coin 1991 10c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/304760979145
-    id: ebay:304760979145 · key: xqlt87
-- no sales yet | $99.06 | 1991 10c (10 cent )99.9 Silver Proof coin in origonal capsule | ebay | read as: coin 1991 10c 0.168oz silver proof | AI: coin silver 0.168 (1) 1991 10c silver proof ex Masterpieces in Silver | price not confirmed | https://www.ebay.com.au/itm/305010813425
-    id: ebay:305010813425 · key: 1apzzb · Claude: verified 2026-12-07
-- 256% over | $163.5 vs usual $45.95, 2 sales, low | 1991 Australia Ten Cent - 10c Silver Proof PCGS Graded - PR69DCAM | ebay | read as: coin 1991 10c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307186202179
-    id: ebay:307186202179 · key: 1k84swb
-- no sales yet | $80.85 | 1991 Royal Australian Mint 10c Lyrebird Silver Proof Coin _Ex Masterpieces in... | ebay | read as: coin 1991 10c 0.168oz silver proof | AI: coin silver 0.168 (1) 1991 10c silver proof ex Masterpieces in Silver | price not confirmed | https://www.ebay.com.au/itm/365927536962
-    id: ebay:365927536962 · key: 1iqc6n5 · Claude: verified 2026-12-07
-- no sales yet | $15.58 | Australia 1991 10c 25th Anniversary of Decimal Currency Decimal Coin Pair | ebay | read as: coin 1991 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366537918009
-    id: ebay:366537918009 · key: 190ykhl
-- no sales yet | $8.25 | Australia 1991 10 cent Lyrebird - UNC - AU 10c X/mint set - #MS1091 26 | ebay | read as: mint_set 1991 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377699776322
-    id: ebay:377699776322 · key: bco9fh
-- no sales yet | $13.26 | 1991 Proof Coin 10c Ten Cent Ex Proof Set | ebay | read as: coin 1991 10c proof | AI: coin base  (1) 1991 10c proof | price not confirmed | https://www.ebay.com.au/itm/386324593225
-    id: ebay:386324593225 · key: 18uy9bk · Claude: verified 2026-12-07
-- no sales yet | $8.85 | 1991 10c 'LYREBIRD' Mint Set Coin: Low Mintage | ebay | read as: mint_set 1991 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/392595921481
-    id: ebay:392595921481 · key: d9j7vc
-- no sales yet | $11.45 | 1991 ~ 10 cent coin ~Uncirculated ~ removed fom MINT SET ~ Australia 10c | ebay | read as: coin 1991 10c unc | AI: coin base  (1) single 1991 10c ex mint set | price not confirmed | https://www.ebay.com.au/itm/800075527321
-    id: ebay:800075527321 · key: tfwhh6 · Claude: corrected 2026-12-07
-- no sales yet | $114 | Australia 1991 10c PCGS MS67 | ebay | read as: coin 1991 10c unc | AI: coin base  (1) 1991 10c PCGS MS graded | price not confirmed | https://www.ebay.com.au/itm/800624985999
-    id: ebay:800624985999 · key: 1cate8v · Claude: verified 2026-12-07
-- no sales yet | $269 | Australia 1991 10c PCGS MS68 | ebay | read as: coin 1991 10c unc | AI: coin base  (1) 1991 10c PCGS MS graded | price not confirmed | https://www.ebay.com.au/itm/800624992926
-    id: ebay:800624992926 · key: 1m1p6fi · Claude: verified 2026-12-07
-- no sales yet | $99 | Australia 1991 10c PCGS MS67 | ebay | read as: coin 1991 10c unc | AI: coin base  (1) 1991 10c PCGS MS graded | price not confirmed | https://www.ebay.com.au/itm/800624995268
-    id: ebay:800624995268 · key: 1cate8v · Claude: verified 2026-12-07
-- no sales yet | $39.62 | 1991 Silver Proof Ten Cent 10c ex masterpieces in silver set | ebay | read as: coin 1991 10c 0.168oz silver proof | AI: coin silver 0.168 (1) single 1991 10c silver proof ex Masterpieces set | price not confirmed | https://www.ebay.com.au/itm/800628229700
-    id: ebay:800628229700 · key: qbmbs3 · Claude: corrected 2026-12-07
-- no sales yet | $3.88 | 3 x 1991 10c Australia ~ Very Low Mintage ~ Nice Circulated Coins 🪙 | ebay | read as: coin 1991 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801030075755
-    id: ebay:801030075755 · key: wru3dt
-- no sales yet | $453.41 | Royal Australian Mint 1991 Silver Jubilee Proof Set 0.925 $2-$1-50c-20c-10c | ebay | read as: proof_set 1991 $2 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840204104656
-    id: ebay:840204104656 · key: 1sfbazp
-- no sales yet | $341.82 | Royal Australian Mint 1991 0.925 Silver Jubilee Proof Set 2$ to 10c | ebay | read as: proof_set 1991 10c silver proof | AI: proof_set silver  (1) 1991 Masterpieces in Silver sterling proof set | price not confirmed | https://www.ebay.com.au/itm/860021682129
-    id: ebay:860021682129 · key: 1fwozdo · Claude: verified 2026-12-07
-- no sales yet | $6.45 | 1991 Proof 10c 10 Cent Coin in 2x2 Holder | ebay | read as: coin 1991 10c proof | AI: coin base  (1) 1991 10c proof | price not confirmed | https://www.ebay.com.au/itm/197722608094
-    id: ebay:197722608094 · key: tfi70m · Claude: verified 2026-12-07
-- no sales yet | $37.99 | Australia 1991 10c Silver Proof masterpiece Coin Cat $25 . in capsule. | ebay | read as: coin 1991 10c 0.168oz silver proof | AI: coin silver 0.168 (1) 1991 10c silver proof; $25 is catalogue value | price not confirmed | https://www.ebay.com.au/itm/206413851242
-    id: ebay:206413851242 · key: fvoxq4 · Claude: corrected 2026-12-07
-- no sales yet | $3 | 1990 10 CENT COIN - 10c - NICE vintage COIN - | ebay | read as: coin 1990 10c | AI: coin base  (1) 1990 10c | price not confirmed | https://www.ebay.com.au/itm/117086950764
-    id: ebay:117086950764 · key: j7tuul · Claude: verified 2026-12-07
-- no sales yet | $61.96 | Australia 1990 Ten Cent 10c PCGS MS67 | ebay | read as: coin 1990 10c unc | AI: coin base  (1) 1990 10c PCGS MS67 | price not confirmed | https://www.ebay.com.au/itm/136715673689
-    id: ebay:136715673689 · key: 1k3mr63 · Claude: verified 2026-12-07
-- no sales yet | $72.56 | 1990 Royal Australian Mint Australia Mint Set $2 $1 50c 20c 10c | ebay | read as: mint_set 1990 $2 unc | AI: mint_set base  (1) 1990 unc mint set | price not confirmed | https://www.ebay.com.au/itm/147661414745
-    id: ebay:147661414745 · key: 15ed49f · Claude: verified 2026-12-07
-- no sales yet | $5.2 | 10c Coins 1990 Unc ex Mint Set. | ebay | read as: coin 1990 10c unc | AI: coin base  (1) 1990 10c unc | price not confirmed | https://www.ebay.com.au/itm/168597607492
-    id: ebay:168597607492 · key: 10me77t · Claude: verified 2026-12-07
-- no sales yet | $4.45 | 1990 10c Coin – Ten Cent Lyre Bird Design – UNCIRCULATED – UC9010-1 | ebay | read as: coin 1990 10c unc | AI: coin base  (1) 1990 10c unc | price not confirmed | https://www.ebay.com.au/itm/176781512532
-    id: ebay:176781512532 · key: tnov6z · Claude: verified 2026-12-07
-- no sales yet | $4.95 | 1990 10c 10 Cent Coin in 2x2 Holder - Ex Mint Set Choice Unc | ebay | read as: coin 1990 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/204059882948
-    id: ebay:204059882948 · key: 1cijdkg
-- no sales yet | $7.95 | 1990 10c.Face Doubling Error/Variety.EF.10 cent coin(LotE323p) | ebay | read as: coin 1990 10c circulated | AI: coin base  (1) 1990 10c face doubling variety EF | price not confirmed | https://www.ebay.com.au/itm/227079893841
-    id: ebay:227079893841 · key: p5ycta · Claude: verified 2026-12-07
-- no sales yet | $4.95 | 1990 10c.VF.10 cent(LotW521p) | ebay | read as: coin 1990 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080044154
-    id: ebay:227080044154 · key: 1t045lw
-- no sales yet | $19.95 | 1990 10c.Choice Uncirculated Mint Roll Coin.10 cent(Lot4E922p) | ebay | read as: coin 1990 10c unc | AI: coin base  (1) single 1990 10c unc from a roll, not a roll | price not confirmed | https://www.ebay.com.au/itm/227080047861
-    id: ebay:227080047861 · key: 1giiknj · Claude: corrected 2026-12-07
-- no sales yet | $9.95 | 1992 10c.Choice Uncirculated Mint Roll Coin.10 cent(Lot1E922p) | ebay | read as: coin 1992 10c unc | AI: coin base  (1) single 1992 10c unc from a roll, not a roll | price not confirmed | https://www.ebay.com.au/itm/227080047897
-    id: ebay:227080047897 · key: 1emaw5a · Claude: corrected 2026-12-07
-- no sales yet | $19.95 | 1990 10c.Choice Uncirculated Mint Roll Coin.10 cent(Lot1E922p) | ebay | read as: roll 1990 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080047904
-    id: ebay:227080047904 · key: 1naxkeg
-- no sales yet | $9.95 | 1992 10c.Choice Uncirculated Mint Roll Coin.10 cent(Lot3E922p) | ebay | read as: coin 1992 10c unc | AI: coin base  (1) single 1992 10c unc from a roll, not a roll | price not confirmed | https://www.ebay.com.au/itm/227080053976
-    id: ebay:227080053976 · key: ad5230 · Claude: corrected 2026-12-07
-- no sales yet | $6.95 | 1990 Australia 10 Cent Proof Coin 10c RAM Proof Set Issue Lyrebird Elizabeth II | ebay | read as: coin 1990 10c proof | AI: coin base  (1) single 1990 10c proof ex proof set | price not confirmed | https://www.ebay.com.au/itm/227428989844
-    id: ebay:227428989844 · key: 18zwxgu · Claude: corrected 2026-12-07
-- no sales yet | $4 | 1990 Australia Ten Cent QEII Coin 10c - Circulated Vintage coin. | ebay | read as: coin 1990 10c circulated | AI: coin base  (1) 1990 10c circulated | price not confirmed | https://www.ebay.com.au/itm/235285412350
-    id: ebay:235285412350 · key: 1s4ynk · Claude: verified 2026-12-07
-- no sales yet | $6.6 | Australian 1990 Ten Cents Coin In Holder Uncirculated 10c Ex Mint Set | ebay | read as: coin 1990 10c unc | AI: coin base  (1) 1990 10c unc | price not confirmed | https://www.ebay.com.au/itm/256005446523
-    id: ebay:256005446523 · key: 1f4m81i · Claude: verified 2026-12-07
-- no sales yet | $4.95 | 1990 10 Cent Coin - Choice Uncirculated - Ex MINT SET 10c Coin - comes in 2x2 | ebay | read as: coin 1990 10c unc | AI: coin base  (1) 1990 10c unc | price not confirmed | https://www.ebay.com.au/itm/257814936212
-    id: ebay:257814936212 · key: 1bvuhyf · Claude: verified 2026-12-07
-- no sales yet | $9.95 | 1992 10c.Choice Uncirculated Mint Roll Coin.10 cent(Lot2E922p) | ebay | read as: coin 1992 10c unc | AI: coin base  (1) single 1992 10c unc from a roll, not a roll | price not confirmed | https://www.ebay.com.au/itm/267474451890
-    id: ebay:267474451890 · key: 1ay5f13 · Claude: corrected 2026-12-07
-- no sales yet | $19.95 | 1990 10c.Choice Uncirculated Mint Roll Coin.10 cent(Lot2E922p) | ebay | read as: roll 1990 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474520137
-    id: ebay:267474520137 · key: 1l3u7bx
-- no sales yet | $9.95 | 1992 10c.Choice Uncirculated Mint Roll Coin.10 cent(Lot4E922p) | ebay | read as: coin 1992 10c unc | AI: coin base  (1) single 1992 10c unc from a roll, not a roll | price not confirmed | https://www.ebay.com.au/itm/267474520190
-    id: ebay:267474520190 · key: fe8yp1 · Claude: corrected 2026-12-07
-- no sales yet | $19.95 | 1990 10c.Choice Uncirculated Mint Roll Coin.10 cent(Lot3E922p) | ebay | read as: roll 1990 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474523229
-    id: ebay:267474523229 · key: 1fu3vve
-- no sales yet | $8.25 | Australia QEII 1990 Lyrebird 10c Coin - Unc | ebay | read as: coin 1990 10c unc | AI: coin base  (1) 1990 10c unc | price not confirmed | https://www.ebay.com.au/itm/267795874527
-    id: ebay:267795874527 · key: 1dw0zpd · Claude: verified 2026-12-07
-- no sales yet | $20.9 | 1990 Ten Cent 10c Proof Coin | ebay | read as: coin 1990 10c proof | AI: coin base  (1) 1990 10c proof | price not confirmed | https://www.ebay.com.au/itm/267862106123
-    id: ebay:267862106123 · key: 175v79q · Claude: verified 2026-12-07
-- no sales yet | $3.4 | 1990 10 CENT COIN - 10c - NICE vintage COIN - free post | ebay | read as: coin 1990 10c | AI: coin base  (1) 1990 10c | price not confirmed | https://www.ebay.com.au/itm/276715537452
-    id: ebay:276715537452 · key: rve3up · Claude: verified 2026-12-07
-- no sales yet | $6.25 | Australia 1990 10 cent Lyrebird coin UNC 10c X/mset specimen - #MS1090 26 | ebay | read as: coin 1990 10c unc | AI: coin base  (1) 1990 10c unc | price not confirmed | https://www.ebay.com.au/itm/287444152501
-    id: ebay:287444152501 · key: q3d41f · Claude: verified 2026-12-07
-- no sales yet | $53.5 | 1990 Australia 10c Ten Cent Coin - PCGS MS67 | ebay | read as: coin 1990 10c unc | AI: coin base  (1) 1990 10c PCGS MS graded | price not confirmed | https://www.ebay.com.au/itm/296928310373
-    id: ebay:296928310373 · key: 1po4hrz · Claude: verified 2026-12-07
-- no sales yet | $11.35 | 1990 Australian PROOF 10 Cent Coin - 10c Coin from Mint Proof Set. UNC | ebay | read as: coin 1990 10c proof | AI: coin base  (1) single 1990 10c proof ex proof set | price not confirmed | https://www.ebay.com.au/itm/297248416104
-    id: ebay:297248416104 · key: 16st2zc · Claude: corrected 2026-12-07
-- no sales yet | $49.69 | 1990 Australia 10c Coin PCGS PR69DCAM | ebay | read as: coin 1990 10c proof | AI: coin base  (1) 1990 10c proof graded | price not confirmed | https://www.ebay.com.au/itm/304760982021
-    id: ebay:304760982021 · key: 1micnhe · Claude: verified 2026-12-07
-- no sales yet | $53.5 | 1990 Australia 10c Ten Cent Coin - PCGS MS67 | ebay | read as: coin 1990 10c unc | AI: coin base  (1) 1990 10c PCGS MS graded | price not confirmed | https://www.ebay.com.au/itm/306024697564
-    id: ebay:306024697564 · key: 1po4hrz · Claude: verified 2026-12-07
-- no sales yet | $40.5 | 1990 Australia 10c Coin PCGS PR69DCAM #6648 | ebay | read as: coin 1990 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/334179487939
-    id: ebay:334179487939 · key: 127aaab
-- no sales yet | $125 | 1990 Australian 10c error coin. Interesting mystery? Mis-strike/worn? Ref 3714 | ebay | read as: coin 1990 10c | AI: coin base  (1) 1990 10c possible error coin | price not confirmed | https://www.ebay.com.au/itm/355492815698
-    id: ebay:355492815698 · key: 68ujel · Claude: verified 2026-12-07
-- no sales yet | $2.85 | 1990 Australian 10c Ten Cent Coin Circulated | ebay | read as: coin 1990 10c circulated | AI: coin base  (1) 1990 10c circulated | price not confirmed | https://www.ebay.com.au/itm/366696679840
-    id: ebay:366696679840 · key: 4ql786 · Claude: verified 2026-12-07
-- no sales yet | $7.9 | Australia 1990 10 cent proof Lyrebird UNC - AU 10c X/proof set - #PS1090 26 | ebay | read as: coin 1990 10c proof | AI: coin base  (1) single 1990 10c proof ex proof set | price not confirmed | https://www.ebay.com.au/itm/377605860449
-    id: ebay:377605860449 · key: 6d368x · Claude: corrected 2026-12-07
-- no sales yet | $11.1 | 1990 Australian Ten Cent 10c PROOF Coin Only Available In Sets | ebay | read as: coin 1990 10c proof | AI: coin base  (1) single 1990 10c proof ex proof set | price not confirmed | https://www.ebay.com.au/itm/386324590836
-    id: ebay:386324590836 · key: 1dmtai3 · Claude: corrected 2026-12-07
-- no sales yet | $264.6 | 1990 Australia 10C PR70DCAM – Deep Cameo Coin, Premium Quality #57501486 | ebay | read as: coin 1990 10c proof | AI: coin base  (1) 1990 10c proof graded | price not confirmed | https://www.ebay.com.au/itm/389501477733
-    id: ebay:389501477733 · key: 1gb0acu · Claude: verified 2026-12-07
-- no sales yet | $219 | Australia 1990 10c PCGS MS68 | ebay | read as: coin 1990 10c unc | AI: coin base  (1) 1990 10c PCGS MS graded | price not confirmed | https://www.ebay.com.au/itm/800624925017
-    id: ebay:800624925017 · key: 1pp82w9 · Claude: verified 2026-12-07
-- no sales yet | $4.5 | Australia 1990 - 10c Coin - Queen - Lyrebird - RDM -Circulated | ebay | read as: coin 1990 10c circulated | AI: coin base  (1) 1990 10c circulated | price not confirmed | https://www.ebay.com.au/itm/820249916397
-    id: ebay:820249916397 · key: 7tzriu · Claude: verified 2026-12-07
-- no sales yet | $8.5 | 1990 10c Lyre Bird - Proof Ten Cent Coin – Brilliant RAM Proof – PC9010-10 | ebay | read as: coin 1990 10c proof | AI: coin base  (1) 1990 10c proof | price not confirmed | https://www.ebay.com.au/itm/880046315782
-    id: ebay:880046315782 · key: 85r7qg · Claude: verified 2026-12-07
-- no sales yet | $8.47 | CB4187M) Australia 1990 10c Gem Proof, mirror finish. | ebay | read as: coin 1990 10c proof | AI: coin base  (1) 1990 10c proof | price not confirmed | https://www.ebay.com.au/itm/940016898246
-    id: ebay:940016898246 · key: 39kmve · Claude: verified 2026-12-07
-- no sales yet | $3.35 | 1990 10 CENT COIN - 10c - NICE COIN - IN 2X2 COVER | ebay | read as: coin 1990 10c | AI: coin base  (1) 1990 10c | price not confirmed | https://www.ebay.com.au/itm/155324711025
-    id: ebay:155324711025 · key: 1pid24p · Claude: verified 2026-12-07
-- no sales yet | $3.95 | 1990 10 Cent Coin - Choice Uncirculated - Ex MINT SET 10c Coin - comes in 2x2 | ebay | read as: coin 1990 10c unc | AI: coin base  (1) 1990 10c unc | price not confirmed | https://www.ebay.com.au/itm/317595020334
-    id: ebay:317595020334 · key: 1bvuhyf · Claude: verified 2026-12-07
-- no sales yet | $7.95 | Australian 1989 Ten Cents Coin In Holder Uncirculated Unc .10c Ex Mint Set Coin | ebay | read as: coin 1989 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/122460053500
-    id: ebay:122460053500 · key: ew3exh
-- no sales yet | $8.75 | Australia 1989 & 1990 10c Ten Cent Proof Coin Ex-Proof Set | ebay | read as: coin 1989 10c proof | AI: coin base  (1) two 10c proofs, 1989 and 1990, ex proof sets | price not confirmed | https://www.ebay.com.au/itm/124225814220
-    id: ebay:124225814220 · key: cnql67 · Claude: corrected 2026-12-07
-- no sales yet | $56.66 | Australia 1989 Ten Cent 10c PCGS MS66 | ebay | read as: coin 1989 10c unc | AI: coin base  (1) 1989 10c PCGS MS graded | price not confirmed | https://www.ebay.com.au/itm/136715671508
-    id: ebay:136715671508 · key: v8amai · Claude: verified 2026-12-07
-- no sales yet | $6.9 | 1989 AUSTRALIAN 10c UNC COIN EX MINT SET "AUSTRALIAN TEN CENT 10c 2x2 HOLDER | ebay | read as: coin 1989 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/141689594000
-    id: ebay:141689594000 · key: 3kr6m3
-- no sales yet | $8 | 1989 Australia 10c Ten Cents ** SPECIMEN** #789-10 = FROM MINT SET = | ebay | read as: coin 1989 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/152203059414
-    id: ebay:152203059414 · key: gp7wi7
-- no sales yet | $8.5 | 1989 Australia 10c Ten Cent UNCIRCULATED FROM MINT SET | ebay | read as: coin 1989 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/152369232173
-    id: ebay:152369232173 · key: 99hgxg
-- no sales yet | $8.2 | 1 x 1989 10 cent Australian 10c Lightly Circulated | ebay | read as: coin 1989 10c circulated | AI: coin base  (1) 1989 10c circulated | price not confirmed | https://www.ebay.com.au/itm/164279440979
-    id: ebay:164279440979 · key: 1gr4g9 · Claude: verified 2026-12-07
-- no sales yet | $3.25 | 1989 10c Ten Cent Coin gVF New Shine Condition Lightly Circulated | ebay | read as: coin 1989 10c circulated | AI: coin base  (1) 1989 10c circulated | price not confirmed | https://www.ebay.com.au/itm/166795243399
-    id: ebay:166795243399 · key: z4rcmy · Claude: verified 2026-12-07
-- no sales yet | $107.5 | 1989 10c RAM Roll (40 Coins) H/T Scarce | ebay | read as: roll 1989 10c unc | AI: roll base  (1) 1989 10c RAM roll of 40 | price not confirmed | https://www.ebay.com.au/itm/187559420039
-    id: ebay:187559420039 · key: 18us48u · Claude: verified 2026-12-07
-- no sales yet | $4.95 | 1989 10c 10 Cent Coin in 2x2 Holder - Ex mint Set Choice Unc | ebay | read as: coin 1989 10c unc | AI: coin base  (1) 1989 10c unc | price not confirmed | https://www.ebay.com.au/itm/195261781414
-    id: ebay:195261781414 · key: 1k4tmm6 · Claude: verified 2026-12-07
-- no sales yet | $4 | 1989 Australia Ten Cent QEII Coin 10c - Circulated Vintage coin. | ebay | read as: coin 1989 10c circulated | AI: coin base  (1) 1989 10c circulated | price not confirmed | https://www.ebay.com.au/itm/237157212196
-    id: ebay:237157212196 · key: 1ggq96y · Claude: verified 2026-12-07
-- no sales yet | $49.5 | 1989 Australia 10c Coin PCGS PR69DCAM #6643 | ebay | read as: coin 1989 10c proof | AI: coin base  (1) 1989 10c proof PCGS graded | price not confirmed | https://www.ebay.com.au/itm/265358562727
-    id: ebay:265358562727 · key: 1g5u0bk · Claude: verified 2026-12-07
-- no sales yet | $3.95 | 1989 10c.EF.10 cent(LotW521p) | ebay | read as: coin 1989 10c circulated | AI: coin base  (1) 1989 10c EF | price not confirmed | https://www.ebay.com.au/itm/267474520108
-    id: ebay:267474520108 · key: 1sktw9d · Claude: verified 2026-12-07
-- no sales yet | $5 | 1989 10c Vintage Australian coin - 10 Cents | ebay | read as: coin 1989 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267549261348
-    id: ebay:267549261348 · key: iiy1q8
-- no sales yet | $5.9 | Australia QEII 1989 Lyrebird 10c Coin - Unc | ebay | read as: coin 1989 10c unc | AI: coin base  (1) 1989 10c unc | price not confirmed | https://www.ebay.com.au/itm/267795873476
-    id: ebay:267795873476 · key: z20q0j · Claude: verified 2026-12-07
-- no sales yet | $23.85 | Australia 1989 10 Cents Lyrebird proof - UNC AU 10c proof - | ebay | read as: coin 1989 10c proof | AI: coin base  (1) 1989 10c proof | price not confirmed | https://www.ebay.com.au/itm/274888190677
-    id: ebay:274888190677 · key: ze11gx · Claude: verified 2026-12-07
-- no sales yet | $16.66 | 1989 AUSTRALIAN 10c CENT Lyrebird PROOF - EX RAM.MINT PROOF SET | ebay | read as: coin 1989 10c proof | AI: coin base  (1) single 1989 10c proof ex proof set | price not confirmed | https://www.ebay.com.au/itm/275317323607
-    id: ebay:275317323607 · key: 1f9acyj · Claude: corrected 2026-12-07
-- no sales yet | $3.1 | 1989 10 CENT COIN - 10c - NICE Vintage COIN - | ebay | read as: coin 1989 10c | AI: coin base  (1) 1989 10c | price not confirmed | https://www.ebay.com.au/itm/276718650746
-    id: ebay:276718650746 · key: d5iu0n · Claude: verified 2026-12-07
-- no sales yet | $100.99 | 1989 Australian 10c Ten Cent Security Mint Roll H/T x 1 Rare! | ebay | read as: roll 1989 10c unc | AI: roll base  (1) 1989 10c security mint roll | price not confirmed | https://www.ebay.com.au/itm/277055702147
-    id: ebay:277055702147 · key: 1jpchdp · Claude: verified 2026-12-07
-- no sales yet | $5.5 | 1989 Australia 10c Ten Cent Coin - Uncirculated with Full Luster - Ex Mint Set | ebay | read as: mint_set 1989 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/292649016388
-    id: ebay:292649016388 · key: fo2tt4
-- no sales yet | $299.69 | 1989 Australia 10c Coin PCGS PR70DCAM Top Pop | ebay | read as: coin 1989 10c proof | AI: coin base  (1) 1989 10c proof PCGS graded | price not confirmed | https://www.ebay.com.au/itm/304761223777
-    id: ebay:304761223777 · key: oc3iia · Claude: verified 2026-12-07
-- no sales yet | $10.5 | 1989 10c Lyerbird UNC Specimen Coins In Capsule Cv $5 ea | ebay | read as: coin 1989 10c unc | AI: coin base  (1) 1989 10c unc specimen; $5 is catalogue value | price not confirmed | https://www.ebay.com.au/itm/327123893557
-    id: ebay:327123893557 · key: i7vait · Claude: corrected 2026-12-07
-- no sales yet | $49.5 | 1989 PCGS PR69 proof 10c (ten cent) slabbed coin. Very high grade coin. | ebay | read as: coin 1989 10c proof | AI: coin base  (1) 1989 10c proof PCGS graded | price not confirmed | https://www.ebay.com.au/itm/363663623916
-    id: ebay:363663623916 · key: 1llrx6s · Claude: verified 2026-12-07
-- no sales yet | $2.85 | 1989 Australian 10c Ten Cent Coin Circulated | ebay | read as: coin 1989 10c circulated | AI: coin base  (1) 1989 10c circulated | price not confirmed | https://www.ebay.com.au/itm/366584923826
-    id: ebay:366584923826 · key: 9ppbzk · Claude: verified 2026-12-07
-- no sales yet | $7.15 | Australia 1989 10 cent proof Lyrebird PS UNC - AU 10c X Proof set - #PS1089 26 | ebay | read as: coin 1989 10c proof | AI: coin base  (1) single 1989 10c proof ex proof set | price not confirmed | https://www.ebay.com.au/itm/377228588443
-    id: ebay:377228588443 · key: 8f5b6p · Claude: corrected 2026-12-07
-- no sales yet | $5.2 | Australia 1989 10 cent Lyrebird UNC - AU 10c X Mint set specimen - #MS1089 26 | ebay | read as: coin 1989 10c unc | AI: coin base  (1) single 1989 10c ex mint set | price not confirmed | https://www.ebay.com.au/itm/377587474156
-    id: ebay:377587474156 · key: legwdp · Claude: corrected 2026-12-07
-- no sales yet | $305.64 | Royal Australian Mint 1989 Australia Proof Set $2-$1 50c 20c 10c | ebay | read as: proof_set 1989 $2 proof | AI: proof_set base  (1) 1989 proof set | price not confirmed | https://www.ebay.com.au/itm/377674602506
-    id: ebay:377674602506 · key: 1x2i0ik · Claude: verified 2026-12-07
-- no sales yet | $6.08 | 1989 10c 10 Cent UNC Coin Australia Ex RAM Set Superb Lyrebird 2x2 Holder | ebay | read as: set 1989 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377677606237
-    id: ebay:377677606237 · key: 1o23gwr
-- no sales yet | $7.5 | 1989, 1990, & 1991 Australia 10c 10 Cents Coins (4) Proof QEII GEM | ebay | read as: coin 1991 10c proof | AI: coin base  (1) four 10c proofs 1989-1991 | price not confirmed | https://www.ebay.com.au/itm/389666914845
-    id: ebay:389666914845 · key: 8zzoix · Claude: corrected 2026-12-07
-- no sales yet | $3.2 | 1989 10 CENT COIN - 10c - NICE COIN - IN 2X2 COVER | ebay | read as: coin 1989 10c | AI: coin base  (1) 1989 10c | price not confirmed | https://www.ebay.com.au/itm/403410143970
-    id: ebay:403410143970 · key: 1rjnjqn · Claude: verified 2026-12-07
-- no sales yet | $219 | Australia 1989 10c PCGS MS68 | ebay | read as: coin 1989 10c unc | AI: coin base  (1) 1989 10c PCGS MS graded | price not confirmed | https://www.ebay.com.au/itm/800624919156
-    id: ebay:800624919156 · key: 11056hz · Claude: verified 2026-12-07
-- no sales yet | $8.29 | Ram 65 X "Low Silver" Six Pence Collection Silver Coin Collection Shepparton, VIC | cashconverters | read as: coin silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/002100506076
-    id: cashconverters:002100506076 · key: 1nm99io
-- no sales yet | $40 | 1984 Australian One-Dollar Mobs Of Roos Gold Coin Robina, QLD | cashconverters | read as: coin 1984 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/003000289173
-    id: cashconverters:003000289173 · key: 9pavlu
-- no sales yet | $129 | Coin Collection 100 Years Coin Collection Robina, QLD | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/003000289188
-    id: cashconverters:003000289188 · key: 91ndnw
-- no sales yet | $99 | 100Th Anniversary 2023 Complete Vegemite Set Coin Collection Robina, QLD | cashconverters | read as: set 2023 | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/003000289197
-    id: cashconverters:003000289197 · key: 1ne2a3
-- no sales yet | $99 | 100Th Anniversary 2023 Complete Vegemite Set Coin Collection Robina, QLD | cashconverters | read as: set 2023 | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/003000289198
-    id: cashconverters:003000289198 · key: 1ne2a3
-- no sales yet | $99 | 100Th Anniversary 2023 Complete Vegemite Set Coin Collection Robina, QLD | cashconverters | read as: set 2023 | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/003000289199
-    id: cashconverters:003000289199 · key: 1ne2a3
-- no sales yet | $99 | 100Th Anniversary 2023 Complete Vegemite Set Coin Collection Robina, QLD | cashconverters | read as: set 2023 | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/003000289200
-    id: cashconverters:003000289200 · key: 1ne2a3
-- no sales yet | $99 | 100Th Anniversary 2023 Complete Vegemite Set Coin Collection Robina, QLD | cashconverters | read as: set 2023 | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/003000289201
-    id: cashconverters:003000289201 · key: 1ne2a3
-- no sales yet | $119 | Royal Australian Mint Armistice: One Hundred Years On Silver Coin Collection Woden, ACT | cashconverters | read as: coin silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/023900130132
-    id: cashconverters:023900130132 · key: 1fndb8t
-- no sales yet | $299 | Coin Collection Alf Coin Collection Glenroy, VIC | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/028500314672
-    id: cashconverters:028500314672 · key: x4q4ke
-- no sales yet | $299 | Coin Collection Alf Coin Collection Glenroy, VIC | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/028500314673
-    id: cashconverters:028500314673 · key: x4q4ke
-- no sales yet | $20 | Young Collectors Wedge Tailed Eagle Australian $1 Gold Coin Joondalup, WA | cashconverters | read as: coin $1 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/033000431934
-    id: cashconverters:033000431934 · key: 1rgghsy
-- no sales yet | $15 | Australia Post Aussie Big Things Giant Murray Cod Coin Morayfield, QLD | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/036700225458
-    id: cashconverters:036700225458 · key: v7khv1
-- no sales yet | $129 | Royal Australian Mint Australian Baby Coin Set Coin Collection Morayfield, QLD | cashconverters | read as: mint_set unc | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/036800405189
-    id: cashconverters:036800405189 · key: 1e9ydt1
-- no sales yet | $99 | Sydney Harbour Bridge 10 Dollars Silver Coin Capalaba, QLD | cashconverters | read as: coin $10 silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/039200504492
-    id: cashconverters:039200504492 · key: 1g1vczx
-- no sales yet | $39 | Tooth Fairy Coin 2023 Coin In Card Green Coin Collection Hampstead Gardens, SA | cashconverters | read as: coin 2023 | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/041900451633
-    id: cashconverters:041900451633 · key: 1bthlj7
-- no sales yet | $39 | Tooth Fairy Kit 2024 Coin Collection Green Coin Collection Hampstead Gardens, SA | cashconverters | read as: coin 2024 | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/041900451636
-    id: cashconverters:041900451636 · key: 594n6c
-- no sales yet | $39 | H.M Queen Elizabeth II 2018 Hms Hood One Crown Price Gold Coin Glynde, SA | cashconverters | read as: coin 2018 crown gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/042200345265
-    id: cashconverters:042200345265 · key: 1xyml6b
-- no sales yet | $299 | Royal Australian Mint AFL 2023 Pnc Set (18X) Coin Collection Coburg, VIC | cashconverters | read as: pnc 2023 | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/060000012646
-    id: cashconverters:060000012646 · key: 17jiudq
-- no sales yet | $299 | Royal Australian Mint AFL 2023 Pnc Set (18X) Coin Collection Coburg, VIC | cashconverters | read as: pnc 2023 | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/060000012649
-    id: cashconverters:060000012649 · key: 17jiudq
-- no sales yet | $59 | Coin Royal Australia Mint Coin Brighton, SA | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/061400000447
-    id: cashconverters:061400000447 · key: zuky59
-- no sales yet | $12.99 | DECEASED ESTATE 1988 10c 10 CENT COIN REMOVED FROM RAM PROOF SET READY 4 GRADING | ebay | read as: coin 1988 10c proof | AI: coin base  (1) single 1988 10c proof ex proof set | price not confirmed | https://www.ebay.com.au/itm/116537026162
-    id: ebay:116537026162 · key: ppumfw · Claude: corrected 2026-12-07
-- no sales yet | $3.95 | 1988 Ten Cent .10c Coin - Lyrebird & QEII Year Date, Archived, FREE POST | ebay | read as: coin 1988 10c | AI: coin base  (1) 1988 10c | price not confirmed | https://www.ebay.com.au/itm/116801789833
-    id: ebay:116801789833 · key: rm2vbo · Claude: verified 2026-12-07
-- 69% over | $93.76 vs usual $55.56, 2 sales, low | 1988 Royal Australian Mint Australia Proof Set $2 $1 50c 20c 10c | ebay | read as: proof_set 1988 $2 proof | AI: proof_set base  (1) 1988 proof set | price not confirmed | https://www.ebay.com.au/itm/147661398549
-    id: ebay:147661398549 · key: 5tvvrm · Claude: verified 2026-12-07
-- no sales yet | $3.2 | 1988 10 CENT COIN - 10c - NICE COIN - IN 2X2 COVER | ebay | read as: coin 1988 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/154795022592
-    id: ebay:154795022592 · key: 1enpi6c
-- no sales yet | $8.2 | 1 x 1988 10 cent Australian 10c Lightly Circulated | ebay | read as: coin 1988 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/164279440542
-    id: ebay:164279440542 · key: 1d3nvbu
-- no sales yet | $4 | 10c Coins 1988 Unc ex Mint Set. | ebay | read as: coin 1988 10c unc | AI: coin base  (1) 1988 10c unc | price not confirmed | https://www.ebay.com.au/itm/168597606187
-    id: ebay:168597606187 · key: f5qqiq · Claude: verified 2026-12-07
-- no sales yet | $3.95 | 1988 10c 10 Cent Coin in 2x2 Holder - Ex Mint Set Choice Unc | ebay | read as: coin 1988 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/203544803216
-    id: ebay:203544803216 · key: xydc3l
-- no sales yet | $39 | 1988 10c.GEM Uncirculated.10 cent coin(LotE621p) | ebay | read as: coin 1988 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227079920177
-    id: ebay:227079920177 · key: m3vsj1
-- no sales yet | $9.95 | 1988 10c.Choice Uncirculated Mint Roll Coin.10 cent(Lot3E922p) | ebay | read as: coin 1988 10c unc | AI: coin base  (1) single 1988 10c unc from a roll, not a roll | price not confirmed | https://www.ebay.com.au/itm/227080044102
-    id: ebay:227080044102 · key: 4z5epr · Claude: corrected 2026-12-07
-- no sales yet | $4.95 | 1988 10c.aUnc.10 cent(LotW521p) | ebay | read as: coin 1988 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080044158
-    id: ebay:227080044158 · key: zia6jy
-- no sales yet | $9.95 | 1989 10c.Choice Uncirculated Mint Roll Coin.10 cent(Lot1E922p) | ebay | read as: coin 1989 10c unc | AI: coin base  (1) single 1989 10c unc from a roll, not a roll | price not confirmed | https://www.ebay.com.au/itm/227080047856
-    id: ebay:227080047856 · key: u1eio2 · Claude: corrected 2026-12-07
-- no sales yet | $35.47 | Australia 10c Decimal Coin 1988 Elizabeth II Bronze BN Business | ebay | read as: coin 1988 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227651918885
-    id: ebay:227651918885 · key: 1gso7ox
-- no sales yet | $3.8 | 1988 Australia Ten Cent QEII Coin 10c - Circulated Vintage coin. | ebay | read as: coin 1988 10c circulated | AI: coin base  (1) 1988 10c circulated | price not confirmed | https://www.ebay.com.au/itm/235285412341
-    id: ebay:235285412341 · key: bnlcrh · Claude: verified 2026-12-07
-- no sales yet | $5 | 1988 10c Vintage Australian coin - Circulated - 10 Cents | ebay | read as: coin 1988 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/264726526986
-    id: ebay:264726526986 · key: 1dbl4q8
-- no sales yet | $9.95 | 1988 10c.Choice Uncirculated Mint Roll Coin.10 cent(Lot4E922p) | ebay | read as: coin 1988 10c unc | AI: coin base  (1) single 1988 10c unc from a roll, not a roll | price not confirmed | https://www.ebay.com.au/itm/267380216625
-    id: ebay:267380216625 · key: 7fche2 · Claude: corrected 2026-12-07
-- no sales yet | $9.95 | 1989 10c.Choice Uncirculated Mint Roll Coin.10 cent(Lot2E922p) | ebay | read as: coin 1989 10c unc | AI: coin base  (1) single 1989 10c unc from a roll, not a roll | price not confirmed | https://www.ebay.com.au/itm/267474520104
-    id: ebay:267474520104 · key: w49arf · Claude: corrected 2026-12-07
-- no sales yet | $9.95 | 1988 10c.Choice Uncirculated Mint Roll Coin.10 cent(Lot1E922p) | ebay | read as: coin 1988 10c unc | AI: coin base  (1) single 1988 10c unc from a roll, not a roll | price not confirmed | https://www.ebay.com.au/itm/267474520106
-    id: ebay:267474520106 · key: t8ry2h · Claude: corrected 2026-12-07
-- no sales yet | $9.95 | 1988 10c.Choice Uncirculated Mint Roll Coin.10 cent(Lot2E922p) | ebay | read as: coin 1988 10c unc | AI: coin base  (1) single 1988 10c unc from a roll, not a roll | price not confirmed | https://www.ebay.com.au/itm/267474520117
-    id: ebay:267474520117 · key: pe1a5w · Claude: corrected 2026-12-07
-- no sales yet | $14.95 | 1989 10c.Choice Uncirculated Mint Roll Coin.10 cent(Lot3E922p) | ebay | read as: coin 1989 10c unc | AI: coin base  (1) single 1989 10c unc from a roll, not a roll | price not confirmed | https://www.ebay.com.au/itm/267474524848
-    id: ebay:267474524848 · key: 2vo7n4 · Claude: corrected 2026-12-07
-- no sales yet | $6.4 | Australia QEII 1988 Lyrebird 10c Coin - Unc | ebay | read as: coin 1988 10c unc | AI: coin base  (1) 1988 10c unc | price not confirmed | https://www.ebay.com.au/itm/267795871958
-    id: ebay:267795871958 · key: 1764ue8 · Claude: verified 2026-12-07
-- no sales yet | $3.3 | 1988 Australia Ten Cent QEII Coin 10c - Circulated Vintage coin. | ebay | read as: coin 1988 10c circulated | AI: coin base  (1) 1988 10c circulated | price not confirmed | https://www.ebay.com.au/itm/276718648512
-    id: ebay:276718648512 · key: bnlcrh · Claude: verified 2026-12-07
-- no sales yet | $3.2 | 1992 Australia Ten Cent QEII Coin 10c - Circulated Vintage coin.nice Coin | ebay | read as: coin 1992 10c circulated | AI: coin base  (1) 1992 10c circulated | price not confirmed | https://www.ebay.com.au/itm/276755117156
-    id: ebay:276755117156 · key: 1lp637g · Claude: verified 2026-12-07
-- no sales yet | $3.3 | 1993 Australia Ten Cent QEII Coin 10c - Nice Circulated Vintage coin. | ebay | read as: coin 1993 10c circulated | AI: coin base  (1) 1993 10c circulated | price not confirmed | https://www.ebay.com.au/itm/276755118733
-    id: ebay:276755118733 · key: s1xoge · Claude: verified 2026-12-07
-- no sales yet | $2.1 | 2 coins 10c bundle 1988 1989 1990 1992 pick any 2 coins in photo for $4 posted | ebay | read as: coin 1992 10c | AI: coin base  (1) any two 10c, buyer picks years; $4 is price | price not confirmed | https://www.ebay.com.au/itm/276755221610
-    id: ebay:276755221610 · key: 1y5f0u · Claude: corrected 2026-12-07
-- no sales yet | $1.83 | 3 coins 10c bundle 1988 1989 1990 pick any 3 coins in photo for $5.50 posted | ebay | read as: coin 1990 10c | AI: coin base  (1) any three 10c, buyer picks years; $5.50 is price | price not confirmed | https://www.ebay.com.au/itm/276755228373
-    id: ebay:276755228373 · key: 177t3t · Claude: corrected 2026-12-07
-- no sales yet | $1.67 | 3 X 1992 Australia Ten Cent QEII Coin 10c - Circulated Vintage coin nice Coin | ebay | read as: coin 1992 10c circulated | AI: coin base  (1) three 1992 10c circulated | price not confirmed | https://www.ebay.com.au/itm/276756013657
-    id: ebay:276756013657 · key: bg52nb · Claude: corrected 2026-12-07
-- 210% over | $3.1 vs usual $1, 2 sales, low | 1994 Australia Ten Cent QEII Coin 10c - Nice Circulated Vintage coin. | ebay | read as: coin 1994 10c circulated | AI: coin base  (1) 1994 10c circulated | price not confirmed | https://www.ebay.com.au/itm/277733218003
-    id: ebay:277733218003 · key: r0ari9 · Claude: verified 2026-12-07
-- no sales yet | $4.6 | Australia 1988 10 cent Lyrebird UNC - AU 10c X Mint roll brilliant - #MR1088 26 | ebay | read as: coin 1988 10c unc | AI: coin base  (1) single 1988 10c unc ex mint roll | price not confirmed | https://www.ebay.com.au/itm/287390450674
-    id: ebay:287390450674 · key: fob5wu · Claude: corrected 2026-12-07
-- no sales yet | $11.13 | 1988 Australia 10c Ten Cent Coin Ex Mint Set UNC | ebay | read as: coin 1988 10c unc | AI: coin base  (1) 1988 10c unc | price not confirmed | https://www.ebay.com.au/itm/287538961346
-    id: ebay:287538961346 · key: tbxf2s · Claude: verified 2026-12-07
-- no sales yet | $49.69 | 1988 Ten Cent 10c PCGS MS66 | ebay | read as: coin 1988 10c unc | AI: coin base  (1) 1988 10c PCGS MS graded | price not confirmed | https://www.ebay.com.au/itm/304762952422
-    id: ebay:304762952422 · key: lamewh · Claude: verified 2026-12-07
-- no sales yet | $59.69 | 1988 Australian 10c PCGS MS67 | ebay | read as: coin 1988 10c unc | AI: coin base  (1) 1988 10c PCGS MS graded | price not confirmed | https://www.ebay.com.au/itm/304762959854
-    id: ebay:304762959854 · key: 9o2bht · Claude: verified 2026-12-07
-- no sales yet | $59.69 | 1988 Australian 10c PCGS MS67 | ebay | read as: coin 1988 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/304762960208
-    id: ebay:304762960208 · key: 9o2bht
-- 0% under | $55 vs usual $55, 3 sales, low | Australia 1988 QEII 3rd Portrait 10c Proof Coin PCGS PR69DCAM #6641 | ebay | read as: coin 1988 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336936627975
-    id: ebay:336936627975 · key: 19g3t7r
-- no sales yet | $58.94 | 1988 Australian 10c PCGS MS66 | ebay | read as: coin 1988 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/365204148456
-    id: ebay:365204148456 · key: 1e19y0e
-- no sales yet | $18.69 | 1988 Australian 10c Coin - Ex Mint Set | ebay | read as: coin 1988 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366504401762
-    id: ebay:366504401762 · key: 1mg2gx8
-- no sales yet | $2.85 | 1988 Australian 10c Ten Cent Coin Circulated | ebay | read as: coin 1988 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366584923016
-    id: ebay:366584923016 · key: hon0az
-- no sales yet | $4.7 | Australia 1988 10 cent Lyrebird UNC - AU 10c X Mint set specimen - #MS1088 26 | ebay | read as: mint_set 1988 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377239580820
-    id: ebay:377239580820 · key: 5g4csp
-- no sales yet | $5.75 | Australia 1988 10 cent proof Lyrebird UNC - AU 10c proof stunning -#PS1088 26 | ebay | read as: coin 1988 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377306756088
-    id: ebay:377306756088 · key: z6dnug
-- no sales yet | $1003.85 | 🔥Australia 1988 10c Decimal Coin - RARE DDO ERROR | ebay | read as: coin 1988 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377625424033
-    id: ebay:377625424033 · key: g1d3kz
-- no sales yet | $6.08 | 1988 10c 10 Cent UNC Coin Australia Ex RAM Set Superb Lyrebird 2x2 Holder | ebay | read as: set 1988 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377677600052
-    id: ebay:377677600052 · key: di810i
-- no sales yet | $33.32 | ⭐Australian Decimal Coins 2010 20c & 1988 10c Cupronickel Elizabeth II | ebay | read as: coin 2010 20c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377708237883
-    id: ebay:377708237883 · key: 1vkwqh9
-- no sales yet | $219 | Australia 1988 10c PCGS MS68 | ebay | read as: coin 1988 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800624904565
-    id: ebay:800624904565 · key: 1xou2ws
-- no sales yet | $56.9 | Australia 1988 Ten Cents 10c Coin PCGS MS66+ | ebay | read as: coin 1988 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/920111519550
-    id: ebay:920111519550 · key: j1c0b6
-- no sales yet | $2.99 | 1988 10 Cent Coin - Choice Uncirculated 10c - Ten Cent - ex mint set coin - in 2 | ebay | read as: coin 1988 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/317600873043
-    id: ebay:317600873043 · key: w5sxwz
-- no sales yet | $18.49 | 1984 Australian Ten cent 10c coin Lyrebird ex RAM mint set UNC | ebay | read as: mint_set 1984 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/115574512348
-    id: ebay:115574512348 · key: yjzcmf
-- no sales yet | $7.95 | Australian 1984 Ten Cents Coin In Holder Uncirculated Unc .10c Ex Mint Set Coin | ebay | read as: coin 1984 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/122460765573
-    id: ebay:122460765573 · key: mv5oaa
-- no sales yet | $14.95 | 1984 Australian Proof Ten Cent .10c coin - EX PROOF SET - Encapsulated. #3003 | ebay | read as: coin 1984 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127779586474
-    id: ebay:127779586474 · key: 1velhis
-- no sales yet | $7.05 | 1984 Australia 10c Ten Cents FROM MINT SET #RB1705-114/5 #784-10 #170803-61 | ebay | read as: coin 1984 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/154655445630
-    id: ebay:154655445630 · key: 1fht1y0
-- no sales yet | $1.53 | Any 3 10c 1984, 1988, 1989, 1990, 1992, 1993, 1994 Australian 10 cent for $4.40 | ebay | read as: coin 1994 10c | AI: coin base  (1) any three 10c, buyer picks years | price not confirmed | https://www.ebay.com.au/itm/163561136806
-    id: ebay:163561136806 · key: q3u7s4 · Claude: corrected 2026-12-07
-- no sales yet | $7.2 | 1 x 1984 10 cent Australian 10c Lightly Circulated | ebay | read as: coin 1984 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/164329489083
-    id: ebay:164329489083 · key: 1panbd2
-- no sales yet | $4.2 | 10c Coins 1984 Unc ex Mint Set. | ebay | read as: coin 1984 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168597599342
-    id: ebay:168597599342 · key: 1f7uhwm
-- no sales yet | $2.85 | 1984 Australian 10c Ten Cent Coin Circulated | ebay | read as: coin 1984 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227410882350
-    id: ebay:227410882350 · key: 13kijj
-- no sales yet | $5.9 | 1984 10 CENT BU UNCIRCULATED DECIMAL SCARCE EX MINT SET COIN PLATYPUS 10c | ebay | read as: mint_set 1984 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/232604974233
-    id: ebay:232604974233 · key: phhltm
-- no sales yet | $7.9 | 1984 AUSTRALIAN 10 Cent PROOF COIN X MINT SET "AUSTRALIAN Ten 10c 2x2 HOLDER | ebay | read as: proof_set 1984 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/236067813344
-    id: ebay:236067813344 · key: mgwev8
-- no sales yet | $10210.7 | 1984 $1 Error 10c Mule Errors To Both Sides-Very Rare-Highly Collectible. | ebay | read as: coin 1984 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/236214644518
-    id: ebay:236214644518 · key: p1wdej
-- no sales yet | $4.2 | 1984 Australia Ten Cent QEII Coin 10c - Circulated Vintage coin. aUnc | ebay | read as: coin 1984 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/236755010830
-    id: ebay:236755010830 · key: 11eecje
-- no sales yet | $4.95 | Australia 1984 10c Coin Uncirculated Decimal Currency Collectible Numismatic | ebay | read as: coin 1984 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237106701545
-    id: ebay:237106701545 · key: 13pklzn
-- no sales yet | $69 | AUSTRALIAN ROYAL MINT - COIN ROLL - 10C - 1984 | ebay | read as: roll 1984 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257875501052
-    id: ebay:257875501052 · key: 1d2yx3j
-- no sales yet | $5 | 1984 10c Vintage Australian coin - 10 Cents | ebay | read as: coin 1984 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/265930408533
-    id: ebay:265930408533 · key: 13fnyvt
-- no sales yet | $5.9 | Australia QEII 1984 Lyrebird 10c Coin - Unc | ebay | read as: coin 1984 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267795869957
-    id: ebay:267795869957 · key: tsbfz8
-- no sales yet | $23.85 | Australia 1984 10 Cents Lyrebird proof - UNC AU 10c proof - | ebay | read as: coin 1984 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/274888192149
-    id: ebay:274888192149 · key: jbxc8k
-- no sales yet | $9.47 | 1984 Australia 10c Decimal Coin Ex Mint Set UNC | ebay | read as: coin 1984 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287538968794
-    id: ebay:287538968794 · key: 1baobci
-- no sales yet | $4.8 | Australia 1984 10 Cents Lyrebird coin UNC 10c from mint roll - #MR1084 26 | ebay | read as: roll 1984 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287701889826
-    id: ebay:287701889826 · key: 2xqwy8
-- no sales yet | $72 | 1984 Australia 10c Ten Cent Proof Coin (Lyrebird) PCGS PR69DCAM (GOLD SHIELD) | ebay | read as: coin 1984 10c gold proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/295002949437
-    id: ebay:295002949437 · key: 1ggleys
-- no sales yet | $5 | 1984 Australia 10c Ten Cent Coin - Uncirculated from RAM Roll | ebay | read as: roll 1984 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307226640739
-    id: ebay:307226640739 · key: vxv2vy
-- no sales yet | $9 | Australia 1984 9 x 10c UNC from a RAM sets | ebay | read as: mint_set 1984 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/325997278431
-    id: ebay:325997278431 · key: 17exwco
-- no sales yet | $4.9 | Australia 1984 10 cent Lyrebird UNC - AU 10c X mint set specimen - #MS1084 26 | ebay | read as: mint_set 1984 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377299658771
-    id: ebay:377299658771 · key: fp8eep
-- no sales yet | $8.75 | Australia 1984 10 cent proof Lyrebird UNC - AU 10c Proof specimen - #PS1084 26 | ebay | read as: coin 1984 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377492620958
-    id: ebay:377492620958 · key: 81cou6
-- no sales yet | $3.35 | 1984 AUSTRALIAN 10 CENT COIN - 10c - NICE COIN - IN 2X2 COVER | ebay | read as: coin 1984 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/403553187902
-    id: ebay:403553187902 · key: c912q6
-- no sales yet | $4.55 | 1984 AUSTRALIAN 10 CENT COIN - HIGHER GRADE- 10c - EXCELLENT COIN - IN 2X2 | ebay | read as: coin 1984 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/405456208051
-    id: ebay:405456208051 · key: 1brhosb
-- no sales yet | $10.35 | 1984 10c Ten Cent Double Rim Ramstrike Error 80%+ Of Coin Has Double Rim #263. | ebay | read as: coin 1984 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/406655066663
-    id: ebay:406655066663 · key: 1vva9ti
-- no sales yet | $94 | Australia 1984 10c PCGS MS67 | ebay | read as: coin 1984 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800624746541
-    id: ebay:800624746541 · key: itmd85
-- no sales yet | $4.25 | 1984 10c 10 Cent Coin in 2x2 Holder - Ex Mint Set Choice Unc | ebay | read as: coin 1984 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/204059202742
-    id: ebay:204059202742 · key: yctit
-- no sales yet | $19.95 | 1983 Australian Proof Ten Cent .10c coin - EX PROOF SET - Encapsulated. #0408-13 | ebay | read as: coin 1983 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/116718806052
-    id: ebay:116718806052 · key: 1x2o6w8
-- no sales yet | $3.95 | Vintage 1983 Ten Cent .10c Coin - Lyrebird & QEII Year Date, Archived, FREE POST | ebay | read as: coin 1983 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/116801772859
-    id: ebay:116801772859 · key: 12yj6wj
-- no sales yet | $19.95 | Encapsulated 1983 Australian Proof Ten Cent .10c coin - EX PROOF SET -FREE POST | ebay | read as: coin 1983 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117059769020
-    id: ebay:117059769020 · key: 1wyd2ti
-- no sales yet | $3 | 1983 Australia Ten Cent QEII Coin 10c - Circulated Vintage coin | ebay | read as: coin 1983 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117086963214
-    id: ebay:117086963214 · key: fzdhxu
-- no sales yet | $3.09 | 1983 Australia UNC Decimal 10c Coins x 3 in Plastic Coin Capsules | ebay | read as: coin 1983 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128228595446
-    id: ebay:128228595446 · key: uvud4a
-- no sales yet | $18 | 1983 Australia 10 Cents 10c Proof Coin - GEM FDC, Royal Australian Mint RAM | ebay | read as: coin 1983 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147725595195
-    id: ebay:147725595195 · key: vzfduv
-- no sales yet | $3.25 | 1983 10c Coin gF Circulated Ten Cents | ebay | read as: coin 1983 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/157235810672
-    id: ebay:157235810672 · key: ppa8os
-- no sales yet | $199.95 | 1983 10c Alloy Error Coin Copper Traces on Obverse in fine circulated condition | ebay | read as: coin 1983 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/167475963216
-    id: ebay:167475963216 · key: q401vy
-- no sales yet | $4.2 | 10c Coins 1983 Unc ex Mint Set. | ebay | read as: coin 1983 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168597590291
-    id: ebay:168597590291 · key: 1m44kf9
-- no sales yet | $3.65 | Australia – 1983 10c Coin – Ten Cent Lyre Bird – Uncirculated – UC8310-1 | ebay | read as: coin 1983 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/177859682125
-    id: ebay:177859682125 · key: fpq8i0
-- no sales yet | $52.5 | 1983 10c. Official RAM Roll H/T. (40 coins) Choice UNC. - GEM UNC. | ebay | read as: roll 1983 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/188433853448
-    id: ebay:188433853448 · key: tofggl
-- no sales yet | $6.45 | 1983 Proof 10c 10 Cent Coin in 2x2 Holder | ebay | read as: coin 1983 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/205659920506
-    id: ebay:205659920506 · key: e6v7qv
-- no sales yet | $2.85 | 1983 Australian 10c Ten Cent Coin Circulated | ebay | read as: coin 1983 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227400520937
-    id: ebay:227400520937 · key: sh7062
-- no sales yet | $35.46 | Australia 10c Coin 1983 Decimal Elizabeth II Cupro-nickel Silver Business | ebay | read as: coin 1983 10c silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227578332334
-    id: ebay:227578332334 · key: r8jrr7
-- no sales yet | $19.95 | 1983 10c.Obverse Planchet Crack Error/Variety.Av.Circ.10 cent coin(LotE626p) | ebay | read as: coin 1983 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267743553649
-    id: ebay:267743553649 · key: q25a2n
-- no sales yet | $5.9 | Australia QEII 1983 Lyrebird 10c Coin - Unc | ebay | read as: coin 1983 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267795868018
-    id: ebay:267795868018 · key: 18hqcul
-- no sales yet | $20.9 | 1983 Ten Cent 10c Proof Coin | ebay | read as: coin 1983 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267862105233
-    id: ebay:267862105233 · key: 4gdooi
-- no sales yet | $3.6 | 1983 Australia Ten Cent Coin 10c - Circulated Vintage coin | ebay | read as: coin 1983 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/276718642237
-    id: ebay:276718642237 · key: zbgwms
-- no sales yet | $3.1 | 1X 1983 Australia Ten Cent Coin 10c - Nice Circulated Vintage coin | ebay | read as: coin 1983 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/276756015050
-    id: ebay:276756015050 · key: m84tio
-- no sales yet | $1.45 | 4 Coins Bundle Ten Cent Coin 10c Circulated Vintage coin 2002 2003 2004 2005 | ebay | read as: coin 2005 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/276758282418
-    id: ebay:276758282418 · key: 1g02ms4
-- no sales yet | $22 | 1983- S Roosevelt 10c CAMEO PROOF 70 Full Strike. | ebay | read as: coin 1983 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/286100743657
-    id: ebay:286100743657 · key: 5n1l6u
-- no sales yet | $7.9 | Australia 1983 10 cent proof Lyrebird UNC - AU 10c Xproof specimen -#PS1083 26 | ebay | read as: coin 1983 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287583921392
-    id: ebay:287583921392 · key: 5bhxdm
-- no sales yet | $12.98 | 1983 Australian 10c Ten Cents Decimal Coin UNC Ex Mint Set Lot C | ebay | read as: coin 1983 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287621350152
-    id: ebay:287621350152 · key: 1sjfak1
-- no sales yet | $51.5 | 1983 AUSTRALIAN 10c TEN CENT UNC COINS ROYAL AUSTRALIA MINT ROLL, H/T | ebay | read as: roll 1983 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/297690262568
-    id: ebay:297690262568 · key: 7x36l6
-- no sales yet | $58.94 | 1983 Australian 10c PCGS MS66 | ebay | read as: coin 1983 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/365204148471
-    id: ebay:365204148471 · key: 1eofml5
-- no sales yet | $4.6 | Australia 1983 10 cent Lyrebird specimen UNC - AU 10c X mint roll - #MR1083 26 | ebay | read as: roll 1983 10c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377233843509
-    id: ebay:377233843509 · key: u8gdhp
-- no sales yet | $12.43 | ✨2x Australian 10c Coin -1983 & 2017 | ebay | read as: coin 2017 10c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377358437275
-    id: ebay:377358437275 · key: 12r41b6
 
-## Last 3 days by source (538 steps)
-- 34 shops: every step worked, 21888 kept
+## Last 3 days by source (553 steps)
+- 34 shops: every step worked, 21894 kept
 - auction:downies: 0/3 worked, 0 kept
     3× Error: page took too long to load
 - claude: 0/13 worked, 0 kept
@@ -728,17 +729,32 @@ shops: 2/2 worked, 6 kept
     1× removed by Claude's check: pre-decimal (1916), not decimal
 - ebay_sold_sweep: 132/141 worked, 18512 kept
     9× eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-- ebay_active: 183/189 worked, 8232 kept
+- ebay_active: 189/195 worked, 8510 kept
     4× Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
     2× Error: eBay keeps sending its error page (it limits how fast one visitor can search) – pausing eBay for 30 minutes, until <time>
-- cashconverters: 9/9 worked, 1109 kept
-- ebay_sold: 39/39 worked, 1105 kept
+- cashconverters: 10/10 worked, 1273 kept
+- ebay_sold: 45/45 worked, 1178 kept
 - lloyds: 5/5 worked, 0 kept
 - auction:noble: 3/3 worked, 0 kept
 - auction:leski: 2/2 worked, 0 kept
 - collection: 1/1 worked, 0 kept
 
 ## Log, newest first (last 150 steps)
+2026-12-14T17:18:02Z | cashconverters | coin categories | 164
+2026-12-14T17:17:48Z | ebay_active | 1999 10c | 61
+2026-12-14T17:17:31Z | ebay_sold | 1999 10c | 16
+2026-12-14T17:17:16Z | ebay_active | 1998 10c | 40
+2026-12-14T17:16:59Z | ebay_sold | 1998 10c | 7
+2026-12-14T17:16:45Z | ebay_active | 1997 10c | 43
+2026-12-14T17:16:28Z | ebay_sold | 1997 10c | 16
+2026-12-14T17:16:14Z | ebay_active | 1994 10c | 36
+2026-12-14T17:15:54Z | ebay_sold | 1994 10c | 12
+2026-12-14T17:15:33Z | ebay_active | 1993 10c | 40
+2026-12-14T17:15:13Z | ebay_sold | 1993 10c | 13
+2026-12-14T17:14:57Z | ebay_active | 1992 10c | 58
+2026-12-14T17:14:33Z | ebay_sold | 1992 10c | 9
+2026-12-14T17:14:30Z | shop | Guy Stuff | 6
+2026-12-14T17:14:30Z | shop | Prospect Stamps & Coins | 0
 2026-12-14T16:17:18Z | auction:downies | Downies Auctions | 0 | Error: page took too long to load
 2026-12-14T16:15:45Z | cashconverters | coin categories | 140
 2026-12-14T16:15:27Z | ebay_active | 1991 10c | 63
@@ -874,18 +890,3 @@ shops: 2/2 worked, 6 kept
 2026-12-14T08:12:05Z | shop | Guy Stuff | 6
 2026-12-14T08:12:05Z | shop | Prospect Stamps & Coins | 0
 2026-12-14T08:12:05Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 19 | 126 | 150 on the page, 1 new, 0 matched a catalogue coin · eBay repeated the last page (end of results)
-2026-12-14T07:24:31Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 19 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-2026-12-14T07:23:53Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 18 | 126 | 150 on the page, 58 new, 0 matched a catalogue coin
-2026-12-14T07:16:18Z | ebay_active | 2013 5c | 48
-2026-12-14T07:16:05Z | ebay_active | 2012 5c | 29
-2026-12-14T07:15:45Z | ebay_active | 2011 5c | 34
-2026-12-14T07:15:34Z | ebay_active | 2010 5c | 34
-2026-12-14T07:14:42Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 17 | 150 | 170 on the page, 88 new, 1 matched a catalogue coin
-2026-12-14T07:13:55Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 16 | 135 | 164 on the page, 57 new, 2 matched a catalogue coin
-2026-12-14T07:13:06Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 15 | 149 | 169 on the page, 85 new, 1 matched a catalogue coin
-2026-12-14T07:12:14Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 14 | 171 | 181 on the page, 105 new, 0 matched a catalogue coin
-2026-12-14T07:11:21Z | shop | Guy Stuff | 6
-2026-12-14T07:11:21Z | shop | Prospect Stamps & Coins | 0
-2026-12-14T07:11:21Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 13 | 147 | 171 on the page, 50 new, 2 matched a catalogue coin
-2026-12-14T06:20:11Z | ebay_active | 2009 5c | 44
-2026-12-14T06:19:58Z | ebay_active | 2008 5c | 47
