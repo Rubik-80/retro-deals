@@ -1,26 +1,26 @@
 # Coin Hound 2.73 refresh report
-Written 2026-12-16T15:55:15Z (17 Dec, 2:55 am Sydney) · refresh slice started 2026-12-16T15:47:09Z, took 487 s
-Totals: {"ebay_sold_sweep":1103,"shops":473,"ebay_active":36,"gumtree":0,"facebook":0,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":0,"claude_removed":0,"alerts":2,"sold_prices":"426 coins, 894 sales"}
-Time taken (seconds): searching 460 · pricing 3 · reading pages 2 · checks and alerts 15
-Last problem: gumtree (1985 2c): Error: 403 from https://www.gumtree.com.au/s-1985+2c/k0?sort=date (the site asked for a bot check – try again later)
-Stored: 12931 live · 6840 sold
+Written 2026-12-16T16:55:01Z (17 Dec, 3:55 am Sydney) · refresh slice started 2026-12-16T16:47:24Z, took 458 s
+Totals: {"ebay_sold_sweep":1135,"shops":6,"ebay_active":101,"gumtree":0,"facebook":0,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":3,"claude_removed":0,"alerts":4}
+Time taken (seconds): searching 431 · pricing 3 · reading pages 2 · checks and alerts 18
+Last problem: gumtree (1989 2c): Error: 403 from https://www.gumtree.com.au/s-1989+2c/k0?sort=date (the site asked for a bot check – try again later)
+Stored: 13004 live · 7696 sold
 Sources on: ebay_sold, ebay_active, ebay_auctions, gumtree, facebook, cashconverters, shops, auction_houses, lloyds
 eBay: not paused
 Database: started 2026-12-16T02:44:33.611Z · 0 sold prices put back from the backup on 2026-12-16T02:59:51.919Z · backups: sold prices 1174 on 2026-12-16T02:51:36.461Z, settings 2026-12-16T11:58:43.748Z · storage kept when the phone is low on space: no (Android may still clear it)
 eBay developer keys: none (reading eBay's pages)
 Quick checks: every 30 min · last none yet
-Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 15 of 19 searches done, 4 left · 68 pages read · 9,469 sales found, 5,875 new, 722 matched a catalogue coin · last error 2026-12-16T15:35:00Z: Coins, notes & bullion “australian banknote” · page 19: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 15 of 19 searches done, 4 left · 73 pages read · 10,604 sales found, 6,746 new, 735 matched a catalogue coin · last error 2026-12-16T15:35:00Z: Coins, notes & bullion “australian banknote” · page 19: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
 Past-sales scan: 0 of 2599 searches done, 0 sales found (started 2026-12-15T18:33:05.968Z) – waiting for the sold sweep's backfill
 Linked collection: 2106 wanted, 703 owned, catalogue 3702
 Sold prices shared with the collection app: 426 coins, 894 matched sales (144 coins with a confident price), last checked 2026-12-16T15:55:13.064Z
 eBay sales from the collection app: 1041 sales in its file (saved 2026-11-23T06:01:05.000Z), 1022 added
 Stored from: live listings first found from 2026-12-15 · sold records first found from 2026-12-15, sold dates from 2022-03-14 · 0 sales restored from the shared file
 Updates run: cleanup_noncoin_v13: {"at":"2026-12-15T18:30:32Z","removed":0} · bag_mint_letter_v1: {"at":"2026-12-15T18:30:32Z","listings":0} · no_demo_v1: {"at":"2026-12-15T18:30:32Z"} · shops_v2: {"at":"2026-12-15T18:30:32Z"} · scheduled_once: true
-Sold prices backup (logs/coinhound-sold.json read back): 757 sales in it (saved 2026-12-16T09:39:55.910Z), 0 added, checked 2026-12-16T15:55:00.246Z
-Claude's checks: last applied 2026-12-16T15:54:58Z (file from 2026-12-15T19:39:36Z) – 0 applied, 0 removed, 0 corrected, 0 verified
+Sold prices backup (logs/coinhound-sold.json read back): 894 sales in it (saved 2026-12-16T15:55:09.393Z), 0 added, checked 2026-12-16T16:54:49.288Z
+Claude's checks: last applied 2026-12-16T16:54:45Z (file from 2026-12-15T19:39:36Z) – 3 applied, 0 removed, 0 corrected, 3 verified
 
 ## Sold sweep
-Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 15 of 19 searches done, 4 left · 68 pages read · 9,469 sales found, 5,875 new, 722 matched a catalogue coin · last error 2026-12-16T15:35:00Z: Coins, notes & bullion “australian banknote” · page 19: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 15 of 19 searches done, 4 left · 73 pages read · 10,604 sales found, 6,746 new, 735 matched a catalogue coin · last error 2026-12-16T15:35:00Z: Coins, notes & bullion “australian banknote” · page 19: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
 Fast backfill (charging and on Wi-Fi, app open): RUNNING · last 2026-12-16T15:37:30Z · on Wi-Fi and charging · 2 pages this session
 Sales matched to catalogue coins (all sold prices, last 365 days): 426 of 2809 catalogue coins have matched sales (894 sales); 100 have 3 or more, 144 a confident price
 - Australian decimal coins $0–$1: ? results · 2 pages · 120 sales, 66 new, 29 matched (24%) · eBay repeated the last page (end of results) · newest sale 2026-12-15
@@ -38,21 +38,23 @@ Sales matched to catalogue coins (all sold prices, last 365 days): 426 of 2809 c
 - Australian decimal coins $250+: ? results · 4 pages · 240 sales, 19 new, 35 matched (15%) · eBay repeated the last page (end of results) · newest sale 2026-12-16
 - Mint & proof sets “australia”: 901 results · 5 pages · 930 sales, 665 new, 142 matched (15%) · eBay repeated the last page (end of results) · newest sale 2026-12-16
 - Mint & proof sets “australian”: ? results · 8 pages · 1215 sales, 557 new, 181 matched (15%) · eBay repeated the last page (end of results) · newest sale 2026-12-16
-- Coins, notes & bullion “australian banknote”: ? results · 24 pages · 5464 sales, 4419 new, 74 matched (1%) · next page 25 · newest sale 2026-12-16
+- Coins, notes & bullion “australian banknote”: ? results · 29 pages · 6599 sales, 5290 new, 87 matched (1%) · next page 30 · newest sale 2026-12-16
 - Coins, notes & bullion “australia note polymer”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
 - Coins, notes & bullion “perth mint”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
 - Coins, notes & bullion “australian bullion”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
 Categories eBay offered on these pages: Just Wines Australia (258852)
 
-## This refresh: 11 steps, 1 with problems
-facebook: 1/1 worked, 0 kept
-gumtree: 0/1 worked, 0 kept
-ebay_active: 1/1 worked, 36 kept
-shops: 3/3 worked, 473 kept
-ebay_sold_sweep: 5/5 worked, 839 kept
+## This refresh: 14 steps, 2 with problems
+facebook: 2/2 worked, 0 kept
+gumtree: 0/2 worked, 0 kept
+ebay_active: 2/2 worked, 101 kept
+ebay_sold_sweep: 5/5 worked, 893 kept
+shops: 2/2 worked, 6 kept
+collection: 1/1 worked, 0 kept
 
 ### Problems this refresh
-- gumtree | 1985 2c | Error: 403 from https://www.gumtree.com.au/s-1985+2c/k0?sort=date (the site asked for a bot check – try again later)
+- gumtree | 1989 2c | Error: 403 from https://www.gumtree.com.au/s-1989+2c/k0?sort=date (the site asked for a bot check – try again later)
+- gumtree | 1988 2c | Error: 403 from https://www.gumtree.com.au/s-1988+2c/k0?sort=date (the site asked for a bot check – try again later)
 
 ## Shops: 53 on · 31 working · 3 read but nothing found · 0 no online shop · 0 failing · 0 website gone · 19 not read yet
 - Edlins (edlins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages (15 pages) · read 15 pages but found no priced products
@@ -68,7 +70,7 @@ ebay_sold_sweep: 5/5 worked, 839 kept
       page: /?page_id=686 32703ch · h1 “Contact Information” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 menu-item-623×1 menu-item-home×1 · last tried 2026-12-15T18:31:04Z · last worked 2026-12-15T18:31:04Z
 - Cockatoo Coins (cockatoocoins.com.au): not read yet
 - Coins Australia (coinsaustralia.com.au): ok – 0 kept of 1 found, read through its site map, page by page (7 pages) · 1 priced products found, none kept (not Australian coins, or filtered out) · moved to https://www.coinsaustralia.com.au · last tried 2026-12-16T14:05:04Z · last worked 2026-12-16T14:05:04Z
-- Guy Stuff (guystuff.com.au): ok – 5 kept of 48 found, read through browsing its pages in the hidden browser (3 pages) · read in the hidden browser · last tried 2026-12-16T15:48:14Z · last worked 2026-12-16T15:48:14Z
+- Guy Stuff (guystuff.com.au): ok – 6 kept of 72 found, read through browsing its pages in the hidden browser (4 pages) · read in the hidden browser · last tried 2026-12-16T16:48:41Z · last worked 2026-12-16T16:48:41Z
 - Heritage Numismatics (heritagenumismatics.com.au): ok – 25 kept of 55 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · last tried 2026-12-16T10:39:30Z · last worked 2026-12-16T10:39:30Z
 - I.S. Wright (iswright.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages in the hidden browser (4 pages) · read 4 pages but found no priced products · moved to https://www.iswright.com.au · read in the hidden browser
       page: / 17447ch · h1 “” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0
@@ -83,17 +85,17 @@ ebay_sold_sweep: 5/5 worked, 839 kept
       page: /?s=coin&post_type=product: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-12-15T19:32:41Z · last worked 2026-12-15T19:32:41Z
 - Newcastle Coins (newcastlecoins.com.au): ok – 243 kept of 252 found, read through browsing its pages (40 pages) · last tried 2026-12-15T20:33:06Z · last worked 2026-12-15T20:33:06Z
 - Online Coins & Collectables (onlinecoinsandcollectables.com.au): ok – 368 kept of 4430 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · moved to https://www.onlinecoinsandcollectables.com.au · last tried 2026-12-16T10:40:23Z · last worked 2026-12-16T10:40:23Z
-- Prospect Stamps & Coins (prospectstampsandcoins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages in the hidden browser (4 pages) · read 4 pages but found no priced products · read in the hidden browser
-      page: / 287027ch · h1 “Categories” · $ amounts 44 · price elements 154 · buy buttons 0 · cards read 0 · classes ty-menu__item×138 ty-menu__item-link×138 cm-menu-item-responsive×136 ty-menu__submenu-item-header×128 ty-menu__item-link--vertical×128 ty-price-num×52
-      page: /top-menu/help/product-limits.html 74224ch · h1 “Product Limits” · $ amounts 1 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
-      page: /top-menu/shop-location.html 73360ch · h1 “Shop Location” · $ amounts 1 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
-      page: /index.php?dispatch=product_features.compare 69175ch · h1 “Compare” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-cs-controller-product_features×27 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8
-      page: /index.php?dispatch=auth.login_form&return_url=index.php%3Fdispatch%3Dproduct_features.compare: hidden browser: this refresh's pages are used up – more next refresh
-      page: /coin-accessories-and-catalogues/album-and-binder-pages/: hidden browser: this refresh's pages are used up – more next refresh
+- Prospect Stamps & Coins (prospectstampsandcoins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages in the hidden browser (3 pages) · read 3 pages but found no priced products · read in the hidden browser
+      page: / 287774ch · h1 “Categories” · $ amounts 44 · price elements 154 · buy buttons 0 · cards read 0 · classes ty-menu__item×138 ty-menu__item-link×138 cm-menu-item-responsive×136 ty-menu__submenu-item-header×128 ty-menu__item-link--vertical×128 ty-price-num×52
+      page: /top-menu/help/product-limits.html 74114ch · h1 “Product Limits” · $ amounts 1 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
+      page: /top-menu/shop-location.html 72158ch · h1 “Shop Location” · $ amounts 1 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
+      page: /index.php?dispatch=product_features.compare: hidden browser: this refresh's pages are used up – more next refresh
       page: /coin-accessories-and-catalogues/album-and-binder-pages/renniks-premier-australia-two-dollar-2-coin-album.html: hidden browser: this refresh's pages are used up – more next refresh
       page: /stamp-accessories-and-catalogues/stamp-catalogues/renniks-stamps-of-australia-18th-edition-the-stamp-collector-reference-stamp-catalogue.html: hidden browser: this refresh's pages are used up – more next refresh
       page: /the-perth-mint/2012-products/: hidden browser: this refresh's pages are used up – more next refresh
-      page: /coin-accessories-and-catalogues/: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-12-16T15:48:22Z · last worked 2026-12-16T15:48:22Z
+      page: /coin-accessories-and-catalogues/: hidden browser: this refresh's pages are used up – more next refresh
+      page: /coin-accessories-and-catalogues/australian-coin-size-guide/: hidden browser: this refresh's pages are used up – more next refresh
+      page: /coin-accessories-and-catalogues/album-and-binder-pages/: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-12-16T16:48:34Z · last worked 2026-12-16T16:48:34Z
 - Sydney Coins & Jewellery (sydneycoins.com.au): ok – 118 kept of 154 found, read through its Shopify product feed · last tried 2026-12-16T10:39:35Z · last worked 2026-12-16T10:39:35Z
 - Town Hall Coins (townhallcoins.com): ok – 1797 kept of 2393 found, read through its Shopify product feed · last tried 2026-12-16T11:56:14Z · last worked 2026-12-16T11:56:14Z
 - Wynyard Coin Centre (wynyardcoins.com.au): ok – 2031 kept of 4609 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 5 left out until their page is read · last tried 2026-12-16T14:55:23Z · last worked 2026-12-16T14:55:23Z
@@ -166,7 +168,7 @@ ebay_sold_sweep: 5/5 worked, 839 kept
     description read: The Australia The Last Post 2026 $2 C Mintmark Colour Uncirculated Coin combines a powerful remembrance theme with an official Royal Australian Mint release, making it a standout collectable coin for Australian collectors. Featuring a stunning coloured design and desirable Canberra Mintmark, this limited-edition issue offers lasting appeal for both collectors and gift buyers.. Popular Canberra “C” Mintmark. Premium Uncirculated finish. Australian legal tender $2 coin. Highly sought-after addition to the $2 Mintmark series. Metal: Aluminium-Bronze. Finish: Uncirculated. Legal Tender: $2. Mintmark: Canberra “C” Mintmark. Pay tribute to one of Australia’s most powerful symbols of remembrance wi
 - 14% under | $27.5 vs usual $32, 2 sales, low | 2026 $2 The Last Post 'C' Mintmark Coloured Uncirculated Coin | shop:Town Hall Coins | read as: coin 2026 $2 C mintmark unc | AI: coin base  (1) 2026 $2 Last Post coloured C mintmark unc | price not confirmed | https://townhallcoins.com/products/2026-2-the-last-post-c-mintmark-coloured-uncirculated-coin
     id: shop:townhallcoins.com:67837005922356 · key: nb4059 · Claude: verified 2026-11-30
-- 13% under | $9.5 vs usual $10.95, 2 sales, low | 1982 Australian 1 Dollar Note - Johnston/Stone - R78 - Uncirculated | shop:Loose Change Coins | read as: note 1982 $1 unc | AI: banknote   (1) 1982 $1 paper note Johnston/Stone R78 unc | page/description: {"year":1982,"finish":"unc","banknote":true} | price not confirmed | https://loosechangecoins.com.au/products/1982-australian-1-dollar-note-johnston-stone-r78-uncirculated-multiple-prefix-numbers-available
+- 13% under | $9.5 vs usual $10.95, 4 sales, medium | 1982 Australian 1 Dollar Note - Johnston/Stone - R78 - Uncirculated | shop:Loose Change Coins | read as: note 1982 $1 unc | AI: banknote   (1) 1982 $1 paper note Johnston/Stone R78 unc | page/description: {"year":1982,"finish":"unc","banknote":true} | price not confirmed | https://loosechangecoins.com.au/products/1982-australian-1-dollar-note-johnston-stone-r78-uncirculated-multiple-prefix-numbers-available
     id: shop:loosechangecoins.com.au:49475884646647 · key: wmbkql · Claude: verified 2026-11-30
     description read: 1982 Australian $1 Note - Johnston/Stone - R78 - Uncirculated. Own a crisp piece of Australian history with this Uncirculated 1982 $1 note featuring the signatures of R.A. This is the final paper one dollar note issue, making it a highly collectible piece of currency history.. Year: 1982 (Final Paper $1 Note Issue). Condition: Uncirculated.. Presentation: Supplied in a brand-new Lighthouse Basic Bank Note Sleeve for protection.. Category: Banknotes, 1 Dollar Note, 1982, Australian Paper Banknote, Paper Note.
 - 10% under | $42.99 vs usual $47.8, 2 sales, low | 1996 Uncirculated RAM Year Coin Set Royal Australian Mint coins | ebay | read as: mint_set 1996 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366880197211
@@ -197,6 +199,146 @@ ebay_sold_sweep: 5/5 worked, 839 kept
 ## Needs checking: 0 listings held back as too cheap to be real
 
 ## 250 most recent listings (newest first)
+- no sales yet | $5.01 | Australian COINS x 2=1983 & 1989 Frill-necked lizard 2c (Ju9-1) | ebay | read as: coin 1989 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/114253433842
+    id: ebay:114253433842 · key: 1klgb8g
+- no sales yet | $3.04 | 1989 AUSTRALIA 2c TWO CENT BRONZE COIN + GRADE ANALYSIS REPORT | ebay | read as: coin 1989 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117378730265
+    id: ebay:117378730265 · key: 14t076s
+- no sales yet | $5.7 | 2 cent (2c) 1989 coin australia | ebay | read as: coin 1989 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127932138705
+    id: ebay:127932138705 · key: 19lhw6d
+- no sales yet | $4.62 | 1989 Australia 2c Two Cent Coin - Frilled Neck Lizard - taken from Mint set UNC | ebay | read as: mint_set 1989 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127932428686
+    id: ebay:127932428686 · key: 5oegkc
+- no sales yet | $23.8 | SET OF 20 x CIRCULATED 2c COINS: 1966 – 1989 SANS 1968, 1969, 1986, 1987. 160342 | ebay | read as: set 1966 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/134399167466
+    id: ebay:134399167466 · key: 1nhagy2
+- no sales yet | $25.8 | SET OF 20 x CIRCULATED 2c COINS: 1966 – 1989 SANS 1968, 1969, 1986, 1987 160343 | ebay | read as: set 1966 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/144885764757
+    id: ebay:144885764757 · key: 7ugdwr
+- no sales yet | $25.8 | SET OF 21 x CIRCULATED 2c COINS: 1966 – 1989 SANS 1968, 1986 & 1987. 160337 | ebay | read as: set 1966 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/144886821590
+    id: ebay:144886821590 · key: ys1z68
+- no sales yet | $25.8 | SET OF 21 x CIRCULATED 2c COINS: 1966 – 1989 SANS 1968, 1986 & 1987. 160337A | ebay | read as: set 1966 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/144886825968
+    id: ebay:144886825968 · key: 2why0r
+- no sales yet | $5.5 | 1989 Australia 2c Two Cents #D89-02 =HIGH GRADE= | ebay | read as: coin 1989 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/154655445584
+    id: ebay:154655445584 · key: s8e8e8
+- no sales yet | $7.49 | 1989 Australia 2c Two Cents FROM MINT SET #RB1705-117 | ebay | read as: coin 1989 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/154656136031
+    id: ebay:154656136031 · key: 13xi6lc
+- no sales yet | $4.45 | 1989 2c 2 Cent Coin in 2x2 Holder - Ex Mint Set Choice Unc | ebay | read as: coin 1989 2c unc | AI: coin base  (1) 1989 2c unc ex mint set in 2x2 | price not confirmed | https://www.ebay.com.au/itm/195261779377
+    id: ebay:195261779377 · key: x77qhk · Claude: verified 2026-11-27
+- no sales yet | $3300 | 1989 2c Jumbo Bag 1250 coins in a RAM bag packed on 14 Nov 1989 | ebay | read as: bag 1989 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/196424217926
+    id: ebay:196424217926 · key: 2y2tue
+- no sales yet | $5.2 | 1989 2 Cent 2c Coin Choice UNC coin from a broken mint roll | ebay | read as: roll 1989 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/196624358096
+    id: ebay:196624358096 · key: sbbgqj
+- no sales yet | $9.9 | 1989 Australia 2 Cent Coin 2c QEII 🇦🇺 in 2x2 Holder - Cir- Good Condition 🔥 | ebay | read as: coin 1989 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/204699918952
+    id: ebay:204699918952 · key: 107ught
+- no sales yet | $175.4 | 1989 2c 2 Cent Coin Roll Reserve Bank - Unc - Heads Tails - 50 Coins | ebay | read as: roll 1989 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/204965382469
+    id: ebay:204965382469 · key: m7skq1
+- no sales yet | $13.79 | Australia 2c Decimal Coin 1972 - 1989 Queen Elizabeth II Bronze Business Strike | ebay | read as: coin 1989 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206753127876
+    id: ebay:206753127876 · key: 1lmcb21
+- no sales yet | $7.95 | 1989 2c.EF.Error/Variety.SD Doubling.2 cent coin(Lot1E722p) | ebay | read as: coin 1989 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080036756
+    id: ebay:227080036756 · key: e2ir4u
+- no sales yet | $3.8 | 1989 Australia Two Cent Coin 2c - Circulated Vintage coin. aUnc | ebay | read as: coin 1989 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/236432402914
+    id: ebay:236432402914 · key: 1cksvdb
+- no sales yet | $40.5 | Australia 1989 Two Cents 2c Coin PCGS MS66RD #6465 | ebay | read as: coin 1989 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/266647575136
+    id: ebay:266647575136 · key: o8rlqi
+- no sales yet | $7.95 | 1989 2c.Error/Variety.SD Doubled.EF.2 cent coin(Lot3E223p) | ebay | read as: coin 1989 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474451862
+    id: ebay:267474451862 · key: 1lkjhcz
+- no sales yet | $125 | Bulk 120 x 1989 2c.UNC,some spotting.2 cent coins.From Rolls(LotE6262cr) | ebay | read as: roll 1989 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267742554615
+    id: ebay:267742554615 · key: f5iiae
+- no sales yet | $4.95 | 1989 2c.Uncirculated.2 cent coin.From a Mint Roll(LotE526p) | ebay | read as: roll 1989 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267746953714
+    id: ebay:267746953714 · key: 100gqlj
+- no sales yet | $6 | 1989 Australia 2c Two Cent Copper Coin - | ebay | read as: coin 1989 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/285262764622
+    id: ebay:285262764622 · key: b5hmtm
+- no sales yet | $8.35 | Australia 1989 2 cent proof Frilled Neck Dragon UNC- AU 2c specimen #PS0289 26 | ebay | read as: coin 1989 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287781361468
+    id: ebay:287781361468 · key: 1mekd2r
+- 86% over | $58.26 vs usual $31.33, 4 sales, medium | 1989 RAM Mint Set UNC | ebay | read as: mint_set 1989 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298646872400
+    id: ebay:298646872400 · key: i7s104
+- no sales yet | $209.69 | 1989 Proof Two Cent 2c Australia PCGS PR69DCAM | ebay | read as: coin 1989 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/304761226620
+    id: ebay:304761226620 · key: 19derru
+- no sales yet | $4.5 | 1989 Australia 2c Two Cent Coin Uncirculated - Elizabeth II - from Mint Set | ebay | read as: mint_set 1989 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/306785648586
+    id: ebay:306785648586 · key: 1kwlpb7
+- no sales yet | $4.7 | Australia 1989 Two Cents 2c Elizabeth II - Toned -Luster -Uncirculated | ebay | read as: coin 1989 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307294566804
+    id: ebay:307294566804 · key: 1rrhu5
+- no sales yet | $36.2 | 1989 Australian Proof Two Cent (2c) Coin frosted. | ebay | read as: coin 1989 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/325581419947
+    id: ebay:325581419947 · key: 130gwj8
+- no sales yet | $1.72 | 2 CENT COINS/2c ANY 5 COINS FOR $2.00 - (1966 - 1989) | ebay | read as: coin 1989 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336467013091
+    id: ebay:336467013091 · key: 7nyf9t
+- no sales yet | $7.9 | 1989 Australia 2 Cent Coin 2c QEII 🇦🇺 in 2x2 Holder - Circulated 🔥 | ebay | read as: coin 1989 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/355775015452
+    id: ebay:355775015452 · key: rqr89e
+- no sales yet | $48.25 | Australia 1989 Two Cents 2c Elizabeth II - PCGS PR69DCAM | ebay | read as: coin 1989 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/357824189576
+    id: ebay:357824189576 · key: 6n5qti
+- no sales yet | $4.75 | Australia 1989 2 cent Frilled Neck Lizard UNC - AU 2c X Mint set - #MS0289 26 | ebay | read as: mint_set 1989 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377244579073
+    id: ebay:377244579073 · key: 1xel7de
+- no sales yet | $5.54 | 1989 2c 2 Cent UNC Coin Australia Ex RAM Set Frill-necked Lizard 2x2 Holder | ebay | read as: set 1989 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377677586240
+    id: ebay:377677586240 · key: qrd469
+- no sales yet | $189.95 | 2020 Firefighter🔥 $2 C mintmark PCGS MS68-Gold Shield-CM 1989 | ebay | read as: coin 2020 $2 gold C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/385425758779
+    id: ebay:385425758779 · key: b121c3
+- no sales yet | $12.95 | 1989 Australia 2 Cent Coin 2c QEII 🇦🇺 in Capsule - aUNC 🔥 | ebay | read as: coin 1989 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/386866516003
+    id: ebay:386866516003 · key: 912v10
+- no sales yet | $5.32 | 1989 2c Coin Frilled Neck Dragon Lizard Australian Money 2 Cent Two Cent UNC | ebay | read as: coin 1989 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/394348100249
+    id: ebay:394348100249 · key: 3z0ft8
+- no sales yet | $10.87 | 1989 2c Piece VF-XF Condition | ebay | read as: coin 1989 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407066971777
+    id: ebay:407066971777 · key: 1q3d1cl
+- no sales yet | $49 | Australia 1989 2c PCGS MS65RD | ebay | read as: coin 1989 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800594135361
+    id: ebay:800594135361 · key: v50757
+- no sales yet | $87 | 1989 Australia 2C Two Cent Proof Coin Elizabeth II PR69DCAM (GOLD SHIELD) | ebay | read as: coin 1989 2c gold proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900014319986
+    id: ebay:900014319986 · key: nplqle
+- no sales yet | $12.99 | DECEASED ESTATE 1988 2c 2 CENT COIN REMOVED FROM RAM PROOF SET READY 4 GRADING | ebay | read as: proof_set 1988 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/116538443993
+    id: ebay:116538443993 · key: nu1dum
+- no sales yet | $7.5 | Australian 1988 Two Cent Coin In Holder Uncirculated Unc .2c Ex Mint Set | ebay | read as: coin 1988 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/124844823802
+    id: ebay:124844823802 · key: o03k4a
+- no sales yet | $4.62 | 1988 Australia 2c Two Cent Coin - Frilled Neck Lizard - taken from Mint set UNC | ebay | read as: mint_set 1988 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127932428133
+    id: ebay:127932428133 · key: 1akx44d
+- no sales yet | $5.2 | 2c Coins 1988 Unc ex Mint Set. | ebay | read as: coin 1988 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168597557159
+    id: ebay:168597557159 · key: taaivd
+- no sales yet | $4.66 | Australia 1988 Proof 2c Two Cents UNCIRCULATED Coin | ebay | read as: coin 1988 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168915045821
+    id: ebay:168915045821 · key: tbu8vd
+- no sales yet | $7.5 | 1988 2c Frilled Neck Lizard - Proof Two Cent – Brilliant RAM Proof – PC8802-1 | ebay | read as: coin 1988 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/177970767190
+    id: ebay:177970767190 · key: 10vgry
+- no sales yet | $5.45 | 1988 2c 2 Cent Coin in 2x2 Holder - Ex mint Set Choice Unc | ebay | read as: coin 1988 2c unc | AI: coin base  (1) 1988 2c unc ex mint set in 2x2 | price not confirmed | https://www.ebay.com.au/itm/203541997416
+    id: ebay:203541997416 · key: nqe7br · Claude: verified 2026-11-27
+- no sales yet | $9.5 | 1988 2c Two 2 Cent Coin UNC Ex Mint Set | ebay | read as: coin 1988 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227337328421
+    id: ebay:227337328421 · key: 15838ie
+- no sales yet | $3.95 | 1988 2c.Extremely Fine.2 cent coin.(LotE526p) | ebay | read as: coin 1988 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227465567492
+    id: ebay:227465567492 · key: 1elk02i
+- no sales yet | $10.9 | 1988 AUSTRALIAN 2c PROOF COIN X MINT SET "AUSTRALIAN ONE CENT 2c 2x2 HOLDER | ebay | read as: proof_set 1988 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/233779201848
+    id: ebay:233779201848 · key: 1c3ee4s
+- no sales yet | $40.5 | Australia 1988 Two Cents 2c Coin PCGS MS66RD #6464 | ebay | read as: coin 1988 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/266647575041
+    id: ebay:266647575041 · key: 1hwxt72
+- no sales yet | $58.26 | 1977 Proof Two Cent 2c Australia PCGS PR69DCAM | ebay | read as: coin 1977 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267731096057
+    id: ebay:267731096057 · key: 1qlrk9n
+- no sales yet | $8.56 | Lot of 6 Australian Two Cent Coins 1973 to 1988 Australia Decimal 2c Piece | ebay | read as: coin 1988 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/277223589627
+    id: ebay:277223589627 · key: 2xema4
+- no sales yet | $6.74 | 1988 Australia 2 Cent Coin 2c QEII 🇦🇺 in 2x2 Holder - Circulated 🔥 | ebay | read as: coin 1988 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/277868121585
+    id: ebay:277868121585 · key: 14su4db
+- no sales yet | $5.9 | CB4158) Australia 1988 2c Proof BUNC. | ebay | read as: coin 1988 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/278308627912
+    id: ebay:278308627912 · key: 1dcln5c
+- no sales yet | $5.7 | Lot of 6 Australian Two Cent Coins 1972 to 1988 Australia Decimal 2c Piece | ebay | read as: coin 1988 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/286671036536
+    id: ebay:286671036536 · key: lnagi1
+- no sales yet | $4.95 | Australia 1988 2 cent Frilled Neck Dragon UNC 2c XM/set specimen - #MS0288 26 | ebay | read as: mint_set 1988 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287384083383
+    id: ebay:287384083383 · key: 1axpt98
+- no sales yet | $9.47 | 1988 Australia 2c Decimal Coin Ex Mint Set Uncirculated Business Strike BN | ebay | read as: coin 1988 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287538888460
+    id: ebay:287538888460 · key: wg3vl0
+- no sales yet | $26 | 1988, 1989 Australia 2c 2 Cents Proof Coins (4) QEII | ebay | read as: coin 1989 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298058402913
+    id: ebay:298058402913 · key: x511n3
+- no sales yet | $4.5 | 1988 Australia 2c Uncirculated Two Cent Coin - Elizabeth II - from Mint Set | ebay | read as: coin 1988 2c unc | AI: coin base  (1) 1988 2c unc ex mint set | price not confirmed | https://www.ebay.com.au/itm/304685938229
+    id: ebay:304685938229 · key: t0foig · Claude: verified 2026-11-27
+- no sales yet | $99.7 | 1988 Australia 2c Coin PCGS PR69DCAM Gold Shield | ebay | read as: coin 1988 2c gold proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/304768079622
+    id: ebay:304768079622 · key: rwwx9b
+- no sales yet | $50.6 | 1988 AUS 2c Proof Coin | ebay | read as: coin 1988 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327504339455
+    id: ebay:327504339455 · key: 185x18u
+- no sales yet | $7.5 | Australia 1988 2c Decimal Coin-UNC-Elizabeth II #291 | ebay | read as: coin 1988 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336890603766
+    id: ebay:336890603766 · key: 1f66kth
+- no sales yet | $7.9 | 1988 Australia 2 Cent Coin 2c QEII 🇦🇺 in 2x2 Holder - Circulated 🔥 | ebay | read as: coin 1988 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/358411882803
+    id: ebay:358411882803 · key: 14su4db
+- no sales yet | $5.54 | 1988 2c 2 Cent UNC Coin Australia Ex RAM Set Frill-necked Lizard 2x2 Holder | ebay | read as: set 1988 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377677581894
+    id: ebay:377677581894 · key: 1si06eg
+- no sales yet | $12.95 | 1988 Australia 2 Cent Coin 2c QEII 🇦🇺 in Capsule - aUNC 🔥 | ebay | read as: coin 1988 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/386866511939
+    id: ebay:386866511939 · key: 10o0763
+- no sales yet | $16.4 | 1988 2 Cent Proof Coin Royal Australian Mint Set Uncirculated 2c RAM | ebay | read as: mint_set 1988 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/394666608120
+    id: ebay:394666608120 · key: 1vh8jsz
+- no sales yet | $99 | Australia 1988 2c PCGS MS66RD | ebay | read as: coin 1988 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800594087406
+    id: ebay:800594087406 · key: 1eg4d7b
+- no sales yet | $5.2 | Australia 1988 Two Cents 2c Elizabeth II - Toned -Luster -Uncirculated | ebay | read as: coin 1988 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900111032276
+    id: ebay:900111032276 · key: h8v07i
+- no sales yet | $53.73 | Royal Australian Mint 1983 Australia Proof Coin Set 2c-50c Copper/Nickel | ebay | read as: proof_set 1983 50c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960301876020
+    id: ebay:960301876020 · key: 9ck43w
 - no sales yet | $9.5 | 2015 $2 Remembrance Coloured Coin - Toned / Security Bag Release | shop:Loose Change Coins | read as: coin 2015 $2 | AI: not read | page/description: {"metal":null,"metal_by":"label","year":2015,"denom":"$2"} | price not confirmed | https://loosechangecoins.com.au/products/2015-2-dollar-remembrance-coloured-coin-toned-security-bag
     id: shop:loosechangecoins.com.au:52568689705207 · key: 1nl7h68
     description read: Year: 2015. Denomination: $2 (Two Dollars). Finish / Type: Coloured Circulation / Bag Issue (Toned). Composition: Aluminium Bronze. Coins from this batch show minimal wear with varying natural toning developed in storage, including occasional dual-toned effects (natural metal bands alongside toned areas) and light bag/handling marks. Category: Australian Decimal Coins, $2 Coin, 2 Dollar Coin, 2015, Aluminium Bronze, Australian Coin, Bag Release, Circulating Commemorative, Coloured Coin, Decimal, Remembrance, Remembrance Day, Security Bag, Toned Coin, Uncirculated.
@@ -474,6 +616,8 @@ ebay_sold_sweep: 5/5 worked, 839 kept
     id: ebay:900111024383 · key: 1fssxmh
 - no sales yet | $142.5 | 1971 Australia Proof Two 2c Cent Coin - PCGS Graded PR69DCAM | ebay | read as: coin 1971 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900134192162
     id: ebay:900134192162 · key: pkmhas
+- no sales yet | $1050.7 | 2000 Royal Visit 50 Fifty Cent Coin - Australian Low Mintage Commemorative Coin | ebay | read as: coin 2000 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/187655378982
+    id: ebay:187655378982 · key: qwe8so
 - no sales yet | $185 | 2023 $1 Australian Kangaroo 1oz Silver Coloured High Relief Proof Coin | shop:Town Hall Coins | read as: coin 2023 $1 1oz silver proof | AI: not read | price not confirmed | https://townhallcoins.com/products/2023-australian-kangaroo-1-high-relief-colour-1oz-silver-proof-coin
     id: shop:townhallcoins.com:46862426112240 · key: 1tw1jfp
 - no sales yet | $39 | 1989 Mint Set | shop:Town Hall Coins | read as: mint_set 1989 unc | AI: not read | price not confirmed | https://townhallcoins.com/products/1989-mint-set
@@ -524,6 +668,8 @@ ebay_sold_sweep: 5/5 worked, 839 kept
 - no sales yet | $188233.19 | 1kg 'Australian Origin' Gold Bullion Perth Mint | Ainslie Bullion | shop:Ainslie Bullion | read as: bar 32.1507oz gold | AI: bar gold 32.1507 (1) Bar, not a bullion coin: 1kg 'Australian Origin' Gold Bullion Perth Mint | Ainslie Bu | price not confirmed | https://ainsliebullion.com.au/Buy/View/Product/Name/1kg-Australian-Origin-Gold-Bullion-Perth-Mint/ID/449
     id: shop:ainsliebullion.com.au:a948929104fa8e17 · key: 12wxt89 · Claude: corrected 2026-11-08
     description read: Inscribed with the words ‘AUSTRALIAN ORIGIN GOLD’, the bar is made from gold solely sourced from primary Australian mines before it is refined to 99.9 Inscribed with the words ‘AUSTRALIAN ORIGIN GOLD’, the bar is made from gold solely sourced from primary Australian mines before it is refined to 99.
+- no sales yet | $5 | 1995 $1 Uncirculated Coin "Waltzing Matilda - Banjo Patterson" C" Mintmark. | ebay | read as: coin 1995 $1 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366820751014
+    id: ebay:366820751014 · key: 1p1fskt
 - no sales yet | $7.55 | 2 cent (2c) 1966 coin australia | ebay | read as: coin 1966 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127932125635
     id: ebay:127932125635 · key: 11xnczg
 - no sales yet | $92.7 | Australia 1966 First decimal Coin blue card Set with 80pct silver 50cent | ebay | read as: set 1966 50c silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147598031296
@@ -570,168 +716,39 @@ ebay_sold_sweep: 5/5 worked, 839 kept
     id: ebay:366880112282 · key: 1nh05bv
 - no sales yet | $10.95 | 1966 2C COIN TONED IN 2X2 HOLDER UNC EX MINT SET | ebay | read as: coin 1966 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/406855093360
     id: ebay:406855093360 · key: te53hn
-- no sales yet | $10.95 | 1966 2C COIN LIGHTLY TONED IN 2X2 HOLDER UNC EX MINT SET | ebay | read as: mint_set 1966 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/406855097989
-    id: ebay:406855097989 · key: 2rmru8
-- no sales yet | $208.26 | 1966 Australian 2 Cent Original RAM $1 Mint Roll 50 Coins First Decimal Year | ebay | read as: roll 1966 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800758587964
-    id: ebay:800758587964 · key: 6964bp
-- no sales yet | $12.18 | 1966 Decimal Australian 2c Coin | ebay | read as: coin 1966 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/820188284604
-    id: ebay:820188284604 · key: r429ds
-- no sales yet | $4 | 1966 Two Cent Coin - 2c Frilled Neck Lizard Design – EF to A/UNC – AU6602-12 | ebay | read as: coin 1966 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/880196669607
-    id: ebay:880196669607 · key: 4f4opf
-- no sales yet | $6.5 | 1966 Two Cent Coin - 2c Frilled Neck Lizard Design – UNC – UC6602-12 | ebay | read as: coin 1966 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/880196671313
-    id: ebay:880196671313 · key: 185hh6d
-- no sales yet | $32.5 | 1966 2c. Canberra, Melbourne & Perth Mint Examples. Scarce Set - UNC. (3 coins) | ebay | read as: set 1966 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/175053596994
-    id: ebay:175053596994 · key: 1omir2h
-- no sales yet | $49.95 | 1966 2c Melb.Clipped Planchet Error.Av.Circ 2 cent(LotE920p) | ebay | read as: coin 1966 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227464294738
-    id: ebay:227464294738 · key: 1xrh7c
-- no sales yet | $11.95 | 1966 Melbourne 2c.Upset to 11 o'clock.Av. Circ.2 cent coin(Lot1E126p) | ebay | read as: coin 1966 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267743569778
-    id: ebay:267743569778 · key: aqdleh
-- no sales yet | $37 | 1966 2c Canberra Melbourne Perth = 3 mint marks + 16 mixed 1966-83 2 cent coins | ebay | read as: coin 1966 2c S mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800910251304
-    id: ebay:800910251304 · key: 10kyixj
-- no sales yet | $22 | 2016 AUNC $1 C MINTMARK – AUSTRALIA’S FIRST MINTS 164025 | ebay | read as: coin 2016 $1 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147392767362
-    id: ebay:147392767362 · key: w8uwl0
-- no sales yet | $90.45 | 2016 1c 1 Cent Coin Ex In come the Dollars in come the cents set - Choice Unc | ebay | read as: set 2016 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198553882563
-    id: ebay:198553882563 · key: 13dp3cx
-- no sales yet | $98.25 | 2016 Australian 1c Coin In come the Dollars in come the cents set 10000 minted | ebay | read as: set 2016 1c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237174419257
-    id: ebay:237174419257 · key: 1u7smi7
-- no sales yet | $14.15 | 2016 $1 & 2017 1c Victoria Cross ANZAC Coin Cards x4 RAM | ebay | read as: coin 2017 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307240250954
-    id: ebay:307240250954 · key: 1gz98ot
-- no sales yet | $6.85 | 2015 Australia 20c Decimal Coin - War Correspondents (WW1C1) | ebay | read as: coin 2015 20c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267857831682
-    id: ebay:267857831682 · key: 4u25cc
-- no sales yet | $6.85 | 2015 Australia 20c Decimal Coin - War Correspondents (WW1C1) | ebay | read as: coin 2015 20c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267857831978
-    id: ebay:267857831978 · key: 4u25cc
-- no sales yet | $99.82 | Australia Decimal Coin Album Volume 1 - 16 Pages 1966 to 2015 For 1c to $2 | ebay | read as: coin 2015 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/292835349214
-    id: ebay:292835349214 · key: 82zi5i
-- no sales yet | $5 | 2015 Australia 20c Decimal Coin - War Correspondents (WW1C1) Low mintage | ebay | read as: coin 2015 20c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307334022482
-    id: ebay:307334022482 · key: 1vt0qap
-- no sales yet | $359 | Air Con AC Compressor For Nissan X-Trail T31 2.5L Petrol MR20DE 2007-2014 | ebay | read as: coin 2014 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117424166464
-    id: ebay:117424166464 · key: 12j0fiu
-- no sales yet | $359 | Air Con AC Compressor Fits Nissan X-Trail T31 2.5L Petrol MR20DE 2007-2014 NEW | ebay | read as: coin 2014 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117424812062
-    id: ebay:117424812062 · key: 1f2a7bn
-- no sales yet | $243.75 | MAZDA CX5 KE Right Rear Bumper Blind Spot Monitor 2014-2017 - KA1C67Y30A | ebay | read as: coin 2017 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117455869446
-    id: ebay:117455869446 · key: 1srug1p
-- no sales yet | $145 | FIAT DUCATO 11/2006-2026 SRS A/BAG CLOCKSPRING 3.0L DIESEL F1C | ebay | read as: coin 2026 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117526121990
-    id: ebay:117526121990 · key: 12fk7av
-- no sales yet | $250 | FIAT DUCATO 11/2006-12/2016 ENGINE ECU ONLY 3.0L DIESEL F1C AUTOMATIC T/M | ebay | read as: coin 2016 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117526150821
-    id: ebay:117526150821 · key: 2bb5vn
-- no sales yet | $195 | FIAT DUCATO 11/2006-12/2016 ALTERNATOR 3.0L DIESEL TURBO F1C | ebay | read as: coin 2016 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117526495951
-    id: ebay:117526495951 · key: h6k1v7
-- no sales yet | $125 | FIAT DUCATO 11/2006-12/2016 LEFT FRONT DRIVESHAFT 3.0L DIESEL F1C TURBO 6SPEED | ebay | read as: coin 2016 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117526522020
-    id: ebay:117526522020 · key: fv53eg
-- no sales yet | $125 | FIAT DUCATO 11/2006-12/2016 RIGHT FRONT DRIVESHAFT 3.0L DIESEL TURBO F1C 6SPEED | ebay | read as: coin 2016 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117526537279
-    id: ebay:117526537279 · key: 7oyscr
-- no sales yet | $84.6 | Pressure Sensor Yamaha FZ1 S 2006-2014 OEM 1C7-82380-00 | ebay | read as: coin 2014 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128091810334
-    id: ebay:128091810334 · key: 96og74
-- no sales yet | $36.61 | White Silicone Iceberg Mold for Soap Baking Candle Making Non Stick Reusable | ebay | read as: coin | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128187450372
-    id: ebay:128187450372 · key: 1850sah
-- no sales yet | $150 | FIAT DUCATO 11/2006-2026 SRS A/BAG MODULE 3.0L DIESEL F1C | ebay | read as: coin 2026 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128200098828
-    id: ebay:128200098828 · key: 1jhvhwm
-- no sales yet | $195 | FIAT DUCATO 11/2006-12/2016 AC COMPRESSOR 3.0L DIESEL F1C | ebay | read as: coin 2016 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128200551789
-    id: ebay:128200551789 · key: co5rzg
-- no sales yet | $145 | FIAT DUCATO 11/2006-2026 STEERING INTERMEDIATE SHAFT 3.0L DIESEL F1C VAN | ebay | read as: coin 2026 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128200620752
-    id: ebay:128200620752 · key: 1g0s73t
-- no sales yet | $100.11 | Thermaltake Versa H25 ATX Mid Tower Gaming Computer Case CA 1C2-00M1NN 00 Black | ebay | read as: coin | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137716102508
-    id: ebay:137716102508 · key: 1jcrb7
-- no sales yet | $350 | FIAT DUCATO 11/2006-2026 FUSE BOX ENGINE BAY 3.0L DIESEL F1C | ebay | read as: coin 2026 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137938873852
-    id: ebay:137938873852 · key: 1oqsmqe
-- no sales yet | $250 | FIAT DUCATO 11/2006-2026 FUSE BOX UNDER DASH 3.0L DIESEL F1C | ebay | read as: coin 2026 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137938874151
-    id: ebay:137938874151 · key: 1574zve
-- no sales yet | $100 | FIAT DUCATO 11/2006-2026 HANDBRAKE LEVER 3.0L DIESEL F1C VAN | ebay | read as: coin 2026 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137939125562
-    id: ebay:137939125562 · key: 1gfi8bp
-- no sales yet | $95 | FIAT DUCATO 11/2006-2026 MASTER CYLINDER 3.0L DIESEL F1C VAN | ebay | read as: coin 2026 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137939140653
-    id: ebay:137939140653 · key: qf5pt
-- no sales yet | $145 | FIAT DUCATO 11/2006-2026 ACELERATOR PEDAL 3.0L DIESEL F1C VAN | ebay | read as: coin 2026 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137939155556
-    id: ebay:137939155556 · key: 1u8jdvx
-- no sales yet | $100 | FIAT DUCATO 11/2006-2026 RIGHT FRONT POWER WINDOW MASTER SWITCH 3.0L DIESEL F1C | ebay | read as: coin 2026 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137939156689
-    id: ebay:137939156689 · key: 1ora6dw
-- no sales yet | $243.75 | MAZDA CX5 KE Left Rear Bumper Blind Spot Monitor 2014-2017 - KA1C67Y30A | ebay | read as: coin 2017 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/189063233287
-    id: ebay:189063233287 · key: 14nyudq
-- no sales yet | $120 | NISSAN XTRAIL T32 02/2014-07/2022 LEFT FRONT STRUT 2.0L/2.5L PETROL | ebay | read as: coin 2022 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287786823932
-    id: ebay:287786823932 · key: 1vlr9px
-- no sales yet | $334.31 | Complete Power Steering Rack for Mitsubishi Pajero 3.8L 2006-2014 4410A140 | ebay | read as: coin 2014 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287800819156
-    id: ebay:287800819156 · key: 1lctsqu
-- no sales yet | $171.52 | Mazda CX-5 KE Blind Spot Monitor Module (KA1C-67Y30) 2014-2016 | ebay | read as: coin 2016 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/318940817061
-    id: ebay:318940817061 · key: 1wj4eaq
-- no sales yet | $147.8 | Front Left Brake Disc for VESPA Sprint 125 4T 3V ie ABS 2014-2016 | ebay | read as: coin 2016 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336787561257
-    id: ebay:336787561257 · key: 1k8vh3t
-- no sales yet | $295 | Yamaha YZ250 2006-2014 Genuine Triple Clamps In Good Condition | ebay | read as: coin 2014 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366661499518
-    id: ebay:366661499518 · key: 16xuvpw
-- no sales yet | $165 | 2006-2022 Yamaha YZ250, YZ250F Genuine Rear Caliper In Good Condition | ebay | read as: coin 2022 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366661505079
-    id: ebay:366661505079 · key: 1fjzo5f
-- no sales yet | $365 | 2008-2020 Yamaha YZ, WR Complete Rear Swingarm In Good Condition | ebay | read as: coin 2020 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366661558466
-    id: ebay:366661558466 · key: 1ojksc7
-- no sales yet | $215 | 2005-2016 Yamaha Genuine Front Brake Caliper In Good Condition | ebay | read as: coin 2016 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366732796487
-    id: ebay:366732796487 · key: 1txkysv
-- no sales yet | $165 | 2006-2024 Yamaha Genuine Rear Caliper In Good Condition | ebay | read as: coin 2024 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366734828472
-    id: ebay:366734828472 · key: 161vj63
-- no sales yet | $359 | Air Con AC Compressor Fit Nissan X-Trail T31 2.5L Petrol MR20DE 2007-2014 2009 | ebay | read as: coin 2014 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366765271990
-    id: ebay:366765271990 · key: rniznf
-- no sales yet | $155 | Yamaha YZ125/YZ250 2009-2014 Seat In Good Condition 1C3-24770-H2 | ebay | read as: coin 2014 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366813118856
-    id: ebay:366813118856 · key: 3lhpq6
-- no sales yet | $65 | Yamaha 1997-2026 Genuine Throttle Housing, In Great Condition | ebay | read as: coin 2026 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366818742729
-    id: ebay:366818742729 · key: r7vaw
-- no sales yet | $425 | 2005-2022 Genuine Yamaha YZ125, YZ250 Fuel Tank In Good Condition 1C3-24110-90 | ebay | read as: coin 2022 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366833535861
-    id: ebay:366833535861 · key: 1hc6w3v
-- no sales yet | $570 | Yamaha 2008-2020 Rear Swingarm In Good Condition 1C3-22110-90 | ebay | read as: coin 2020 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366833624958
-    id: ebay:366833624958 · key: xtl3i4
-- no sales yet | $165 | 2006-2022 Yamaha YZ250, YZ250F Genuine Rear Caliper In Good Condition | ebay | read as: coin 2022 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366833730894
-    id: ebay:366833730894 · key: 1fjzo5f
-- no sales yet | $293 | Yamaha 2006-2026 Complete Linkage, Good Used Condition 1C3-2217A-00 1C3-2217F-50 | ebay | read as: coin 2026 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366834083272
-    id: ebay:366834083272 · key: 1boafhy
-- no sales yet | $90 | Yamaha 2005-2026 Genuine Swingarm Bolts, BRAND NEW 1C3-22141-10 | ebay | read as: coin 2026 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366836227451
-    id: ebay:366836227451 · key: qf0dcs
-- no sales yet | $65 | Yamaha 1997-2026 Genuine Throttle Housing, In Great Condition | ebay | read as: coin 2026 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366836615593
-    id: ebay:366836615593 · key: r7vaw
-- no sales yet | $180 | Yamaha YZ125/YZ250 2009-2014 Seat In Good Condition 1C3-24770-H2 | ebay | read as: coin 2014 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366836629008
-    id: ebay:366836629008 · key: 3lhpq6
-- no sales yet | $425 | 2005-2022 Genuine Yamaha YZ125, YZ250 Fuel Tank In Good Condition | ebay | read as: coin 2022 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366838589464
-    id: ebay:366838589464 · key: 1w2fdkb
-- no sales yet | $475 | 2005-2014 Yamaha YZ125 YZ250 Subframe In Good Condition 1C3-21190-90 | ebay | read as: coin 2014 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366838589481
-    id: ebay:366838589481 · key: 17iptih
-- no sales yet | $295 | Yamaha YZ125 YZ250 2006-2014 Genuine Triple Clamps In Good Condition | ebay | read as: coin 2014 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366838589491
-    id: ebay:366838589491 · key: 8x5f2f
-- no sales yet | $215 | 2005-2016 Yamaha Genuine Front Brake Caliper In Good Condition 1C3-2580T-00 | ebay | read as: coin 2016 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366866930417
-    id: ebay:366866930417 · key: aaenyj
-- no sales yet | $165 | 2006-2024 Yamaha Genuine Rear Caliper In Good Condition 1C3-2580W-72 | ebay | read as: coin 2024 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366866933804
-    id: ebay:366866933804 · key: 3c3ugp
-- no sales yet | $61.96 | OEM Yamaha YZ125 Reed Valve Assembly Reeds 2005-2006 | ebay | read as: coin 2006 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377516161879
-    id: ebay:377516161879 · key: tmxy0v
-- no sales yet | $359 | Air Con AC Compressor Fit Nissan X-Trail T31 2.5L Petrol MR20DE 2007-2014 NEW | ebay | read as: coin 2014 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/398417707796
-    id: ebay:398417707796 · key: labsfo
-- no sales yet | $359 | Air Con AC Compressor Fits Nissan X-Trail T31 2.5L Petrol MR20DE 2007-2014 | ebay | read as: coin 2014 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/398418066400
-    id: ebay:398418066400 · key: 1hm4fsh
-- no sales yet | $359 | Air Con AC Compressor Fit Nissan X-Trail T31 2.5L Petrol MR20DE 2007-2014; | ebay | read as: coin 2014 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801037104902
-    id: ebay:801037104902 · key: 1a0x95z
-- no sales yet | $37.6 | RockShox XLoc Sprint Remote Service Kit Monarch XX B1-C2 (2014-2022) | ebay | read as: coin 2022 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/860156945991
-    id: ebay:860156945991 · key: urvre9
-- no sales yet | $1427.9 | Genuine Nissan Murano Head Lamp Left Xenon Electric Adjust Type Auto (2011-2014) | ebay | read as: coin 2014 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900162258113
-    id: ebay:900162258113 · key: s72o9v
-- no sales yet | $971.9 | Genuine Nissan X-trail T32 Head Lamp Left Halogen (2014-2017) | ebay | read as: coin 2017 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900162258198
-    id: ebay:900162258198 · key: o8dvvo
-- no sales yet | $45 | Yamaha WR450F 2007-2015 Swingarm Bolt Pivot Shaft YZ450F YZ250F 06-09 | ebay | read as: coin 2015 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/920031499568
-    id: ebay:920031499568 · key: s1zd2r
-- no sales yet | $217 | 9" Wireless Carplay Android auto For Holden Steed 2012-2020 Head Unit Radio | ebay | read as: coin 2020 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/920220139639
-    id: ebay:920220139639 · key: 1pu73nb
-- no sales yet | $9850 | IVECO DAILY ENGINE DIESEL, 3.0, TURBO, F1C, 5TH GEN, 06/11-01/15 | ebay | read as: coin | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960108336523
-    id: ebay:960108336523 · key: 10x58mu
 
-## Last 3 days by source (225 steps)
-- 34 shops: every step worked, 16068 kept
-- gumtree: 0/6 worked, 0 kept
+## Last 3 days by source (239 steps)
+- 34 shops: every step worked, 16074 kept
+- gumtree: 0/8 worked, 0 kept
+    1× Error: 403 from https://www.gumtree.com.au/s-1989+2c/k0?sort=date (the site asked for a bot check – try again later)
+    1× Error: 403 from https://www.gumtree.com.au/s-1988+2c/k0?sort=date (the site asked for a bot check – try again later)
     1× Error: 403 from https://www.gumtree.com.au/s-1985+2c/k0?sort=date (the site asked for a bot check – try again later)
-    1× Error: 403 from https://www.gumtree.com.au/s-1984+2c/k0?sort=date (the site asked for a bot check – try again later)
-    1× Error: 403 from https://www.gumtree.com.au/s-1981+2c+Llantrisant/k0?sort=date (the site asked for a bot check – try again later)
 - claude: 0/7 worked, 0 kept
     5× removed by Claude's check: Tuvalu issue, not Australian
     1× removed by Claude's check: book (coin pocket guide), not a coin
     1× removed by Claude's check: Cameroon issue, not Australian
-- ebay_sold_sweep: 68/75 worked, 8289 kept
+- ebay_sold_sweep: 73/80 worked, 9182 kept
     6× eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
     1× page took too long to load
-- facebook: 6/6 worked, 0 kept
-- ebay_active: 60/60 worked, 2390 kept
+- facebook: 8/8 worked, 0 kept
+- ebay_active: 62/62 worked, 2491 kept
+- collection: 1/1 worked, 0 kept
 
 ## Log, newest first (last 150 steps)
+2026-12-16T16:52:37Z | facebook | 1989 2c | 0 | nothing found – page “(1) Facebook”, 3667k characters, 0 listing links, 0 listings in its data, 0 prices in its text – starts “1 unread chats 1 Marketplace Search results Notify Me Create new listing Filters Shepparton, Victoria · Within 500 km So” – says “ups Shepparton · 4 km Filters Notify Me No 
+2026-12-16T16:52:35Z | gumtree | 1989 2c | 0 | Error: 403 from https://www.gumtree.com.au/s-1989+2c/k0?sort=date (the site asked for a bot check – try again later)
+2026-12-16T16:52:21Z | ebay_active | 1989 2c | 61
+2026-12-16T16:51:55Z | facebook | 1988 2c | 0 | nothing found – page “(1) Facebook”, 3666k characters, 0 listing links, 0 listings in its data, 0 prices in its text – starts “1 unread chats 1 Marketplace Search results Notify Me Create new listing Filters Shepparton, Victoria · Within 500 km So” – says “ups Shepparton · 4 km Filters Notify Me No 
+2026-12-16T16:51:52Z | gumtree | 1988 2c | 0 | Error: 403 from https://www.gumtree.com.au/s-1988+2c/k0?sort=date (the site asked for a bot check – try again later)
+2026-12-16T16:51:39Z | ebay_active | 1988 2c | 40
+2026-12-16T16:50:46Z | ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 29 | 184 | 230 on the page, 178 new, 2 matched a catalogue coin
+2026-12-16T16:49:53Z | ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 28 | 184 | 224 on the page, 176 new, 3 matched a catalogue coin
+2026-12-16T16:49:09Z | ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 27 | 173 | 228 on the page, 171 new, 2 matched a catalogue coin
+2026-12-16T16:48:18Z | ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 26 | 188 | 231 on the page, 185 new, 3 matched a catalogue coin
+2026-12-16T16:47:29Z | shop | Guy Stuff | 6
+2026-12-16T16:47:29Z | shop | Prospect Stamps & Coins | 0
+2026-12-16T16:47:29Z | ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 25 | 164 | 222 on the page, 161 new, 3 matched a catalogue coin
+2026-12-16T16:47:24Z | collection | 2106 wanted, 703 owned | 0
 2026-12-16T15:52:18Z | facebook | 1985 2c | 0 | nothing found – page “(1) Facebook”, 3653k characters, 0 listing links, 0 listings in its data, 0 prices in its text – starts “1 unread chats 1 Marketplace Search results Notify Me Create new listing Filters Shepparton, Victoria · Within 500 km So” – says “ups Shepparton · 4 km Filters Notify Me No 
 2026-12-16T15:52:11Z | gumtree | 1985 2c | 0 | Error: 403 from https://www.gumtree.com.au/s-1985+2c/k0?sort=date (the site asked for a bot check – try again later)
 2026-12-16T15:51:46Z | ebay_active | 1985 2c | 36
@@ -868,17 +885,3 @@ ebay_sold_sweep: 5/5 worked, 839 kept
 2026-12-16T03:36:19Z | ebay_active | ram uncirculated set | 66
 2026-12-16T03:36:05Z | ebay_active | australian mint set | 65
 2026-12-16T03:36:05Z | shop | Great Southland Bullion | 28
-2026-12-16T03:35:53Z | ebay_active | australian proof set | 65
-2026-12-16T03:35:41Z | ebay_active | 1977 1c | 59
-2026-12-16T03:35:25Z | ebay_active | 1976 1c | 54
-2026-12-16T03:35:12Z | ebay_active | 1975 1c | 34
-2026-12-16T03:34:58Z | ebay_active | 1974 1c | 43
-2026-12-16T03:34:44Z | ebay_active | 1973 1c | 32
-2026-12-16T03:34:22Z | ebay_active | 1972 1c | 42
-2026-12-16T03:34:08Z | ebay_active | 1971 1c | 56
-2026-12-16T03:33:56Z | ebay_active | 1970 1c | 48
-2026-12-16T03:33:40Z | ebay_sold_sweep | Australian decimal coins $30–$50 · page 1 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-2026-12-16T03:32:21Z | ebay_sold_sweep | Australian decimal coins $20–$30 · page 2 | 56 | 60 on the page, 0 new, 8 matched a catalogue coin · eBay repeated the last page (end of results)
-2026-12-16T03:31:22Z | shop | Guy Stuff | 6
-2026-12-16T03:31:22Z | shop | Prospect Stamps & Coins | 0
-2026-12-16T03:31:22Z | ebay_sold_sweep | Australian decimal coins $20–$30 · page 1 | 56 | 60 on the page, 9 new, 10 matched a catalogue coin
