@@ -1,29 +1,33 @@
-# Coin Hound 2.70 refresh report
-Written 2026-12-15T20:37:54Z (16 Dec, 7:37 am Sydney) · refresh slice started 2026-12-15T20:31:11Z, took 404 s
-Totals: {"ebay_sold_sweep":300,"shops":6071,"ebay_active":96,"pages_read":3,"removed_after_reading":0,"ended":0,"claude_checked":520,"claude_removed":7,"collection_sold":1022,"alerts":1,"sold_prices":"322 coins, 644 sales"}
-Time taken (seconds): searching 347 · pricing 14 · reading pages 15 · checks and alerts 23
-Stored: 11079 live · 1132 sold
+# Coin Hound 2.72 refresh report
+Written 2026-12-16T02:51:41Z (16 Dec, 1:51 pm Sydney) · refresh slice started 2026-12-16T02:44:34Z, took 428 s
+Totals: {"ebay_sold_sweep":240,"shops":20,"ebay_active":63,"pages_read":3,"removed_after_reading":0,"ended":0,"claude_checked":4,"claude_removed":0,"alerts":1,"sold_prices":"326 coins, 650 sales","backed_up":"settings, 1174 sales"}
+Time taken (seconds): searching 351 · pricing 3 · reading pages 30 · checks and alerts 32
+Stored: 11144 live · 1174 sold
 Sources on: ebay_sold, ebay_active, ebay_auctions, cashconverters, shops, auction_houses, lloyds
 eBay: not paused
+Database: started 2026-12-16T02:44:33.611Z · backups: sold prices 1174 on 2026-12-16T02:51:36.461Z, settings 2026-12-16T02:51:36.105Z · storage kept when the phone is low on space: no (Android may still clear it)
 eBay developer keys: none (reading eBay's pages)
 Quick checks: every 30 min · last none yet
-Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 4 of 19 searches done, 15 left · 10 pages read · 600 sales found, 110 new, 151 matched a catalogue coin · last error 2026-12-15T18:32:42Z: Australian decimal coins $0–$1 · page 2: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 6 of 19 searches done, 13 left · 14 pages read · 840 sales found, 152 new, 178 matched a catalogue coin · last error 2026-12-15T18:32:42Z: Australian decimal coins $0–$1 · page 2: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
 Past-sales scan: 0 of 2599 searches done, 0 sales found (started 2026-12-15T18:33:05.968Z) – waiting for the sold sweep's backfill
 Linked collection: 2643 wanted, 703 owned, catalogue 3702
-Sold prices shared with the collection app: 322 coins, 644 matched sales (100 coins with a confident price), last checked 2026-12-15T20:37:54.897Z
+Sold prices shared with the collection app: 326 coins, 650 matched sales (100 coins with a confident price), last checked 2026-12-16T02:51:34.404Z
 eBay sales from the collection app: 1041 sales in its file (saved 2026-11-23T06:01:05.000Z), 1022 added
-Claude's checks: last applied 2026-12-15T20:37:34Z (file from 2026-12-15T19:39:36Z) – 520 applied, 7 removed, 44 corrected, 469 verified
+Stored from: live listings first found from 2026-12-15 · sold records first found from 2026-12-15, sold dates from 2026-11-23 · 0 sales restored from the shared file
+Updates run: cleanup_noncoin_v13: {"at":"2026-12-15T18:30:32Z","removed":0} · bag_mint_letter_v1: {"at":"2026-12-15T18:30:32Z","listings":0} · no_demo_v1: {"at":"2026-12-15T18:30:32Z"} · shops_v2: {"at":"2026-12-15T18:30:32Z"} · scheduled_once: true
+Sold prices backup (logs/coinhound-sold.json read back): 644 sales in it (saved 2026-12-15T20:37:50.923Z), 0 added, checked 2026-12-16T02:51:17.248Z
+Claude's checks: last applied 2026-12-16T02:51:04Z (file from 2026-12-15T19:39:36Z) – 4 applied, 0 removed, 0 corrected, 4 verified
 
 ## Sold sweep
-Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 4 of 19 searches done, 15 left · 10 pages read · 600 sales found, 110 new, 151 matched a catalogue coin · last error 2026-12-15T18:32:42Z: Australian decimal coins $0–$1 · page 2: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 6 of 19 searches done, 13 left · 14 pages read · 840 sales found, 152 new, 178 matched a catalogue coin · last error 2026-12-15T18:32:42Z: Australian decimal coins $0–$1 · page 2: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
 Fast backfill (charging and on Wi-Fi, app open): not used yet
-Sales matched to catalogue coins (all sold prices, last 365 days): 322 of 3346 catalogue coins have matched sales (644 sales); 65 have 3 or more, 100 a confident price
+Sales matched to catalogue coins (all sold prices, last 365 days): 326 of 3346 catalogue coins have matched sales (650 sales); 65 have 3 or more, 100 a confident price
 - Australian decimal coins $0–$1: ? results · 2 pages · 120 sales, 66 new, 29 matched (24%) · eBay repeated the last page (end of results) · newest sale 2026-12-15
 - Australian decimal coins $1–$2: ? results · 2 pages · 120 sales, 3 new, 29 matched (24%) · eBay repeated the last page (end of results) · newest sale 2026-12-15
 - Australian decimal coins $2–$3: ? results · 2 pages · 120 sales, 23 new, 33 matched (28%) · eBay repeated the last page (end of results) · newest sale 2026-12-15
 - Australian decimal coins $3–$5: ? results · 2 pages · 120 sales, 5 new, 27 matched (23%) · eBay repeated the last page (end of results) · newest sale 2026-12-15
-- Australian decimal coins $5–$7.50: ? results · 2 pages · 120 sales, 13 new, 33 matched (28%) · next page 3 · newest sale 2026-12-15
-- Australian decimal coins $7.50–$10: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
+- Australian decimal coins $5–$7.50: ? results · 4 pages · 240 sales, 55 new, 47 matched (20%) · eBay repeated the last page (end of results) · newest sale 2026-12-16
+- Australian decimal coins $7.50–$10: ? results · 2 pages · 120 sales, 0 new, 13 matched (11%) · eBay repeated the last page (end of results) · newest sale 2026-12-16
 - Australian decimal coins $10–$15: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
 - Australian decimal coins $15–$20: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
 - Australian decimal coins $20–$30: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
@@ -38,22 +42,12 @@ Sales matched to catalogue coins (all sold prices, last 365 days): 322 of 3346 c
 - Coins, notes & bullion “perth mint”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
 - Coins, notes & bullion “australian bullion”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
 
-## This refresh: 27 steps, 7 with problems
-claude: 0/7 worked, 0 kept
-ebay_active: 2/2 worked, 96 kept
-shops: 13/13 worked, 6071 kept
-ebay_sold_sweep: 5/5 worked, 287 kept
+## This refresh: 10 steps, 0 with problems
+ebay_active: 1/1 worked, 63 kept
+shops: 5/5 worked, 20 kept
+ebay_sold_sweep: 4/4 worked, 224 kept
 
-### Problems this refresh
-- claude | Perth Mint 2026 Season 5 STRANGER THINGS 1oz Silver Rectangular Coloured Coin | removed by Claude's check: Tuvalu issue, not Australian
-- claude | Perth Mint 2026 Season 4 STRANGER THINGS 1oz Silver Rectangular Coloured Coin | removed by Claude's check: Tuvalu issue, not Australian
-- claude | Perth Mint 2026 Season 3 STRANGER THINGS 1oz Silver Rectangular Coloured Coin | removed by Claude's check: Tuvalu issue, not Australian
-- claude | Perth Mint 2026 Season 2 STRANGER THINGS 1oz Silver Rectangular Coloured Coin | removed by Claude's check: Tuvalu issue, not Australian
-- claude | Perth Mint 2026 Season 1 STRANGER THINGS 1oz Silver Rectangular Coloured Coin | removed by Claude's check: Tuvalu issue, not Australian
-- claude | NEW 2014 Pocket Guide to Australian Coins & Banknotes 21st Edt Greg McDonald | removed by Claude's check: book (coin pocket guide), not a coin
-- claude | 2025 Edouard Manet - Bouquet Of Flowers Silver Gilded Proof Coin | removed by Claude's check: Cameroon issue, not Australian
-
-## Shops: 53 on · 20 working · 2 read but nothing found · 0 no online shop · 0 failing · 0 website gone · 31 not read yet
+## Shops: 53 on · 23 working · 3 read but nothing found · 0 no online shop · 0 failing · 0 website gone · 27 not read yet
 - Edlins (edlins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages (15 pages) · read 15 pages but found no priced products
       page: / 33291ch · h1 “EDLINS” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 menu-item-623×1 menu-item-home×1
       page: /?page_id=476 42910ch · h1 “Auction Catalogue” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 current-menu-item×1 page_item×1
@@ -67,7 +61,7 @@ ebay_sold_sweep: 5/5 worked, 287 kept
       page: /?page_id=686 32703ch · h1 “Contact Information” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 menu-item-623×1 menu-item-home×1 · last tried 2026-12-15T18:31:04Z · last worked 2026-12-15T18:31:04Z
 - Cockatoo Coins (cockatoocoins.com.au): not read yet
 - Coins Australia (coinsaustralia.com.au): ok – 3 kept of 9 found, read through its site map, page by page (18 pages) · moved to https://www.coinsaustralia.com.au · last tried 2026-12-15T19:33:10Z · last worked 2026-12-15T19:33:10Z
-- Guy Stuff (guystuff.com.au): ok – 8 kept of 143 found, read through browsing its pages in the hidden browser (7 pages) · read in the hidden browser · last tried 2026-12-15T20:32:37Z · last worked 2026-12-15T20:32:37Z
+- Guy Stuff (guystuff.com.au): ok – 16 kept of 97 found, read through browsing its pages in the hidden browser (4 pages) · read in the hidden browser · last tried 2026-12-16T02:46:35Z · last worked 2026-12-16T02:46:35Z
 - Heritage Numismatics (heritagenumismatics.com.au): ok – 25 kept of 55 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · last tried 2026-12-15T18:31:14Z · last worked 2026-12-15T18:31:14Z
 - I.S. Wright (iswright.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages in the hidden browser (4 pages) · read 4 pages but found no priced products · moved to https://www.iswright.com.au · read in the hidden browser
       page: / 17447ch · h1 “” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0
@@ -82,7 +76,17 @@ ebay_sold_sweep: 5/5 worked, 287 kept
       page: /?s=coin&post_type=product: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-12-15T19:32:41Z · last worked 2026-12-15T19:32:41Z
 - Newcastle Coins (newcastlecoins.com.au): ok – 243 kept of 252 found, read through browsing its pages (40 pages) · last tried 2026-12-15T20:33:06Z · last worked 2026-12-15T20:33:06Z
 - Online Coins & Collectables (onlinecoinsandcollectables.com.au): ok – 367 kept of 4442 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · moved to https://www.onlinecoinsandcollectables.com.au · last tried 2026-12-15T18:34:09Z · last worked 2026-12-15T18:34:09Z
-- Prospect Stamps & Coins (prospectstampsandcoins.com.au): not read yet
+- Prospect Stamps & Coins (prospectstampsandcoins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages in the hidden browser (3 pages) · read 3 pages but found no priced products · read in the hidden browser
+      page: / 286884ch · h1 “Categories” · $ amounts 44 · price elements 154 · buy buttons 0 · cards read 0 · classes ty-menu__item×138 ty-menu__item-link×138 cm-menu-item-responsive×136 ty-menu__submenu-item-header×128 ty-menu__item-link--vertical×128 ty-price-num×52
+      page: /top-menu/help/product-limits.html 71881ch · h1 “Product Limits” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
+      page: /top-menu/shop-location.html 71019ch · h1 “Shop Location” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
+      page: /index.php?dispatch=product_features.compare: hidden browser: this refresh's pages are used up – more next refresh
+      page: /coin-accessories-and-catalogues/album-and-binder-pages/renniks-premier-australia-two-dollar-2-coin-album.html: hidden browser: this refresh's pages are used up – more next refresh
+      page: /stamp-accessories-and-catalogues/stamp-catalogues/renniks-stamps-of-australia-18th-edition-the-stamp-collector-reference-stamp-catalogue.html: hidden browser: this refresh's pages are used up – more next refresh
+      page: /the-perth-mint/2012-products/: hidden browser: this refresh's pages are used up – more next refresh
+      page: /coin-accessories-and-catalogues/: hidden browser: this refresh's pages are used up – more next refresh
+      page: /coin-accessories-and-catalogues/australian-coin-size-guide/: hidden browser: this refresh's pages are used up – more next refresh
+      page: /coin-accessories-and-catalogues/album-and-binder-pages/: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-12-16T02:46:28Z · last worked 2026-12-16T02:46:28Z
 - Sydney Coins & Jewellery (sydneycoins.com.au): ok – 118 kept of 154 found, read through its Shopify product feed · last tried 2026-12-15T18:33:34Z · last worked 2026-12-15T18:33:34Z
 - Town Hall Coins (townhallcoins.com): ok – 1800 kept of 2400 found, read through its Shopify product feed · last tried 2026-12-15T18:34:09Z · last worked 2026-12-15T18:34:09Z
 - Wynyard Coin Centre (wynyardcoins.com.au): ok – 2034 kept of 4613 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 5 left out until their page is read · last tried 2026-12-15T19:35:15Z · last worked 2026-12-15T19:35:15Z
@@ -103,12 +107,12 @@ ebay_sold_sweep: 5/5 worked, 287 kept
 - Direct Coins (directcoins.com.au): ok – 133 kept of 314 found, read through its Shopify product feed · last tried 2026-12-15T20:36:05Z · last worked 2026-12-15T20:36:05Z
 - Mint Coins (mintcoins.com.au): not read yet
 - Swan Bullion (swanbullion.com): ok – 22 kept of 91 found, read through its WooCommerce product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · last tried 2026-12-15T20:36:27Z · last worked 2026-12-15T20:36:27Z
-- The Coin Company (thecoincompany.com.au): not read yet
-- The Perth Mint (www.perthmint.com): not read yet
+- The Coin Company (thecoincompany.com.au): ok – 1 kept of 2 found, read through its site map, page by page (18 pages) · last tried 2026-12-16T02:49:01Z · last worked 2026-12-16T02:49:01Z
+- The Perth Mint (www.perthmint.com): ok – 2 kept of 2 found, read through its site map, page by page (30 pages) · last tried 2026-12-16T02:49:45Z · last worked 2026-12-16T02:49:45Z
 - Royal Australian Mint eShop (eshop.ramint.gov.au): not read yet
 - Coinworks (coinworks.com.au): not read yet
 - Drake Sterling Numismatics (www.drakesterling.com): not read yet
-- Sterling & Currency (www.sterlingcurrency.com.au): not read yet
+- Sterling & Currency (www.sterlingcurrency.com.au): ok – 1 kept of 7 found, read through its site map, page by page (7 pages) · last tried 2026-12-16T02:49:48Z · last worked 2026-12-16T02:49:48Z
 - Vintage Coins & Banknotes (vintagecoinsandbanknotes.com.au): not read yet
 - Coins & Collectables Victoria (coinsandcollectables.com.au): not read yet
 - Imperial Numismatics (imperialnumismatics.com.au): not read yet
@@ -128,30 +132,11 @@ ebay_sold_sweep: 5/5 worked, 287 kept
 - Ceylon Exchange (ceylonexchange.com.au): not read yet
 - SA Gold Traders (sagoldtraders.com.au): not read yet
 
-## Why failing shops fail (step-by-step check)
-### Edlins (edlins.com.au) – problem: no product feed and no site map, and browsing its pages found no priced products · platform WordPress
-  - Website: reachable
-  - Shopify product feed: none
-  - WooCommerce product feed: none
-  - Site map: none found
-  - Browsing its pages: 8 pages opened, no priced products found
-  - raw Website: HTTP 200, ended at https://edlins.com.au/, 33291 characters
-  - raw Platform: WordPress (generator: WordPress 7.1.3) · title “EDLINS &#8211; Coins ,Banknotes and Collectabes”
-  - raw Shopify product feed: HTTP 404 from https://edlins.com.au/products.json?limit=5
-  - raw WooCommerce product feed: HTTP 404 from https://edlins.com.au/wp-json/wc/store/v1/products?per_page=5
-  - raw Site map robots.txt: HTTP 404 from https://edlins.com.au/robots.txt
-  - raw Site map https://edlins.com.au/index.php?route=extension/feed/google_sitemap: <html> (33291 characters, starts “<!DOCTYPE html> <html lang="en-AU"> <head> <meta”)
-  - raw Site map https://edlins.com.au/index.php?route=feed/google_sitemap: <html> (33291 characters, starts “<!DOCTYPE html> <html lang="en-AU"> <head> <meta”)
-  - raw Site map also tried: /sitemap.xml 404, /sitemap_index.xml 404, /product-sitemap.xml 404, /sitemap_products_1.xml 404, /sitemap-products.xml 404, /store-products-sitemap.xml 404, /xmlsitemap.php 404, /sitemap/products.xml 404, /sitemap/sitemap.xml 404, /sitemap1.xml 404, /pub/media/sitemap.xml 404, /media/sitemap.xml 404, /sitemap.php 404, /wp-sitemap.xml 404, /wp-sitemap-posts-product-1.xml 404, /sitemap.xml.gz 404, /pub/sitemap.xml 404, /sitemap/index.xml 404, /sitemaps/sitemap.xml 404, /product_sitemap.xml 404, /sitemap_products.xml 404
-
-## Top 10 deals as the app shows them (best first)
-- 47% under | $12 vs usual $22.5, 2 sales, low | 2015 $1 ANZAC Centenary 'M' Counterstamp Uncirculated Coin | shop:Town Hall Coins | read as: coin 2015 $1 M mintmark unc | AI: coin base  (1) 2015 $1 ANZAC Centenary M counterstamp unc | price not confirmed | https://townhallcoins.com/products/2015-1-anzac-centenary-m-counterstamp-uncirculated-coin
+## Top 9 deals as the app shows them (best first)
+- 47% under | $12 vs usual $22.5, 2 sales, low | 2015 $1 ANZAC Centenary 'M' Counterstamp Uncirculated Coin | shop:Town Hall Coins | read as: coin 2015 $1 M mintmark unc | AI: coin base  (1) 2015 $1 ANZAC Centenary M counterstamp unc | price confirmed | https://townhallcoins.com/products/2015-1-anzac-centenary-m-counterstamp-uncirculated-coin
     id: shop:townhallcoins.com:46862549549296 · key: 1l9mneg · Claude: verified 2026-11-30
 - 36% under | $16 vs usual $24.95, 4 sales, medium | 2017 2c Stuart Devlin - Revisiting a Vision | shop:Newcastle Coins | read as: coin 2017 2c unc | AI: coin base  (1) 2017 2c Stuart Devlin Revisiting a Vision | price not confirmed | http://newcastlecoins.com.au/index.php?route=product/product&path=59_92&product_id=938
     id: shop:newcastlecoins.com.au:ba1512c6c1495c71 · key: 1wnc1h3 · Claude: verified 2026-12-01
-- 20% under | $12 vs usual $15, 2 sales, low | Australia 2009 20c Australia Remembers Service Nurses Uncirculated in Card | shop:The Purple Penny | read as: coin 2009 20c unc | AI: coin base  (1) 2009 20c Australia Remembers Service Nurses unc in card | price not confirmed | https://www.thepurplepenny.com/product/2009-australia-remembers-service-nurses-20c-uncirculated/
-    id: shop:thepurplepenny.com:12643 · key: 15fc1nd · Claude: verified 2026-11-30
-    description read: *Note this is a stock image of this product from the Royal Australian Mint, we may have multiples available..
 - 14% under | $27.5 vs usual $32, 2 sales, low | 2026 $2 The Last Post ‘C’ Mintmark Coloured Uncirculated Coin | shop:Direct Coins | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://directcoins.com.au/products/2026-2-the-last-post-c-mintmark-coloured-uncirculated-coin
     id: shop:directcoins.com.au:67831090413887 · key: 1p4jlw6
     description read: Released ahead of Remembrance Day, the 2026 $2 The Last Post ‘C’ Mintmark Coloured Uncirculated Coin is the Royal Australian Mint’s tribute to one of the most familiar sounds of Australian remembrance.. The coloured reverse carries a ‘C’ mintmark for Canberra, where the coin was struck, and the obverse features Daniel Thorne’s effigy of His Majesty King Charles III. Category: Collectible Coins, Lunar Series, Royal Australian Mint, stock, Uncirculated Coin, xmas.
@@ -176,6 +161,140 @@ ebay_sold_sweep: 5/5 worked, 287 kept
 ## Needs checking: 0 listings held back as too cheap to be real
 
 ## 250 most recent listings (newest first)
+- no sales yet | $45 | 1988 Proof One Cent 1c Australia PCGS PR68RD DCAM. Free postage | ebay | read as: coin 1988 1c proof | AI: coin base  (1) 1988 1c proof, PCGS graded PR68RD DCAM | price not confirmed | https://www.ebay.com.au/itm/116452698709
+    id: ebay:116452698709 · key: 1g2nhtw · Claude: verified 2026-11-24
+- no sales yet | $12.99 | DECEASED ESTATE 1988 1c 1 CENT COIN REMOVED FROM RAM PROOF SET READY 4 GRADING | ebay | read as: proof_set 1988 1c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/116538425493
+    id: ebay:116538425493 · key: avzw3s
+- no sales yet | $3.04 | 1988 AUSTRALIA 1c ONE CENT BRONZE COIN + GRADE ANALYSIS REPORT | ebay | read as: coin 1988 1c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117378619920
+    id: ebay:117378619920 · key: 16jcc6k
+- no sales yet | $7.95 | Australian 1988 One Cent Coin In Holder Uncirculated Unc .1c Coin Ex Mint Set | ebay | read as: coin 1988 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/121897275904
+    id: ebay:121897275904 · key: zfsh1y
+- no sales yet | $42.35 | 1988GRADED SLAB RAM UNC 1c Coin. Possum | ebay | read as: coin 1988 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127891432652
+    id: ebay:127891432652 · key: 1a3744o
+- no sales yet | $13.26 | 1988 Australia 1c One Cent Coin - BULK LOT X 10 COINS - taken from Mint set UNC | ebay | read as: mint_set 1988 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127925326121
+    id: ebay:127925326121 · key: 1rei879
+- no sales yet | $4.08 | 1988 Australia 1c One Cent Coin - Feather Tailed Glider taken from Mint set UNC | ebay | read as: mint_set 1988 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127932416419
+    id: ebay:127932416419 · key: t41amf
+- no sales yet | $3.08 | 1988 Australia circulated 1c One Cent Coin | ebay | read as: coin 1988 1c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128054531402
+    id: ebay:128054531402 · key: 14jeb9k
+- no sales yet | $9.99 | 2000 50 cent Millennium ‘FAT LETTERS’ Variety Circulated Condition #1 | ebay | read as: coin 2000 50c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128066753983
+    id: ebay:128066753983 · key: 12imh9o
+- no sales yet | $38.26 | Royal Australian Mint 1988 Australian Decimal Mint Set 1c 2c 5c 10c 20c | ebay | read as: mint_set 1988 20c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128165507764
+    id: ebay:128165507764 · key: 8cex8p
+- no sales yet | $15.45 | Australia 1988 Decimal Coin Set 1c 2c Copper | ebay | read as: set 1988 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/138010656567
+    id: ebay:138010656567 · key: qn71cx
+- no sales yet | $48.9 | 1988 8-Coin Mint Set Uncirculated Specimen Coin Bicentennial Includes The 1c&2c | ebay | read as: mint_set 1988 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/142983791903
+    id: ebay:142983791903 · key: cgzq7u
+- no sales yet | $7.45 | 1988 Australia Proof 1c One Cent #7P88-01 #SP88-01 #988-01-01 ED1802 | ebay | read as: coin 1988 1c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/152243915397
+    id: ebay:152243915397 · key: cputqz
+- no sales yet | $8.5 | 1988 Australia 1c One Cent UNCIRCULATED FROM MINT SET | ebay | read as: coin 1988 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/152369229986
+    id: ebay:152369229986 · key: 1isfq9c
+- no sales yet | $2.04 | 1 cent coin 1c High Lustrous- 5 coins for $10. 1987,1988,1989 Lightly Circ | ebay | read as: coin 1989 $10 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/163589177755
+    id: ebay:163589177755 · key: 6mjn8q
+- no sales yet | $1.52 | 1 cent coin 1c High Lustrous- 10 coins for $15. 1987,1988,1989,1990Lightly Circ | ebay | read as: coin 1990 $15 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/163590046531
+    id: ebay:163590046531 · key: 1bu84i4
+- no sales yet | $0.42 | 1 cent coin 1c any 10 coins for $4 - 1987, 1988, 1989 | ebay | read as: coin 1989 1c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/163590587759
+    id: ebay:163590587759 · key: 10qrkxg
+- no sales yet | $2.8 | 1988 Australian 1c coin - Circulated - CA1C18 | ebay | read as: coin 1988 1c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/167011972940
+    id: ebay:167011972940 · key: 10bu98l
+- no sales yet | $3.95 | 1988 1c 1 Cent Coin in 2x2 Holder - Ex Mint Set Choice Unc | ebay | read as: coin 1988 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/203671729415
+    id: ebay:203671729415 · key: 7dv5x
+- no sales yet | $14.9 | 1988 Proof Coins 1c2c5c Coins In 2x2cards Other Coins To See On My Site | ebay | read as: coin 1988 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206283543068
+    id: ebay:206283543068 · key: r3r9aw
+- no sales yet | $6.25 | 1988 1c 1 Cent Coin in 2x2 Holder - Proof | ebay | read as: coin 1988 1c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206449958145
+    id: ebay:206449958145 · key: 1jeikmn
+- no sales yet | $140 | 2005 Australian 50-Cent World War Remembrance Coin With 4 Errors | ebay | read as: coin 2005 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206687441737
+    id: ebay:206687441737 · key: 1ce0whl
+- no sales yet | $2.95 | Australia 1988 1C One Cent BU Full Red, EX Mint Roll | ebay | read as: roll 1988 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/223487731235
+    id: ebay:223487731235 · key: f5sgds
+- no sales yet | $8.9 | 1988 1c One 1 Cent Coin UNC Ex Mint Set | ebay | read as: coin 1988 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227319317731
+    id: ebay:227319317731 · key: 16d3r0m
+- no sales yet | $6.9 | 1988 1c POSSUM UNCIRCULATED Condition EX MINT SET | ebay | read as: mint_set 1988 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/231329127591
+    id: ebay:231329127591 · key: 156x1xp
+- no sales yet | $4 | 1988 Australia One Cent Decimal Coin 1c - Circulated Vintage coin | ebay | read as: coin 1988 1c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/236232462247
+    id: ebay:236232462247 · key: 147h34r
+- no sales yet | $40.5 | Australia 1988 One Cent 1c Coin PCGS MS66RD #6432 | ebay | read as: coin 1988 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/266647551971
+    id: ebay:266647551971 · key: z38dht
+- no sales yet | $5.3 | Australia QEII 1988 Feathertail Glider 1c Coin - Unc | ebay | read as: coin 1988 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267099951836
+    id: ebay:267099951836 · key: 1u6ogq9
+- no sales yet | $3.25 | 1988 1c One Cent Uncirculated Australian Coin | ebay | read as: coin 1988 1c unc | AI: coin base  (1) 1988 1c unc | price not confirmed | https://www.ebay.com.au/itm/267710023541
+    id: ebay:267710023541 · key: 6h0cx7 · Claude: verified 2026-11-24
+- no sales yet | $3.6 | 1988 1c One Cent Uncirculated Australian Coin | ebay | read as: coin 1988 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267710025602
+    id: ebay:267710025602 · key: 6h0cx7
+- no sales yet | $1.2 | 10 x 1988 1c.Lightly Circulated.Plenty of Lustre.1 cent coins(LotE525p) | ebay | read as: coin 1988 1c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267747837598
+    id: ebay:267747837598 · key: q34dqr
+- no sales yet | $4.99 | 1988 1c,2c,5c,10c.Average Circulated.1,2,5,10 cent coins(LotE1026p) | ebay | read as: coin 1988 10c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267814985483
+    id: ebay:267814985483 · key: gj1z80
+- no sales yet | $30.16 | Australian Decimal Coin Lot 1c 2c 50c Mixed Years 1979-1988 incl 1982 Games | ebay | read as: coin 1988 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267844927560
+    id: ebay:267844927560 · key: 1ffqcoc
+- no sales yet | $4.5 | Australia 1988 1 Cent Feather Tailed Glider UNC 1c mint roll coin - #MR0188 26 | ebay | read as: roll 1988 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287418153195
+    id: ebay:287418153195 · key: 1b7957b
+- no sales yet | $4.5 | 1988 Australia Uncirculated 1c One Cent Coin - Elizabeth II - Ex Mint Set | ebay | read as: coin 1988 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/305222613442
+    id: ebay:305222613442 · key: 1bq3axk
+- no sales yet | $54.5 | Australia 1c (one cent)/2c (two cent) coins. 1988 & 1989 1c + 1977 & 1988 2c UNC | ebay | read as: coin 1989 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/326098021891
+    id: ebay:326098021891 · key: 1rf5s9y
+- no sales yet | $5.9 | 1988 Australia 1 One Cent Coin 1c - Circulated Vintage coin 🇦🇺 In 2x2 Holder | ebay | read as: coin 1988 1c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/355552345344
+    id: ebay:355552345344 · key: urkyxg
+- no sales yet | $4.62 | Australian 1c Coin Uncirculated | ebay | read as: coin 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/357447526314
+    id: ebay:357447526314 · key: 5idg6t
+- no sales yet | $4.62 | 1988 1c Australian Coin | ebay | read as: coin 1988 1c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/357452071232
+    id: ebay:357452071232 · key: h7kumo
+- no sales yet | $273.96 | Royal Australian Mint 1988 Mint Set Coin Pack 1c 2c 5c 10c 20c | ebay | read as: mint_set 1988 20c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366821607705
+    id: ebay:366821607705 · key: a16f1s
+- no sales yet | $4.65 | Australia 1988 1 Cent Feather Tailed Glider UNC 1c XM/set specimen -#MS0188 26 | ebay | read as: mint_set 1988 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377325442569
+    id: ebay:377325442569 · key: 4z0cz2
+- no sales yet | $5 | 1988 1c 1 Cent UNC Coin Australia Ex RAM Set Feather-tailed Glider 2x2 Holder | ebay | read as: set 1988 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377677568874
+    id: ebay:377677568874 · key: 1pn3hdg
+- no sales yet | $11.9 | 1988 Australia 1 One Cent Coin 1c QEII -aUNC-Good Condition 🇦🇺 In Capsule | ebay | read as: coin 1988 1c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/386868672909
+    id: ebay:386868672909 · key: f8r8da
+- no sales yet | $26 | 1988 & 1989 Australia 1c Cent Proof Coins (4) QEII GEM | ebay | read as: coin 1989 1c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/389655046795
+    id: ebay:389655046795 · key: 9snvd8
+- no sales yet | $10 | 1988 Australian 1c Cent Coin - Circulated | ebay | read as: coin 1988 1c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/405734437430
+    id: ebay:405734437430 · key: 1rofl2r
+- no sales yet | $7.16 | 1988 Australia Proof 1c One Cent Coin Removed From Proof Set | ebay | read as: coin 1988 1c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/405891041448
+    id: ebay:405891041448 · key: 1ls3sjc
+- no sales yet | $8.08 | 1988 Australia Proof 1c One Cent Coin Removed From Proof Set | ebay | read as: coin 1988 1c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/406998631513
+    id: ebay:406998631513 · key: 1ls3sjc
+- no sales yet | $54 | Australia 1988 1c PCGS MS66RD | ebay | read as: coin 1988 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800579509936
+    id: ebay:800579509936 · key: 1yplu4
+- no sales yet | $5.2 | Australia 1988 One Cent 1c Elizabeth II Toned Luster Uncirculated | ebay | read as: coin 1988 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900024150208
+    id: ebay:900024150208 · key: a3y2tf
+- no sales yet | $150 | 1988 Australia 1c Proof PR70DCAM PCGS Equal-Finest Known | ebay | read as: coin 1988 1c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900057680896
+    id: ebay:900057680896 · key: 1rrvbnv
+- no sales yet | $17 | 1988 Australia Proof 1c and 10c Coin (942) | ebay | read as: coin 1988 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/920260310657
+    id: ebay:920260310657 · key: w8pnmz
+- no sales yet | $175 | Australia 2014 Uncirculated Mint Coin Set - Special Edition | shop:Sterling & Currency | read as: mint_set 2014 unc | AI: not read | price not confirmed | https://www.sterlingcurrency.com.au/bulk-and-junk-lots/
+    id: shop:www.sterlingcurrency.com.au:5d859eac860c9d9f · key: 1m6ueyw
+    description read: Australia 2014 Uncirculated Mint Coin Set - Special Edition Obverse: Elizabeth II to right, legend around Reverse: Circulating coin designs - includes coloured dollar coin Mintage: 13,695 The dollar coin in this set is made out of Copper Nickel to e Australia 2011 Uncirculated Mint Coin Set Circulat In 2010, the Royal Austral Australia 2005 Uncirculated Mint Coin Set WWII Obverse: Elizabeth II to right, legend around Reverse: Circulating coin designs Mintage: 71,546 Contains scarce commemoratives marking 60 years since the end of WWII. Australia 1988 Proof Coin Set Bicentennial Obverse: Elizabeth II to right, legend around Reverse: Circulating and commemorative coin designs Mintage: 101,518 
+- no sales yet | $5909.25 | The Perth Mint 1oz Gold Cast Bar | shop:The Perth Mint | read as: bar 1oz gold | AI: not read | page/description: {"metal":"gold","metal_by":"purity","weight_oz":1} | price not confirmed | https://www.perthmint.com/shop/bullion/cast-bars/perth-mint-1oz-gold-cast-bar/
+    id: shop:www.perthmint.com:5154b7acee5521f2 · key: abycta
+    description read: This 1oz gold cast bar is one of many sizes available from The Perth Mint.&nbsp; 99.99% pure gold Features LBMA registered mark The 1oz gold cast bar is part of The Perth Mint’s popular bullion product range. Shop online now The 1oz gold cast bar is part of The Perth Mint’s popular bullion product range.
+- no sales yet | $58616.71 | The Perth Mint 10oz Gold Cast Bar | shop:The Perth Mint | read as: bar 10oz gold | AI: not read | page/description: {"metal":"gold","metal_by":"purity","weight_oz":10} | price not confirmed | https://www.perthmint.com/shop/bullion/cast-bars/perth-mint-10oz-gold-cast-bar/
+    id: shop:www.perthmint.com:6399742110948e5f · key: os243u
+    description read: This 10oz gold cast bar is one of many sizes available from The Perth Mint.&nbsp; 99.99% pure gold Features LBMA registered mark The 10oz gold cast bar is part of The Perth Mint’s popular bullion product range. Buy online now The 10oz gold cast bar is part of The Perth Mint’s popular bullion product range.
+- no sales yet | $2292 | 225th Anniversary of Australian Proclamation Coins - Pillar Dollar 2025 1/4oz Gold Proof Coin | shop:The Coin Company | read as: bullion 2025 0.25oz gold proof | AI: not read | price not confirmed | https://thecoincompany.com.au/225th-anniversary-of-australian-proclamation-coins-pillar-dollar-2025-1-4oz-gold-proof-coin/
+    id: shop:thecoincompany.com.au:99a18470d7400368 · key: cpsmr5
+    description read: The%20Coin%20Company%20is%20proud%20to%20present%20225th%20Anniversary%20of%20Australian%20Proclamation%20Coins%20-%20Pillar%20Dollar%202025%201%2F4oz%20Gold%20Proof%20Coin%20by%20The%20Perth%20Mint.%26nbsp%3B%26nbsp%3B%0AThe%20Perth%20Mint%20commemorates%20the%20225th%20Anniversary%20of%20Australia Close Adding to cart… The item has been added Facebook Email Print Twitter Pinterest Close Close The Coin Company is proud to present 225th Anniversary of Australian Proclamation Coins - Pillar Dollar 2025 1/4oz Gold Proof Coin by The Perth Mint. The Perth Mint commemorates the 225th Anniversary of Australian Proclamation Coins with the Pillar Dollar 2025 1/4oz Gold Proof Coin.
+- no sales yet | $50 | PRE ORDER $50 DEPOSIT - 2026 Tyrepower Tasmania Super 440 Race 15 Winner #8 Andre Heimgartner Brad Jones Racing R&J Batteries Toyota GR Supr | shop:Guy Stuff | read as: coin 2026 $50 | AI: not read | price not confirmed | https://guystuff.com.au/pre-order-50-deposit-2026-tyrepower-tasmania-super-440-race-15-winner-8-andre-heimgartner-brad-jones-racing-r-j-batteries-toyota-gr-supra-1-18-scale-model-car-full-price-299-00.html
+    id: shop:guystuff.com.au:171804b108e878cf · key: tjgsov
+- no sales yet | $50 | PRE ORDER $50 DEPOSIT - West End Ford XC Utility Brewers of Australia Beer Collection Ute No. 3 1:18 Scale Model Car (FULL PRICE - $299.00*) | shop:Guy Stuff | read as: coin $50 | AI: not read | price not confirmed | https://guystuff.com.au/pre-order-50-deposit-west-end-ford-xc-utility-brewers-of-australia-beer-collection-ute-no-3-1-18-scale-model-car-full-price-299-00.html
+    id: shop:guystuff.com.au:3b94363de1684e86 · key: b5zb10
+- no sales yet | $9.99 | 2016 $2 Australian Paralympic Olympic Games Coloured Uncirculated Coin | shop:Guy Stuff | read as: coin 2016 $2 unc | AI: not read | price not confirmed | https://guystuff.com.au/2016-2-australian-paralympic-olympic-games-coloured-uncirculated-coin.html
+    id: shop:guystuff.com.au:5389fd8aee8963dd · key: 1aihu2l
+- no sales yet | $50 | PRE ORDER $50 DEPOSIT - 2026 Tyrepower Tasmania Super 440 Race 14 Winner #1 Chaz Mostert Mobil 1 Optus Racing Toyota GR Supra 1:18 Scale Mod | shop:Guy Stuff | read as: coin 2026 $50 | AI: not read | price not confirmed | https://guystuff.com.au/pre-order-50-deposit-2026-tyrepower-tasmania-super-440-race-14-winner-1-chaz-mostert-mobil-1-optus-racing-toyota-gr-supra-1-18-scale-model-car-full-price-299-00.html
+    id: shop:guystuff.com.au:7d351d1a46b44d49 · key: 4xujsx
+- no sales yet | $50 | PRE ORDER $50 DEPOSIT - 1997 Sandown Winner #15 Greg Murphy / Craig Lowndes Holden VS Commodore 1:18 Scale Model Car (FULL PRICE - $325.00*) | shop:Guy Stuff | read as: coin 1997 $50 | AI: not read | price not confirmed | https://guystuff.com.au/pre-order-50-deposit-1997-sandown-winner-15-greg-murphy-craig-lowndes-holden-vs-commodore-1-18-scale-model-car-full-price-325-00.html
+    id: shop:guystuff.com.au:bca4a0162507e286 · key: 1sylfxi
+- no sales yet | $50 | PRE ORDER $50 DEPOSIT - 2026 Repco Bathurst 1000 #14 Cameron Hill / Brad Vaughan Brad Jones Racing Dare Toyota GR Supra 1:18 Scale Model Car | shop:Guy Stuff | read as: coin 2026 $50 | AI: not read | price not confirmed | https://guystuff.com.au/pre-order-50-deposit-2026-repco-bathurst-1000-14-cameron-hill-brad-vaughan-brad-jones-racing-dare-toyota-gr-supra-1-18-scale-model-car-full-price-299-00.html
+    id: shop:guystuff.com.au:c53cf1b4c361bff9 · key: 21dqty
+- no sales yet | $50 | PRE ORDER $50 DEPOSIT - Holden VFII Commodore SSV Redline Ute Heron White 1:18 Scale Model Car (FULL PRICE - $325.00*) | shop:Guy Stuff | read as: coin $50 | AI: not read | price not confirmed | https://guystuff.com.au/pre-order-50-deposit-holden-vfii-commodore-ssv-redline-ute-heron-white-1-18-scale-model-car-full-price-325-00.html
+    id: shop:guystuff.com.au:dadc2d796a84849d · key: nfhsfw
+- no sales yet | $299.99 | 2016 Set of 11 Holden Heritage Collection Coins Coloured Uncirculated 50c Coloured Coins | shop:Guy Stuff | read as: set 2016 50c unc | AI: not read | price not confirmed | https://guystuff.com.au/2016-set-of-11-holden-heritage-collection-coins-coloured-uncirculated-50c-coloured-coins.html
+    id: shop:guystuff.com.au:ee3eee0677f02512 · key: 1otz1mf
+- no sales yet | $50 | PRE ORDER $50 DEPOSIT - Holden HSV VS GTS Diablo Red 1:18 Scale Model Car (FULL PRICE - $325.00*) | shop:Guy Stuff | read as: coin $50 | AI: not read | price not confirmed | https://guystuff.com.au/pre-order-50-deposit-holden-hsv-vs-gts-diablo-red-1-18-scale-model-car-full-price-325-00.html
+    id: shop:guystuff.com.au:f3dfb05c650e491b · key: 1ageh6p
+- no sales yet | $50 | PRE ORDER $50 DEPOSIT - 1996 Bathurst 1000 #25 Steven Ellery / Tony Longhurst Castrol Ford EF Falcon 1:18 Scale Model Car (FULL PRICE - $325 | shop:Guy Stuff | read as: coin 1996 $50 | AI: not read | price not confirmed | https://guystuff.com.au/pre-order-50-deposit-1996-bathurst-1000-25-steven-ellery-tony-longhurst-castrol-ford-ef-falcon-1-18-scale-model-car-full-price-325-00.html
+    id: shop:guystuff.com.au:fd358872f7263118 · key: x2k81c
 - no sales yet | $152.8 | Kangaroo 1oz Silver Minted Bar | shop:Swan Bullion | read as: bar 1oz silver | AI: not read | page/description: {"metal":"silver","metal_by":"label"} | price confirmed | https://swanbullion.com/product/kangaroo-1oz-silver-minted-bar/
     id: shop:swanbullion.com:2564 · key: 24ybb3
     description read: Metal: Silver. Fineness: 99.99%. Metal: Silver. Fineness: 99.99%. Country of origin: Australia. Silver Content: 1.000. Perth Mint Kangaroo 1oz Silver Minted Bar SILVER MINTED BAR Silver investors can now acquire the precious metal of their choice in the form of 1oz Kangaroo Minted Silver Bars manufactured by the world-renowned Perth Mint . Meticulously crafted from 99.99% pure silver, each bar, which displays iconic Australian motifs, represents a highly-convenient and affordable means of acquiring silver. DESIGN This silver bullion minted bar features a struck version of The Perth Mint’s LBMA registered mark on a table of radiating circles. Included on the front is the inscription 9999 FINE
@@ -634,193 +753,28 @@ ebay_sold_sweep: 5/5 worked, 287 kept
 - no sales yet | $13.95 | 2021 $2 Indigenous Military Services Coloured Uncirculated Coin | shop:Southern Cross Coins | read as: coin 2021 $2 unc | AI: not read | page/description: {"year":2021,"denom":"$2","finish":"unc"} | price not confirmed | https://southerncrosscoins.com.au/product/2021-2-indigenous-military-services-coloured-uncirculated-coin/
     id: shop:southerncrosscoins.com.au:2897 · key: 48clsa
     description read: Grade: Uncirculated (ex-Mint Roll). Denomination: $2. Year: 2021. Grade: Uncirculated (ex-Mint Roll). Denomination: $2. Year: 2021.
-- no sales yet | $49 | 1999 Year of Older Persons 6-coin Uncirculated Mint Set | shop:Southern Cross Coins | read as: mint_set 1999 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/1999-year-of-older-persons-6-coin-uncirculated-mint-set/
-    id: shop:southerncrosscoins.com.au:2967 · key: yw21gu
-    description read: Royal Australian Mint Uncirculated Year set Commemorating the International Year of the Older Persons, features commemorative $1 Coin. Royal Australian Mint Uncirculated Year set Commemorating the International Year of the Older Persons, features commemorative $1 Coin.
-- no sales yet | $27.5 | 1992 $1 Barcelona Olympics Uncirculated Coin in Wallet | shop:Southern Cross Coins | read as: coin 1992 $1 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/1992-1-barcelona-olympics-uncirculated-coin-in-wallet/
-    id: shop:southerncrosscoins.com.au:3133 · key: 1ol7zlb
-    description read: The aluminium bronze uncirculated coin features a Javelin Thrower and the legend “XXV OLYMPIAD BARCELONA” design by Margaret Priest.. The aluminium bronze uncirculated coin features a Javelin Thrower and the legend “XXV OLYMPIAD BARCELONA” design by Margaret Priest..
-- no sales yet | $12 | 1994 $5 Women’s Enfranchisement Centenary Uncirculated Coin | shop:Southern Cross Coins | read as: coin 1994 $5 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/1994-5-womens-enfranchisement-centenary-uncirculated-coin/
-    id: shop:southerncrosscoins.com.au:3466 · key: 13ucxv2
-    description read: Bi-metal Austenitic Stainless Steel and Aluminium-Bronze coin in card; $5 legal tender coin.
-- no sales yet | $12 | 1996 $5 Don Bradman Tribute Uncirculated Coin | shop:Southern Cross Coins | read as: coin 1996 $5 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/1996-5-don-bradman-tribute-uncirculated-coin/
-    id: shop:southerncrosscoins.com.au:3467 · key: 12vlrpw
-    description read: Bi-metal Austenitic Stainless Steel and Aluminium-Bronze coin in card; $5 legal tender coin.
-- no sales yet | $12 | 1992 $5 International Year of Space Uncirculated Coin | shop:Southern Cross Coins | read as: coin 1992 $5 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/1992-5-international-year-of-space-uncirculated-coin/
-    id: shop:southerncrosscoins.com.au:3469 · key: favmh2
-    description read: $5 legal tender coin.
-- no sales yet | $12 | 1990 $5 Anzac 75th Anniversary Uncirculated Coin | shop:Southern Cross Coins | read as: coin 1990 $5 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/1990-5-anzac-75th-anniversary-uncirculated-coin/
-    id: shop:southerncrosscoins.com.au:3470 · key: 1sia4sq
-    description read: $5 legal tender coin. This uncirculated five dollar commemorative coin depicts one of the most famous stories of courage, selflessness and compassion to come out of the Gallipoli campaign.
-- no sales yet | $9.5 | 2020 $2 Tokyo Paralympics Uncirculated Coin | shop:Southern Cross Coins | read as: coin 2020 $2 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2020-2-tokyo-paralympics-uncirculated-coin/
-    id: shop:southerncrosscoins.com.au:3472 · key: xo66jb
-- no sales yet | $34 | 1994 6-Coin Year of the Family Uncirculated Set | shop:Southern Cross Coins | read as: mint_set 1994 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/1994-year-of-the-family-uncirculated-mint-set/
-    id: shop:southerncrosscoins.com.au:359 · key: obm84
-    description read: The official Royal Australian Mint uncirculated mint set, celebrating the Year of the Family.. The United Nations declared 1994 the International Year of the Family.. To commemorate this, the Royal Australian Mint released the 1994 Mint Set in honour of the Year of the Family. The uncirculated mint set features the special Family design 50c coin.. Please note;
-- no sales yet | $59 | 2021 30th Anniversary of the Wiggles 6-Coin Set | shop:Southern Cross Coins | read as: set 2021 | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2021-30th-anniversary-of-the-wiggles-6-coin-set/
-    id: shop:southerncrosscoins.com.au:3652 · key: 12gzwxa
-- no sales yet | $9 | 2021 $2 Ambulance Coloured Uncirculated Coin | shop:Southern Cross Coins | read as: coin 2021 $2 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2021-2-ambulance-coloured-uncirculated-coin/
-    id: shop:southerncrosscoins.com.au:3717 · key: 1nfq6ev
-    description read: This 2021 $2 Ambulance coin is in uncirculated condition, and is held in a mylar (“2×2”) for safe storage.. This 2021 $2 Ambulance coin is in uncirculated condition, ex mint roll, and is held in a mylar (“2×2”) for safe storage..
-- no sales yet | $11 | 2021 $2 Aboriginal Flag Uncirculated Coin | shop:Southern Cross Coins | read as: coin 2021 $2 unc | AI: not read | page/description: {"finish":"unc"} | price not confirmed | https://southerncrosscoins.com.au/product/2021-2-aboriginal-flag-uncirculated-coin/
-    id: shop:southerncrosscoins.com.au:3947 · key: rog49n
-    description read: Condition: Uncirculated. Condition: Uncirculated.
-- no sales yet | $99 | 2000 $1 Victoria Cross For Valour PNC | shop:Southern Cross Coins | read as: pnc 2000 $1 | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2000-1-victoria-cross-for-valour-pnc/
-    id: shop:southerncrosscoins.com.au:4061 · key: mz81tf
-    description read: 2000 Centenary of Australia’s First Victoria Cross PNC.
-- no sales yet | $15 | 1998 50c Bass and Flinders PNC | shop:Southern Cross Coins | read as: pnc 1998 50c | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/1998-50c-bass-and-flinders-pnc/
-    id: shop:southerncrosscoins.com.au:4065 · key: 1ozk3qf
-    description read: PNC with the commemorative Bass and Flinders 50c. PNC with the commemorative Bass and Flinders 50c.
-- no sales yet | $19 | 2010 20c Centenary of Australia Taxation Office PNC | shop:Southern Cross Coins | read as: pnc 2010 20c | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2010-20c-centenary-of-australia-taxation-office-pnc/
-    id: shop:southerncrosscoins.com.au:4078 · key: 1j14hfc
-    description read: Beautiful affordable PNC for any collector!. Each PNC is individually numbered and what you receive may differ from the photo shown..
-- no sales yet | $24.95 | 2000 $5 Sydney Olympics Athletics PNC | shop:Southern Cross Coins | read as: pnc 2000 $5 | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2000-5-sydney-olympics-athletics-pnc/
-    id: shop:southerncrosscoins.com.au:4297 · key: 9xh8ir
-    description read: PNC celebrating the 2000 Sydney Olympics – Athletics..
-- no sales yet | $9.95 | 2022 $2 Frontline Workers Coloured Uncirculated Coin | shop:Southern Cross Coins | read as: coin 2022 $2 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2022-2-frontline-workers-coloured-uncirculated-coin/
-    id: shop:southerncrosscoins.com.au:4365 · key: 1mvkl2g
-    description read: Struck by the Royal Australian Mint, this 2022 $2 coin features a coloured design celebrating Australia’s Frontline Workers, whose efforts during the Covid-19 pandemic kept our country safe, protected, informed, fed, and supported.. This uncirculated coin has been carefully removed from a mint roll, and comes stored in a 2×2 Mylar Holder.. With this uniquely-designed coin, the RAM acknowledges the effort and skills of our frontline workers, whose efforts during the Covid-19 pandemic kept our country safe, protected, informed, fed, and supported.. This uncirculated coin has been carefully removed from a mint roll, and comes stored in a 2×2 Mylar Holder..
-- no sales yet | $13.95 | 2022 $2 HoneyBee Coloured Uncirculated Coin | shop:Southern Cross Coins | read as: coin 2022 $2 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2022-2-honey-bee-coloured-uncirculated-coin/
-    id: shop:southerncrosscoins.com.au:4600 · key: cms71w
-    description read: Coin is uncirculated, taken carefully from a Mint Roll and stored in a 2×2 Mylar holder.. Coin is uncirculated, taken carefully from a Mint Roll and stored in a 2×2 Mylar holder..
-- no sales yet | $15 | 2022 50 Cent Henry Lawson the Drovers Wife Uncirculated Coin | shop:Southern Cross Coins | read as: coin 2022 50c unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2022-50-cent-henry-lawson-the-drovers-wife-uncirculated/
-    id: shop:southerncrosscoins.com.au:4951 · key: 8uv3na
-    description read: 2022, 50 Cent Henry Lawson, The Drover’s Wife Uncirculated Coin. The Drover’s Wife, The Loaded Dog and On the Edge of Plain are celebrated in this 50c aluminium bronze coin collection..
-- no sales yet | $19 | 2022 20c Diary of a Wombat Uncirculated Coin | shop:Southern Cross Coins | read as: coin 2022 20c unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2022-20c-diary-of-a-wombat-uncirculated-coin/
-    id: shop:southerncrosscoins.com.au:5214 · key: 1vy4wa7
-    description read: Coloured uncirculated coin.
-- 97% over | $39.95 vs usual $20.28, 2 sales, low | 2022 $2 75th Anniversary of Peacekeeping ‘C’ Mint Mark Coin | shop:Southern Cross Coins | read as: coin 2022 $2 C mintmark | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2022-2-75th-anniversary-of-peacekeeping-c-mint-mark-coin/
-    id: shop:southerncrosscoins.com.au:5425 · key: 187e2f0
-    description read: This ‘C’ mintmark coin has a limited mintage of 60,000 coins.. This ‘C’ mintmark coin has a limited mintage of 60,000 coins..
-- no sales yet | $9.95 | 2022 $2 75th Anniversary of Peacekeeping Uncirculated Coin | shop:Southern Cross Coins | read as: coin 2022 $2 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2022-2-75th-anniversary-of-peacekeeping-uncirculated-coin/
-    id: shop:southerncrosscoins.com.au:5459 · key: gtrlv8
-    description read: This uncirculated $2 coin has come from a mint roll and is presented in a white 2×2 Mylar holder.. This uncirculated $2 coin has come from a mint roll and is presented in a white 2×2 Mylar holder..
-- no sales yet | $125 | 2000 $1 Victoria Cross Uncirculated Coin | shop:Southern Cross Coins | read as: coin 2000 $1 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2000-1-victoria-cross-uncirculated-coin/
-    id: shop:southerncrosscoins.com.au:6239 · key: 18bf7jc
-- no sales yet | $80 | 1991 8-Coin Proof Set | shop:Southern Cross Coins | read as: proof_set 1991 proof | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/1991-8-coin-proof-set/
-    id: shop:southerncrosscoins.com.au:6652 · key: 1tlep2x
-    description read: Category: Proof Sets, Royal Australian Mint.
-- no sales yet | $80 | 1997 6-Coin Proof Set | shop:Southern Cross Coins | read as: proof_set 1997 proof | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/1997-6-coin-proof-set/
-    id: shop:southerncrosscoins.com.au:6654 · key: ww4ny9
-    description read: Category: Proof Sets, Royal Australian Mint.
-- no sales yet | $80 | 1990 8-Coin Proof Set | shop:Southern Cross Coins | read as: proof_set 1990 proof | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/1990-8-coin-proof-set/
-    id: shop:southerncrosscoins.com.au:6655 · key: 13ha2zk
-    description read: This is the 1990 proof set, includes the 1c and 2c.. Category: Proof Sets, Royal Australian Mint.
-- no sales yet | $125 | Australia 1974 $5 Phillips Wheeler “Australia” Near Uncirculated | shop:Southern Cross Coins | read as: note 1974 $5 unc | AI: not read | page/description: {"banknote":true} | price not confirmed | https://southerncrosscoins.com.au/product/australia-1974-5-phillips-wheeler-australia-near-uncirculated/
-    id: shop:southerncrosscoins.com.au:6662 · key: 1pp10ns
-    description read: near uncirculated condition.. Category: Australian Decimal, Bank Notes.
-- no sales yet | $80 | Australia 1982 $1 Last Prefix “DPS” Uncirculated | shop:Southern Cross Coins | read as: note 1982 $1 unc | AI: not read | page/description: {"banknote":true} | price not confirmed | https://southerncrosscoins.com.au/product/australia-1982-1-last-prefix-dps-uncirculated/
-    id: shop:southerncrosscoins.com.au:6673 · key: 3hcpwa
-    description read: in uncirculated condition.. Category: Australian Decimal, Bank Notes.
-- no sales yet | $45 | 1984 Uncirculated 6 coin Mint Set | shop:Southern Cross Coins | read as: mint_set 1984 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/1984-uncirculated-mint-set/
-    id: shop:southerncrosscoins.com.au:6702 · key: 1h6w30v
-    description read: The 1984 uncirculated mint set from the Royal Australian Mint.
-- no sales yet | $59 | 2021 50th Anniversary of the Australian Aboriginal Flag Uncirculated 6 coin Mint Set | shop:Southern Cross Coins | read as: mint_set 2021 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2021-50th-anniversary-of-the-australian-aboriginal-flag-uncirculated-mint-set/
-    id: shop:southerncrosscoins.com.au:6716 · key: 141glsi
-    description read: The 2021 uncirculated mint set from the Royal Australian Mint.
-- no sales yet | $25 | 1987 7 coin Uncirculated Mint Set | shop:Southern Cross Coins | read as: mint_set 1987 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/1987-uncirculated-mint-set/
-    id: shop:southerncrosscoins.com.au:6721 · key: 1gaqecq
-    description read: The 1987 uncirculated mint set from the Royal Australian Mint.
-- no sales yet | $40 | 1989 8 coin Uncirculated Mint Set | shop:Southern Cross Coins | read as: mint_set 1989 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/1989-8-coin-uncirculated-mint-set/
-    id: shop:southerncrosscoins.com.au:6727 · key: 1ahkpf
-    description read: The 1987 uncirculated mint set from the Royal Australian Mint.
-- no sales yet | $35 | 1988 8 coin Uncirculated Mint Set | shop:Southern Cross Coins | read as: mint_set 1988 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/1988-8-coin-uncirculated-mint-set/
-    id: shop:southerncrosscoins.com.au:6734 · key: 7ud39t
-    description read: The 1988 uncirculated mint set from the Royal Australian Mint.
-- no sales yet | $9.95 | 2019 Rugby World Cup Wallabies $2 Ab/Br Coin Uncirculated | shop:Southern Cross Coins | read as: coin 2019 $2 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2019-rugby-world-cup-wallabies-2-ab-br-coin-uncirculated/
-    id: shop:southerncrosscoins.com.au:674 · key: 1n50uq2
-- no sales yet | $35 | 2002 Year of the Outback Uncirculated 6 coin Mint Set | shop:Southern Cross Coins | read as: mint_set 2002 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2002-year-of-the-outback-uncirculated-6-coin-mint-set/
-    id: shop:southerncrosscoins.com.au:6740 · key: k63zcp
-    description read: The 2002 uncirculated mint set from the Royal Australian Mint. This set celebrates the year of the Outback with a 50 cent coin depicting a windmill..
-- no sales yet | $70 | 2000 Uncirculated 6 coin Mint Set | shop:Southern Cross Coins | read as: mint_set 2000 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2000-uncirculated-6-coin-mint-set/
-    id: shop:southerncrosscoins.com.au:6746 · key: 14grbz
-    description read: The 2000 uncirculated mint set from the Royal Australian Mint.
-- no sales yet | $60 | 1996 Uncirculated 6 coin Mint Set | shop:Southern Cross Coins | read as: mint_set 1996 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/1996-uncirculated-6-coin-mint-set/
-    id: shop:southerncrosscoins.com.au:6751 · key: qpqvn7
-    description read: The 1996 uncirculated mint set from the Royal Australian Mint.
-- no sales yet | $45 | 1992 Uncirculated 6 coin Mint Set | shop:Southern Cross Coins | read as: mint_set 1992 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/1992-uncirculated-6-coin-mint-set/
-    id: shop:southerncrosscoins.com.au:6755 · key: 1pzq1m7
-    description read: The 1996 uncirculated mint set from the Royal Australian Mint.
-- no sales yet | $39 | 1983 Royal Australian Mint 6 coin set | shop:Southern Cross Coins | read as: mint_set 1983 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/1983-royal-australian-mint-6-coin-set/
-    id: shop:southerncrosscoins.com.au:6768 · key: 1agxc74
-- no sales yet | $16 | 1982 12th Commonwealth Games Brisbane Royal Australian Mint 6 coin set | shop:Southern Cross Coins | read as: mint_set 1982 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/1982-12th-commonwealth-games-brisbane-royal-australian-mint-6-coin-set/
-    id: shop:southerncrosscoins.com.au:6773 · key: 1aottf9
-- no sales yet | $19 | 1981 Royal Australian Mint 6 coin set | shop:Southern Cross Coins | read as: mint_set 1981 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/1981-royal-australian-mint-6-coin-set/
-    id: shop:southerncrosscoins.com.au:6778 · key: 11coaj2
-- no sales yet | $19 | 1980 Royal Australian Mint 6 coin set | shop:Southern Cross Coins | read as: mint_set 1980 unc | AI: mint_set base  (1) 1980 Royal Australian Mint 6 coin set | price not confirmed | https://southerncrosscoins.com.au/product/1980-royal-australian-mint-6-coin-set/
-    id: shop:southerncrosscoins.com.au:6783 · key: 1899e4z · Claude: verified 2026-11-08
-- no sales yet | $24 | 1978 Royal Australian Mint 6 coin set | shop:Southern Cross Coins | read as: mint_set 1978 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/1978-royal-australian-mint-6-coin-set/
-    id: shop:southerncrosscoins.com.au:6798 · key: 1k7r2pe
-- no sales yet | $9.95 | 2020 $2 ICC Cricket Women’s T20 World Cup Al-Br Coloured Uncirculated Coin | shop:Southern Cross Coins | read as: coin 2020 $2 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2020-2-icc-womens-t20-world-cup-al-br-coloured-uncirculated-coin/
-    id: shop:southerncrosscoins.com.au:696 · key: 12um9ps
-    description read: Presented within an official Royal Australian Mint pack, this uncirculated 2020 coloured $2 coin is an official tribute to the ICC Women’s T20 World Cup..
-- no sales yet | $29 | 2023 $1 Centenary of Legacy Uncirculated Coin *LIMIT 1 PER PERSON* | shop:Southern Cross Coins | read as: coin 2023 $1 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2023-1-centenary-of-legacy-uncirculated-coin/
-    id: shop:southerncrosscoins.com.au:6979 · key: oy4qr3
-- no sales yet | $49 | 2013 $2 Coronation – Very Fine or Better | shop:Southern Cross Coins | read as: coin 2013 $2 circulated | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2013-2-coronation-very-fine-or-better/
-    id: shop:southerncrosscoins.com.au:6997 · key: 1a2xsnp
-    description read: In very fine or better condition..
-- no sales yet | $60 | 2007 Baby Mint set | shop:Southern Cross Coins | read as: mint_set 2007 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2007-baby-mint-set/
-    id: shop:southerncrosscoins.com.au:7093 · key: 18jytna
-- no sales yet | $65 | 2008 Baby Mint set | shop:Southern Cross Coins | read as: mint_set 2008 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2008-baby-mint-set/
-    id: shop:southerncrosscoins.com.au:7101 · key: 17hu6mn
-- no sales yet | $65 | 2016 5c Changeover Official RAM sachet | shop:Southern Cross Coins | read as: coin 2016 5c | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2016-5c-changeover-official-ram-sachet/
-    id: shop:southerncrosscoins.com.au:7119 · key: 4y908e
-- no sales yet | $33 | 2022 AUS Commonwealth games 7 coin collection | shop:Southern Cross Coins | read as: set 2022 | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2022-aus-commonwealth-games-7-coin-collection/
-    id: shop:southerncrosscoins.com.au:7183 · key: zrx6gc
-- no sales yet | $19 | 2022 20c ABC 90 years coin | shop:Southern Cross Coins | read as: coin 2022 20c | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2022-20c-abc-90-years-coin/
-    id: shop:southerncrosscoins.com.au:7195 · key: oip8pv
-- no sales yet | $40 | 2016 $2 5 coin Rio Olympics collection | shop:Southern Cross Coins | read as: set 2016 $2 | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2016-2-5-coin-olympics-collection/
-    id: shop:southerncrosscoins.com.au:7198 · key: c58zns
-    description read: The 2016 coloured coin collection celebrates the 2016 olympics in Rio.please note the outer sleeve came in several design images, but inside plus coins are all the same in each set, so cover pic may vary from image shown here. please note the outer sleeve came in several design images, but inside plus coins are all the same in each set, so cover pic may vary from image shown here.
-- no sales yet | $75 | 2023 $2 50th Anniversary of the End of Australia’s Involvement in the Vietnam War ‘C’ Mint Mark | shop:Southern Cross Coins | read as: coin 2023 $2 C mintmark | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2023-2-c-mint-mark-50th-anniversary-of-the-end-of-australias-involvement-in-the-vietnam-war-limit-one-per-person/
-    id: shop:southerncrosscoins.com.au:7245 · key: 16i8mrg
-- no sales yet | $130 | 1972 6-coin Mint Set | shop:Southern Cross Coins | read as: mint_set 1972 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/1972-6-coin-mint-set/
-    id: shop:southerncrosscoins.com.au:7385 · key: 1hgye90
-    description read: Copper coins are toned, as is common for this year..
-- no sales yet | $140 | 1973 6-coin Mint Set | shop:Southern Cross Coins | read as: mint_set 1973 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/1973-6-coin-mint-set/
-    id: shop:southerncrosscoins.com.au:7390 · key: 1jsbluj
-    description read: Copper coins are toned, as is common for this year..
-- no sales yet | $115 | 1974 6-coin Mint Set | shop:Southern Cross Coins | read as: mint_set 1974 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/1974-6-coin-mint-set/
-    id: shop:southerncrosscoins.com.au:7394 · key: 6c3ghu
-    description read: Copper coins are toned, as is common for this year..
-- no sales yet | $6 | 2016 50c Changeover Uncirculated coin | shop:Southern Cross Coins | read as: coin 2016 50c unc | AI: coin base  (1) 2016 50c Changeover unc | price not confirmed | https://southerncrosscoins.com.au/product/2016-50c-changeover-uncirculated-coin/
-    id: shop:southerncrosscoins.com.au:7436 · key: q7h31t · Claude: verified 2026-11-30
-- no sales yet | $6 | 2020 $1 Qantas Uncirculated coin | shop:Southern Cross Coins | read as: coin 2020 $1 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2020-1-qantas-uncirculated-coin/
-    id: shop:southerncrosscoins.com.au:7438 · key: 640as9
-- no sales yet | $6 | 2020 $1 Donation Dollar Uncirculated Coin | shop:Southern Cross Coins | read as: coin 2020 $1 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2020-1-donation-dollar-uncirculated-coin/
-    id: shop:southerncrosscoins.com.au:7441 · key: sv64xx
-- no sales yet | $550 | 1988 $10 1st Prefix AB10 ( second release ) Uncirculated Bicentennial Note *SCARCE* | shop:Southern Cross Coins | read as: note 1988 $10 unc | AI: not read | page/description: {"banknote":true} | price not confirmed | https://southerncrosscoins.com.au/product/1988-10-1st-prefix-ab10-uncirculated-bicentennial-note-scarce/
-    id: shop:southerncrosscoins.com.au:7442 · key: 1ra3yur
-    description read: 1988 $10 Bicentennial note.. An absolutely stunning note!. This note is the 1st Prefix AB10 (second release) in uncirculated condition.. Category: Australian Decimal, Bank Notes.
-- no sales yet | $875 | 2022 $2 Remembrance Red Poppy ‘C’ Mintmark PCGS MS68 | shop:Southern Cross Coins | read as: coin 2022 $2 C mintmark unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2022-c-mint-mark-ms68-red-poppy-2/
-    id: shop:southerncrosscoins.com.au:7525 · key: 17jd9b2
-    description read: The 2022 $2 ‘c’ mintmark red poppy was released to commemorate the 10th anniversary of the first coloured $2 coin, the red poppy..
-- no sales yet | $22 | 2018 $2 Armistice Poppy Uncirculated Coin | shop:Southern Cross Coins | read as: coin 2018 $2 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2018-2-armistice-poppy-uncirculated-coin/
-    id: shop:southerncrosscoins.com.au:7532 · key: rk5w6
-    description read: This coin is from a mint roll and is in an uncirculated condition..
-- no sales yet | $11 | 2020 $2 Firefighters Uncirculated Coin | shop:Southern Cross Coins | read as: coin 2020 $2 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2020-2-firefighters-uncirculated-coin/
-    id: shop:southerncrosscoins.com.au:7537 · key: rlhdt6
-    description read: This coin is from a mint roll and is in an uncirculated condition.
-- no sales yet | $7 | 2017 50c Pride and Passion Eddie Mabo Uncirculated coin | shop:Southern Cross Coins | read as: coin 2017 50c unc | AI: coin base  (1) 2017 50c Pride and Passion Eddie Mabo Uncirculated coin | price not confirmed | https://southerncrosscoins.com.au/product/2017-50c-pride-and-passion-eddie-mabo-uncirculated-coin/
-    id: shop:southerncrosscoins.com.au:7711 · key: 15ppei0 · Claude: verified 2026-11-30
-    description read: It is in uncirculated condition..
-- no sales yet | $175 | 2000 6-Coin Proof Setroof set | shop:Southern Cross Coins | read as: proof_set 2000 proof | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2000-six-coin-proof-set/
-    id: shop:southerncrosscoins.com.au:7752 · key: athi7c
-    description read: This set represents the annual proof release of 2000’s circulating coins. Includes the coloured millennium year 50c! This is the first year a coloured coin was included in a proof set!. Coloured Millennium Year Fifty Cents. Category: Proof Sets, Royal Australian Mint.
-- no sales yet | $35 | 2023 $2 Tooth Fairy Uncirculated Coin in Card | shop:Southern Cross Coins | read as: coin 2023 $2 unc | AI: not read | price not confirmed | https://southerncrosscoins.com.au/product/2023-2-tooth-fairy-uncirculated-coin-in-card/
-    id: shop:southerncrosscoins.com.au:7798 · key: 1unomqv
 
-## Last 3 days by source (50 steps)
-- 22 shops: every step worked, 10898 kept
+## Last 3 days by source (60 steps)
+- 26 shops: every step worked, 10918 kept
 - claude: 0/7 worked, 0 kept
     5× removed by Claude's check: Tuvalu issue, not Australian
     1× removed by Claude's check: book (coin pocket guide), not a coin
     1× removed by Claude's check: Cameroon issue, not Australian
-- ebay_sold_sweep: 10/11 worked, 582 kept
+- ebay_sold_sweep: 14/15 worked, 806 kept
     1× eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-- ebay_active: 7/7 worked, 227 kept
+- ebay_active: 8/8 worked, 290 kept
 
 ## Log, newest first (last 150 steps)
+2026-12-16T02:49:37Z | ebay_active | 1988 1c | 63
+2026-12-16T02:49:02Z | shop | Sterling & Currency | 1
+2026-12-16T02:48:19Z | ebay_sold_sweep | Australian decimal coins $7.50–$10 · page 2 | 56 | 60 on the page, 0 new, 7 matched a catalogue coin · eBay repeated the last page (end of results)
+2026-12-16T02:47:40Z | shop | The Perth Mint | 2
+2026-12-16T02:47:00Z | ebay_sold_sweep | Australian decimal coins $7.50–$10 · page 1 | 56 | 60 on the page, 0 new, 6 matched a catalogue coin
+2026-12-16T02:46:53Z | shop | The Coin Company | 1
+2026-12-16T02:45:39Z | ebay_sold_sweep | Australian decimal coins $5–$7.50 · page 4 | 56 | 60 on the page, 1 new, 6 matched a catalogue coin · eBay repeated the last page (end of results)
+2026-12-16T02:44:39Z | shop | Guy Stuff | 16
+2026-12-16T02:44:39Z | shop | Prospect Stamps & Coins | 0
+2026-12-16T02:44:39Z | ebay_sold_sweep | Australian decimal coins $5–$7.50 · page 3 | 56 | 60 on the page, 41 new, 8 matched a catalogue coin
 2026-12-15T20:37:34Z | claude | Perth Mint 2026 Season 5 STRANGER THINGS 1oz Silver Rectangular Coloured Coin | -1 | removed by Claude's check: Tuvalu issue, not Australian
 2026-12-15T20:37:34Z | claude | Perth Mint 2026 Season 4 STRANGER THINGS 1oz Silver Rectangular Coloured Coin | -1 | removed by Claude's check: Tuvalu issue, not Australian
 2026-12-15T20:37:34Z | claude | Perth Mint 2026 Season 3 STRANGER THINGS 1oz Silver Rectangular Coloured Coin | -1 | removed by Claude's check: Tuvalu issue, not Australian
