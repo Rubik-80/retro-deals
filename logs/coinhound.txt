@@ -1,26 +1,26 @@
-# Coin Hound 2.72 refresh report
-Written 2026-12-16T09:40:01Z (16 Dec, 8:40 pm Sydney) · refresh slice started 2026-12-16T09:30:38Z, took 563 s
-Totals: {"ebay_sold_sweep":746,"shops":16,"ebay_active":68,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":8,"claude_removed":0,"alerts":2,"sold_prices":"385 coins, 757 sales"}
-Time taken (seconds): searching 538 · pricing 3 · reading pages 2 · checks and alerts 15
-Stored: 12805 live · 1771 sold
+# Coin Hound 2.73 refresh report
+Written 2026-12-16T10:46:48Z (16 Dec, 9:46 pm Sydney) · refresh fast backfill started 2026-12-16T10:44:28Z, took 140 s
+Totals: {"ebay_sold_sweep":203,"pages":1,"found":203,"fresh":96,"matched":27,"error":"eBay sent its \"Error Page | eBay\" page, even in the browser (too many searches too quickly)","finishedPass":null,"stopped":"conditions"}
+Last problem: sold sweep: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+Stored: 12799 live · 2223 sold
 Sources on: ebay_sold, ebay_active, ebay_auctions, cashconverters, shops, auction_houses, lloyds
 eBay: not paused
 Database: started 2026-12-16T02:44:33.611Z · 0 sold prices put back from the backup on 2026-12-16T02:59:51.919Z · backups: sold prices 1174 on 2026-12-16T02:51:36.461Z, settings 2026-12-16T02:51:36.105Z · storage kept when the phone is low on space: no (Android may still clear it)
 eBay developer keys: none (reading eBay's pages)
 Quick checks: every 30 min · last none yet
-Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 13 of 19 searches done, 6 left · 34 pages read · 2,486 sales found, 767 new, 427 matched a catalogue coin · last error 2026-12-16T06:49:19Z: Australian decimal coins $100–$250 · page 2: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 14 of 19 searches done, 5 left · 39 pages read · 3,395 sales found, 1,212 new, 563 matched a catalogue coin · backing off until 2026-12-16T10:47:22Z · last error 2026-12-16T10:45:15Z: Mint & proof sets “australian” · page 4: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
 Past-sales scan: 0 of 2599 searches done, 0 sales found (started 2026-12-15T18:33:05.968Z) – waiting for the sold sweep's backfill
 Linked collection: 2643 wanted, 703 owned, catalogue 3702
 Sold prices shared with the collection app: 385 coins, 757 matched sales (122 coins with a confident price), last checked 2026-12-16T09:39:59.023Z
 eBay sales from the collection app: 1041 sales in its file (saved 2026-11-23T06:01:05.000Z), 1022 added
-Stored from: live listings first found from 2026-12-15 · sold records first found from 2026-12-15, sold dates from 2026-05-21 · 0 sales restored from the shared file
+Stored from: live listings first found from 2026-12-15 · sold records first found from 2026-12-15, sold dates from 2026-05-20 · 0 sales restored from the shared file
 Updates run: cleanup_noncoin_v13: {"at":"2026-12-15T18:30:32Z","removed":0} · bag_mint_letter_v1: {"at":"2026-12-15T18:30:32Z","listings":0} · no_demo_v1: {"at":"2026-12-15T18:30:32Z"} · shops_v2: {"at":"2026-12-15T18:30:32Z"} · scheduled_once: true
 Sold prices backup (logs/coinhound-sold.json read back): 650 sales in it (saved 2026-12-16T02:51:30.436Z), 0 added, checked 2026-12-16T09:39:47.509Z
 Claude's checks: last applied 2026-12-16T09:39:44Z (file from 2026-12-15T19:39:36Z) – 8 applied, 0 removed, 8 corrected, 0 verified
 
 ## Sold sweep
-Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 13 of 19 searches done, 6 left · 34 pages read · 2,486 sales found, 767 new, 427 matched a catalogue coin · last error 2026-12-16T06:49:19Z: Australian decimal coins $100–$250 · page 2: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-Fast backfill (charging and on Wi-Fi, app open): not used yet
+Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 14 of 19 searches done, 5 left · 39 pages read · 3,395 sales found, 1,212 new, 563 matched a catalogue coin · backing off until 2026-12-16T10:47:22Z · last error 2026-12-16T10:45:15Z: Mint & proof sets “australian” · page 4: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+Fast backfill (charging and on Wi-Fi, app open): RUNNING · last 2026-12-16T10:44:35Z · on Wi-Fi · 1 pages this session
 Sales matched to catalogue coins (all sold prices, last 365 days): 385 of 3346 catalogue coins have matched sales (757 sales); 75 have 3 or more, 122 a confident price
 - Australian decimal coins $0–$1: ? results · 2 pages · 120 sales, 66 new, 29 matched (24%) · eBay repeated the last page (end of results) · newest sale 2026-12-15
 - Australian decimal coins $1–$2: ? results · 2 pages · 120 sales, 3 new, 29 matched (24%) · eBay repeated the last page (end of results) · newest sale 2026-12-15
@@ -35,20 +35,21 @@ Sales matched to catalogue coins (all sold prices, last 365 days): 385 of 3346 c
 - Australian decimal coins $50–$100: ? results · 2 pages · 120 sales, 1 new, 18 matched (15%) · eBay repeated the last page (end of results) · newest sale 2026-12-16
 - Australian decimal coins $100–$250: ? results · 3 pages · 180 sales, 42 new, 27 matched (15%) · eBay repeated the last page (end of results) · newest sale 2026-12-16
 - Australian decimal coins $250+: ? results · 4 pages · 240 sales, 19 new, 35 matched (15%) · eBay repeated the last page (end of results) · newest sale 2026-12-16
-- Mint & proof sets “australia”: 901 results · 3 pages · 626 sales, 533 new, 102 matched (16%) · next page 4 · newest sale 2026-12-16
-- Mint & proof sets “australian”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
+- Mint & proof sets “australia”: 901 results · 5 pages · 930 sales, 665 new, 142 matched (15%) · eBay repeated the last page (end of results) · newest sale 2026-12-16
+- Mint & proof sets “australian”: ? results · 3 pages · 605 sales, 313 new, 96 matched (16%) · next page 4 · newest sale 2026-12-16
 - Coins, notes & bullion “australian banknote”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
 - Coins, notes & bullion “australia note polymer”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
 - Coins, notes & bullion “perth mint”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
 - Coins, notes & bullion “australian bullion”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
 Categories eBay offered on these pages: Just Wines Australia (258852)
 
-## This refresh: 10 steps, 0 with problems
-ebay_active: 2/2 worked, 68 kept
-ebay_sold_sweep: 5/5 worked, 660 kept
-shops: 3/3 worked, 16 kept
+## This refresh: 2 steps, 1 with problems
+ebay_sold_sweep: 1/2 worked, 181 kept
 
-## Shops: 53 on · 32 working · 2 read but nothing found · 0 no online shop · 0 failing · 0 website gone · 19 not read yet
+### Problems this refresh
+- ebay_sold_sweep | Mint & proof sets “australian” · page 4 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+
+## Shops: 53 on · 31 working · 3 read but nothing found · 0 no online shop · 0 failing · 0 website gone · 19 not read yet
 - Edlins (edlins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages (15 pages) · read 15 pages but found no priced products
       page: / 33291ch · h1 “EDLINS” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 menu-item-623×1 menu-item-home×1
       page: /?page_id=476 42910ch · h1 “Auction Catalogue” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 current-menu-item×1 page_item×1
@@ -62,8 +63,8 @@ shops: 3/3 worked, 16 kept
       page: /?page_id=686 32703ch · h1 “Contact Information” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 menu-item-623×1 menu-item-home×1 · last tried 2026-12-15T18:31:04Z · last worked 2026-12-15T18:31:04Z
 - Cockatoo Coins (cockatoocoins.com.au): not read yet
 - Coins Australia (coinsaustralia.com.au): ok – 3 kept of 9 found, read through its site map, page by page (18 pages) · moved to https://www.coinsaustralia.com.au · last tried 2026-12-15T19:33:10Z · last worked 2026-12-15T19:33:10Z
-- Guy Stuff (guystuff.com.au): ok – 3 kept of 95 found, read through browsing its pages in the hidden browser (4 pages) · read in the hidden browser · last tried 2026-12-16T09:32:17Z · last worked 2026-12-16T09:32:17Z
-- Heritage Numismatics (heritagenumismatics.com.au): ok – 25 kept of 55 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · last tried 2026-12-15T18:31:14Z · last worked 2026-12-15T18:31:14Z
+- Guy Stuff (guystuff.com.au): ok – 6 kept of 72 found, read through browsing its pages in the hidden browser (4 pages) · read in the hidden browser · last tried 2026-12-16T10:36:33Z · last worked 2026-12-16T10:36:33Z
+- Heritage Numismatics (heritagenumismatics.com.au): ok – 25 kept of 55 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · last tried 2026-12-16T10:39:30Z · last worked 2026-12-16T10:39:30Z
 - I.S. Wright (iswright.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages in the hidden browser (4 pages) · read 4 pages but found no priced products · moved to https://www.iswright.com.au · read in the hidden browser
       page: / 17447ch · h1 “” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0
       page: /shop/ 264ch · h1 “Not Found” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0
@@ -76,9 +77,19 @@ shops: 3/3 worked, 16 kept
       page: /search?q=coin: hidden browser: this refresh's pages are used up – more next refresh
       page: /?s=coin&post_type=product: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-12-15T19:32:41Z · last worked 2026-12-15T19:32:41Z
 - Newcastle Coins (newcastlecoins.com.au): ok – 243 kept of 252 found, read through browsing its pages (40 pages) · last tried 2026-12-15T20:33:06Z · last worked 2026-12-15T20:33:06Z
-- Online Coins & Collectables (onlinecoinsandcollectables.com.au): ok – 367 kept of 4442 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · moved to https://www.onlinecoinsandcollectables.com.au · last tried 2026-12-15T18:34:09Z · last worked 2026-12-15T18:34:09Z
-- Prospect Stamps & Coins (prospectstampsandcoins.com.au): ok – 0 kept of 3 found, read through browsing its pages in the hidden browser (3 pages) · 3 priced products found, none kept (not Australian coins, or filtered out) · read in the hidden browser · last tried 2026-12-16T09:32:09Z · last worked 2026-12-16T09:32:09Z
-- Sydney Coins & Jewellery (sydneycoins.com.au): ok – 118 kept of 154 found, read through its Shopify product feed · last tried 2026-12-15T18:33:34Z · last worked 2026-12-15T18:33:34Z
+- Online Coins & Collectables (onlinecoinsandcollectables.com.au): ok – 368 kept of 4430 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · moved to https://www.onlinecoinsandcollectables.com.au · last tried 2026-12-16T10:40:23Z · last worked 2026-12-16T10:40:23Z
+- Prospect Stamps & Coins (prospectstampsandcoins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages in the hidden browser (3 pages) · read 3 pages but found no priced products · read in the hidden browser
+      page: / 285474ch · h1 “Categories” · $ amounts 44 · price elements 154 · buy buttons 0 · cards read 0 · classes ty-menu__item×138 ty-menu__item-link×138 cm-menu-item-responsive×136 ty-menu__submenu-item-header×128 ty-menu__item-link--vertical×128 ty-price-num×52
+      page: /top-menu/help/product-limits.html 74224ch · h1 “Product Limits” · $ amounts 1 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
+      page: /top-menu/shop-location.html 73360ch · h1 “Shop Location” · $ amounts 1 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
+      page: /index.php?dispatch=product_features.compare: hidden browser: this refresh's pages are used up – more next refresh
+      page: /coin-accessories-and-catalogues/album-and-binder-pages/renniks-premier-australia-two-dollar-2-coin-album.html: hidden browser: this refresh's pages are used up – more next refresh
+      page: /stamp-accessories-and-catalogues/stamp-catalogues/renniks-stamps-of-australia-18th-edition-the-stamp-collector-reference-stamp-catalogue.html: hidden browser: this refresh's pages are used up – more next refresh
+      page: /the-perth-mint/2012-products/: hidden browser: this refresh's pages are used up – more next refresh
+      page: /coin-accessories-and-catalogues/: hidden browser: this refresh's pages are used up – more next refresh
+      page: /coin-accessories-and-catalogues/australian-coin-size-guide/: hidden browser: this refresh's pages are used up – more next refresh
+      page: /coin-accessories-and-catalogues/album-and-binder-pages/: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-12-16T10:36:26Z · last worked 2026-12-16T10:36:26Z
+- Sydney Coins & Jewellery (sydneycoins.com.au): ok – 118 kept of 154 found, read through its Shopify product feed · last tried 2026-12-16T10:39:35Z · last worked 2026-12-16T10:39:35Z
 - Town Hall Coins (townhallcoins.com): ok – 1800 kept of 2400 found, read through its Shopify product feed · last tried 2026-12-15T18:34:09Z · last worked 2026-12-15T18:34:09Z
 - Wynyard Coin Centre (wynyardcoins.com.au): ok – 2034 kept of 4613 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 5 left out until their page is read · last tried 2026-12-15T19:35:15Z · last worked 2026-12-15T19:35:15Z
 - John Platts Stamps & Coins (jpsnc.com.au): not read yet
@@ -123,13 +134,15 @@ shops: 3/3 worked, 16 kept
 - Ceylon Exchange (ceylonexchange.com.au): not read yet
 - SA Gold Traders (sagoldtraders.com.au): not read yet
 
-## Top 13 deals as the app shows them (best first)
+## Top 15 deals as the app shows them (best first)
 - 47% under | $12 vs usual $22.5, 2 sales, low | 2015 $1 ANZAC Centenary 'M' Counterstamp Uncirculated Coin | shop:Town Hall Coins | read as: coin 2015 $1 M mintmark unc | AI: coin base  (1) 2015 $1 ANZAC Centenary M counterstamp unc | price confirmed | https://townhallcoins.com/products/2015-1-anzac-centenary-m-counterstamp-uncirculated-coin
     id: shop:townhallcoins.com:46862549549296 · key: 1l9mneg · Claude: verified 2026-11-30
 - 36% under | $16 vs usual $24.95, 4 sales, medium | 2017 2c Stuart Devlin - Revisiting a Vision | shop:Newcastle Coins | read as: coin 2017 2c unc | AI: coin base  (1) 2017 2c Stuart Devlin Revisiting a Vision | price not confirmed | http://newcastlecoins.com.au/index.php?route=product/product&path=59_92&product_id=938
     id: shop:newcastlecoins.com.au:ba1512c6c1495c71 · key: 1wnc1h3 · Claude: verified 2026-12-01
-- 19% under | $46.06 vs usual $56.66, 2 sales, low | Royal Australian Mint 1991 Uncirculated Mint Set 25 Years Decimal | ebay | read as: mint_set 1991 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407436291392
+- 19% under | $46.06 vs usual $56.66, 4 sales, medium | Royal Australian Mint 1991 Uncirculated Mint Set 25 Years Decimal | ebay | read as: mint_set 1991 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407436291392
     id: ebay:407436291392 · key: 1y3g1wp
+- 17% under | $34.99 vs usual $42, 5 sales, medium | 1988 Uncirculated RAM Year Coin Set Royal Australian Mint coins | ebay | read as: mint_set 1988 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366880089708
+    id: ebay:366880089708 · key: 1w2345n
 - 16% under | $32.99 vs usual $39.32, 2 sales, low | 1998 Uncirculated RAM Year Coin Set. Bass & Flinders | ebay | read as: mint_set 1998 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366880192448
     id: ebay:366880192448 · key: 1cptnpn
 - 14% under | $27.5 vs usual $32, 2 sales, low | 2026 $2 The Last Post ‘C’ Mintmark Coloured Uncirculated Coin | shop:Direct Coins | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://directcoins.com.au/products/2026-2-the-last-post-c-mintmark-coloured-uncirculated-coin
@@ -143,10 +156,12 @@ shops: 3/3 worked, 16 kept
     description read: The Australia The Last Post 2026 $2 C Mintmark Colour Uncirculated Coin combines a powerful remembrance theme with an official Royal Australian Mint release, making it a standout collectable coin for Australian collectors. Featuring a stunning coloured design and desirable Canberra Mintmark, this limited-edition issue offers lasting appeal for both collectors and gift buyers.. Popular Canberra “C” Mintmark. Premium Uncirculated finish. Australian legal tender $2 coin. Highly sought-after addition to the $2 Mintmark series. Metal: Aluminium-Bronze. Finish: Uncirculated. Legal Tender: $2. Mintmark: Canberra “C” Mintmark. Pay tribute to one of Australia’s most powerful symbols of remembrance wi
 - 14% under | $27.5 vs usual $32, 2 sales, low | 2026 $2 The Last Post 'C' Mintmark Coloured Uncirculated Coin | shop:Town Hall Coins | read as: coin 2026 $2 C mintmark unc | AI: coin base  (1) 2026 $2 Last Post coloured C mintmark unc | price not confirmed | https://townhallcoins.com/products/2026-2-the-last-post-c-mintmark-coloured-uncirculated-coin
     id: shop:townhallcoins.com:67837005922356 · key: nb4059 · Claude: verified 2026-11-30
+- 11% under | $41.99 vs usual $47.12, 3 sales, low | 2006 Uncirculated RAM Mint Year Coin Set: 40 years of Decimal Currency | ebay | read as: mint_set 2006 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366883327317
+    id: ebay:366883327317 · key: 28ddtt
 - 10% under | $22.5 vs usual $24.95, 4 sales, medium | 2c 2017 Stuart Devlin - Revisiting A Vision UNC | shop:Wynyard Coin Centre | read as: coin 2017 2c unc | AI: coin base  (1) 2017 2c Stuart Devlin Revisiting a Vision unc | price not confirmed | https://wynyardcoins.com.au/products/2c-2017-stuart-devlin-unc
     id: shop:wynyardcoins.com.au:36538870464680 · key: cfvhx9 · Claude: verified 2026-11-30
     description read: This never before struck Australian 2017 bronze 21mm two cent "Kangaroo and Joey" is based on Mr Stuart Devlin's original 1966 design concept and this unique type has been issued by the Royal Australian Mint.. Available only in uncirculated quality in original Royal Australian Mint packaging..
-- 9% under | $15 vs usual $16.45, 6 sales, medium | 1984 $1 Proof Coin -First Dollar Coin | shop:The Purple Penny | read as: coin 1984 $1 proof | AI: coin base  (1) 1984 $1 proof single in case | price not confirmed | https://www.thepurplepenny.com/product/1984-one-dollar-proof-coin/
+- 9% under | $15 vs usual $16.45, 8 sales, high | 1984 $1 Proof Coin -First Dollar Coin | shop:The Purple Penny | read as: coin 1984 $1 proof | AI: coin base  (1) 1984 $1 proof single in case | price not confirmed | https://www.thepurplepenny.com/product/1984-one-dollar-proof-coin/
     id: shop:thepurplepenny.com:6184 · key: f6mz1y · Claude: verified 2026-12-13
     description read: Issued for the release of the dollar coin in 1984 are these single proof dollars in an attractive case. Category: $1 Coins, Proof Singles and Sets.
 - 7% under | $60 vs usual $64.3, 8 sales, high | 2022 $2 Australian Honey Bee Coloured C Mintmark Uncirculated Coin in RAM Card | shop:Coin City | read as: coin 2022 $2 C mintmark unc | AI: coin base  (1) 2022 $2 Honey Bee coloured C mintmark unc | page/description: {"metal":null,"metal_by":"label","denom":"$2","finish":"unc"} | price not confirmed | https://coincity.com.au/products/2022-2-australian-honey-bee-coloured-c-mintmark-uncirculated-coin-in-ram-card
@@ -162,6 +177,12 @@ shops: 3/3 worked, 16 kept
 ## Needs checking: 0 listings held back as too cheap to be real
 
 ## 250 most recent listings (newest first)
+- no sales yet | $120 | 2020 - Perth Mint - Krusty the Clown 1oz Silver $1 Coin [In capsule, No Packaging] | shop:Online Coins & Collectables | read as: coin 2020 $1 1oz silver unc | AI: not read | page/description: {"metal":"silver","metal_by":"label","weight_oz":1,"year":2020,"denom":"$1","finish":"unc"} | price not confirmed | https://www.onlinecoinsandcollectables.com.au/products/2020-perth-mint-krusty-the-clown-1oz-silver-1-coin-in-capsule-no-packaging
+    id: shop:onlinecoinsandcollectables.com.au:52399051211008 · key: rkkm0d
+    description read: Please Note: These are secondhand collectables and may have very minor cosmetic damages to the packaging, including but not limited to: Scratches, tears, scuffing, toning, bends and folds. Tuvalu legal tender . Below the depiction of Krusty is the 'KRUSTY THE CLOWN' and the Perth Mint's P Mintmark above his right shoulder. The obverse of the coin features the Ian Rank-Broadley effigy of Her Majesty Queen Elizabeth II, the year-date 2020, the weight and fineness, and monetary denomination.. Denomination: $1 (TVD). Diameter: 40.90mm. Metal Content: 99.99% Silver . Finish: Uncirculated. Category: 1oz Silver Coins.
+- no sales yet | $75 | 2007 - Royal Australian Mint - 75th Anniversary of the Sydney Harbour Bridge $1 Fine Silver Proof Coin [Loose Case] | shop:Online Coins & Collectables | read as: coin 2007 $1 silver proof | AI: not read | page/description: {"metal":"silver","metal_by":"label","denom":"$1","finish":"proof"} | price not confirmed | https://www.onlinecoinsandcollectables.com.au/products/2007-royal-australian-mint-75th-anniversary-of-the-sydney-harbour-bridge-1-fine-silver-proof-coin-loose-case
+    id: shop:onlinecoinsandcollectables.com.au:52400892117248 · key: 7qndke
+    description read: Please Note: These are secondhand collectables and may have very minor cosmetic damages to the packaging, including but not limited to: Scratches, tears, scuffing, toning, bends and folds. This fine silver proof coin was struck to mark the 75th anniversary of the opening of the bridge on the 19th March 1932. Denomination: $1. Diameter: 25.00mm. Metal Content: 99.99% Silver. Finish: Proof . Category: Silver Coins.
 - no sales yet | $187831.86 | 1kg Gold Bullion Perth Mint | Ainslie Bullion | shop:Ainslie Bullion | read as: bar 32.1507oz gold | AI: bar gold 32.1507 (1) Bar, not a bullion coin: 1kg Gold Bullion Perth Mint | Ainslie Bullion | price not confirmed | https://ainsliebullion.com.au/Buy/View/Product/Name/1kg-Gold-Bullion-Perth-Mint/ID/27
     id: shop:ainsliebullion.com.au:1d50518dd802dcd9 · key: 3tushn · Claude: corrected 2026-11-08
     description read: 1kg Gold Bullion Perth Mint. The Perth Mint 1kg gold bar is the 2nd largest retail gold bar made by Perth Mint. A cast bar rather than their usual min 1kg Gold Bullion Perth Mint. The Perth Mint 1kg gold bar is the 2nd largest retail gold bar made by Perth Mint. A cast bar rather than their usual min 1kg Gold Bullion Perth Mint. The Perth Mint 1kg gold bar is the 2nd largest retail gold bar made by Perth Mint.
@@ -201,61 +222,47 @@ shops: 3/3 worked, 16 kept
 - no sales yet | $188233.19 | 1kg 'Australian Origin' Gold Bullion Perth Mint | Ainslie Bullion | shop:Ainslie Bullion | read as: bar 32.1507oz gold | AI: bar gold 32.1507 (1) Bar, not a bullion coin: 1kg 'Australian Origin' Gold Bullion Perth Mint | Ainslie Bu | price not confirmed | https://ainsliebullion.com.au/Buy/View/Product/Name/1kg-Australian-Origin-Gold-Bullion-Perth-Mint/ID/449
     id: shop:ainsliebullion.com.au:a948929104fa8e17 · key: 12wxt89 · Claude: corrected 2026-11-08
     description read: Inscribed with the words ‘AUSTRALIAN ORIGIN GOLD’, the bar is made from gold solely sourced from primary Australian mines before it is refined to 99.9 Inscribed with the words ‘AUSTRALIAN ORIGIN GOLD’, the bar is made from gold solely sourced from primary Australian mines before it is refined to 99.
-- no sales yet | $1 | 2000 Uncirculated $1 Coin: "The Olymphilex Exhibition" "C" Mintmark. | ebay | read as: coin 2000 $1 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147723935400
-    id: ebay:147723935400 · key: 1g2qpav
-- no sales yet | $1 | 2000 Uncirculated $1 Coin: "The Olymphilex Exhibition" "S" Mintmark. | ebay | read as: coin 2000 $1 S mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147723935413
-    id: ebay:147723935413 · key: zzf5jb
-- no sales yet | $1 | 1999 Uncirculated $1 Coin: "The Last ANZAC" "A" Mintmark. | ebay | read as: coin 1999 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147727335237
-    id: ebay:147727335237 · key: io3tne
-- no sales yet | $5.02 | 2019 - 1 Dollar - MOR JC 'S' Mintmark - EF/XF - 1.5M Mintage - P124 | ebay | read as: coin 2019 $1 S mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/187381751191
-    id: ebay:187381751191 · key: 1lcvro9
-- no sales yet | $6.99 | 2006 Australia Melbourne Commonwealth Games $1 Coin Melbourne M Mintmark Folder | ebay | read as: set 2006 $1 M mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267807745369
-    id: ebay:267807745369 · key: 8kbm6w
-- no sales yet | $5 | 1995 $1 Uncirculated Coin "Waltzing Matilda - Banjo Patterson" C" Mintmark. | ebay | read as: coin 1995 $1 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366820751014
-    id: ebay:366820751014 · key: 1p1fskt
-- no sales yet | $1 | 2008 $1 Uncirculated Coin "100 Years of Australia's Coat of Arms" "C" Mintmark | ebay | read as: coin 2008 $1 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366869672775
-    id: ebay:366869672775 · key: ttvyl9
-- no sales yet | $5.7 | 2 cent (2c) 1966 coin australia | ebay | read as: coin 1966 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127932125635
+- no sales yet | $7.55 | 2 cent (2c) 1966 coin australia | ebay | read as: coin 1966 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127932125635
     id: ebay:127932125635 · key: 11xnczg
-- no sales yet | $84.44 | Australia 1966 First decimal Coin blue card Set with 80pct silver 50cent | ebay | read as: set 1966 50c silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147598031296
+- no sales yet | $92.7 | Australia 1966 First decimal Coin blue card Set with 80pct silver 50cent | ebay | read as: set 1966 50c silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147598031296
     id: ebay:147598031296 · key: tnzy0m
 - no sales yet | $425 | Royal Australian Mint 1966 Australian Decimal Coin Set Hard blue case | ebay | read as: set 1966 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168706392941
     id: ebay:168706392941 · key: 1l3wt4f
-- no sales yet | $424.7 | Royal Australian Mint 1966 Australian Decimal Coin Set 50c-2c in Case | ebay | read as: set 1966 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/188695517335
+- no sales yet | $432.96 | Royal Australian Mint 1966 Australian Decimal Coin Set 50c-2c in Case | ebay | read as: set 1966 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/188695517335
     id: ebay:188695517335 · key: 2plos1
-- no sales yet | $79.95 | 1966 2c 2 Cent Coin in 2x2 Holder - Proof | ebay | read as: coin 1966 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198534749771
+- no sales yet | $80.45 | 1966 2c 2 Cent Coin in 2x2 Holder - Proof | ebay | read as: coin 1966 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198534749771
     id: ebay:198534749771 · key: auh2dt
-- no sales yet | $14.99 | Australia Decimal Coins Mixed Lot Assorted Bulk 2c (1x 1966) | ebay | read as: coin 1966 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206629692448
+- no sales yet | $23.25 | Australia Decimal Coins Mixed Lot Assorted Bulk 2c (1x 1966) | ebay | read as: coin 1966 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206629692448
     id: ebay:206629692448 · key: 1f9qqeq
-- no sales yet | $9.95 | 1966 Perth 2c.Upset to 11 o'clock.Av. Circ.2 cent coin(Lot4E126p) | ebay | read as: coin 1966 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227455739031
+- no sales yet | $11.95 | 1966 Perth 2c.Upset to 11 o'clock.Av. Circ.2 cent coin(Lot4E126p) | ebay | read as: coin 1966 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227455739031
     id: ebay:227455739031 · key: s2atdy
 - no sales yet | $59.95 | 10 x 1966 Perth Mint.2c.Uncirculated.From a Roll.2 cent coin(LotE1125p) | ebay | read as: roll 1966 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227461145290
     id: ebay:227461145290 · key: x9o73m
 - no sales yet | $195 | 1966 Perth 2c.Error/Variety.Rev.Concentric Lathe Lines.UNC.2 cent(LotE1021p) | ebay | read as: coin 1966 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227626960431
     id: ebay:227626960431 · key: 1aj5bcb
-- no sales yet | $80.2 | 1966 Australia Decimal 2c Proof Bronze PCGS PR64RB Coin Cert 45904205 | ebay | read as: coin 1966 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227653474193
+- no sales yet | $88.46 | 1966 Australia Decimal 2c Proof Bronze PCGS PR64RB Coin Cert 45904205 | ebay | read as: coin 1966 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227653474193
     id: ebay:227653474193 · key: onstc4
-- no sales yet | $64.3 | Rare1966 Australian2 Cent (2c) Decimal Coin Lot x 5 Pieces Set | ebay | read as: set 1966 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237162022604
+- no sales yet | $72.56 | Rare1966 Australian2 Cent (2c) Decimal Coin Lot x 5 Pieces Set | ebay | read as: set 1966 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237162022604
     id: ebay:237162022604 · key: h4xa0a
-- no sales yet | $488.3 | Commonwealth of Australia 1966 RAM Canberra Boxed Decimal Coin Set 50c-2c | ebay | read as: set 1966 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257662331555
+- no sales yet | $496.56 | Commonwealth of Australia 1966 RAM Canberra Boxed Decimal Coin Set 50c-2c | ebay | read as: set 1966 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257662331555
     id: ebay:257662331555 · key: 14dicou
 - no sales yet | $49.95 | 1966 2c Perth.Clipped Planchet Error.Av.Circ.2 cent(LotE920p) | ebay | read as: coin 1966 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267743489384
     id: ebay:267743489384 · key: pq78lp
-- no sales yet | $9.95 | 1966 Perth 2c.Upset to 11 o'clock.Av. Circ.2 cent coin(Lot2E126p) | ebay | read as: coin 1966 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267743569784
+- no sales yet | $11.95 | 1966 Perth 2c.Upset to 11 o'clock.Av. Circ.2 cent coin(Lot2E126p) | ebay | read as: coin 1966 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267743569784
     id: ebay:267743569784 · key: a1mf7k
 - no sales yet | $39.95 | 1966 Perth 2c.No SD.aUnc.2 cent coin(LotE126p) | ebay | read as: coin 1966 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267746955099
     id: ebay:267746955099 · key: 3gakqb
-- no sales yet | $150 | Australian 2c Coin No SD, 1981 VERY RARE | ebay | read as: coin 1981 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298555117271
+- no sales yet | $158.26 | Australian 2c Coin No SD, 1981 VERY RARE | ebay | read as: coin 1981 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298555117271
     id: ebay:298555117271 · key: 1fpxv5i
-- no sales yet | $361.1 | 10 x 1966 Australia Round 50 Cent 50c Coins Coin (80% Silver) Circulated (2C) | ebay | read as: coin 1966 50c silver circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307267353377
+- no sales yet | $36.94 | 10 x 1966 Australia Round 50 Cent 50c Coins Coin (80% Silver) Circulated (2C) | ebay | read as: coin 1966 50c silver circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307267353377
     id: ebay:307267353377 · key: 89jqex
 - no sales yet | $8 | Australian 2c Coin 1966 - Rare Error Missing SD - FREE POSTAGE (ref# A84) | ebay | read as: coin 1966 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307272387432
     id: ebay:307272387432 · key: 16uvumh
-- no sales yet | $55 | Australia 2c Coins - 1966 - Bulk lot of 40 coins - Ref# A87 | ebay | read as: coin 1966 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307272635709
+- no sales yet | $1.62 | Australia 2c Coins - 1966 - Bulk lot of 40 coins - Ref# A87 | ebay | read as: coin 1966 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307272635709
     id: ebay:307272635709 · key: 11b4cfx
-- no sales yet | $286.9 | PCGS PR69DCAM 1966 Australia 2c Two Cents Decimal Proof Bronze RB | ebay | read as: coin 1966 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336778979503
+- no sales yet | $295.16 | PCGS PR69DCAM 1966 Australia 2c Two Cents Decimal Proof Bronze RB | ebay | read as: coin 1966 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336778979503
     id: ebay:336778979503 · key: ojrihl
-- no sales yet | $318.7 | PCGS PR69DCAM 1966 Australia 2c Two Cents Decimal Proof Bronze RB | ebay | read as: coin 1966 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336778999577
+- no sales yet | $326.96 | PCGS PR69DCAM 1966 Australia 2c Two Cents Decimal Proof Bronze RB | ebay | read as: coin 1966 2c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336778999577
     id: ebay:336778999577 · key: ojrihl
 - no sales yet | $10.99 | 1966 & 1969 Australian 2 Cent Coins - First Year & Low Mintage Key Date 2c | ebay | read as: coin 1969 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366880112282
     id: ebay:366880112282 · key: 1nh05bv
@@ -263,7 +270,7 @@ shops: 3/3 worked, 16 kept
     id: ebay:406855093360 · key: te53hn
 - no sales yet | $10.95 | 1966 2C COIN LIGHTLY TONED IN 2X2 HOLDER UNC EX MINT SET | ebay | read as: mint_set 1966 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/406855097989
     id: ebay:406855097989 · key: 2rmru8
-- no sales yet | $200 | 1966 Australian 2 Cent Original RAM $1 Mint Roll 50 Coins First Decimal Year | ebay | read as: roll 1966 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800758587964
+- no sales yet | $208.26 | 1966 Australian 2 Cent Original RAM $1 Mint Roll 50 Coins First Decimal Year | ebay | read as: roll 1966 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800758587964
     id: ebay:800758587964 · key: 6964bp
 - no sales yet | $12.18 | 1966 Decimal Australian 2c Coin | ebay | read as: coin 1966 2c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/820188284604
     id: ebay:820188284604 · key: r429ds
@@ -271,21 +278,21 @@ shops: 3/3 worked, 16 kept
     id: ebay:880196669607 · key: 4f4opf
 - no sales yet | $6.5 | 1966 Two Cent Coin - 2c Frilled Neck Lizard Design – UNC – UC6602-12 | ebay | read as: coin 1966 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/880196671313
     id: ebay:880196671313 · key: 185hh6d
-- no sales yet | $29 | 1966 2c. Canberra, Melbourne & Perth Mint Examples. Scarce Set - UNC. (3 coins) | ebay | read as: set 1966 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/175053596994
+- no sales yet | $32.5 | 1966 2c. Canberra, Melbourne & Perth Mint Examples. Scarce Set - UNC. (3 coins) | ebay | read as: set 1966 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/175053596994
     id: ebay:175053596994 · key: 1omir2h
 - no sales yet | $49.95 | 1966 2c Melb.Clipped Planchet Error.Av.Circ 2 cent(LotE920p) | ebay | read as: coin 1966 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227464294738
     id: ebay:227464294738 · key: 1xrh7c
-- no sales yet | $9.95 | 1966 Melbourne 2c.Upset to 11 o'clock.Av. Circ.2 cent coin(Lot1E126p) | ebay | read as: coin 1966 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267743569778
+- no sales yet | $11.95 | 1966 Melbourne 2c.Upset to 11 o'clock.Av. Circ.2 cent coin(Lot1E126p) | ebay | read as: coin 1966 2c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267743569778
     id: ebay:267743569778 · key: aqdleh
-- no sales yet | $25 | 1966 2c Canberra Melbourne Perth = 3 mint marks + 16 mixed 1966-83 2 cent coins | ebay | read as: coin 1966 2c S mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800910251304
+- no sales yet | $37 | 1966 2c Canberra Melbourne Perth = 3 mint marks + 16 mixed 1966-83 2 cent coins | ebay | read as: coin 1966 2c S mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800910251304
     id: ebay:800910251304 · key: 10kyixj
 - no sales yet | $22 | 2016 AUNC $1 C MINTMARK – AUSTRALIA’S FIRST MINTS 164025 | ebay | read as: coin 2016 $1 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147392767362
     id: ebay:147392767362 · key: w8uwl0
-- no sales yet | $89.95 | 2016 1c 1 Cent Coin Ex In come the Dollars in come the cents set - Choice Unc | ebay | read as: set 2016 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198553882563
+- no sales yet | $90.45 | 2016 1c 1 Cent Coin Ex In come the Dollars in come the cents set - Choice Unc | ebay | read as: set 2016 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198553882563
     id: ebay:198553882563 · key: 13dp3cx
-- no sales yet | $89.99 | 2016 Australian 1c Coin In come the Dollars in come the cents set 10000 minted | ebay | read as: set 2016 1c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237174419257
+- no sales yet | $98.25 | 2016 Australian 1c Coin In come the Dollars in come the cents set 10000 minted | ebay | read as: set 2016 1c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237174419257
     id: ebay:237174419257 · key: 1u7smi7
-- no sales yet | $48.35 | 2016 $1 & 2017 1c Victoria Cross ANZAC Coin Cards x4 RAM | ebay | read as: coin 2017 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307240250954
+- no sales yet | $14.15 | 2016 $1 & 2017 1c Victoria Cross ANZAC Coin Cards x4 RAM | ebay | read as: coin 2017 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307240250954
     id: ebay:307240250954 · key: 1gz98ot
 - no sales yet | $6.85 | 2015 Australia 20c Decimal Coin - War Correspondents (WW1C1) | ebay | read as: coin 2015 20c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267857831682
     id: ebay:267857831682 · key: 4u25cc
@@ -675,19 +682,44 @@ shops: 3/3 worked, 16 kept
     id: ebay:801033968184 · key: 2plrka
 - no sales yet | $665 | 2002 Australia Lunar Year of the Horse 2oz 999 Silver Proof Coin Perth Mint | ebay | read as: bullion 2002 2oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801036440292
     id: ebay:801036440292 · key: 128l0jy
+- no sales yet | $665 | 2001 Australia Lunar Year of the Snake 2oz 999 Silver Proof Coin Perth Mint | ebay | read as: bullion 2001 2oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801036450471
+    id: ebay:801036450471 · key: 14kufm6
+- no sales yet | $815 | 2000 Australia Lunar Year of the Dragon 2oz 999 Silver Proof Coin Perth Mint | ebay | read as: bullion 2000 2oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801036461699
+    id: ebay:801036461699 · key: o5329q
+- no sales yet | $337.51 | The Perth Mint 2026 Great Southern Land 1oz .9999 Silver Proof Matrix Opal | ebay | read as: bullion 2026 1oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801037325602
+    id: ebay:801037325602 · key: 1oe82et
+- no sales yet | $304 | 2027 Lunar Goat 1oz .9999 Silver Proof Coin - Perth Mint Australia | ebay | read as: bullion 2027 1oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/820478039696
+    id: ebay:820478039696 · key: 87nwzn
+- no sales yet | $519.1 | The Perth Mint 2026 Christmas 2oz Silver Proof Coin 0.9999 Australia Unopened | ebay | read as: bullion 2026 2oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840218215076
+    id: ebay:840218215076 · key: g10xyk
 
-## Last 3 days by source (148 steps)
-- 34 shops: every step worked, 11227 kept
+## Last 3 days by source (163 steps)
+- 34 shops: every step worked, 11744 kept
 - claude: 0/7 worked, 0 kept
     5× removed by Claude's check: Tuvalu issue, not Australian
     1× removed by Claude's check: book (coin pocket guide), not a coin
     1× removed by Claude's check: Cameroon issue, not Australian
-- ebay_sold_sweep: 34/38 worked, 2319 kept
-    3× eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+- ebay_sold_sweep: 39/45 worked, 3163 kept
+    5× eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
     1× page took too long to load
-- ebay_active: 51/51 worked, 2141 kept
+- ebay_active: 54/54 worked, 2149 kept
 
 ## Log, newest first (last 150 steps)
+2026-12-16T10:45:15Z | ebay_sold_sweep | Mint & proof sets “australian” · page 4 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+2026-12-16T10:44:28Z | ebay_sold_sweep | Mint & proof sets “australian” · page 3 | 181 | 203 on the page, 96 new, 27 matched a catalogue coin
+2026-12-16T10:39:57Z | ebay_active | 1966 2c Melbourne | 4
+2026-12-16T10:39:35Z | shop | Online Coins & Collectables | 368
+2026-12-16T10:39:30Z | shop | Sydney Coins & Jewellery | 118
+2026-12-16T10:39:19Z | shop | Heritage Numismatics | 25
+2026-12-16T10:38:48Z | ebay_active | 1978 1c specimen | 0
+2026-12-16T10:38:40Z | ebay_active | 2016 1c | 4
+2026-12-16T10:38:25Z | ebay_sold_sweep | Mint & proof sets “australian” · page 3 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+2026-12-16T10:37:38Z | ebay_sold_sweep | Mint & proof sets “australian” · page 2 | 187 | 197 on the page, 99 new, 39 matched a catalogue coin
+2026-12-16T10:36:55Z | ebay_sold_sweep | Mint & proof sets “australian” · page 1 | 198 | 205 on the page, 118 new, 30 matched a catalogue coin
+2026-12-16T10:35:57Z | ebay_sold_sweep | Mint & proof sets “australia” · page 5 | 139 | 152 on the page, 0 new, 20 matched a catalogue coin · eBay repeated the last page (end of results)
+2026-12-16T10:34:58Z | shop | Guy Stuff | 6
+2026-12-16T10:34:58Z | shop | Prospect Stamps & Coins | 0
+2026-12-16T10:34:58Z | ebay_sold_sweep | Mint & proof sets “australia” · page 4 | 139 | 152 on the page, 132 new, 20 matched a catalogue coin
 2026-12-16T09:35:29Z | ebay_active | 2015 1c | 5
 2026-12-16T09:35:13Z | ebay_active | 2014 1c | 63
 2026-12-16T09:34:20Z | ebay_sold_sweep | Mint & proof sets “australia” · page 3 | 179 | 210 on the page, 171 new, 25 matched a catalogue coin
@@ -823,16 +855,3 @@ shops: 3/3 worked, 16 kept
 2026-12-15T19:32:41Z | shop | Wynyard Coin Centre | 2034
 2026-12-15T19:32:09Z | ebay_sold_sweep | Australian decimal coins $1–$2 · page 1 | 59 | 60 on the page, 2 new, 14 matched a catalogue coin
 2026-12-15T19:31:09Z | ebay_sold_sweep | Australian decimal coins $0–$1 · page 2 | 59 | 60 on the page, 7 new, 14 matched a catalogue coin · eBay repeated the last page (end of results)
-2026-12-15T19:31:08Z | shop | Coins Australia | 3
-2026-12-15T19:31:08Z | shop | I.S. Wright | 0
-2026-12-15T19:31:08Z | shop | Guy Stuff | 6
-2026-12-15T18:33:34Z | shop | Town Hall Coins | 1800
-2026-12-15T18:33:30Z | shop | Sydney Coins & Jewellery | 118
-2026-12-15T18:33:25Z | shop | Online Coins & Collectables | 367
-2026-12-15T18:32:57Z | ebay_active | 1966 1c Melbourne | 5
-2026-12-15T18:32:42Z | shop | I.S. Wright | 0
-2026-12-15T18:32:42Z | shop | Guy Stuff | 7
-2026-12-15T18:32:42Z | ebay_sold_sweep | Australian decimal coins $0–$1 · page 2 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-2026-12-15T18:31:04Z | shop | Heritage Numismatics | 25
-2026-12-15T18:30:35Z | shop | Edlins | 0
-2026-12-15T18:30:35Z | ebay_sold_sweep | Australian decimal coins $0–$1 · page 1 | 59 | 60 on the page, 59 new, 15 matched a catalogue coin
