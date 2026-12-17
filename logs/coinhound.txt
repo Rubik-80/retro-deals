@@ -1,14 +1,13 @@
 # Coin Hound 2.73 refresh report
-Written 2026-12-17T19:18:52Z (18 Dec, 6:18 am Sydney) · refresh slice started 2026-12-17T19:09:34Z, took 559 s
-Totals: {"ebay_sold_sweep":1003,"shops":152,"ebay_active":165,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":0,"claude_removed":0,"alerts":7,"sold_prices":"453 coins, 951 sales"}
-Time taken (seconds): searching 522 · pricing 3 · reading pages 2 · checks and alerts 16
-Stored: 12166 live · 12171 sold
+Written 2026-12-17T20:57:51Z (18 Dec, 7:57 am Sydney) · refresh fast backfill started 2026-12-17T20:57:16Z, took 35 s
+Totals: {"ebay_sold_sweep":232,"pages":1,"found":232,"fresh":1,"matched":8,"error":null,"finishedPass":null,"stopped":"conditions"}
+Stored: 12165 live · 12176 sold
 Sources on: ebay_sold, ebay_active, ebay_auctions, facebook, cashconverters, shops, auction_houses, lloyds
 eBay: not paused
 Database: started 2026-12-17T12:03:00.388Z · settings put back from the phone's other storage on 2026-12-17T12:03:00.385Z · 10906 sold prices put back from the backup on 2026-12-17T13:10:08.393Z · backups: sold prices 11938 on 2026-12-17T01:19:15.281Z, settings 2026-12-17T13:10:35.605Z · storage kept when the phone is low on space: no (Android may still clear it)
 eBay developer keys: none (reading eBay's pages)
 Quick checks: every 30 min · last none yet
-Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 15 of 19 searches done, 4 left · 42 pages read · 4,690 sales found, 262 new, 518 matched a catalogue coin
+Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 15 of 19 searches done, 4 left · 46 pages read · 5,627 sales found, 278 new, 535 matched a catalogue coin · last error 2026-12-17T20:06:02Z: Coins, notes & bullion “australian banknote” · page 8: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
 Searching every coin you need: 25 of 1969 done (started 2026-12-17T12:14:14.668Z)
 Linked collection: 2106 wanted, 703 owned, catalogue 3356
 Sold prices shared with the collection app: 453 coins, 951 matched sales (156 coins with a confident price), last checked 2026-12-17T19:18:49.708Z
@@ -19,8 +18,8 @@ Sold prices backup (logs/coinhound-sold.json read back): 944 sales in it (saved 
 Claude's checks: last applied 2026-12-17T19:18:27Z (file from ?) – 0 applied, 0 removed, 0 corrected, 0 verified · ERROR UnknownHostException: Unable to resolve host "api.github.com": No address associated with hostname
 
 ## Sold sweep
-Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 15 of 19 searches done, 4 left · 42 pages read · 4,690 sales found, 262 new, 518 matched a catalogue coin
-Fast backfill (charging and on Wi-Fi, app open): not running · last 2026-12-17T12:17:51Z · stopped: conditions · 4 pages this session
+Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 15 of 19 searches done, 4 left · 46 pages read · 5,627 sales found, 278 new, 535 matched a catalogue coin · last error 2026-12-17T20:06:02Z: Coins, notes & bullion “australian banknote” · page 8: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+Fast backfill (charging and on Wi-Fi, app open): RUNNING · last 2026-12-17T20:57:27Z · on Wi-Fi · 1 pages this session
 Sales matched to catalogue coins (all sold prices, last 365 days): 453 of 2809 catalogue coins have matched sales (951 sales); 104 have 3 or more, 156 a confident price
 - Australian decimal coins $0–$1: ? results · 2 pages · 132 sales, 65 new, 18 matched (14%) · eBay repeated the last page (end of results) · newest sale 2026-12-17
 - Australian decimal coins $1–$2: ? results · 2 pages · 132 sales, 6 new, 16 matched (12%) · eBay repeated the last page (end of results) · newest sale 2026-12-17
@@ -37,20 +36,14 @@ Sales matched to catalogue coins (all sold prices, last 365 days): 453 of 2809 c
 - Australian decimal coins $250+: ? results · 2 pages · 126 sales, 2 new, 19 matched (15%) · eBay repeated the last page (end of results) · newest sale 2026-12-17
 - Mint & proof sets “australia”: 896 results · 5 pages · 940 sales, 17 new, 136 matched (14%) · eBay repeated the last page (end of results) · newest sale 2026-12-18
 - Mint & proof sets “australian”: ? results · 7 pages · 1165 sales, 18 new, 165 matched (14%) · eBay repeated the last page (end of results) · newest sale 2026-12-18
-- Coins, notes & bullion “australian banknote”: ? results · 4 pages · 923 sales, 103 new, 1 matched (0%) · next page 5 · newest sale 2026-12-17
+- Coins, notes & bullion “australian banknote”: ? results · 8 pages · 1860 sales, 119 new, 18 matched (1%) · next page 9 · newest sale 2026-12-17
 - Coins, notes & bullion “australia note polymer”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
 - Coins, notes & bullion “perth mint”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
 - Coins, notes & bullion “australian bullion”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
 Categories eBay offered on these pages: Cyber Coins and Banknotes (3424)
 
-## This refresh: 13 steps, 1 with problems
-sold prices backup: 0/1 worked, 0 kept
-ebay_active: 3/3 worked, 165 kept
-shops: 4/4 worked, 152 kept
-ebay_sold_sweep: 5/5 worked, 847 kept
-
-### Problems this refresh
-- sold prices backup | GitHub | UnknownHostException: Unable to resolve host "api.github.com": No address associated with hostname
+## This refresh: 1 steps, 0 with problems
+ebay_sold_sweep: 1/1 worked, 204 kept
 
 ## Shops: 53 on · 29 working · 4 read but nothing found · 0 no online shop · 0 failing · 0 website gone · 20 not read yet
 - Edlins (edlins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages (15 pages) · read 15 pages but found no priced products
@@ -66,7 +59,7 @@ ebay_sold_sweep: 5/5 worked, 847 kept
       page: /?page_id=686 32703ch · h1 “Contact Information” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 menu-item-623×1 menu-item-home×1 · last tried 2026-12-17T12:03:38Z · last worked 2026-12-17T12:03:38Z
 - Cockatoo Coins (cockatoocoins.com.au): not read yet
 - Coins Australia (coinsaustralia.com.au): ok – 1 kept of 10 found, read through its site map, page by page (32 pages) · moved to https://www.coinsaustralia.com.au · last tried 2026-12-17T12:05:08Z · last worked 2026-12-17T12:05:08Z
-- Guy Stuff (guystuff.com.au): ok – 6 kept of 72 found, read through browsing its pages in the hidden browser (4 pages) · read in the hidden browser · last tried 2026-12-17T19:10:59Z · last worked 2026-12-17T19:10:59Z
+- Guy Stuff (guystuff.com.au): ok – 5 kept of 48 found, read through browsing its pages in the hidden browser (3 pages) · read in the hidden browser · last tried 2026-12-17T20:04:41Z · last worked 2026-12-17T20:04:41Z
 - Heritage Numismatics (heritagenumismatics.com.au): ok – 25 kept of 55 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · last tried 2026-12-17T19:14:30Z · last worked 2026-12-17T19:14:30Z
 - I.S. Wright (iswright.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages in the hidden browser (3 pages) · read 3 pages but found no priced products · moved to https://www.iswright.com.au · read in the hidden browser
       page: / 17447ch · h1 “” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0
@@ -81,17 +74,17 @@ ebay_sold_sweep: 5/5 worked, 847 kept
       page: /?s=coin&post_type=product: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-12-17T15:05:39Z · last worked 2026-12-17T15:05:39Z
 - Newcastle Coins (newcastlecoins.com.au): ok – 243 kept of 251 found, read through browsing its pages (37 pages) · last tried 2026-12-17T16:05:37Z · last worked 2026-12-17T16:05:37Z
 - Online Coins & Collectables (onlinecoinsandcollectables.com.au): ok – 369 kept of 4423 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · moved to https://www.onlinecoinsandcollectables.com.au · last tried 2026-12-17T12:05:48Z · last worked 2026-12-17T12:05:48Z
-- Prospect Stamps & Coins (prospectstampsandcoins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages in the hidden browser (3 pages) · read 3 pages but found no priced products · read in the hidden browser
-      page: / 287150ch · h1 “Categories” · $ amounts 44 · price elements 154 · buy buttons 0 · cards read 0 · classes ty-menu__item×138 ty-menu__item-link×138 cm-menu-item-responsive×136 ty-menu__submenu-item-header×128 ty-menu__item-link--vertical×128 ty-price-num×52
+- Prospect Stamps & Coins (prospectstampsandcoins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages in the hidden browser (4 pages) · read 4 pages but found no priced products · read in the hidden browser
+      page: / 286265ch · h1 “Categories” · $ amounts 44 · price elements 154 · buy buttons 0 · cards read 0 · classes ty-menu__item×138 ty-menu__item-link×138 cm-menu-item-responsive×136 ty-menu__submenu-item-header×128 ty-menu__item-link--vertical×128 ty-price-num×52
       page: /top-menu/help/product-limits.html 71993ch · h1 “Product Limits” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
-      page: /top-menu/shop-location.html 71129ch · h1 “Shop Location” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
-      page: /index.php?dispatch=product_features.compare: hidden browser: this refresh's pages are used up – more next refresh
+      page: /top-menu/shop-location.html 71169ch · h1 “Shop Location” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
+      page: /index.php?dispatch=product_features.compare 69120ch · h1 “Compare” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-cs-controller-product_features×27 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8
+      page: /index.php?dispatch=auth.login_form&return_url=index.php%3Fdispatch%3Dproduct_features.compare: hidden browser: this refresh's pages are used up – more next refresh
       page: /coin-accessories-and-catalogues/album-and-binder-pages/renniks-premier-australia-two-dollar-2-coin-album.html: hidden browser: this refresh's pages are used up – more next refresh
       page: /stamp-accessories-and-catalogues/stamp-catalogues/renniks-stamps-of-australia-18th-edition-the-stamp-collector-reference-stamp-catalogue.html: hidden browser: this refresh's pages are used up – more next refresh
       page: /the-perth-mint/2012-products/: hidden browser: this refresh's pages are used up – more next refresh
       page: /coin-accessories-and-catalogues/: hidden browser: this refresh's pages are used up – more next refresh
-      page: /coin-accessories-and-catalogues/australian-coin-size-guide/: hidden browser: this refresh's pages are used up – more next refresh
-      page: /coin-accessories-and-catalogues/album-and-binder-pages/: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-12-17T19:10:52Z · last worked 2026-12-17T19:10:52Z
+      page: /coin-accessories-and-catalogues/australian-coin-size-guide/: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-12-17T20:04:46Z · last worked 2026-12-17T20:04:46Z
 - Sydney Coins & Jewellery (sydneycoins.com.au): ok – 121 kept of 157 found, read through its Shopify product feed · last tried 2026-12-17T19:14:45Z · last worked 2026-12-17T19:14:45Z
 - Town Hall Coins (townhallcoins.com): ok – 1796 kept of 2391 found, read through its Shopify product feed · last tried 2026-12-17T12:05:48Z · last worked 2026-12-17T12:05:48Z
 - Wynyard Coin Centre (wynyardcoins.com.au): ok – 2029 kept of 4650 found, read through its Shopify product feed · 1 stand-in price replaced from the product page, 4 left out until their page is read · last tried 2026-12-17T13:06:03Z · last worked 2026-12-17T13:06:03Z
@@ -759,8 +752,8 @@ ebay_sold_sweep: 5/5 worked, 847 kept
 - no sales yet | $5.85 | (H246-9) 1978 Australia mix set of 6coins 1c to 50c (I) | ebay | read as: set 1978 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128034305900
     id: ebay:128034305900 · key: p54mvf
 
-## Last 3 days by source (122 steps)
-- 33 shops: every step worked, 11376 kept
+## Last 3 days by source (129 steps)
+- 33 shops: every step worked, 11381 kept
 - sold prices backup: 0/2 worked, 0 kept
     2× UnknownHostException: Unable to resolve host "api.github.com": No address associated with hostname
 - report: 0/1 worked, 0 kept
@@ -768,10 +761,18 @@ ebay_sold_sweep: 5/5 worked, 847 kept
 - claude: 0/6 worked, 0 kept
     5× removed by Claude's check: Tuvalu issue, not Australian
     1× removed by Claude's check: book (coin pocket guide), not a coin
+- ebay_sold_sweep: 46/47 worked, 5118 kept
+    1× eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
 - ebay_active: 25/25 worked, 1062 kept
-- ebay_sold_sweep: 42/42 worked, 4284 kept
 
 ## Log, newest first (last 150 steps)
+2026-12-17T20:57:16Z | ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 8 | 204 | 232 on the page, 1 new, 8 matched a catalogue coin
+2026-12-17T20:06:02Z | ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 8 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+2026-12-17T20:05:15Z | ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 7 | 226 | 240 on the page, 4 new, 8 matched a catalogue coin
+2026-12-17T20:04:19Z | ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 6 | 205 | 230 on the page, 6 new, 0 matched a catalogue coin
+2026-12-17T20:03:08Z | shop | Prospect Stamps & Coins | 0
+2026-12-17T20:03:08Z | shop | Guy Stuff | 5
+2026-12-17T20:03:08Z | ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 5 | 199 | 235 on the page, 5 new, 1 matched a catalogue coin
 2026-12-17T19:18:28Z | sold prices backup | GitHub | -1 | UnknownHostException: Unable to resolve host "api.github.com": No address associated with hostname
 2026-12-17T19:14:33Z | ebay_active | 1982 1c | 53
 2026-12-17T19:14:30Z | shop | Sydney Coins & Jewellery | 121
