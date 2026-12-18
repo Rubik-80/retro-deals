@@ -1,26 +1,28 @@
-# Coin Hound 2.73 refresh report
-Written 2026-12-18T11:16:34Z (18 Dec, 10:16 pm Sydney) · refresh slice started 2026-12-18T11:08:32Z, took 483 s
-Totals: {"ebay_sold_sweep":722,"shops":460,"ebay_active":173,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":3,"claude_removed":0,"alerts":7}
-Time taken (seconds): searching 456 · pricing 2 · reading pages 2 · checks and alerts 18
-Stored: 13662 live · 12736 sold
+# Coin Hound 2.74 refresh report
+Written 2026-12-18T13:11:15Z (19 Dec, 12:11 am Sydney) · refresh slice started 2026-12-18T13:03:47Z, took 449 s
+Totals: {"ebay_sold_sweep":202,"shops":634,"ebay_active":0,"facebook":0,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":0,"claude_removed":0,"alerts":0}
+Time taken (seconds): searching 423 · pricing 2 · reading pages 2 · checks and alerts 16
+Last problem: ebay_active (1970 5c): Error: eBay keeps sending its error page (it limits how fast one visitor can search) – pausing eBay for 30 minutes, until 12:36 am
+Stored: 13658 live · 13580 sold
 Sources on: ebay_sold, ebay_active, ebay_auctions, facebook, cashconverters, shops, auction_houses, lloyds
-eBay: not paused
-Database: started 2026-12-17T12:03:00.388Z · settings put back from the phone's other storage on 2026-12-17T12:03:00.385Z · 10906 sold prices put back from the backup on 2026-12-17T13:10:08.393Z · backups: sold prices 12176 on 2026-12-17T22:12:03.810Z, settings 2026-12-17T13:10:35.605Z · storage kept when the phone is low on space: no (Android may still clear it)
+eBay: PAUSED (blocked) until 2026-12-18T13:36:49Z
+Database: started 2026-12-17T12:03:00.388Z · settings put back from the phone's other storage on 2026-12-17T12:03:00.385Z · 10906 sold prices put back from the backup on 2026-12-17T13:10:08.393Z · backups: sold prices 12176 on 2026-12-17T22:12:03.810Z, settings 2026-12-18T12:12:27.312Z · storage kept when the phone is low on space: no (Android may still clear it)
+Your own work: copy outside the database from 2026-12-18T13:11:11.444Z (wants, want_notified, linked_owned) · list from Coin Collection never sent straight over · space: app uses 21 MB, room left for it 10,240 MB (2026-12-18T13:11:11.528Z)
 eBay developer keys: none (reading eBay's pages)
 Quick checks: every 30 min · last none yet
-Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 18 of 19 searches done, 1 left · 104 pages read · 16,829 sales found, 934 new, 598 matched a catalogue coin · last error 2026-12-17T20:06:02Z: Coins, notes & bullion “australian banknote” · page 8: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 18 of 19 searches done, 1 left · 113 pages read · 18,728 sales found, 1,775 new, 626 matched a catalogue coin · last error 2026-12-18T13:04:44Z: Coins, notes & bullion “australian bullion” · page 10: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
 Searching every coin you need: 68 of 1943 done (started 2026-12-17T12:14:14.668Z)
-Linked collection: 2080 wanted, 729 owned, catalogue 3356
+Linked collection: 2080 wanted, 729 owned, catalogue 3356 · from the online list (made 2026-12-18T08:05)
 Sold prices shared with the collection app: 453 coins, 957 matched sales (156 coins with a confident price), last checked 2026-12-18T09:34:03.233Z
 eBay sales from the collection app: 1041 sales in its file (saved 2026-11-23T06:01:05.000Z), 1022 added
 Stored from: live listings first found from 2026-12-17 · sold records first found from 2026-12-17, sold dates from 2022-03-14 · 6 sales restored from the shared file
 Updates run: cleanup_noncoin_v13: {"at":"2026-12-17T12:03:00Z","removed":0} · bag_mint_letter_v1: {"at":"2026-12-17T12:03:00Z","listings":0} · no_demo_v1: {"at":"2026-12-17T12:03:00Z"} · shops_v2: {"at":"2026-12-17T12:03:00Z"} · scheduled_once: true
-Sold prices backup (logs/coinhound-sold.json read back): 957 sales in it (saved 2026-12-18T09:33:59.776Z), 6 added, checked 2026-12-18T11:16:21.504Z
-Claude's checks: last applied 2026-12-18T11:16:18Z (file from 2026-12-17T19:39:03Z) – 3 applied, 0 removed, 1 corrected, 2 verified
+Sold prices backup (logs/coinhound-sold.json read back): 957 sales in it (saved 2026-12-18T09:33:59.776Z), 6 added, checked 2026-12-18T13:11:01.751Z
+Claude's checks: last applied 2026-12-18T13:11:00Z (file from 2026-12-17T19:39:03Z) – 0 applied, 0 removed, 0 corrected, 0 verified
 
 ## Sold sweep
-Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 18 of 19 searches done, 1 left · 104 pages read · 16,829 sales found, 934 new, 598 matched a catalogue coin · last error 2026-12-17T20:06:02Z: Coins, notes & bullion “australian banknote” · page 8: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-Fast backfill (charging and on Wi-Fi, app open): not running · last 2026-12-18T10:54:19Z · stopped: conditions · 2 pages this session
+Sold sweep (eBay sold listings, 240 a page): BACKFILL RUNNING; pass 1: 18 of 19 searches done, 1 left · 113 pages read · 18,728 sales found, 1,775 new, 626 matched a catalogue coin · last error 2026-12-18T13:04:44Z: Coins, notes & bullion “australian bullion” · page 10: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+Fast backfill (charging and on Wi-Fi, app open): not running · last 2026-12-18T12:08:12Z · stopped: backing off · 10 pages this session
 Sales matched to catalogue coins (all sold prices, last 365 days): 453 of 2809 catalogue coins have matched sales (957 sales); 106 have 3 or more, 156 a confident price
 - Australian decimal coins $0–$1: ? results · 2 pages · 132 sales, 65 new, 18 matched (14%) · eBay repeated the last page (end of results) · newest sale 2026-12-17
 - Australian decimal coins $1–$2: ? results · 2 pages · 132 sales, 6 new, 16 matched (12%) · eBay repeated the last page (end of results) · newest sale 2026-12-17
@@ -40,13 +42,19 @@ Sales matched to catalogue coins (all sold prices, last 365 days): 453 of 2809 c
 - Coins, notes & bullion “australian banknote”: ? results · 42 pages · 8451 sales, 200 new, 48 matched (1%) · eBay repeated the last page (end of results) · newest sale 2026-12-18
 - Coins, notes & bullion “australia note polymer”: 890 results · 5 pages · 949 sales, 10 new, 0 matched (0%) · every page read · newest sale 2026-12-18
 - Coins, notes & bullion “perth mint”: ? results · 19 pages · 3662 sales, 565 new, 33 matched (1%) · eBay repeated the last page (end of results) · newest sale 2026-12-18
-- Coins, notes & bullion “australian bullion”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1
+- Coins, notes & bullion “australian bullion”: ? results · 9 pages · 1899 sales, 841 new, 28 matched (1%) · next page 10 · newest sale 2026-12-18
 Categories eBay offered on these pages: Cyber Coins and Banknotes (3424)
 
-## This refresh: 12 steps, 0 with problems
-ebay_active: 4/4 worked, 173 kept
-shops: 3/3 worked, 460 kept
-ebay_sold_sweep: 5/5 worked, 660 kept
+## This refresh: 13 steps, 3 with problems
+shops: 4/4 worked, 634 kept
+facebook: 5/5 worked, 0 kept
+ebay_active: 0/2 worked, 0 kept
+ebay_sold_sweep: 1/2 worked, 176 kept
+
+### Problems this refresh
+- ebay_active | 1970 5c | Error: eBay keeps sending its error page (it limits how fast one visitor can search) – pausing eBay for 30 minutes, until 12:36 am
+- ebay_active | 1969 5c | Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+- ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 10 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
 
 ## Shops: 53 on · 31 working · 4 read but nothing found · 0 no online shop · 0 failing · 0 website gone · 18 not read yet
 - Edlins (edlins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages (15 pages) · read 15 pages but found no priced products
@@ -62,7 +70,7 @@ ebay_sold_sweep: 5/5 worked, 660 kept
       page: /?page_id=686 32703ch · h1 “Contact Information” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 menu-item-623×1 menu-item-home×1 · last tried 2026-12-17T12:03:38Z · last worked 2026-12-17T12:03:38Z
 - Cockatoo Coins (cockatoocoins.com.au): not read yet
 - Coins Australia (coinsaustralia.com.au): ok – 1 kept of 10 found, read through its site map, page by page (32 pages) · moved to https://www.coinsaustralia.com.au · last tried 2026-12-17T12:05:08Z · last worked 2026-12-17T12:05:08Z
-- Guy Stuff (guystuff.com.au): ok – 0 kept of 72 found, read through browsing its pages in the hidden browser (4 pages) · 72 priced products found, none kept (not Australian coins, or filtered out) · read in the hidden browser · last tried 2026-12-18T11:09:50Z · last worked 2026-12-18T11:09:50Z
+- Guy Stuff (guystuff.com.au): ok – 0 kept of 72 found, read through browsing its pages in the hidden browser (4 pages) · 72 priced products found, none kept (not Australian coins, or filtered out) · read in the hidden browser · last tried 2026-12-18T13:04:55Z · last worked 2026-12-18T13:04:55Z
 - Heritage Numismatics (heritagenumismatics.com.au): ok – 25 kept of 55 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · last tried 2026-12-17T19:14:30Z · last worked 2026-12-17T19:14:30Z
 - I.S. Wright (iswright.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages in the hidden browser (3 pages) · read 3 pages but found no priced products · moved to https://www.iswright.com.au · read in the hidden browser
       page: / 17447ch · h1 “” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0
@@ -79,7 +87,7 @@ ebay_sold_sweep: 5/5 worked, 660 kept
 - Online Coins & Collectables (onlinecoinsandcollectables.com.au): ok – 369 kept of 4434 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · moved to https://www.onlinecoinsandcollectables.com.au · last tried 2026-12-18T09:31:19Z · last worked 2026-12-18T09:31:19Z
 - Prospect Stamps & Coins (prospectstampsandcoins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages in the hidden browser (3 pages) · read 3 pages but found no priced products · read in the hidden browser
       page: / 290686ch · h1 “Categories” · $ amounts 44 · price elements 154 · buy buttons 0 · cards read 0 · classes ty-menu__item×138 ty-menu__item-link×138 cm-menu-item-responsive×136 ty-menu__submenu-item-header×128 ty-menu__item-link--vertical×128 ty-price-num×52
-      page: /top-menu/help/product-limits.html 71992ch · h1 “Product Limits” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
+      page: /top-menu/help/product-limits.html 71993ch · h1 “Product Limits” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
       page: /top-menu/shop-location.html 71129ch · h1 “Shop Location” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
       page: /index.php?dispatch=product_features.compare: hidden browser: this refresh's pages are used up – more next refresh
       page: /coin-accessories-and-catalogues/album-and-binder-pages/renniks-premier-australia-two-dollar-2-coin-album.html: hidden browser: this refresh's pages are used up – more next refresh
@@ -87,7 +95,7 @@ ebay_sold_sweep: 5/5 worked, 660 kept
       page: /the-perth-mint/2012-products/: hidden browser: this refresh's pages are used up – more next refresh
       page: /coin-accessories-and-catalogues/: hidden browser: this refresh's pages are used up – more next refresh
       page: /coin-accessories-and-catalogues/australian-coin-size-guide/: hidden browser: this refresh's pages are used up – more next refresh
-      page: /coin-accessories-and-catalogues/album-and-binder-pages/: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-12-18T11:09:35Z · last worked 2026-12-18T11:09:35Z
+      page: /coin-accessories-and-catalogues/album-and-binder-pages/: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-12-18T13:04:49Z · last worked 2026-12-18T13:04:49Z
 - Sydney Coins & Jewellery (sydneycoins.com.au): ok – 121 kept of 157 found, read through its Shopify product feed · last tried 2026-12-17T19:14:45Z · last worked 2026-12-17T19:14:45Z
 - Town Hall Coins (townhallcoins.com): ok – 1790 kept of 2383 found, read through its Shopify product feed · last tried 2026-12-18T09:40:14Z · last worked 2026-12-18T09:40:14Z
 - Wynyard Coin Centre (wynyardcoins.com.au): ok – 2035 kept of 4690 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 5 left out until their page is read · last tried 2026-12-18T10:08:35Z · last worked 2026-12-18T10:08:35Z
@@ -96,9 +104,9 @@ ebay_sold_sweep: 5/5 worked, 660 kept
 - Peter Strich Stamps & Coins (peterstrich.com.au): not read yet
 - The Coin Collection (coincollect.com.au): not read yet
 - Adelaide Exchange (adelaide-exchange.com.au): not read yet
-- The Purple Penny (thepurplepenny.com): ok – 489 kept of 1198 found, read through its WooCommerce product feed · moved to https://www.thepurplepenny.com · last tried 2026-12-17T13:06:50Z · last worked 2026-12-17T13:06:50Z
+- The Purple Penny (thepurplepenny.com): ok – 489 kept of 1198 found, read through its WooCommerce product feed · moved to https://www.thepurplepenny.com · last tried 2026-12-18T13:08:44Z · last worked 2026-12-18T13:08:44Z
 - Tasmanian Numismatics (tasmaniannumismatics.com.au): ok – 2534 kept of 3003 found, read through its WooCommerce product feed · last tried 2026-12-17T13:08:28Z · last worked 2026-12-17T13:08:28Z
-- The Coin & Stamp Place (thestampplace.com): ok – 145 kept of 265 found, read through its WooCommerce product feed · last tried 2026-12-17T13:06:59Z · last worked 2026-12-17T13:06:59Z
+- The Coin & Stamp Place (thestampplace.com): ok – 145 kept of 265 found, read through its WooCommerce product feed · last tried 2026-12-18T13:09:15Z · last worked 2026-12-18T13:09:15Z
 - Downies (www.downies.com): ok – 1159 kept of 2654 found, read through its Shopify product feed · last tried 2026-12-17T13:08:28Z · last worked 2026-12-17T13:08:28Z
 - Max Stern & Co (maxstern.com.au): ok – 13 kept of 25 found, read through its site map, page by page (26 pages) · moved to https://www.maxstern.com.au · last tried 2026-12-17T14:07:42Z · last worked 2026-12-17T14:07:42Z
 - Melbourne Coins & Collectables (melbournecoinco.com): ok – 102 kept of 953 found, read through its Shopify product feed · last tried 2026-12-17T13:08:28Z · last worked 2026-12-17T13:08:28Z
@@ -468,8 +476,6 @@ ebay_sold_sweep: 5/5 worked, 660 kept
     id: ebay:366054622562 · key: 14r8djt
 - no sales yet | $92.35 | Royal Australian Mint 2023 Wooden Echidna - Baby Set 5c Coin - PCGS PR70DCAM ... | ebay | read as: mint_set 2023 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366637390217
     id: ebay:366637390217 · key: 1q6ltj9
-- no sales yet | $67.4 | 2023 $1 Creatures of the Deep ●Set of 5 "C" Mintmarked ●UNC Scarce●Queens Effigy | ebay | read as: set 2023 $1 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/387384592806
-    id: ebay:387384592806 · key: u3la2b
 - no sales yet | $10.83 | FIVE COIN SET UNC 10c 2024 King Charles III + $1 2023 + QE II 5c 2019 2020 2021 | ebay | read as: set 2019 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/387423733048
     id: ebay:387423733048 · key: 1h48tmt
 - no sales yet | $79.49 | 2023 Australia baby Coin Set $2-5c | ebay | read as: mint_set 2023 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/389584368480
@@ -706,9 +712,11 @@ ebay_sold_sweep: 5/5 worked, 660 kept
     id: ebay:127707686646 · key: 1t6ep4g
 - no sales yet | $52.01 | 1983 Royal Australian Mint Australia Coin Set 5c, 10c, 20c, 50c, 2c Folder | ebay | read as: set 1983 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127981246786
     id: ebay:127981246786 · key: qnxey
+- no sales yet | $4 | 1983 2c Australian UNC Coin EX Mint Roll In 2x2 | ebay | read as: roll 1983 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/135219174663
+    id: ebay:135219174663 · key: 5i5b69
 
-## Last 3 days by source (266 steps)
-- 35 shops: every step worked, 16375 kept
+## Last 3 days by source (299 steps)
+- 35 shops: every step worked, 17009 kept
 - claude: 0/12 worked, 0 kept
     6× removed by Claude's check: die-cast model car, not a coin
     5× removed by Claude's check: Tuvalu issue, not Australian
@@ -717,11 +725,47 @@ ebay_sold_sweep: 5/5 worked, 660 kept
     2× UnknownHostException: Unable to resolve host "api.github.com": No address associated with hostname
 - report: 0/1 worked, 0 kept
     1× refresh report not saved: UnknownHostException: Unable to resolve host "api.github.com": No address associated with hostname
-- ebay_sold_sweep: 104/105 worked, 14760 kept
-    1× eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-- ebay_active: 68/68 worked, 2577 kept
+- ebay_sold_sweep: 113/125 worked, 16379 kept
+    12× eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+- ebay_active: 68/72 worked, 2577 kept
+    2× Error: eBay keeps sending its error page (it limits how fast one visitor can search) – pausing eBay for 30 minutes, until <time>
+    2× Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+- facebook: 5/5 worked, 0 kept
 
 ## Log, newest first (last 150 steps)
+2026-12-18T13:08:44Z | shop | The Coin & Stamp Place | 145
+2026-12-18T13:08:44Z | facebook | baby mint set | 0 | 16 found, none kept (not coins, or no price)
+2026-12-18T13:08:14Z | facebook | baby proof set | 0 | 8 found, none kept (not coins, or no price)
+2026-12-18T13:08:03Z | shop | The Purple Penny | 489
+2026-12-18T13:07:43Z | facebook | ram uncirculated set | 0 | nothing found – page “Facebook”, 3315k characters, 0 listing links, 0 listings in its data, 0 prices in its text – starts “Marketplace Search results Notify Me Create new listing Filters Shepparton, Victoria · Within 500 km Sort by: Date liste” – says “ups Shepparton · 4 km Filters Notify Me No list
+2026-12-18T13:07:15Z | facebook | australian mint set | 0 | 2 found, none kept (not coins, or no price)
+2026-12-18T13:06:51Z | facebook | australian proof set | 0 | 1 found, none kept (not coins, or no price)
+2026-12-18T13:06:14Z | ebay_active | 1970 5c | 0 | Error: eBay keeps sending its error page (it limits how fast one visitor can search) – pausing eBay for 30 minutes, until 12:36 am
+2026-12-18T13:05:02Z | ebay_active | 1969 5c | 0 | Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+2026-12-18T13:04:44Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 10 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+2026-12-18T13:03:51Z | shop | Guy Stuff | 0
+2026-12-18T13:03:51Z | shop | Prospect Stamps & Coins | 0
+2026-12-18T13:03:51Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 9 | 176 | 202 on the page, 70 new, 3 matched a catalogue coin
+2026-12-18T12:11:34Z | ebay_active | 1970 5c | 0 | Error: eBay keeps sending its error page (it limits how fast one visitor can search) – pausing eBay for 30 minutes, until 11:42 pm
+2026-12-18T12:10:15Z | ebay_active | 1969 5c | 0 | Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+2026-12-18T12:07:59Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 9 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+2026-12-18T12:02:29Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 9 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+2026-12-18T12:00:10Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 9 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+2026-12-18T11:59:32Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 8 | 187 | 210 on the page, 117 new, 5 matched a catalogue coin
+2026-12-18T11:41:16Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 8 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+2026-12-18T11:39:01Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 8 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+2026-12-18T11:38:13Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 7 | 176 | 212 on the page, 87 new, 0 matched a catalogue coin
+2026-12-18T11:36:00Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 7 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+2026-12-18T11:35:17Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 6 | 182 | 207 on the page, 99 new, 4 matched a catalogue coin
+2026-12-18T11:32:57Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 6 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+2026-12-18T11:32:19Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 5 | 174 | 210 on the page, 91 new, 3 matched a catalogue coin
+2026-12-18T11:30:09Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 5 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+2026-12-18T11:29:32Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 4 | 181 | 212 on the page, 74 new, 3 matched a catalogue coin
+2026-12-18T11:27:29Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 4 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+2026-12-18T11:26:50Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 3 | 191 | 223 on the page, 105 new, 2 matched a catalogue coin
+2026-12-18T11:24:45Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 3 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+2026-12-18T11:23:58Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 2 | 188 | 216 on the page, 118 new, 2 matched a catalogue coin
+2026-12-18T11:22:43Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 1 | 164 | 207 on the page, 80 new, 6 matched a catalogue coin
 2026-12-18T11:13:34Z | ebay_active | 1966 5c | 55
 2026-12-18T11:13:13Z | ebay_active | 1986 5c | 25
 2026-12-18T11:12:59Z | ebay_active | 1985 5c | 33
@@ -839,36 +883,3 @@ ebay_sold_sweep: 5/5 worked, 660 kept
 2026-12-17T22:05:13Z | ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 15 | 161 | 180 on the page, 2 new, 1 matched a catalogue coin
 2026-12-17T22:04:25Z | ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 14 | 175 | 188 on the page, 1 new, 1 matched a catalogue coin
 2026-12-17T22:03:33Z | shop | Prospect Stamps & Coins | 0
-2026-12-17T22:03:33Z | shop | Guy Stuff | 0
-2026-12-17T22:03:33Z | ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 13 | 171 | 190 on the page, 2 new, 0 matched a catalogue coin
-2026-12-17T21:12:24Z | claude | 2024 Betr Darwin Triple Crown DTC Indigenous Round #17 Will Davison Shell V-Power Racing Team Ford Mustang GT 1:43 Scale | -1 | removed by Claude's check: die-cast model car, not a coin
-2026-12-17T21:12:24Z | claude | 2025 Betr Darwin Triple Crown Indigenous Round #12 Jaxon Evans Brad Jones Racing SCT Logistics Chevrolet Camaro ZL1 1:18 | -1 | removed by Claude's check: die-cast model car, not a coin
-2026-12-17T21:12:24Z | claude | 2024 Betr Darwin Triple Crown DTC Indigenous Round #11 Anton De Pasquale Shell V-Power Racing Team Ford Mustang GT 1:43  | -1 | removed by Claude's check: die-cast model car, not a coin
-2026-12-17T21:12:24Z | claude | 2025 Betr Darwin Triple Crown Indigenous Round #4 Cameron Hill Supaglass Racing Chevrolet Camaro ZL1 1:18 Scale Die-cast | -1 | removed by Claude's check: die-cast model car, not a coin
-2026-12-17T21:12:24Z | claude | Toyota Crown Police Car Tomica #10 Premium 1:65 Scale Model | -1 | removed by Claude's check: die-cast model car, not a coin
-2026-12-17T21:12:24Z | claude | 2025 Betr Darwin Triple Crown Indigenous Round #96 Macauley Jones Brad Jones Racing Pizza Hut Chevrolet Camaro ZL1 1:18  | -1 | removed by Claude's check: die-cast model car, not a coin
-2026-12-17T21:08:18Z | ebay_active | 2013 1c | 3
-2026-12-17T21:08:08Z | ebay_active | 2012 1c | 4
-2026-12-17T21:07:55Z | ebay_active | 2011 1c | 10
-2026-12-17T21:07:42Z | ebay_active | 2010 1c | 3
-2026-12-17T21:07:31Z | ebay_active | 2006 1c | 24
-2026-12-17T21:07:17Z | ebay_active | 1983 1c | 44
-2026-12-17T21:06:26Z | ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 12 | 160 | 179 on the page, 1 new, 0 matched a catalogue coin
-2026-12-17T21:05:35Z | ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 11 | 159 | 194 on the page, 3 new, 0 matched a catalogue coin
-2026-12-17T21:04:37Z | ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 10 | 153 | 183 on the page, 0 new, 3 matched a catalogue coin
-2026-12-17T21:03:26Z | shop | Guy Stuff | 6
-2026-12-17T21:03:26Z | shop | Prospect Stamps & Coins | 0
-2026-12-17T21:03:26Z | ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 9 | 180 | 194 on the page, 0 new, 12 matched a catalogue coin
-2026-12-17T20:57:16Z | ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 8 | 204 | 232 on the page, 1 new, 8 matched a catalogue coin
-2026-12-17T20:06:02Z | ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 8 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-2026-12-17T20:05:15Z | ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 7 | 226 | 240 on the page, 4 new, 8 matched a catalogue coin
-2026-12-17T20:04:19Z | ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 6 | 205 | 230 on the page, 6 new, 0 matched a catalogue coin
-2026-12-17T20:03:08Z | shop | Prospect Stamps & Coins | 0
-2026-12-17T20:03:08Z | shop | Guy Stuff | 5
-2026-12-17T20:03:08Z | ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 5 | 199 | 235 on the page, 5 new, 1 matched a catalogue coin
-2026-12-17T19:18:28Z | sold prices backup | GitHub | -1 | UnknownHostException: Unable to resolve host "api.github.com": No address associated with hostname
-2026-12-17T19:14:33Z | ebay_active | 1982 1c | 53
-2026-12-17T19:14:30Z | shop | Sydney Coins & Jewellery | 121
-2026-12-17T19:14:18Z | ebay_active | 1981 1c | 55
-2026-12-17T19:14:13Z | shop | Heritage Numismatics | 25
-2026-12-17T19:14:03Z | ebay_active | 1980 1c | 57
