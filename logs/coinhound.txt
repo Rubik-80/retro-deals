@@ -1,29 +1,30 @@
 # Coin Hound 2.74 refresh report
-Written 2026-12-18T21:12:18Z (19 Dec, 8:12 am Sydney) · refresh slice started 2026-12-18T21:03:24Z, took 535 s
-Totals: {"ebay_active":1171,"shops":18,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":171,"claude_removed":0,"alerts":7}
-Time taken (seconds): searching 506 · pricing 3 · reading pages 2 · checks and alerts 19
-Stored: 15282 live · 14344 sold
+Written 2026-12-18T22:12:57Z (19 Dec, 9:12 am Sydney) · refresh slice started 2026-12-18T22:04:13Z, took 525 s
+Totals: {"ebay_active":144,"shops":0,"facebook":1,"cashconverters":198,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":6,"claude_removed":0,"alerts":7,"sold_prices":"452 coins, 989 sales"}
+Time taken (seconds): searching 489 · pricing 3 · reading pages 2 · checks and alerts 20
+Last problem: ebay_active (2016 5c): Error: eBay keeps sending its error page (it limits how fast one visitor can search) – pausing eBay for 30 minutes, until 9:37 am
+Stored: 15598 live · 14343 sold
 Sources on: ebay_sold, ebay_active, ebay_auctions, facebook, cashconverters, shops, auction_houses, lloyds
-eBay: not paused
+eBay: PAUSED (blocked) until 2026-12-18T22:37:38Z
 Database: started 2026-12-17T12:03:00.388Z · settings put back from the phone's other storage on 2026-12-17T12:03:00.385Z · 10906 sold prices put back from the backup on 2026-12-17T13:10:08.393Z · backups: sold prices 14038 on 2026-12-18T18:12:58.512Z, settings 2026-12-18T12:12:27.312Z · storage kept when the phone is low on space: no (Android may still clear it)
-Your own work: copy outside the database from 2026-12-18T21:12:14.960Z (wants, want_notified, linked_owned) · list from Coin Collection never sent straight over · space: app uses 20 MB, room left for it 10,240 MB (2026-12-18T21:12:15.036Z)
+Your own work: copy outside the database from 2026-12-18T22:12:48.214Z (wants, want_notified, linked_owned) · list from Coin Collection never sent straight over · space: app uses 22 MB, room left for it 10,240 MB (2026-12-18T22:12:48.300Z)
 eBay developer keys: none (reading eBay's pages)
 Quick checks: every 30 min · last none yet
 Sold sweep (eBay sold listings, 240 a page): backfill finished 2026-12-18T20:03:22Z; pass 1 finished 2026-12-18T20:03:22Z · 124 pages read · 20,707 sales found, 2,552 new, 642 matched a catalogue coin · last error 2026-12-18T18:06:16Z: Coins, notes & bullion “australian bullion” · page 15: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-Searching every coin you need: 108 of 1943 done (started 2026-12-17T12:14:14.668Z)
+Searching every coin you need: 112 of 1943 done (started 2026-12-17T12:14:14.668Z)
 Past-sales scan (gap-filler: coins with under 3 sales after the sold sweep): 0 of 3371 searches done, 0 sales found (started 2026-12-18T20:03:27.879Z)
 Linked collection: 2078 wanted, 731 owned, catalogue 3356 · from the online list (made 2026-12-19T07:17)
-Sold prices shared with the collection app: 454 coins, 985 matched sales (157 coins with a confident price), last checked 2026-12-18T16:11:20.462Z
+Sold prices shared with the collection app: 452 coins, 989 matched sales (155 coins with a confident price), last checked 2026-12-18T22:12:53.868Z
 eBay sales from the collection app: 1041 sales in its file (saved 2026-11-23T06:01:05.000Z), 1022 added
 Stored from: live listings first found from 2026-12-17 · sold records first found from 2026-12-17, sold dates from 2022-03-14 · 6 sales restored from the shared file
 Updates run: cleanup_noncoin_v13: {"at":"2026-12-17T12:03:00Z","removed":0} · bag_mint_letter_v1: {"at":"2026-12-17T12:03:00Z","listings":0} · no_demo_v1: {"at":"2026-12-17T12:03:00Z"} · shops_v2: {"at":"2026-12-17T12:03:00Z"} · scheduled_once: true
-Sold prices backup (logs/coinhound-sold.json read back): 985 sales in it (saved 2026-12-18T16:11:15.592Z), 6 added, checked 2026-12-18T21:12:05.066Z
-Claude's checks: last applied 2026-12-18T21:12:00Z (file from 2026-12-18T19:38:54Z) – 171 applied, 0 removed, 53 corrected, 118 verified
+Sold prices backup (logs/coinhound-sold.json read back): 985 sales in it (saved 2026-12-18T16:11:15.592Z), 6 added, checked 2026-12-18T22:12:37.157Z
+Claude's checks: last applied 2026-12-18T22:12:33Z (file from 2026-12-18T19:38:54Z) – 6 applied, 0 removed, 5 corrected, 1 verified
 
 ## Sold sweep
 Sold sweep (eBay sold listings, 240 a page): backfill finished 2026-12-18T20:03:22Z; pass 1 finished 2026-12-18T20:03:22Z · 124 pages read · 20,707 sales found, 2,552 new, 642 matched a catalogue coin · last error 2026-12-18T18:06:16Z: Coins, notes & bullion “australian bullion” · page 15: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
 Fast backfill (charging and on Wi-Fi, app open): not running · last 2026-12-18T12:08:12Z · stopped: backing off · 10 pages this session
-Sales matched to catalogue coins (all sold prices, last 365 days): 454 of 2809 catalogue coins have matched sales (985 sales); 106 have 3 or more, 157 a confident price
+Sales matched to catalogue coins (all sold prices, last 365 days): 452 of 2809 catalogue coins have matched sales (989 sales); 106 have 3 or more, 155 a confident price
 - Australian decimal coins $0–$1: ? results · 2 pages · 132 sales, 65 new, 18 matched (14%) · eBay repeated the last page (end of results) · newest sale 2026-12-17
 - Australian decimal coins $1–$2: ? results · 2 pages · 132 sales, 6 new, 16 matched (12%) · eBay repeated the last page (end of results) · newest sale 2026-12-17
 - Australian decimal coins $2–$3: ? results · 2 pages · 132 sales, 3 new, 16 matched (12%) · eBay repeated the last page (end of results) · newest sale 2026-12-17
@@ -45,9 +46,15 @@ Sales matched to catalogue coins (all sold prices, last 365 days): 454 of 2809 c
 - Coins, notes & bullion “australian bullion”: ? results · 20 pages · 3878 sales, 1618 new, 44 matched (1%) · eBay repeated the last page (end of results) · newest sale 2026-12-18
 Categories eBay offered on these pages: Cyber Coins and Banknotes (3424)
 
-## This refresh: 26 steps, 0 with problems
-ebay_active: 22/22 worked, 1171 kept
-shops: 4/4 worked, 18 kept
+## This refresh: 11 steps, 2 with problems
+cashconverters: 1/1 worked, 198 kept
+facebook: 2/2 worked, 1 kept
+ebay_active: 4/6 worked, 144 kept
+shops: 2/2 worked, 0 kept
+
+### Problems this refresh
+- ebay_active | 2016 5c | Error: eBay keeps sending its error page (it limits how fast one visitor can search) – pausing eBay for 30 minutes, until 9:37 am
+- ebay_active | 2015 5c | Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
 
 ## Shops: 53 on · 32 working · 3 read but nothing found · 0 no online shop · 0 failing · 0 website gone · 18 not read yet
 - Edlins (edlins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages (15 pages) · read 15 pages but found no priced products
@@ -63,7 +70,7 @@ shops: 4/4 worked, 18 kept
       page: /?page_id=686 32703ch · h1 “Contact Information” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 menu-item-623×1 menu-item-home×1 · last tried 2026-12-17T12:03:38Z · last worked 2026-12-17T12:03:38Z
 - Cockatoo Coins (cockatoocoins.com.au): not read yet
 - Coins Australia (coinsaustralia.com.au): ok – 1 kept of 10 found, read through its site map, page by page (32 pages) · moved to https://www.coinsaustralia.com.au · last tried 2026-12-17T12:05:08Z · last worked 2026-12-17T12:05:08Z
-- Guy Stuff (guystuff.com.au): ok – 0 kept of 72 found, read through browsing its pages in the hidden browser (4 pages) · 72 priced products found, none kept (not Australian coins, or filtered out) · read in the hidden browser · last tried 2026-12-18T21:04:53Z · last worked 2026-12-18T21:04:53Z
+- Guy Stuff (guystuff.com.au): ok – 0 kept of 72 found, read through browsing its pages in the hidden browser (4 pages) · 72 priced products found, none kept (not Australian coins, or filtered out) · read in the hidden browser · last tried 2026-12-18T22:05:51Z · last worked 2026-12-18T22:05:51Z
 - Heritage Numismatics (heritagenumismatics.com.au): ok – 25 kept of 55 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · last tried 2026-12-17T19:14:30Z · last worked 2026-12-17T19:14:30Z
 - I.S. Wright (iswright.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages in the hidden browser (3 pages) · read 3 pages but found no priced products · moved to https://www.iswright.com.au · read in the hidden browser
       page: / 17447ch · h1 “” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0
@@ -79,16 +86,16 @@ shops: 4/4 worked, 18 kept
 - Newcastle Coins (newcastlecoins.com.au): ok – 243 kept of 251 found, read through browsing its pages (37 pages) · last tried 2026-12-17T16:05:37Z · last worked 2026-12-17T16:05:37Z
 - Online Coins & Collectables (onlinecoinsandcollectables.com.au): ok – 369 kept of 4434 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · moved to https://www.onlinecoinsandcollectables.com.au · last tried 2026-12-18T09:31:19Z · last worked 2026-12-18T09:31:19Z
 - Prospect Stamps & Coins (prospectstampsandcoins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages in the hidden browser (3 pages) · read 3 pages but found no priced products · read in the hidden browser
-      page: / 309510ch · h1 “Categories” · $ amounts 44 · price elements 154 · buy buttons 0 · cards read 0 · classes ty-menu__item×138 ty-menu__item-link×138 cm-menu-item-responsive×136 ty-menu__submenu-item-header×128 ty-menu__item-link--vertical×128 ty-price-num×52
+      page: / 310173ch · h1 “Categories” · $ amounts 44 · price elements 154 · buy buttons 0 · cards read 0 · classes ty-menu__item×138 ty-menu__item-link×138 cm-menu-item-responsive×136 ty-menu__submenu-item-header×128 ty-menu__item-link--vertical×128 ty-price-num×52
       page: /top-menu/help/product-limits.html 74224ch · h1 “Product Limits” · $ amounts 1 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
-      page: /top-menu/shop-location.html 73358ch · h1 “Shop Location” · $ amounts 1 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
+      page: /top-menu/shop-location.html 73360ch · h1 “Shop Location” · $ amounts 1 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
       page: /index.php?dispatch=product_features.compare: hidden browser: this refresh's pages are used up – more next refresh
       page: /coin-accessories-and-catalogues/album-and-binder-pages/renniks-premier-australia-two-dollar-2-coin-album.html: hidden browser: this refresh's pages are used up – more next refresh
       page: /stamp-accessories-and-catalogues/stamp-catalogues/renniks-stamps-of-australia-18th-edition-the-stamp-collector-reference-stamp-catalogue.html: hidden browser: this refresh's pages are used up – more next refresh
       page: /the-perth-mint/2012-products/: hidden browser: this refresh's pages are used up – more next refresh
       page: /coin-accessories-and-catalogues/: hidden browser: this refresh's pages are used up – more next refresh
       page: /coin-accessories-and-catalogues/australian-coin-size-guide/: hidden browser: this refresh's pages are used up – more next refresh
-      page: /coin-accessories-and-catalogues/album-and-binder-pages/: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-12-18T21:04:45Z · last worked 2026-12-18T21:04:45Z
+      page: /coin-accessories-and-catalogues/album-and-binder-pages/: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-12-18T22:05:44Z · last worked 2026-12-18T22:05:44Z
 - Sydney Coins & Jewellery (sydneycoins.com.au): ok – 121 kept of 157 found, read through its Shopify product feed · last tried 2026-12-17T19:14:45Z · last worked 2026-12-17T19:14:45Z
 - Town Hall Coins (townhallcoins.com): ok – 1790 kept of 2383 found, read through its Shopify product feed · last tried 2026-12-18T09:40:14Z · last worked 2026-12-18T09:40:14Z
 - Wynyard Coin Centre (wynyardcoins.com.au): ok – 2035 kept of 4690 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 5 left out until their page is read · last tried 2026-12-18T10:08:35Z · last worked 2026-12-18T10:08:35Z
@@ -197,509 +204,508 @@ shops: 4/4 worked, 18 kept
 ## Needs checking: 0 listings held back as too cheap to be real
 
 ## 250 most recent listings (newest first)
-- no sales yet | $45 | 2010 Australia 5c Proof Coin PCGS PR69DCAM #6942 | ebay | read as: coin 2010 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/124950492750
-    id: ebay:124950492750 · key: oc5ayg
-- no sales yet | $14.88 | 2010 Australia 5c Five Cent Coin - Echidna - taken from Mint set UNC | ebay | read as: coin 2010 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127876730212
-    id: ebay:127876730212 · key: 1rc6ao
-- no sales yet | $16.96 | 2010 Australian Year Set Coins 5c to $2 - (9 Circulated Coin Set) | ebay | read as: mint_set 2010 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137271379914
-    id: ebay:137271379914 · key: 1x4jggm
-- no sales yet | $3.2 | 2010 AUSTRALIAN 5 CENT COIN - 5c - IN 2X2 COVER - NICE COIN | ebay | read as: coin 2010 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/155921386787
-    id: ebay:155921386787 · key: 1u1hmgh
-- no sales yet | $1.22 | 10 x 5c 2010 Australian 5 cent Bulk | ebay | read as: coin 2010 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/163560178539
-    id: ebay:163560178539 · key: 1fz3nc
-- no sales yet | $3.2 | 1 x 2010 5 cent Australian 5c hard to find | ebay | read as: coin 2010 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/163569370297
-    id: ebay:163569370297 · key: 62ni3r
-- no sales yet | $5.2 | Any 3 5c 2010, 2011, 2012, 2013, 2014 Australian 5 cent for $5 | ebay | read as: coin 2014 $5 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/163607341780
-    id: ebay:163607341780 · key: jdq7i
-- no sales yet | $8.2 | Circulated 2019 JC Coin Set 5c 10c 20c 50c | ebay | read as: set 2019 50c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168668306168
-    id: ebay:168668306168 · key: 1e9t710
-- no sales yet | $54.41 | Royal Australian Mint 2010 Australia Uncirculated Six-Coin Mint Set 5c-$2 | ebay | read as: mint_set 2010 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168924112349
-    id: ebay:168924112349 · key: 3mml99
-- 5% over | $60.9 vs usual $58.26, 2 sales, low | Royal Australian Mint 2010 Uncirculated Mint Set 5c-50c $1 6 Coins | ebay | read as: mint_set 2010 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/188937448395
-    id: ebay:188937448395 · key: 1obrqo2
-- no sales yet | $6.08 | 2010 AUSTRALIAN 5 CENT COIN - 5c - IN 2X2 COVER - NICE COIN close to UNC | ebay | read as: coin 2010 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/188962184837
-    id: ebay:188962184837 · key: 6zer06
-- no sales yet | $7.95 | 2010 5c 5 Cent Coin in 2x2 Holder - Unc | ebay | read as: coin 2010 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/203793916216
-    id: ebay:203793916216 · key: hpd44m
-- no sales yet | $4.95 | 2010 5c.Error/Variety.Claw Cuds.VF.5 cent coin(LotE522p) | ebay | read as: coin 2010 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080046635
-    id: ebay:227080046635 · key: 1gs37nn
-- no sales yet | $4.6 | 2010 5c Australian Coin - 5 Cents | ebay | read as: coin 2010 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/266384031953
-    id: ebay:266384031953 · key: 1ms9cl0
-- no sales yet | $2.95 | 2010 5c.Average Circulated.5 cent coin(LotRE424p) | ebay | read as: coin 2010 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267376837260
-    id: ebay:267376837260 · key: usth5s
-- no sales yet | $4.65 | Australia 2010 5 cent Echidna M/Roll UNC - AU 5c from Mint Roll - #MR0510 26 | ebay | read as: roll 2010 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287681354625
-    id: ebay:287681354625 · key: z1592v
-- no sales yet | $74.9 | 2010 Six Coin Uncirculated Set - Royal Australian Mint - with $2 $1 50c 20c 5c | ebay | read as: mint_set 2010 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/395060113044
-    id: ebay:395060113044 · key: mk9lb3
-- no sales yet | $15 | 2010 Australia 5c Five Cents SD Variety | ebay | read as: coin 2010 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/397482066880
-    id: ebay:397482066880 · key: 1v5bdkq
-- no sales yet | $56.69 | 2010 Australian 5c Echidna – PCGS AU58 | ebay | read as: coin 2010 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801028851029
-    id: ebay:801028851029 · key: 1w8l90l
-- no sales yet | $4.5 | 2010 Australia 5c Five Cent Coin - Ex Mint Set - Choice Uncirculated | ebay | read as: coin 2010 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900016268007
-    id: ebay:900016268007 · key: 16sr138
-- no sales yet | $157.36 | Royal Australian Mint 2010 Proof Set 5c-$2, in perfect condition. | ebay | read as: proof_set 2010 $2 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960005936771
-    id: ebay:960005936771 · key: pgbgnf
-- no sales yet | $2292 | 225th Anniversary of Australian Proclamation Coins - Pillar Dollar 2025 1/4oz Gold Proof Coin | shop:The Coin Company | read as: bullion 2025 0.25oz gold proof | AI: not read | price not confirmed | https://thecoincompany.com.au/225th-anniversary-of-australian-proclamation-coins-pillar-dollar-2025-1-4oz-gold-proof-coin/
-    id: shop:thecoincompany.com.au:99a18470d7400368 · key: cpsmr5
-    description read: The%20Coin%20Company%20is%20proud%20to%20present%20225th%20Anniversary%20of%20Australian%20Proclamation%20Coins%20-%20Pillar%20Dollar%202025%201%2F4oz%20Gold%20Proof%20Coin%20by%20The%20Perth%20Mint.%26nbsp%3B%26nbsp%3B%0AThe%20Perth%20Mint%20commemorates%20the%20225th%20Anniversary%20of%20Australia Close Adding to cart… The item has been added Facebook Email Print Twitter Pinterest Close Close The Coin Company is proud to present 225th Anniversary of Australian Proclamation Coins - Pillar Dollar 2025 1/4oz Gold Proof Coin by The Perth Mint. The Perth Mint commemorates the 225th Anniversary of Australian Proclamation Coins with the Pillar Dollar 2025 1/4oz Gold Proof Coin.
-- no sales yet | $95 | Australia 2009 5c Silver Proof Coin PR68DCAM #5593 | ebay | read as: coin 2009 5c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117036032340
-    id: ebay:117036032340 · key: 13gflbi
-- no sales yet | $18.66 | 2009 5c 5 Cent Proof Coin Australia Ex RAM Blinky Bill Set Echidna Capsule | ebay | read as: set 2009 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117541031797
-    id: ebay:117541031797 · key: 14o87cc
-- no sales yet | $95 | Australia 2009 5c Silver Proof Coin PCGS PR69DCAM #8017 | ebay | read as: coin 2009 5c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128021868958
-    id: ebay:128021868958 · key: je9bym
-- no sales yet | $12.95 | 2009 Australian Year Set 5c To $2 ( 7 Circulated Coins) | ebay | read as: mint_set 2009 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137271288681
-    id: ebay:137271288681 · key: 6rzah4
-- no sales yet | $249.95 | 2009 Proof Silver Five Cent 5c Australia PCGS PR69DCAM | ebay | read as: coin 2009 5c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168121732668
-    id: ebay:168121732668 · key: 9rxqxo
-- no sales yet | $3.95 | 2009 5c 5 Cent Coin in 2x2 Holder - Unc | ebay | read as: coin 2009 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/203793915918
-    id: ebay:203793915918 · key: z1l1uc
-- no sales yet | $4.95 | 2009 5c.Average Circulated.5 cent coin(LotE424p) | ebay | read as: coin 2009 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227079893852
-    id: ebay:227079893852 · key: 2z5u4
-- no sales yet | $9.95 | 2009 5c.Rev.Die Crack Error.VF.5 cent coin(LotE1022p) | ebay | read as: coin 2009 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227079893869
-    id: ebay:227079893869 · key: hyi2iv
-- no sales yet | $9.95 | 2009 5c.Unc.Rev. Inner Rim.Error/Variety.5 cent coin(Lot1E722p) | ebay | read as: coin 2009 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227079925587
-    id: ebay:227079925587 · key: 8fzcv9
-- no sales yet | $3.95 | 2009 5c.Uncirculated.5 cent coin(Lot1E123p) | ebay | read as: coin 2009 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080038437
-    id: ebay:227080038437 · key: azy08j
-- no sales yet | $3.95 | 2009 5c.Uncirculated.5 cent coin(Lot6E123p) | ebay | read as: coin 2009 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080038443
-    id: ebay:227080038443 · key: 14o5mk6
-- no sales yet | $3.95 | 2009 5c.Uncirculated.5 cent coin(Lot3E123p) | ebay | read as: coin 2009 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080044149
-    id: ebay:227080044149 · key: 1svjkbh
-- no sales yet | $3.95 | 2009 5c.Uncirculated.5 cent coin(Lot9E123p) | ebay | read as: coin 2009 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080055868
-    id: ebay:227080055868 · key: ilwz2j
-- no sales yet | $4.95 | 2009 5c.Error/Variety.Claw Cuds.VF.5 cent coin(Lot2E1021p) | ebay | read as: coin 2009 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080057444
-    id: ebay:227080057444 · key: 567ni
-- no sales yet | $4.95 | 2009 5c.Error/Variety.Claw Cuds.Av.Circ.5 cent coin(LotE522p) | ebay | read as: coin 2009 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080057479
-    id: ebay:227080057479 · key: 1xst1vz
-- no sales yet | $6.95 | 2009 5c.Error/Variety.Rev.Cuds.Av.Circ.5 cent coin(LotE1222p) | ebay | read as: coin 2009 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080057485
-    id: ebay:227080057485 · key: 1s3rs03
-- no sales yet | $11.95 | 2009 5c.Unc.Rev.Inner Rim.Error/Variety.5 cent coin(Lot2E722p) | ebay | read as: coin 2009 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227455739042
-    id: ebay:227455739042 · key: 7xxpm
-- no sales yet | $5.53 | 2009 Australian 5c Coin Double Rim Error | ebay | read as: coin 2009 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/234393421043
-    id: ebay:234393421043 · key: 1kt3lh8
-- no sales yet | $78 | 2009 AUSTRALIAN RAM UNC 6 COIN SET - 5c to $2 - ANDA BRISBANE FREE AU POST ! | ebay | read as: mint_set 2009 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/256403235236
-    id: ebay:256403235236 · key: skxp33
-- no sales yet | $85 | 2009 AUSTRALIAN RAM UNC 6 COIN SET - 5c to $2 - ANDA SYDNEY FREE AU POST ! | ebay | read as: mint_set 2009 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/256403235243
-    id: ebay:256403235243 · key: bg8pj7
-- no sales yet | $67.88 | Rare 2009 5 Cent Coin 5c Flamingo Design🦩 Rare Struck Through Error | ebay | read as: coin 2009 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/256714427410
-    id: ebay:256714427410 · key: 6ik5bp
-- no sales yet | $2.85 | 2009 AUSTRALIAN 5 CENT COIN | QEII | ECHIDNA | 5C CIRCULATED | ebay | read as: coin 2009 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257628803919
-    id: ebay:257628803919 · key: 1ef1hom
-- no sales yet | $52.15 | 2009 MS68 PCGS Australian five cent 5c | ebay | read as: coin 2009 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/266344820344
-    id: ebay:266344820344 · key: 1is7id7
-- no sales yet | $4.6 | 2009 5c Australian Coin - 5 Cents | ebay | read as: coin 2009 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/266384038122
-    id: ebay:266384038122 · key: 1b0xbmu
-- no sales yet | $9.95 | 2009 5c.Unc.Rev.Inner Rim.Error/Variety.5 cent coin(Lot3E722p) | ebay | read as: coin 2009 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474440349
-    id: ebay:267474440349 · key: yut8pp
-- no sales yet | $5.95 | 2009 5c.Error/Variety.Struck Through Wire or Thread.EF.5 cent coin(LotE1021p) | ebay | read as: coin 2009 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474451804
-    id: ebay:267474451804 · key: 1vwftpk
-- no sales yet | $3.95 | 2009 5c.Uncirculated.5 cent coin(Lot5E123p) | ebay | read as: coin 2009 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474514823
-    id: ebay:267474514823 · key: vjoinj
-- no sales yet | $1.4 | 10 x 2009 5c.Uncirculated.5 cent coins(LotE821p) | ebay | read as: coin 2009 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474516732
-    id: ebay:267474516732 · key: zp37ch
-- no sales yet | $3.95 | 2009 5c.Uncirculated.5 cent coin(Lot2E123p) | ebay | read as: coin 2009 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474520126
-    id: ebay:267474520126 · key: 14cpvnu
-- no sales yet | $4.7 | 2009 5c. Weak Date Error.Oil Filled Die.5 cent coin(LotE723p) | ebay | read as: coin 2009 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474523174
-    id: ebay:267474523174 · key: 1kjlg0d
-- no sales yet | $3.95 | 2009 5c.Error/Variety.Rev.Inner Rim.EF.5 cent coin(LotE1021p) | ebay | read as: coin 2009 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474527119
-    id: ebay:267474527119 · key: iwhq7a
-- no sales yet | $4.85 | 2009 5c.Uncirculated.5 cent coin | ebay | read as: coin 2009 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267699593724
-    id: ebay:267699593724 · key: 1x16869
-- no sales yet | $7 | 2009 5c 5 Cent Proof Coin Australia Ex Proof Set Echidna Capsule | ebay | read as: coin 2009 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267874701163
-    id: ebay:267874701163 · key: 1ik5gv4
-- no sales yet | $4.6 | Australia 2009 5 cent Echidna coin UNC 5c from roll - #MR0509 26 | ebay | read as: roll 2009 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287444152396
-    id: ebay:287444152396 · key: 255thg
-- no sales yet | $4.7 | Australia 2009 5 cent Echidna M/set UNC 5c specimen from Mint set - #MS0509 26 | ebay | read as: coin 2009 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287681354689
-    id: ebay:287681354689 · key: 1get5if
-- no sales yet | $200 | 5c Cent 2009 Coin Flatten Error | ebay | read as: coin 2009 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336368418205
-    id: ebay:336368418205 · key: 1kbxpfn
-- no sales yet | $12.02 | 2009 5c 5 Cent Proof Coin Australia Ex RAM Astronomy Set Echidna 2x2 Holder | ebay | read as: set 2009 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377671608940
-    id: ebay:377671608940 · key: kf8jj3
-- no sales yet | $15 | 2009 Australia 5c Five Cents SD Variety | ebay | read as: coin 2009 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/397470523870
-    id: ebay:397470523870 · key: 1siv6gw
-- no sales yet | $15 | 2009 Australia 5c Five Cents SD Variety (2) | ebay | read as: coin 2009 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/397481072285
-    id: ebay:397481072285 · key: 4hvy0t
-- no sales yet | $3.2 | 2009 AUSTRALIAN 5 CENT COIN - 5c - IN 2X2 COVER - NICE COIN | ebay | read as: coin 2009 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/404567347963
-    id: ebay:404567347963 · key: 28mn2n
-- no sales yet | $12.24 | 5c Double Rim Error 2009 5 Cent Coin With 2 Rims, Very Rare Error. #170. | ebay | read as: coin 2009 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/406343842521
-    id: ebay:406343842521 · key: 6yk0st
-- no sales yet | $15.37 | AUSTRALIA COLLECT QEII 6 COIN SET 2016 5 c CHANGE OVER $1 2009 PENSION $2 2021+ | ebay | read as: set 2009 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800590737272
-    id: ebay:800590737272 · key: 194wl63
-- no sales yet | $11.1 | 2009 Australian Five Cent 5c PROOF Coin Ex RAM Proof Set | ebay | read as: proof_set 2009 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800628230768
-    id: ebay:800628230768 · key: pd3f6o
-- no sales yet | $65 | 2008 Proof Five Cent 5c Australia PCGS PR69DCAM. Free postage. | ebay | read as: coin 2008 5c proof | AI: coin base  (1) 2008 5c proof, PCGS PR69DCAM | price not confirmed | https://www.ebay.com.au/itm/116452687300
-    id: ebay:116452687300 · key: lqsbbz · Claude: verified 2026-11-30
-- no sales yet | $95 | Australia 2008 Echidna 5c Silver Proof Coin PCGS PR69DCAM #6518 | ebay | read as: coin 2008 5c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117047516709
-    id: ebay:117047516709 · key: 1i310e7
-- no sales yet | $95 | Australia 2008 5c Silver Proof Coin PCGS PR69DCAM #5592 | ebay | read as: coin 2008 5c silver proof | AI: coin silver  (1) 2008 5c silver proof, PCGS PR69DCAM | price not confirmed | https://www.ebay.com.au/itm/127683087567
-    id: ebay:127683087567 · key: hwwx46 · Claude: verified 2026-11-30
-- no sales yet | $33 | Australian 2008 Five Cents 5c Coin PCGS MS65 | ebay | read as: coin 2008 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127828988036
-    id: ebay:127828988036 · key: 1lxy86d
-- no sales yet | $71.5 | Rare 2020 5c cent Royal Australian Mint bag | ebay | read as: bag 2020 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128196017421
-    id: ebay:128196017421 · key: 1mczxec
-- no sales yet | $3 | 2008 AUSTRALIAN 5 CENT COIN - 5c - IN 2X2 COVER - NICE COIN #4 | ebay | read as: coin 2008 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/157033360399
-    id: ebay:157033360399 · key: 1qv3iwp
-- no sales yet | $0.77 | 10 x 5c 2008 Australian 5 cent Bulk | ebay | read as: coin 2008 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/163607339609
-    id: ebay:163607339609 · key: uoh7pz
-- no sales yet | $4.6 | 1 x 2008 5 cent Australian 5c Lightly Circulated | ebay | read as: coin 2008 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/163607340129
-    id: ebay:163607340129 · key: 4ypvm0
-- no sales yet | $2500 | AUSTRALIAN 2008 5c STRUCK THROUGH GREASE OIL MINTING ERROR COIN. | ebay | read as: coin 2008 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168571835991
-    id: ebay:168571835991 · key: i7q0o
-- no sales yet | $63.3 | Australian 2008 Very Rare 5c Coin. Obv. Double. Die Rim Strike Error. | ebay | read as: coin 2008 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/187514360627
-    id: ebay:187514360627 · key: ku7o32
-- no sales yet | $3.95 | 2008 5c 5 Cent Coin in 2x2 Holder - Unc | ebay | read as: coin 2008 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/203674922266
-    id: ebay:203674922266 · key: 1x58oy9
-- no sales yet | $29.95 | 2008 5c cent Error/Variety.Die Crack 5 to Rim.EF(LotRE1015p) | ebay | read as: coin 2008 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/226881544339
-    id: ebay:226881544339 · key: 1mfdiw5
-- no sales yet | $4.95 | 2008,2009,2010,2011 5c.Average Circulated.5 cent coins(Lot3E424p) | ebay | read as: coin 2011 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227079925520
-    id: ebay:227079925520 · key: cwxiip
-- no sales yet | $4.95 | 2008,2009,2010,2011 5c.Average Circulated.5 cent coins(Lot2E424p) | ebay | read as: coin 2011 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227079925560
-    id: ebay:227079925560 · key: 19y3226
-- no sales yet | $5.95 | 2008 5c.Inner Rim Doubling.+Fat Letters.Error/Variety.VF.5 cent coin(Lot2E123p) | ebay | read as: coin 2008 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227079951790
-    id: ebay:227079951790 · key: 1wahit4
-- no sales yet | $11.95 | 2008 5c.Error/Variety.Rev.Internal Double Rim.Av.Circ.5 cent(LotE222p) | ebay | read as: coin 2008 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227459760132
-    id: ebay:227459760132 · key: 1er4o47
-- no sales yet | $29.95 | 2008 5c Rev. Rim Cud Error.Average Circulated.5 cent(LotE321p) | ebay | read as: coin 2008 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227462327429
-    id: ebay:227462327429 · key: c8c47j
-- no sales yet | $89.95 | 2008 5c.Error/Variety.High Grade Die Clash.aUnc.5 cent coin(LotE522p) | ebay | read as: coin 2008 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227628398918
-    id: ebay:227628398918 · key: eujqcz
-- 74% over | $49.24 vs usual $28.26, 2 sales, low | Royal Australian Mint 2008 Planet Earth Australia Mint Set 5c-$1 | ebay | read as: mint_set 2008 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237181666138
-    id: ebay:237181666138 · key: xaqvr6
-- no sales yet | $115 | 2008 AUSTRALIAN RAM PROOF 6 COIN SET - 5c to $2 - FREE AU TRACKED POST ! | ebay | read as: proof_set 2008 $2 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/256691476022
-    id: ebay:256691476022 · key: 1x1vhvk
-- no sales yet | $4.5 | 2008 5c Australian Coin - Circulated - 5 Cents | ebay | read as: coin 2008 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/264310408170
-    id: ebay:264310408170 · key: sqi7fg
-- no sales yet | $47.15 | 2008 MS67 PCGS Australian five cent 5c | ebay | read as: coin 2008 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/266344821703
-    id: ebay:266344821703 · key: 1loteub
-- no sales yet | $2.5 | 2008 5c.Average Circulated.5 cent coin(LotE424p) | ebay | read as: coin 2008 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474520123
-    id: ebay:267474520123 · key: e453cr
-- no sales yet | $4.95 | 2008 5c.Rev.Inner Rim Doubling.Error/Variety.VF.5 cent coin(Lot2E123p) | ebay | read as: coin 2008 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474523201
-    id: ebay:267474523201 · key: 116xlkw
-- no sales yet | $9.95 | 2008 5c.Error/Variety.Rev.Vertical Bar.aUNC.5 cent coin(LotE1021p) | ebay | read as: coin 2008 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474527121
-    id: ebay:267474527121 · key: 6zh5zs
-- no sales yet | $4.95 | 2008 5c.Inner Rim Doubling.VF.5 cent coin(Lot1E123p) | ebay | read as: coin 2008 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267744205744
-    id: ebay:267744205744 · key: 48y9zr
-- no sales yet | $19.95 | 2008 5c.Double Clip Error +.5 cent coin(LotE722p) | ebay | read as: coin 2008 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267746958879
-    id: ebay:267746958879 · key: 1p74ivz
-- no sales yet | $11.95 | 2008 5c.Error/Variety.Obv.Die Crack BE.Av.Circ.5 cent coin(LotE522p) | ebay | read as: coin 2008 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267747849721
-    id: ebay:267747849721 · key: 1gv9o9m
-- no sales yet | $6.95 | 2008,2009,2010,2011 5c.Average Circulated.5 cent coins(Lot1E424p) | ebay | read as: coin 2011 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267748917580
-    id: ebay:267748917580 · key: kgu5sn
-- no sales yet | $9.95 | 2008 5c.Obv.Rim Doubling.+Fat Letters+Lip Cud Error/Variety.5 cent(LotE1126p) | ebay | read as: coin 2008 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267855595928
-    id: ebay:267855595928 · key: 1s7lcau
-- no sales yet | $3.2 | 2008 5c vintage coin. five cent coin in good condition | ebay | read as: coin 2008 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/277302057788
-    id: ebay:277302057788 · key: 4s7xms
-- no sales yet | $3.27 | 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016 5c - Circulated- $2.75 EACH | ebay | read as: coin 2016 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/284954574315
-    id: ebay:284954574315 · key: 1ad1qdb
-- no sales yet | $4.55 | Australia 2008 5 cent Echidna X/Roll UNC - AU 5c X/Roll Brilliant - #MR0508 26 | ebay | read as: roll 2008 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287422477309
-    id: ebay:287422477309 · key: 1koj10e
-- no sales yet | $200 | 2008 Australia 5c Wedding Set SP70 PCGS Equal-Finest Known | ebay | read as: mint_set 2008 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298323054912
-    id: ebay:298323054912 · key: v4dsyv
-- no sales yet | $159.69 | 2008 Australia 5c Proof Coin PCGS PR70DCAM | ebay | read as: coin 2008 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/304760894662
-    id: ebay:304760894662 · key: 1vg7jqh
-- no sales yet | $2.99 | 2008 Australian 5c Five Cent Coin Circulated | ebay | read as: coin 2008 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307179660419
-    id: ebay:307179660419 · key: ex5x7k
-- no sales yet | $100 | Rare 2008 Australian 5c Cent Double Rim Mint Error On Both Sides | ebay | read as: coin 2008 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/314986893107
-    id: ebay:314986893107 · key: 1vdt91k
-- no sales yet | $55 | 2008 AUSTRALIAN BABY UNC COIN SET MAGIC PUDDING 5c - $2 - FREE AU TRACKED POST | ebay | read as: mint_set 2008 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/315141996542
-    id: ebay:315141996542 · key: mhcky2
-- no sales yet | $44.95 | 2008 5c Australian Proof Coin PCGS PR68DCAM | ebay | read as: coin 2008 5c proof | AI: coin base  (1) 2008 5c proof, PCGS PR68DCAM | price not confirmed | https://www.ebay.com.au/itm/357074275842
-    id: ebay:357074275842 · key: pc0hgg · Claude: verified 2026-11-30
-- no sales yet | $5.5 | 2008 Australia Five Cent Unc 5c Coin | ebay | read as: coin 2008 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/362134775034
-    id: ebay:362134775034 · key: 1svwhpa
-- no sales yet | $4.8 | Australia 2008 5 Cent Echidna M/set UNC - AU 5c mint set specimen - #MS0508 26 | ebay | read as: mint_set 2008 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377488604420
-    id: ebay:377488604420 · key: iwcn5m
-- no sales yet | $8.51 | 2008 5c Five Cent Coin - CUD MINT Error Coin - SCARCE | ebay | read as: coin 2008 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/387506256050
-    id: ebay:387506256050 · key: 16reu4
-- no sales yet | $53.65 | 2008 5c Cent Coin Australia [GUNMETAL GREY COLOUR] SPECIAL ERROR COIN | ebay | read as: coin 2008 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/389132380646
-    id: ebay:389132380646 · key: f3lcpi
-- no sales yet | $43.05 | 2008 AUSTRALIAN 5 CENT COIN - 5c - SPECIAL- QE II - UNIQUE COIN- antique layer | ebay | read as: coin 2008 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/389529439515
-    id: ebay:389529439515 · key: 17lwjpp
-- no sales yet | $6 | 2008 Australia 5c/cent Error Coin ( Split Rim) | ebay | read as: coin 2008 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/393893493404
-    id: ebay:393893493404 · key: 9f9b84
-- no sales yet | $31.5 | 🇦🇺-🚨2008 5 Cent Coin 5c – OffCenter Uncirculated Coin ‼️ | ebay | read as: coin 2008 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/397408970500
-    id: ebay:397408970500 · key: uqyke7
-- no sales yet | $3.2 | 2008 AUSTRALIAN 5 CENT COIN - 5c - IN 2X2 COVER - NICE COIN | ebay | read as: coin 2008 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/404567320307
-    id: ebay:404567320307 · key: 1yc3qay
-- no sales yet | $37.5 | Australia: 2008 5c Five Cent 0.999 Silver Proof Coin, ex fine silver set | ebay | read as: proof_set 2008 5c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800613658939
-    id: ebay:800613658939 · key: 1t1xhka
-- no sales yet | $3.97 | 2008 5c SLIGHTLY OFF CENTRE STRIKE + INNER RIM - Nice Circulated Coin 🪙 | ebay | read as: coin 2008 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801021884239
-    id: ebay:801021884239 · key: 12j9qrg
-- no sales yet | $11.1 | 2008 Australian Five Cent 5c PROOF Coin Ex RAM Proof Set | ebay | read as: proof_set 2008 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801037229281
-    id: ebay:801037229281 · key: l8szur
-- no sales yet | $56.66 | The Magic Pudding 2008 Royal Australian Mint Baby Coin Mint Set 5c-$1 | ebay | read as: mint_set 2008 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/820357066456
-    id: ebay:820357066456 · key: 127fdqq
-- no sales yet | $79.95 | 2008 Five Cent 5c PCGS PR70DCAM Australia Proof Top Pop | ebay | read as: coin 2008 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840183797472
-    id: ebay:840183797472 · key: 18f39y8
-- no sales yet | $7.7 | 2007 5c 5 Cent Proof Coin Australia Ex RAM Set Short-beaked Echidna 2x2 Holder | ebay | read as: proof_set 2007 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117539090986
-    id: ebay:117539090986 · key: 1gf5dee
-- no sales yet | $95 | Australia 2007 Echidna 5c Silver Proof Coin PCGS PR69DCAM #6517 | ebay | read as: coin 2007 5c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127694970136
-    id: ebay:127694970136 · key: a9r1f9
-- no sales yet | $53 | 2007 Australia 5c Five Cent Coin - PCGS MS66 | ebay | read as: coin 2007 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128058537593
-    id: ebay:128058537593 · key: 1gj429
-- no sales yet | $7.95 | Australian 2007 Five Cent Coin In Holder Uncirculated Unc .5c Ex Mint Coin Set | ebay | read as: mint_set 2007 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/131703894331
-    id: ebay:131703894331 · key: s7uec9
-- no sales yet | $12.95 | 2007 Australia Year Set 5c to $2 (6 Circulated Coins) | ebay | read as: mint_set 2007 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137271249596
-    id: ebay:137271249596 · key: m5cf3j
-- no sales yet | $11 | 2007 Australia 5c Five Cents ** FROM MINT SET ** #SM07-05 =UNC= | ebay | read as: coin 2007 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/154656136077
-    id: ebay:154656136077 · key: 1bhviqp
-- no sales yet | $89.5 | 2007 PCGS PR69 silver 5C (five cent) proof coin Only 3,475 minted. Pop 12/11. | ebay | read as: coin 2007 5c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/154738969518
-    id: ebay:154738969518 · key: 19ps58e
-- no sales yet | $3.35 | 2007 5c EF Circulated Coin Five Cents | ebay | read as: coin 2007 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/157235750449
-    id: ebay:157235750449 · key: 11ljr79
-- no sales yet | $4.05 | 1 x 2007 5 cent Australian 5c hard to find | ebay | read as: coin 2007 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/163568158559
-    id: ebay:163568158559 · key: hg3ybb
-- no sales yet | $1.22 | 10 x 5c 2007 Australian 5 cent Bulk | ebay | read as: coin 2007 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/163607335010
-    id: ebay:163607335010 · key: ofcg0
-- no sales yet | $5.2 | Any 3 5c 2005, 2006, 2007, 2008, 2009 Australian 5 cent for $5 | ebay | read as: coin 2009 $5 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/163607341763
-    id: ebay:163607341763 · key: 1ys02q0
-- no sales yet | $2961 | Mint Error Australia Double Headed 5c 2007 PCGS Au55 | ebay | read as: coin 2007 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/178510527719
-    id: ebay:178510527719 · key: fkdxn3
-- no sales yet | $4.95 | 2007 5c 5 Cent Coin in 2x2 Holder - Unc | ebay | read as: coin 2007 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/194471424560
-    id: ebay:194471424560 · key: 1td8oeu
-- no sales yet | $9.95 | 2007 5c.Error/Variety.Feeder Finger Die Damage.5 cent coin(LotRE725616) | ebay | read as: coin 2007 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/226873940995
-    id: ebay:226873940995 · key: 1c8waue
-- no sales yet | $9.95 | 2007 5c.Scarce Tiny SD Variety.EF.5 cent coin(Lot7E1021p) | ebay | read as: coin 2007 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/226886865424
-    id: ebay:226886865424 · key: 1lkza53
-- no sales yet | $5.95 | 2007 5c.Error/Variety.Filled SD.Av.Circ.5 cent coin(LotE522p) | ebay | read as: coin 2007 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/226937122356
-    id: ebay:226937122356 · key: 1x72lae
-- no sales yet | $3.95 | 2007 5c.Uncirculated.5 cent coin(Lot1E1222p) | ebay | read as: coin 2007 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227079925549
-    id: ebay:227079925549 · key: qxwbb6
-- no sales yet | $3.95 | 2007 5c.Uncirculated.5 cent coin(Lot2E1222p) | ebay | read as: coin 2007 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227079925599
-    id: ebay:227079925599 · key: 2vffpd
-- no sales yet | $9.95 | 2007 5c.Unc.Sl.Upset to 1 o'clock. Error/Variety.5 cent coin(Lot1E722p) | ebay | read as: coin 2007 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080046557
-    id: ebay:227080046557 · key: ydcxu0
-- no sales yet | $4169.66 | Australian 2007 5c Piece - Double Sided Obverse Coin Strike *Extremely Rare* | ebay | read as: coin 2007 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/256422999629
-    id: ebay:256422999629 · key: urtafv
-- no sales yet | $4.6 | 2007 5c Australian Coin - Circulated - 5 Cents | ebay | read as: coin 2007 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/264949039678
-    id: ebay:264949039678 · key: btce6l
-- no sales yet | $2.95 | 2007 5c Extremely Fine 5 cent coin(Lot3E824p) | ebay | read as: coin 2007 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267415713852
-    id: ebay:267415713852 · key: 17ku1dt
-- no sales yet | $8.95 | 2007 5c.Scarce Tiny SD Variety.EF.5 cent coin(Lot1E1021p) | ebay | read as: coin 2007 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474440359
-    id: ebay:267474440359 · key: 10yyxb1
-- no sales yet | $3.95 | 2007 5c Extremely Fine 5 cent coin(Lot4E824p) | ebay | read as: coin 2007 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474518795
-    id: ebay:267474518795 · key: 1le8utc
-- no sales yet | $9.95 | 2007 5c.Scarce Tiny SD Variety.EF.5 cent coin(Lot3E1021p) | ebay | read as: coin 2007 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267747849707
-    id: ebay:267747849707 · key: 19o0z6b
-- no sales yet | $3 | 2007 5c nice coin 5 cent coin | ebay | read as: coin 2007 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/276774276009
-    id: ebay:276774276009 · key: nttuy8
-- no sales yet | $4 | 2008 5c very nice 5 cent coin | ebay | read as: coin 2008 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/276774277297
-    id: ebay:276774277297 · key: 13l7dfk
-- no sales yet | $3 | 2009 5c nice coin 5 cent coin | ebay | read as: coin 2009 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/276774280648
-    id: ebay:276774280648 · key: pvcywu
-- no sales yet | $3.2 | 2010 5c nice coin 5 cent coin | ebay | read as: coin 2010 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/276774282933
-    id: ebay:276774282933 · key: i1s5k0
-- no sales yet | $3130.7 | 2007 Double Obverse Five Cent 5c Coin. PCGS Graded AU55. | ebay | read as: coin 2007 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/277269442013
-    id: ebay:277269442013 · key: 1p7guay
-- no sales yet | $3.2 | 2007 5c vintage coin. five cent coin in good condition | ebay | read as: coin 2007 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/277302059135
-    id: ebay:277302059135 · key: 1n219k5
-- no sales yet | $4.8 | Australia 2007 5 cent Echidna coin UNC 5c Mint Set specimen - #MS0507 26 | ebay | read as: mint_set 2007 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287681354694
-    id: ebay:287681354694 · key: 14utmm2
-- no sales yet | $4.5 | 2007 Australia 5c Five Cent Specimen Coin - Ex Mint Set Choice Uncirculated | ebay | read as: coin 2007 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/292399990596
-    id: ebay:292399990596 · key: 1evp7fl
-- no sales yet | $115 | 2007 Australia 5c PR70DCAM PCGS Perfect Grade Deep Cameo Proof | ebay | read as: coin 2007 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298235310749
-    id: ebay:298235310749 · key: 1locv3a
-- no sales yet | $215 | 2007 Australia 5c Wedding Set SP70 PCGS Finest Known Pop 1 | ebay | read as: mint_set 2007 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298323054983
-    id: ebay:298323054983 · key: 1qkms4d
-- no sales yet | $56.66 | 2007 $2, $1, 50c, 20c, 10c, 5c UNC Year of the Surf Life Saver 6 x Coin Set | ebay | read as: set 2007 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/306822666937
-    id: ebay:306822666937 · key: 1ser5nd
-- no sales yet | $4.5 | 2008 5c very nice 5 cent coin | ebay | read as: coin 2008 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307340919207
-    id: ebay:307340919207 · key: 13l7dfk
-- no sales yet | $4.95 | 2007 Australia Five Cent Unc 5c Coin | ebay | read as: coin 2007 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/311982717605
-    id: ebay:311982717605 · key: 118o7bn
-- no sales yet | $6.35 | Australia 2007 5 cent proof Echidna PS UNC - AU 5c specimen proof - #PS0507 26* | ebay | read as: coin 2007 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377587474314
-    id: ebay:377587474314 · key: 10nbubi
-- no sales yet | $11.1 | 2007 Australian Five Cent 5c PROOF Coin Ex RAM Proof Set | ebay | read as: proof_set 2007 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/387965952889
-    id: ebay:387965952889 · key: 14ln952
-- no sales yet | $43.05 | 2007 AUSTRALIAN 5 CENT COIN -5c -SPECIAL- QE II - UNIQUE COIN- yellow DUST over | ebay | read as: coin 2007 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/389529453377
-    id: ebay:389529453377 · key: 3hacro
-- no sales yet | $15 | 2007 Australia 5c Five Cents SD Variety | ebay | read as: coin 2007 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/397470477537
-    id: ebay:397470477537 · key: 1cq3gi2
-- no sales yet | $3.35 | 2007 AUSTRALIAN 5 CENT COIN - 5c - IN 2X2 COVER - NICE COIN | ebay | read as: coin 2007 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/404565782295
-    id: ebay:404565782295 · key: hkh0kh
-- no sales yet | $7.24 | 5c Five Cent CUD Error On Echidna Foot, 2010 Unique Error. #189. | ebay | read as: coin 2010 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/406637556132
-    id: ebay:406637556132 · key: 1yr1uov
-- no sales yet | $54 | Australia 2007 5c PCGS MS68 | ebay | read as: coin 2007 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800615556023
-    id: ebay:800615556023 · key: ij2ocz
-- no sales yet | $2412 | 💥💥RARE 2007 Double Head 5c PCGS-AU50 💥💥 cheapest double header graded coin💥 | ebay | read as: coin 2007 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/880173111224
-    id: ebay:880173111224 · key: 7jye1d
-- no sales yet | $57.72 | Royal Australian Mint 2007 Year of the Surf Lifesaver Uncirculated Set 5c-$1 | ebay | read as: mint_set 2007 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940121460120
-    id: ebay:940121460120 · key: 14585bm
-- no sales yet | $10.98 | 2006 5c 5 CENT PROOF COIN REMOVED FROM RAM SET READY 4 GRADING NEW UNTOUCHED | ebay | read as: proof_set 2006 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/116558104188
-    id: ebay:116558104188 · key: 1q3m3r5
-- no sales yet | $4 | 2006 5c Good Circulated.5 cent coin Rare | ebay | read as: coin 2006 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/116666528751
-    id: ebay:116666528751 · key: 1u70c0k
-- no sales yet | $4 | 2006 5c Good Circulated.5 cent coin Rare | ebay | read as: coin 2006 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/116666529414
-    id: ebay:116666529414 · key: 1u70c0k
-- no sales yet | $12.99 | 2006 Australian Five Cent 5c PROOF Coin Ex Mintage RAM Proof Set | ebay | read as: proof_set 2006 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127935953409
-    id: ebay:127935953409 · key: jv4f5q
-- no sales yet | $42.35 | 2006 Australia Five Cent 5c MS-66 Slabbed Decimal Coin | ebay | read as: coin 2006 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128011551713
-    id: ebay:128011551713 · key: 1aku3s9
-- no sales yet | $12.99 | 2006 Australian Five Cent 5c PROOF Coin Ex Mintage RAM Proof Set. | ebay | read as: proof_set 2006 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128084078808
-    id: ebay:128084078808 · key: 1437ge0
-- no sales yet | $2.95 | 2006 5c Good Circulated.5 cent coin - FREE POSTAGE | ebay | read as: coin 2006 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/135632549753
-    id: ebay:135632549753 · key: 10x2k9i
-- no sales yet | $31.75 | Error 2006 5c Borwa African Rotated 20 Degrees | ebay | read as: coin 2006 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/135726516070
-    id: ebay:135726516070 · key: 12ur64q
-- no sales yet | $11.87 | 2006 Australian Year Set 5c To $2 ( 6 Circulated Coins) | ebay | read as: mint_set 2006 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/136943705403
-    id: ebay:136943705403 · key: 14ufkzg
-- no sales yet | $18 | 2006 5 Cent Coin Uncirculated "FIVE CENT COIN" UNC 5c Ex Security Bag | ebay | read as: coin 2006 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/145551259457
-    id: ebay:145551259457 · key: ian18i
-- no sales yet | $7.75 | 2006 Australian Five Cent 5c PROOF Coin Ex Mintage RAM Proof Set | ebay | read as: proof_set 2006 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/145722896036
-    id: ebay:145722896036 · key: jv4f5q
-- no sales yet | $20.95 | 2006 Australia 5c & 10c 5 & 10 Cents Proof Coins (2) GEM FDC | ebay | read as: coin 2006 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147723250937
-    id: ebay:147723250937 · key: sp68h7
-- no sales yet | $3.7 | 5c Coins 2006 Unc ex Mint Set. | ebay | read as: coin 2006 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168597671734
-    id: ebay:168597671734 · key: 17fcb14
-- no sales yet | $4.1 | 2006 Five Cent Coin - 5c - Uncirculated - UNC - This coin - ex Security Roll | ebay | read as: roll 2006 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/186307235573
-    id: ebay:186307235573 · key: 121oizj
-- no sales yet | $16.95 | 2006 5c,10c,20c,50c,$1.Choice Uncirculated(LotRE915515H) | ebay | read as: coin 2006 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227079897234
-    id: ebay:227079897234 · key: 1iodytu
-- no sales yet | $2.5 | 2006 5c.Average Circulated.5 cent coin(LotE424p) | ebay | read as: coin 2006 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227079951851
-    id: ebay:227079951851 · key: 1fqcwmd
-- no sales yet | $10 | 2006 Australia 5c Five Cent Proof Coin - Ex Proof Set | ebay | read as: coin 2006 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227332933949
-    id: ebay:227332933949 · key: md7ww8
-- no sales yet | $11.95 | 2006 5c.VF.Rev.Die Crack Error.5 cent coin(LotE1022p) | ebay | read as: coin 2006 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227459768186
-    id: ebay:227459768186 · key: 1k1k086
-- no sales yet | $55 | 2006 AUSTRALIAN BABY UNC COIN SET MAGIC PUDDING 5c - $2 - FREE AU TRACKED POST | ebay | read as: mint_set 2006 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/256403234090
-    id: ebay:256403234090 · key: 1x5lwdo
-- no sales yet | $3.37 | 2006 AUSTRALIAN 5 CENT COIN | QEII | ECHIDNA | 5C CIRCULATED | ebay | read as: coin 2006 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257551609741
-    id: ebay:257551609741 · key: 1kqpqxj
-- no sales yet | $3.95 | 2006 5c.Choice Uncirculated.5 cent coin(Lot2E1222p) | ebay | read as: coin 2006 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474451846
-    id: ebay:267474451846 · key: 1gt3udt
-- no sales yet | $20.26 | 2006 5c.Error/Variety.Extra Metal 5 cent coin doubling paws | ebay | read as: coin 2006 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267826579847
-    id: ebay:267826579847 · key: ynok8w
-- no sales yet | $3 | 2006 AUSTRALIAN 5 CENT COIN - 5c - nice coin | ebay | read as: coin 2006 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/276774274761
-    id: ebay:276774274761 · key: 1csnnf5
-- no sales yet | $3 | 2006 AUSTRALIAN 5 CENT COIN - 5c - nice coin | ebay | read as: coin 2006 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/276821924032
-    id: ebay:276821924032 · key: 1csnnf5
-- no sales yet | $3.1 | 2006 5c vintage coin. five cent coin in good condition | ebay | read as: coin 2006 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/277302060429
-    id: ebay:277302060429 · key: m1w0am
-- no sales yet | $7.86 | 2006 5c Proof Coin (Ex 40 Years of Decimal Currency Proof Set) | ebay | read as: proof_set 2006 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/278148479198
-    id: ebay:278148479198 · key: 4p68d3
-- no sales yet | $4.55 | Australia 2006 5 cent Echidna coin - UNC - 5c X roll brilliant - #MR2006 26 | ebay | read as: roll 2006 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287403358788
-    id: ebay:287403358788 · key: wphmf2
-- no sales yet | $4.8 | Australia 2006 5 Cent Echidna UNC - AU 5c X mint set specimen - #MS0506 26 | ebay | read as: mint_set 2006 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287580178763
-    id: ebay:287580178763 · key: xnrs8e
-- no sales yet | $38.33 | 2006 Australia 5c, 10c & 20c Proof Ex-Baby Proof Set Coins in Capsules | ebay | read as: proof_set 2006 20c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287646716108
-    id: ebay:287646716108 · key: 1dfuler
-- no sales yet | $3.8 | 2006 Australia 5c 5 Cents Proof Coins (x10) QEII GEM | ebay | read as: coin 2006 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298076739686
-    id: ebay:298076739686 · key: gfqi3s
-- no sales yet | $5.5 | 2006 Five Cent Coin - 5c - Uncirculated | ebay | read as: coin 2006 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298503553192
-    id: ebay:298503553192 · key: 1unuc8j
-- no sales yet | $4.5 | 2006 5c Good Circulated.5 cent coin | ebay | read as: coin 2006 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307340919278
-    id: ebay:307340919278 · key: xr1u9w
-- no sales yet | $4.4 | 2006 AUSTRALIAN 5 CENT COIN UNC EX MINT ROLL 5C ECHIDNA QUEEN ELIZABETH II | ebay | read as: roll 2006 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327101618712
-    id: ebay:327101618712 · key: fr6bwz
-- no sales yet | $9.2 | 2006 Australian Five Cent 5c PROOF Coin Ex Mintage RAM Proof Set | ebay | read as: proof_set 2006 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/365495130988
-    id: ebay:365495130988 · key: jv4f5q
-- no sales yet | $6.08 | 2006 5c 5 Cent Proof Coin Australia Ex RAM Set Echidna SCRATCHED 2x2 Holder | ebay | read as: proof_set 2006 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377671809132
-    id: ebay:377671809132 · key: c7dzz
-- no sales yet | $11.1 | 2006 Australian Five Cent 5c PROOF Coin Ex Mintage RAM Proof Set | ebay | read as: proof_set 2006 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/387965950979
-    id: ebay:387965950979 · key: jv4f5q
-- no sales yet | $2.7 | 2006 AUSTRALIAN 5 CENT COIN - 5c - IN 2X2 COVER - NICE COIN | ebay | read as: coin 2006 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/404565781055
-    id: ebay:404565781055 · key: uxj8j8
-- no sales yet | $2.99 | 2006 Australian 5 Cent Coin - 5c - Good Condition | ebay | read as: coin 2006 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/405451010429
-    id: ebay:405451010429 · key: nxxmwd
-- no sales yet | $14.99 | 💥NICE & DIFFERENT “PMD/ERROR” 2006 AU5c Cents Bonus Circulated Free Post💥 | ebay | read as: coin 2006 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/406087767852
-    id: ebay:406087767852 · key: jhp7d8
-- no sales yet | $9.54 | 2006 - 5c Coin - Ex Mint Set (UNC) | ebay | read as: coin 2006 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/406143081608
-    id: ebay:406143081608 · key: mp6ogg
-- no sales yet | $6.67 | AUSTRALIA COLLECT 2006 Australian 5c Five Cent Coin DOUBLE RIM Circulated in 2x2 | ebay | read as: coin 2006 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800437231091
-    id: ebay:800437231091 · key: 12fl7fk
-- no sales yet | $54 | Australia 2006 5c PCGS MS68 | ebay | read as: coin 2006 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800615553838
-    id: ebay:800615553838 · key: po148q
-- no sales yet | $36 | 2006 Australia 5 Cents 5c Proof Coins (x6) QEII GEM FDC - Ex- Proof Set | ebay | read as: proof_set 2006 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800703898606
-    id: ebay:800703898606 · key: 1lr7dxj
-- no sales yet | $3.3 | 2006 2007 2008 2009 Australia Uncirculated 5c Five Cent Coins - Ex Mint Sets - 7 | ebay | read as: coin 2009 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900002194324
-    id: ebay:900002194324 · key: 54p9l1
-- no sales yet | $8.94 | 2020-26 5c Year Set Australia Cent Coin Decimal | ebay | read as: mint_set 2020 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900055723279
-    id: ebay:900055723279 · key: 1ecpn6b
-- no sales yet | $95 | Australia 2005 Echidna 5c Silver Proof Coin PCGS PR69DCAM #6516 | ebay | read as: coin 2005 5c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117047516538
-    id: ebay:117047516538 · key: wbhn2c
-- no sales yet | $95 | Australia 2005 5c Silver Proof Coin PCGS PR69DCAM #7991 | ebay | read as: coin 2005 5c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117354093043
-    id: ebay:117354093043 · key: 16i00cg
-- no sales yet | $9.75 | (H246-7) 2005 Australia mix set of 6coins 5c to $2 (G) | ebay | read as: set 2005 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117369891323
-    id: ebay:117369891323 · key: 1re2yv5
-- no sales yet | $3.95 | Uncirculated 2005 Australian Five Cent 5c Coin-Year Date, QEII & Echidna Type | ebay | read as: coin 2005 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/126303312796
-    id: ebay:126303312796 · key: b2p0vs
-- no sales yet | $6.06 | 2016 5c - Decimal Currency Anniversary | ebay | read as: coin 2016 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128157421134
-    id: ebay:128157421134 · key: x6fyg1
-- no sales yet | $89.5 | 2005 PCGS PR69 silver 5C (five cent) proof coin. Very scarce. Only 6,200 minted. | ebay | read as: coin 2005 5c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/154738967739
-    id: ebay:154738967739 · key: qovpmv
-- no sales yet | $8.49 | 2005 Australia Five Cents 5c #7054 * UNCIRCULATED * | ebay | read as: coin 2005 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/154784033843
-    id: ebay:154784033843 · key: 1731a9l
-- no sales yet | $3.2 | 2005 AUSTRALIAN 5 CENT COIN - 5c - IN 2X2 COVER - NICE COIN | ebay | read as: coin 2005 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/155828899869
-    id: ebay:155828899869 · key: 1d9prs3
-- no sales yet | $174.95 | 2005 ( 1 coin) and 2006 ( 2 coins) 5c PARTIAL COLLAR ERROR - Set of three coins | ebay | read as: set 2005 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/165741557739
-    id: ebay:165741557739 · key: 1oi9ehx
-- no sales yet | $3.7 | 5c Coins 2005 Unc ex Mint Set. | ebay | read as: coin 2005 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168597671289
-    id: ebay:168597671289 · key: 1pkhdfj
-- no sales yet | $3.6 | 2005 Five Cent Coin - 5c - Uncirculated - UNC - This coin | ebay | read as: coin 2005 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/186058777020
-    id: ebay:186058777020 · key: qch0bh
-- no sales yet | $25 | Aistralia 5c 2005 exremely rare error laminate cud on reverse..free postage | ebay | read as: coin 2005 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/187818128705
-    id: ebay:187818128705 · key: 1g0u1kg
-- no sales yet | $15 | 3 × Australian 5c ERROR COINS, 2005 Die Crack, 2015 NO SD, 2019 Double Ring | ebay | read as: coin 2019 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/224617525711
-    id: ebay:224617525711 · key: 1nc806h
-- no sales yet | $5.95 | 2005 5c.Choice Uncirculated.5 cent coin(Lot2E1125p) | ebay | read as: coin 2005 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227079920160
-    id: ebay:227079920160 · key: 1y7df7e
-- no sales yet | $5.95 | 2005 5c.Choice Uncirculated.5 cent coin(Lot4E1125p) | ebay | read as: coin 2005 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227079920245
-    id: ebay:227079920245 · key: xdk2ec
-- no sales yet | $9.95 | 2005 5c.Error/Variety.B of IRB Filled.EF.5 cent coin(LotE1022p) | ebay | read as: coin 2005 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080046524
-    id: ebay:227080046524 · key: 1oxz878
-- no sales yet | $9.24 | 2005 5c 5 Cent Australian Coin - Lamination Peel Error 049 | ebay | read as: coin 2005 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/236526971635
-    id: ebay:236526971635 · key: 1mud314
-- no sales yet | $6 | 2005 5c.Error/Rim Cud 5 cent coin Free Post | ebay | read as: coin 2005 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/256163475069
-    id: ebay:256163475069 · key: 8wnbm7
-- no sales yet | $5.95 | 2005 5c.Choice Uncirculated.5 cent coin(Lot1E1125p) | ebay | read as: coin 2005 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474436378
-    id: ebay:267474436378 · key: zi0rgh
-- no sales yet | $5.95 | 2005 5c.Choice Uncirculated.5 cent coin(Lot3E1125p) | ebay | read as: coin 2005 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474436407
-    id: ebay:267474436407 · key: 1sdj9rf
-- no sales yet | $5.95 | 2005 5c.Choice Uncirculated.5 cent coin(Lot5E1125p) | ebay | read as: coin 2005 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474436449
-    id: ebay:267474436449 · key: 11491wd
-- no sales yet | $2.95 | 2005 5c.aUnc.5 cent coin(LotW321p) | ebay | read as: coin 2005 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474520145
-    id: ebay:267474520145 · key: 1xuo626
-- no sales yet | $4.95 | 2005 5c.Error/Variety.Rev.Extra Metal.EF.5 cent coin(LotE1021p) | ebay | read as: coin 2005 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474527086
-    id: ebay:267474527086 · key: 1g1t9kb
-- no sales yet | $4.95 | 2005 5c.Error/Variety.Lip Cud.VF.5 cent coin(LotE1021p) | ebay | read as: coin 2005 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474528047
-    id: ebay:267474528047 · key: zu6mhx
-- no sales yet | $3.95 | 2005 5c.Error/Variety.Extra Metal.Av.Circ.5 cent coin(LotE522p) | ebay | read as: coin 2005 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267750163069
-    id: ebay:267750163069 · key: y4nbai
-- no sales yet | $326.96 | NICE BROAD STRIKE/PARTIAL COLLAR ERROR 2005 AU5c | ebay | read as: coin 2005 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267826599670
-    id: ebay:267826599670 · key: 1hjbioi
-- no sales yet | $49.95 | 2005 5c.Straight Partial Collar Error.Av.Circ.5 cent coin(LotE722p) | ebay | read as: coin 2005 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267851352342
-    id: ebay:267851352342 · key: 1yv2wns
-- no sales yet | $3 | 2005 AUSTRALIAN 5 CENT COIN - 5c nice coin | ebay | read as: coin 2005 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/276774272049
-    id: ebay:276774272049 · key: dwug63
-- no sales yet | $3.1 | 2005 5c vintage coin. five cent coin in good condition | ebay | read as: coin 2005 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/277302062330
-    id: ebay:277302062330 · key: 1vvhqyn
-- no sales yet | $27.45 | 2005 2006 2007 2008 2009 2010 5c collection Unc or better 5 cent ex roll bag | ebay | read as: roll 2005 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/284899902191
-    id: ebay:284899902191 · key: z3nhdf
-- no sales yet | $52 | US 2005 Jefferson MS70 Bison 5c. | ebay | read as: coin 2005 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/286234846180
-    id: ebay:286234846180 · key: 7l5pta
-- no sales yet | $51.5 | 2005 Australian 5c Five Cent Coin UNC Security Roll Heads & Tails. | ebay | read as: roll 2005 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/295586082551
-    id: ebay:295586082551 · key: gslxdy
-- no sales yet | $200 | 2005 Australia 5c SP70 PCGS Equal-Finest Known Pop 3/0 | ebay | read as: coin 2005 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298323055100
-    id: ebay:298323055100 · key: 6j25fl
-- no sales yet | $3 | 2005 Five Cent Coin - 5c - Uncirculated - UNC - This coin | ebay | read as: coin 2005 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298504268154
-    id: ebay:298504268154 · key: qch0bh
-- no sales yet | $51.36 | 2005 $2, $1, 50c, 20c, 10c, 5c UNC 60th Anniversary of the End WWII 6 x Coin Set | ebay | read as: set 2005 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307173109182
-    id: ebay:307173109182 · key: 14orf7a
-- no sales yet | $50 | 2005 AUSTRALIAN RAM UNC 6 COIN SET - 5c to $2 - FREE AU TRACKED POST ! | ebay | read as: mint_set 2005 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/315141996530
-    id: ebay:315141996530 · key: mlfcll
-- no sales yet | $2.3 | 2005 AUSTRALIAN 5 CENT COIN CHOICE UNC EX ROLL 5C ECHIDNA QUEEN ELIZABETH II | ebay | read as: roll 2005 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327090965745
-    id: ebay:327090965745 · key: 55ebrj
-- no sales yet | $85.28 | 2005 Australian Proof Coin Set Peace Coming Home Remembrance 5c-20c 50c $1 | ebay | read as: proof_set 2005 $1 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336940500452
-    id: ebay:336940500452 · key: jh97i9
-- no sales yet | $5.7 | Australia 2005 5 cent Echidna UNC - AU 5c X proof set specimen - #PS0505 26 | ebay | read as: proof_set 2005 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377271868261
-    id: ebay:377271868261 · key: 1jb2c8x
-- no sales yet | $4.65 | Australia 2005 5 cent Echidna M/Roll UNC - AU 5c from Mint Roll - #MR0505 26 | ebay | read as: roll 2005 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377432377975
-    id: ebay:377432377975 · key: 1x8szl7
-- no sales yet | $4.75 | Australia 2005 5 cent Echidna x RAM Set UNC - AU 5c X/ mint set - #MS0505 26 | ebay | read as: mint_set 2005 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377598790948
-    id: ebay:377598790948 · key: 1ntwqxb
+- no sales yet | $139 | Perth Mint Australian Kookaburra 2013 1Oz 999 Silver 31.23G Silver Coin Victoria Park, WA | cashconverters | read as: bullion 2013 1oz silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/000200247333
+    id: cashconverters:000200247333 · key: 4b9hni
+- no sales yet | $2199 | 21ct 6.45G Y/G 1907 Francaise Republique Liberte Egalite Fraternite 20 Fcs Coin Yellow Coin Osborne Park Buys & Loans Centre, WA | cashconverters | read as: coin 1907 | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/001100241512
+    id: cashconverters:001100241512 · key: ma0p2c
+- no sales yet | $129 | Coin Collection Royal Australian Mint Coin Collection Fountain Gate, VIC | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/001500740787
+    id: cashconverters:001500740787 · key: 156atv
+- no sales yet | $129 | Coin Collection Royal Australian Mint Coin Collection Fountain Gate, VIC | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/001500740788
+    id: cashconverters:001500740788 · key: 156atv
+- no sales yet | $179 | Royal Australian Mint Six Coin Proof Set Coin Collection Fountain Gate, VIC | cashconverters | read as: proof_set proof | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/001500740789
+    id: cashconverters:001500740789 · key: 1vocgub
+- no sales yet | $79 | Royal Australian Mint 1989 Ten Dollar Silver Coin Uncirculated Silver Coin Fountain Gate, VIC | cashconverters | read as: coin 1989 $10 silver unc | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/001500740797
+    id: cashconverters:001500740797 · key: 1kf4gcs
+- no sales yet | $199 | Royal Australian Mint Sydney 2000 $5 Silver Coin Fountain Gate, VIC | cashconverters | read as: coin 2000 $5 silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/001500740819
+    id: cashconverters:001500740819 · key: cw7etu
+- no sales yet | $269 | Royal Australian Mint Six Coin Proof Set Special Edition Orange Coin Collection Fountain Gate, VIC | cashconverters | read as: proof_set proof | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/001500740820
+    id: cashconverters:001500740820 · key: 999gpi
+- no sales yet | $129 | Royal Australian Mint Six Coin Proof Set Blue Coin Collection Fountain Gate, VIC | cashconverters | read as: proof_set proof | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/001500740821
+    id: cashconverters:001500740821 · key: npgcu1
+- no sales yet | $79 | Royal Australian Mint 1991 Proof Coin Set Black Coin Collection Fountain Gate, VIC | cashconverters | read as: proof_set 1991 proof | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/001500740822
+    id: cashconverters:001500740822 · key: 1i0jc4y
+- no sales yet | $129 | Royal Australian Mint Blue Coin Collection Fountain Gate, VIC | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/001500740863
+    id: cashconverters:001500740863 · key: 87fe1y
+- no sales yet | $229 | Royal Australian Mint Purple Coin Collection Fountain Gate, VIC | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/001500740864
+    id: cashconverters:001500740864 · key: 3ggtt0
+- no sales yet | $229 | Royal Australian Mint Purple Coin Collection Fountain Gate, VIC | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/001500740865
+    id: cashconverters:001500740865 · key: 3ggtt0
+- no sales yet | $99 | The Birds Of Australia Silver Coin Fountain Gate, VIC | cashconverters | read as: coin silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/001500741159
+    id: cashconverters:001500741159 · key: 1ckw174
+- no sales yet | $129 | Royal Australian Mint Adelaide To Darwin Silver Coin Fountain Gate, VIC | cashconverters | read as: coin silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/001500741161
+    id: cashconverters:001500741161 · key: 18wbzyi
+- no sales yet | $79 | Royal Australian Mint Australia's Volunteers Blue Coin Collection Fountain Gate, VIC | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/001500741163
+    id: cashconverters:001500741163 · key: yl1roh
+- no sales yet | $89 | Royal Australian Mint International Year Of Older Persons Coin Collection Fountain Gate, VIC | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/001500741164
+    id: cashconverters:001500741164 · key: 1lgwk3w
+- no sales yet | $6 | Ram 2024 Loose Circulated Australian Olympic Team $2 Coloured Coin Allezaus Gold Coin Shepparton, VIC | cashconverters | read as: coin 2024 $2 gold circulated | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/002100505243
+    id: cashconverters:002100505243 · key: h0ljfv
+- no sales yet | $99 | Coin Collection Unbranded Coin Collection Shepparton, VIC | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/002100509378
+    id: cashconverters:002100509378 · key: piz25i
+- no sales yet | $79 | Royal Australian Mint $2 Baby Coin 2023 Gold Coin Robina, QLD | cashconverters | read as: coin 2023 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/002900265474
+    id: cashconverters:002900265474 · key: 131jig9
+- no sales yet | $29 | Australia 50C Twelve Days Of Christmas 2019 Silver Coin Robina, QLD | cashconverters | read as: coin 2019 50c silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/002900266201
+    id: cashconverters:002900266201 · key: 1kirvw
+- no sales yet | $119 | 1993 Silver Kangaroo Silver Coin Robina, QLD | cashconverters | read as: coin 1993 silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/003000292245
+    id: cashconverters:003000292245 · key: 701tvu
+- no sales yet | $69 | Royal Australian Mint The Great Aussie Coin Hunt 3 Coin Collection Morayfield, QLD | cashconverters | read as: set | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/003200288408
+    id: cashconverters:003200288408 · key: 3zyl6n
+- no sales yet | $69 | Royal Australian Mint The Great Aussie Coin Hunt 3 Coin Collection Morayfield, QLD | cashconverters | read as: set | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/003200288409
+    id: cashconverters:003200288409 · key: 3zyl6n
+- no sales yet | $39 | Animals Of The Zoo Western Lowland Gorilla Coin Collection Morayfield, QLD | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/003400154480
+    id: cashconverters:003400154480 · key: ti2f3b
+- no sales yet | $39 | Animals Of The Zoo Orang-Utan Coin Collection Morayfield, QLD | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/003400154482
+    id: cashconverters:003400154482 · key: obiit0
+- no sales yet | $39 | Animals Of The Zoo Goodfellow's Tre-Kangaroo Coin Collection Morayfield, QLD | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/003400154483
+    id: cashconverters:003400154483 · key: c64nle
+- no sales yet | $39 | Animals Of The Zoo Sumatran Tiger Coin Collection Morayfield, QLD | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/003400154484
+    id: cashconverters:003400154484 · key: n8u37c
+- no sales yet | $39 | Animals Of The Zoo Southern Corroboree Frog Coin Collection Morayfield, QLD | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/003400154485
+    id: cashconverters:003400154485 · key: 1ouqd2a
+- no sales yet | $159 | The Bradford Exchange Australia's Three Parliament Houses Heritage Black Coin Collection Belmont, WA | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/015000228224
+    id: cashconverters:015000228224 · key: e56cwb
+- no sales yet | $299 | The Coronation Of King Charles 3 Silver Coin Bundaberg, QLD | cashconverters | read as: coin silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/016600232137
+    id: cashconverters:016600232137 · key: tvgd7w
+- no sales yet | $299 | The Platinum Jubilee Of Queen Elizabeth 2 Silver Coin Bundaberg, QLD | cashconverters | read as: coin silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/016600232138
+    id: cashconverters:016600232138 · key: 1ydwgog
+- no sales yet | $2500 | Assorted Coins And Notes From Differant Countries Black Coin Collection Elizabeth, SA | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/022801152539
+    id: cashconverters:022801152539 · key: 8nh4gp
+- no sales yet | $95 | Royal Australian Mint 100 Years Of Anzac Black Coin Collection Salisbury, SA | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/023201133719
+    id: cashconverters:023201133719 · key: sieich
+- no sales yet | $29 | Australia Post Holden's Motorsport Legends Winner James Hardie 1000 1984 Holden Vk Commodore Coin Croydon, VIC | cashconverters | read as: coin 1984 | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/026200242448
+    id: cashconverters:026200242448 · key: 1h605xy
+- no sales yet | $12 | Commonwealth Bank 1988 Commonwealth Five Dollar Alluminium Bronze Commemorative Coin Brown Coin Croydon, VIC | cashconverters | read as: coin 1988 $5 | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/026200243171
+    id: cashconverters:026200243171 · key: 1voxumu
+- no sales yet | $39 | Change Of Monarch 2024 Six-Coin Uncirculated Year Set Silver Coin Collection Croydon, VIC | cashconverters | read as: mint_set 2024 silver unc | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/026200243173
+    id: cashconverters:026200243173 · key: yesa6a
+- no sales yet | $199 | 1 Dollar Silver Coin 2009 Silver Coin Sunshine, VIC | cashconverters | read as: coin 2009 $1 silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/027900454249
+    id: cashconverters:027900454249 · key: 19ywf5q
+- no sales yet | $12 | Royal Australian Mint Gold Coin Wodonga Buys & Loans Centre, VIC | cashconverters | read as: coin gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/028300153438
+    id: cashconverters:028300153438 · key: 1wpqfgf
+- no sales yet | $29 | Royal Australian Mint Silver Coin Collection Wodonga Buys & Loans Centre, VIC | cashconverters | read as: coin silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/028300153468
+    id: cashconverters:028300153468 · key: 14ttts4
+- no sales yet | $39 | Royal Australian Mint Silver Coin Collection Wodonga Buys & Loans Centre, VIC | cashconverters | read as: coin silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/028300153469
+    id: cashconverters:028300153469 · key: 14ttts4
+- no sales yet | $19 | Royal Australian Mint Gold Coin Wodonga Buys & Loans Centre, VIC | cashconverters | read as: coin gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/028300154379
+    id: cashconverters:028300154379 · key: 1wpqfgf
+- no sales yet | $19 | Royal Australian Mint Gold Coin Wodonga Buys & Loans Centre, VIC | cashconverters | read as: coin gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/028300154380
+    id: cashconverters:028300154380 · key: 1wpqfgf
+- no sales yet | $79 | Royal Australian Mint Silver Coin Wodonga Buys & Loans Centre, VIC | cashconverters | read as: coin silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/028300154381
+    id: cashconverters:028300154381 · key: 1i9yv14
+- no sales yet | $1999 | The Perth Mint 2007 - 2011 Treasures Of Australia Series Set Of 5 1Oz Silver Coin Set Coin Collection Craigieburn, VIC | cashconverters | read as: set 2007 1oz silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/028800279991
+    id: cashconverters:028800279991 · key: e83gxv
+- no sales yet | $69 | Australia Post Moon Landing 1969 2019 $1 And 5C Piece Coin Mildura Buys & Loans Centre, VIC | cashconverters | read as: coin 2019 $1 | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/029900089014
+    id: cashconverters:029900089014 · key: 1jlpx7w
+- no sales yet | $29 | Australia Post Ford Mustang Boss 302 31 August 2018 Silver Coin Mildura Buys & Loans Centre, VIC | cashconverters | read as: coin 2018 silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/029900089015
+    id: cashconverters:029900089015 · key: 17mdqgc
+- no sales yet | $29 | Royal Australian Mint 2019 Merry Christmas The 12 Days Of Christmas Silver Coin Mildura Buys & Loans Centre, VIC | cashconverters | read as: coin 2019 silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/029900089016
+    id: cashconverters:029900089016 · key: 1s4h8y
+- no sales yet | $29 | Royal Australian Mint Australian Dinosaurs 2022 $1 Uncirculated Privy Mark Four Coin-Collection Gold Coin Collection Mildura Buys & Loans Ce | cashconverters | read as: set 2022 $1 gold unc | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/029900089017
+    id: cashconverters:029900089017 · key: 1pcvzx1
+- no sales yet | $79 | Royal Australian Mint 2022 The Great Aussie Coin Hunt Gold Coin Collection Mildura Buys & Loans Centre, VIC | cashconverters | read as: coin 2022 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/029900089043
+    id: cashconverters:029900089043 · key: tmf8zw
+- no sales yet | $99 | Royal Australian Mint 2019 The Great Aussie Coin Hunt Gold Coin Collection Mildura Buys & Loans Centre, VIC | cashconverters | read as: set 2019 $1 unc | AI: set base  (1) 2019 Great Aussie Coin Hunt $1 collection, aluminium-bronze not gold | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/029900089044
+    id: cashconverters:029900089044 · key: 1l1pwfu · Claude: corrected 2026-12-10
+- no sales yet | $67 | Royal Australian Mint 2020 $2 Firefighter Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: coin 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700111579
+    id: cashconverters:032700111579 · key: 1qz149q
+- no sales yet | $113 | Royal Australian Mint 2025 $2 Rememberance Poppy Coin Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: coin 2025 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700111580
+    id: cashconverters:032700111580 · key: 1rzd1kp
+- no sales yet | $125 | Royal Australian Mint 2020 $2 Firefighter Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112454
+    id: cashconverters:032700112454 · key: sytej5
+- no sales yet | $125 | Royal Australian Mint 2020 $2 Firefighter Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112455
+    id: cashconverters:032700112455 · key: sytej5
+- no sales yet | $125 | Royal Australian Mint $2 Firefighter Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112456
+    id: cashconverters:032700112456 · key: 1ddozpt
+- no sales yet | $125 | Royal Australian Mint 2020 $2 Firefighter Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112458
+    id: cashconverters:032700112458 · key: sytej5
+- no sales yet | $125 | Royal Australian Mint 2020 $2 Firefighter Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112459
+    id: cashconverters:032700112459 · key: sytej5
+- no sales yet | $125 | Royal Australian Mint 2020 $2 Firefighter Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112460
+    id: cashconverters:032700112460 · key: sytej5
+- no sales yet | $125 | Royal Australian Mint 2020 $2 Firefighter Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112461
+    id: cashconverters:032700112461 · key: sytej5
+- no sales yet | $125 | Royal Australian Mint 2020 $2 Firefighter Coin Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112462
+    id: cashconverters:032700112462 · key: wimt9a
+- no sales yet | $125 | Royal Australian Mint 2020 $2 Firefighter Coin Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112463
+    id: cashconverters:032700112463 · key: wimt9a
+- no sales yet | $125 | Royal Australian Mint 2020 $2 Firefighter Coin Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112464
+    id: cashconverters:032700112464 · key: wimt9a
+- no sales yet | $125 | Royal Australian Mint 2020 $2 Firefighter Coin Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112465
+    id: cashconverters:032700112465 · key: wimt9a
+- no sales yet | $125 | Royal Australian Mint 2020 $2 Firefighter Coin Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112466
+    id: cashconverters:032700112466 · key: wimt9a
+- no sales yet | $125 | Royal Australian Mint 2020 $2 Firefighter Coin Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112467
+    id: cashconverters:032700112467 · key: wimt9a
+- no sales yet | $125 | Royal Australian Mint 2020 Firefighter $2 Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112468
+    id: cashconverters:032700112468 · key: 3qdirz
+- no sales yet | $125 | Royal Australian Mint 2020 Firefighter $2 Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112469
+    id: cashconverters:032700112469 · key: 3qdirz
+- no sales yet | $125 | Royal Australian Mint 2020 Firefighter $2 Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112470
+    id: cashconverters:032700112470 · key: 3qdirz
+- no sales yet | $125 | Royal Australian Mint 2020 Firefighter $2 Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112471
+    id: cashconverters:032700112471 · key: 3qdirz
+- no sales yet | $125 | Royal Australian Mint 2020 Firefighter $2 Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112472
+    id: cashconverters:032700112472 · key: 3qdirz
+- no sales yet | $125 | Royal Australian Mint 2020 Firefighter $2 Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112473
+    id: cashconverters:032700112473 · key: 3qdirz
+- no sales yet | $125 | Royal Australian Mint 2020 Firefighter $2 Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112474
+    id: cashconverters:032700112474 · key: 3qdirz
+- no sales yet | $125 | Royal Australian Mint 2020 Firefighter $2 Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112475
+    id: cashconverters:032700112475 · key: 3qdirz
+- no sales yet | $125 | Royal Australian Mint 2020 Firefighter $2 Coin Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112476
+    id: cashconverters:032700112476 · key: 1bivw8s
+- no sales yet | $125 | Royal Australian Mint 2020 Firefighter $2 Coin Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112477
+    id: cashconverters:032700112477 · key: 1bivw8s
+- no sales yet | $125 | Royal Australian Mint 2020 Firefighter $2 Coins Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112478
+    id: cashconverters:032700112478 · key: dhxvrx
+- no sales yet | $125 | Royal Australian Mint 2020 Firefighter $2 Coin Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112479
+    id: cashconverters:032700112479 · key: 1bivw8s
+- no sales yet | $125 | Royal Australian Mint 2020 Firefighter $2 Coin Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112480
+    id: cashconverters:032700112480 · key: 1bivw8s
+- no sales yet | $125 | Royal Australian Mint 2020 Firefighter $2 Coin Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112481
+    id: cashconverters:032700112481 · key: 1bivw8s
+- no sales yet | $125 | Royal Australian Mint 2020 $2 Firefighter Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112482
+    id: cashconverters:032700112482 · key: l2b92t
+- no sales yet | $125 | Royal Australian Mint 2020 $2 Firefighter Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112483
+    id: cashconverters:032700112483 · key: l2b92t
+- no sales yet | $125 | Royal Australian Mint 2020 Firefighters $2 Coin Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112485
+    id: cashconverters:032700112485 · key: bral87
+- no sales yet | $125 | Royal Australian Mint 2020 Firefighters $2 Coin Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112486
+    id: cashconverters:032700112486 · key: bral87
+- no sales yet | $125 | Royal Australian Mint 2020 Firefighters $2 Coin Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112487
+    id: cashconverters:032700112487 · key: bral87
+- no sales yet | $125 | Royal Australian Mint 2020 Firefighters $2 Coin Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112488
+    id: cashconverters:032700112488 · key: bral87
+- no sales yet | $125 | Royal Australian Mint 2020 Firefighters $2 Coin Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112489
+    id: cashconverters:032700112489 · key: bral87
+- no sales yet | $125 | Royal Australian Mint 2020 Firefighters $2 Coin Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112490
+    id: cashconverters:032700112490 · key: bral87
+- no sales yet | $125 | Royal Australian Mint 2020 Firefighters $2 Coin Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112491
+    id: cashconverters:032700112491 · key: bral87
+- no sales yet | $125 | Royal Australian Mint 2020 Firefighters $2 Coin Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112492
+    id: cashconverters:032700112492 · key: bral87
+- no sales yet | $125 | Royal Australian Mint 2020 Firefighters $2 Coin Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112493
+    id: cashconverters:032700112493 · key: bral87
+- no sales yet | $125 | Royal Australian Mint 2020 Firefighters $2 Coin Ram Roll Gold Coin Collection Shellharbour Buys & Loans Centre, NSW | cashconverters | read as: roll 2020 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112494
+    id: cashconverters:032700112494 · key: bral87
+- no sales yet | $100 | Royal Australian Mint Royal Australian Mint, 2025 $2 Remembrance 80Th Anniversary Wwii Red Poppy Wreath Ram Roll Coin Collection Shellharbou | cashconverters | read as: roll 2025 $2 | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112803
+    id: cashconverters:032700112803 · key: wv7d3l
+- no sales yet | $100 | Royal Australian Mint 2025 $2 Remembrance 80Th Anniversary Wwii Red Poppy Wreath Ram Roll Gold Coin Collection Shellharbour Buys & Loans Cen | cashconverters | read as: roll 2025 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032700112805
+    id: cashconverters:032700112805 · key: dzvxsw
+- no sales yet | $39 | Royal Australian Mint 1989 Proof Set White Coin Collection Warrawong Buys & Loans Centre, NSW | cashconverters | read as: proof_set 1989 proof | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032900099471
+    id: cashconverters:032900099471 · key: 1v0qs8k
+- no sales yet | $49 | Royal Australian Mint Baby Coins 2022 Uncirculated Year Set White Coin Collection Warrawong Buys & Loans Centre, NSW | cashconverters | read as: mint_set 2022 unc | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032900099472
+    id: cashconverters:032900099472 · key: l71otv
+- no sales yet | $99 | Royal Australian Mint 2017 Baby White Coin Collection Warrawong Buys & Loans Centre, NSW | cashconverters | read as: coin 2017 | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032900099475
+    id: cashconverters:032900099475 · key: 120hyuj
+- no sales yet | $29 | Royal Australian Mint Tooth Fairy Kit White Coin Collection Warrawong Buys & Loans Centre, NSW | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032900099476
+    id: cashconverters:032900099476 · key: 4bu3lc
+- no sales yet | $59 | Royal Australian Mint Baby Coins 2023 White Coin Collection Warrawong Buys & Loans Centre, NSW | cashconverters | read as: coin 2023 | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032900099477
+    id: cashconverters:032900099477 · key: 1qhjmro
+- no sales yet | $49 | Royal Australian Mint Baby Coins 2023 Uncirculated Year Set White Coin Collection Warrawong Buys & Loans Centre, NSW | cashconverters | read as: mint_set 2023 unc | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032900099478
+    id: cashconverters:032900099478 · key: 1jyb3ju
+- no sales yet | $149 | Royal Australian Mint Centenary Of Federation 2001 White Coin Collection Warrawong Buys & Loans Centre, NSW | cashconverters | read as: coin 2001 | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032900099479
+    id: cashconverters:032900099479 · key: nr6nnt
+- no sales yet | $129 | Royal Australian Mint Effigy Of An Era 2017 Proof Year Set White Coin Collection Warrawong Buys & Loans Centre, NSW | cashconverters | read as: proof_set 2017 proof | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032900099480
+    id: cashconverters:032900099480 · key: 7ltlni
+- no sales yet | $39 | Royal Australian Mint 1989 Proof Set White Coin Collection Warrawong Buys & Loans Centre, NSW | cashconverters | read as: proof_set 1989 proof | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032900099481
+    id: cashconverters:032900099481 · key: 1v0qs8k
+- no sales yet | $179 | Royal Australian Mint Year 2000 Proof Coin Set White Coin Collection Warrawong Buys & Loans Centre, NSW | cashconverters | read as: proof_set 2000 proof | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032900099482
+    id: cashconverters:032900099482 · key: 1v5epfh
+- no sales yet | $119 | Royal Australian Mint 2002 Year Of The Outback Six Coin Proof Set White Coin Collection Warrawong Buys & Loans Centre, NSW | cashconverters | read as: proof_set 2002 proof | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/032900099483
+    id: cashconverters:032900099483 · key: 1ksumxe
+- no sales yet | $60 | Royal Mint Coin Club Millenium Five Pounds Coin Silver Coin Joondalup, WA | cashconverters | read as: coin silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/033000396535
+    id: cashconverters:033000396535 · key: 1f8rjnv
+- no sales yet | $2995 | Royal Australian Mint 1980 $200 22K Gold Coin Yellow Coin Joondalup, WA | cashconverters | read as: coin 1980 $200 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/033000424988
+    id: cashconverters:033000424988 · key: yc166x
+- no sales yet | $159 | Royal Australian Mint Melbourne` Coin Collection Mt Druitt, NSW | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/033800472989
+    id: cashconverters:033800472989 · key: 1vp951v
+- no sales yet | $229 | 2019 Police Remembrance Coloured Two Dollar Ram Bag Gold Coin Collection Morayfield, QLD | cashconverters | read as: bag 2019 $2 unc | AI: bag base  (1) 2019 Police Remembrance coloured $2 RAM bag, base metal | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/036600087994
+    id: cashconverters:036600087994 · key: 1lm0hft · Claude: corrected 2026-12-07
+- no sales yet | $49 | Australian Government Anzac To Afghanistan Black Coin Collection Morayfield, QLD | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/036700226955
+    id: cashconverters:036700226955 · key: 1yocx95
+- no sales yet | $19 | Royal Australian Mint Paraolympic Coin Coin Morayfield, QLD | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/036800396581
+    id: cashconverters:036800396581 · key: 1j7jawo
+- no sales yet | $19 | Royal Australian Mint Paraolympic Coin Coin Morayfield, QLD | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/036800396582
+    id: cashconverters:036800396582 · key: 1j7jawo
+- no sales yet | $19 | Royal Australian Mint Paraolympic Coin Coin Morayfield, QLD | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/036800396583
+    id: cashconverters:036800396583 · key: 1j7jawo
+- no sales yet | $29 | Coin Collection Royal Australian Mint Coin Collection Morayfield, QLD | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/036800404937
+    id: cashconverters:036800404937 · key: 1la4g8r
+- no sales yet | $19 | Australia Post Sydney Roosters Premiers 2019 Coin Collection Morayfield, QLD | cashconverters | read as: coin 2019 | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/036800404941
+    id: cashconverters:036800404941 · key: 1oqd9df
+- no sales yet | $3 | Coin Coin Morayfield, QLD | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/036800404950
+    id: cashconverters:036800404950 · key: 1ryvr1e
+- no sales yet | $3 | Coin Coin Morayfield, QLD | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/036800404952
+    id: cashconverters:036800404952 · key: 1ryvr1e
+- no sales yet | $3 | Coin Coin Morayfield, QLD | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/036800404953
+    id: cashconverters:036800404953 · key: 1ryvr1e
+- no sales yet | $3 | Coin Coin Morayfield, QLD | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/036800404954
+    id: cashconverters:036800404954 · key: 1ryvr1e
+- no sales yet | $3 | Coin Coin Morayfield, QLD | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/036800404956
+    id: cashconverters:036800404956 · key: 1ryvr1e
+- no sales yet | $3 | Coin Coin Morayfield, QLD | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/036800404957
+    id: cashconverters:036800404957 · key: 1ryvr1e
+- no sales yet | $3 | Coin Coin Morayfield, QLD | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/036800404958
+    id: cashconverters:036800404958 · key: 1ryvr1e
+- no sales yet | $159 | Coin Coin Morayfield, QLD | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/036800404972
+    id: cashconverters:036800404972 · key: 1ryvr1e
+- no sales yet | $29 | Coin Collection Coin Collection Morayfield, QLD | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/036800404979
+    id: cashconverters:036800404979 · key: ils564
+- no sales yet | $25 | Coin Royal Australian Mint Coin Morayfield, QLD | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/036800404986
+    id: cashconverters:036800404986 · key: cztnhv
+- no sales yet | $25 | Coin Australia Post Coin Morayfield, QLD | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/036800404987
+    id: cashconverters:036800404987 · key: 1igbj9q
+- no sales yet | $19 | Coin Royal Australian Mint Coin Morayfield, QLD | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/036800404989
+    id: cashconverters:036800404989 · key: cztnhv
+- no sales yet | $49 | Anzac Day 75th Anniversary Of The End Of Ww11 Blue Coin Morayfield, QLD | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/036800406000
+    id: cashconverters:036800406000 · key: 1iy5lkq
+- no sales yet | $15 | Blast Off 50 Years In Space Blue Coin Morayfield, QLD | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/036800406002
+    id: cashconverters:036800406002 · key: ubsxoi
+- no sales yet | $279 | Lest We Forget $10 Cerificate Of Donation Red Coin Morayfield, QLD | cashconverters | read as: coin $10 | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/036800406003
+    id: cashconverters:036800406003 · key: 1pkjy6k
+- no sales yet | $199 | Lest We Forget 2015 Poppy Counterstam Coin Red Coin Morayfield, QLD | cashconverters | read as: coin 2015 | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/036800406005
+    id: cashconverters:036800406005 · key: 1x6lmbx
+- no sales yet | $499 | Royal Australian Mint Port Phillip Patterns Silver Coin Collection Broadbeach, QLD | cashconverters | read as: coin silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/039000112792
+    id: cashconverters:039000112792 · key: 12javtw
+- no sales yet | $79 | Pcgs 2001 Coin Broadbeach, QLD | cashconverters | read as: coin 2001 | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/039000114102
+    id: cashconverters:039000114102 · key: 9j36mm
+- no sales yet | $109 | Australian Kookaburra 2005 50C Coin Silver Coin Broadbeach, QLD | cashconverters | read as: coin 2005 50c silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/039000114117
+    id: cashconverters:039000114117 · key: ht5sia
+- no sales yet | $89 | Pcgs Honey Bee Gold Coin Broadbeach, QLD | cashconverters | read as: coin gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/039000114118
+    id: cashconverters:039000114118 · key: 1slszhc
+- no sales yet | $79 | Coin Collection Royal Mint Coin Collection Geelong, VIC | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/039800444703
+    id: cashconverters:039800444703 · key: 1eozkj
+- no sales yet | $95 | Coin Collection Mr Squiggle & Friends Coin Collection Ballarat, VIC | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/040800459822
+    id: cashconverters:040800459822 · key: j0dgm5
+- no sales yet | $269 | Royal Australian Mint 5C 10C 20C 50C $1 $2 Green Coin Collection Virginia, QLD | cashconverters | read as: coin $2 | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/041600337981
+    id: cashconverters:041600337981 · key: 1o773vq
+- no sales yet | $149 | Royal Australian Mint Proof Year Set 2025 Gold Coin Collection Virginia, QLD | cashconverters | read as: proof_set 2025 gold proof | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/041600340128
+    id: cashconverters:041600340128 · key: bxmpx1
+- no sales yet | $39 | Coin Perth Mint Coin Torrensville, SA | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/042000262125
+    id: cashconverters:042000262125 · key: j522kf
+- no sales yet | $39 | Coin Perth Mint Coin Torrensville, SA | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/042000262126
+    id: cashconverters:042000262126 · key: j522kf
+- no sales yet | $129 | Coin Perth Mint Coin Torrensville, SA | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/042000262127
+    id: cashconverters:042000262127 · key: j522kf
+- no sales yet | $12.5 | Royal Australian Mint Wallabies Inspire Thrill Unite Gold Coin Collection Browns Plains, QLD | cashconverters | read as: coin gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/043000405645
+    id: cashconverters:043000405645 · key: 1z0f5u6
+- no sales yet | $179 | The Perth Mint 2014 1Oz Australian Spider-Hunting Scorpion Silver Coin Collection Browns Plains, QLD | cashconverters | read as: bullion 2014 1oz silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/043000410458
+    id: cashconverters:043000410458 · key: 1qqcqdp
+- no sales yet | $179 | The Perth Mint 23013 1Oz Australias Yellow-Bellied Sea Snake Silver Coin Collection Browns Plains, QLD | cashconverters | read as: bullion 1oz silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/043000410460
+    id: cashconverters:043000410460 · key: 1k4y1r7
+- no sales yet | $199 | Australian Kookaburra Silver Coin Inala Buys & Loans Centre, QLD | cashconverters | read as: coin silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/043100149261
+    id: cashconverters:043100149261 · key: 1kn3tfh
+- no sales yet | $29 | Coin Collection Ram Coin Collection Port Adelaide, SA | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/043200276410
+    id: cashconverters:043200276410 · key: aihhf
+- no sales yet | $59 | Centenary Of Federation 2001 6 Coin Set White Coin Collection Stones Corner, QLD | cashconverters | read as: set 2001 | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/043500401928
+    id: cashconverters:043500401928 · key: wkx7n0
+- no sales yet | $59 | Centenary Of Federation 2001 6 Coin Set White Coin Collection Stones Corner, QLD | cashconverters | read as: set 2001 | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/043500401929
+    id: cashconverters:043500401929 · key: wkx7n0
+- no sales yet | $79 | Australia Gov 2015 Six Coin Uncirculated Set Blue Coin Collection Stones Corner, QLD | cashconverters | read as: mint_set 2015 unc | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/043500401930
+    id: cashconverters:043500401930 · key: nv6x26
+- no sales yet | $149 | Australia Gov 2016 Six Coin Coin Collection Stones Corner, QLD | cashconverters | read as: set 2016 | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/043500401934
+    id: cashconverters:043500401934 · key: 1lrsw3i
+- no sales yet | $49 | Australia Gov Treasured Australian Stories Coin Collection Stones Corner, QLD | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/043500401935
+    id: cashconverters:043500401935 · key: nzho5e
+- no sales yet | $45 | Aussie Big Things $1 Uncirculated Yellow Coin Collection Redcliffe Buys & Loans Centre, QLD | cashconverters | read as: coin $1 unc | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/045200313078
+    id: cashconverters:045200313078 · key: u55xg7
+- no sales yet | $184 | Coin Collection Ram Coin Collection Kings Meadows, TAS | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/050100269894
+    id: cashconverters:050100269894 · key: qyfc9b
+- no sales yet | $179 | Ram Black Coin Collection Kings Meadows, TAS | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/050100275723
+    id: cashconverters:050100275723 · key: 16w0eif
+- no sales yet | $199 | Royal Australian Mint 2024 $1 Dollarbuck Uncirculated Ten-Coin Collection Gold Coin Collection Liverpool, NSW | cashconverters | read as: set 2024 $1 unc | AI: set base  (1) 2024 RAM $1 Dollarbucks ten-coin collection - aluminium-bronze, not gold | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/052900083830
+    id: cashconverters:052900083830 · key: dkwhex · Claude: corrected 2026-12-14
+- no sales yet | $149 | Royal Australian Mint Year Of The Horse 1Oz Silver Coin Gosford Buys & Loans Centre, NSW | cashconverters | read as: bullion 1oz silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/052900087315
+    id: cashconverters:052900087315 · key: d9v2e7
+- no sales yet | $149 | Royal Australian Mint 2026 Fine Silver Proof Coin Silver Coin Gosford Buys & Loans Centre, NSW | cashconverters | read as: coin 2026 silver proof | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/052900087317
+    id: cashconverters:052900087317 · key: 1bnxd7j
+- no sales yet | $179 | Royal Australian Mint 2025 Six-Coin Uncirculated Year Set Silver Coin Collection Gosford Buys & Loans Centre, NSW | cashconverters | read as: mint_set 2025 unc | AI: mint_set base  (1) 2025 six-coin unc year set, base metal | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/052900087431
+    id: cashconverters:052900087431 · key: 121vwag · Claude: corrected 2026-12-07
+- no sales yet | $69 | Royal Australian Mint Australia's Endangered Species Coin Gosford Buys & Loans Centre, NSW | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/052900088240
+    id: cashconverters:052900088240 · key: cqxw3z
+- no sales yet | $149 | Royal Australian Mint Aussie Bubs Coin Gosford Buys & Loans Centre, NSW | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/052900088241
+    id: cashconverters:052900088241 · key: 4038i8
+- no sales yet | $59 | Royal Australian Mint The 1988 $10 Silver Proof Coin Coin Gosford Buys & Loans Centre, NSW | cashconverters | read as: coin 1988 $10 silver proof | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/052900088242
+    id: cashconverters:052900088242 · key: 1momyn6
+- no sales yet | $179 | Royal Australian Mint 2021 $5 Centenary Rotary In Australia Coin Gosford Buys & Loans Centre, NSW | cashconverters | read as: coin 2021 $5 | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/052900088243
+    id: cashconverters:052900088243 · key: tgo7gp
+- no sales yet | $144 | Royal Australian Mint Mob Of Thirty Coin Gosford Buys & Loans Centre, NSW | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/052900088244
+    id: cashconverters:052900088244 · key: 1dtsk9x
+- no sales yet | $169 | The Perth Mint 1 Oz Silver Proof Coin Coin Gosford Buys & Loans Centre, NSW | cashconverters | read as: bullion 1oz silver proof | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/052900088245
+    id: cashconverters:052900088245 · key: 12psyob
+- no sales yet | $99 | Royal Australian Mint Abc 90Th Anniversary Coin Gosford Buys & Loans Centre, NSW | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/052900088246
+    id: cashconverters:052900088246 · key: 1vef6vz
+- no sales yet | $199 | Coin One Ounce Silver Prrof Coin Coin Gosford Buys & Loans Centre, NSW | cashconverters | read as: coin silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/052900088247
+    id: cashconverters:052900088247 · key: oejtjn
+- no sales yet | $179 | The Perth Mint 1911-2011 Coin Gosford Buys & Loans Centre, NSW | cashconverters | read as: coin 2011 | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/052900088248
+    id: cashconverters:052900088248 · key: urppke
+- no sales yet | $269 | Royal Australian Mint 80 Years On - Remembering The Second World War Coin Gosford Buys & Loans Centre, NSW | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/052900088249
+    id: cashconverters:052900088249 · key: 3tmiuk
+- no sales yet | $179 | Royal Australian Mint Centenary Rotary In Australia Coin Gosford Buys & Loans Centre, NSW | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/052900088250
+    id: cashconverters:052900088250 · key: 49jibb
+- no sales yet | $139 | Royal Australian Mint Fine Silver Coin Coin Gosford Buys & Loans Centre, NSW | cashconverters | read as: coin silver circulated | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/052900088251
+    id: cashconverters:052900088251 · key: 866gle
+- no sales yet | $179 | Royal Australian Mint Year Of The Horse Coin Gosford Buys & Loans Centre, NSW | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/052900088253
+    id: cashconverters:052900088253 · key: 1hcrue4
+- no sales yet | $279 | The Perth Mint Horse 2026 Coin Gosford Buys & Loans Centre, NSW | cashconverters | read as: coin 2026 | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/052900088254
+    id: cashconverters:052900088254 · key: 1o3d8ui
+- no sales yet | $89 | Royal Australian Mint 2025 $1 'C' Mintmark Fine Silver Proof Coin Coin Gosford Buys & Loans Centre, NSW | cashconverters | read as: coin 2025 $1 silver C mintmark proof | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/052900088256
+    id: cashconverters:052900088256 · key: ayzwnq
+- no sales yet | $189 | The Perth Mint Australia Golden Eye 007 Coin Gosford Buys & Loans Centre, NSW | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/052900088257
+    id: cashconverters:052900088257 · key: 8e5g7k
+- no sales yet | $199 | The Perth Mint 007 James Bond Coin Gosford Buys & Loans Centre, NSW | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/052900088259
+    id: cashconverters:052900088259 · key: 1pycct1
+- no sales yet | $109 | The Perth Mint Australian Kookaburra Silver Coin Series 2005 Proof Issue Silver Coin Gosford Buys & Loans Centre, NSW | cashconverters | read as: coin 2005 silver proof | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/052900088260
+    id: cashconverters:052900088260 · key: wv87xu
+- no sales yet | $59 | Royal Australian Mint 1901-2001 Centenary Of The Australian Army Silver Coin Gosford Buys & Loans Centre, NSW | cashconverters | read as: coin 2001 silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/052900088261
+    id: cashconverters:052900088261 · key: 1ug1wuw
+- no sales yet | $149 | The Perth Mint 200Th Anniversary Of The Rum Rebellion Silver Coin Gosford Buys & Loans Centre, NSW | cashconverters | read as: coin silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/052900088262
+    id: cashconverters:052900088262 · key: 8zi3jc
+- no sales yet | $119 | Royal Australian Mint 2006 $1 Silver Kangaroo - Selectively Gold Plated Silver Coin Gosford Buys & Loans Centre, NSW | cashconverters | read as: coin 2006 $1 silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/052900088263
+    id: cashconverters:052900088263 · key: 8aji7
+- no sales yet | $179 | The Perth Mint Royal Australian Navy 100 Years 2011 Silver Coin Gosford Buys & Loans Centre, NSW | cashconverters | read as: coin 2011 silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/052900088264
+    id: cashconverters:052900088264 · key: po41ii
+- no sales yet | $59 | Royal Australian Mint $1 1999 The Last Anzacs Silver Coin Gosford Buys & Loans Centre, NSW | cashconverters | read as: coin 1999 $1 silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/052900088265
+    id: cashconverters:052900088265 · key: 1xws8nn
+- no sales yet | $59 | Royal Australian Mint $1 1999 The Last Anzacs Silver Coin Gosford Buys & Loans Centre, NSW | cashconverters | read as: coin 1999 $1 silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/052900088266
+    id: cashconverters:052900088266 · key: 1xws8nn
+- no sales yet | $219 | Downies Collectables The Second Voyage Of Captain Cook Silver Coin Gosford Buys & Loans Centre, NSW | cashconverters | read as: coin silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/052900088267
+    id: cashconverters:052900088267 · key: porkpj
+- no sales yet | $19 | Commonweath Bank 1988 Five Dollar Commemorative Coin Coin Gosford Buys & Loans Centre, NSW | cashconverters | read as: coin 1988 $5 | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/052900088830
+    id: cashconverters:052900088830 · key: 11za3li
+- no sales yet | $649 | Royal Australian Mint 30Th Anniversary Of The Two Dollar Coin Gold Coin Collection Gosford Buys & Loans Centre, NSW | cashconverters | read as: coin $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/052900088948
+    id: cashconverters:052900088948 · key: 4eottc
+- no sales yet | $29 | Royal Australian Mint The Don 100Th Anniversary Gold Coin Collection Gosford Buys & Loans Centre, NSW | cashconverters | read as: coin gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/052900088949
+    id: cashconverters:052900088949 · key: 1lulvwr
+- no sales yet | $79 | Royal Australian Mint Possum Magic 2017 Coin Collection Coin Collection Coburg, VIC | cashconverters | read as: coin 2017 | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/055500091632
+    id: cashconverters:055500091632 · key: 1wd55gy
+- no sales yet | $299 | Royal Australian Mint 2012 Rsl Red Poppy $2 Gold Coin Coomera Buys & Loans Centre, QLD | cashconverters | read as: coin 2012 $2 gold | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/056700027138
+    id: cashconverters:056700027138 · key: uldrt2
+- no sales yet | $2299 | Royal Australian Mint 2021 Twenty-Six Coin Fine Silver Proof Set Coin Collection Broadbeach, QLD | cashconverters | read as: proof_set 2021 silver proof | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/056700027145
+    id: cashconverters:056700027145 · key: rrn8lc
+- no sales yet | $129 | Royal Australian Mint Acdc Black Coin Collection Midland, WA | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/061100001250
+    id: cashconverters:061100001250 · key: 10ihqma
+- no sales yet | $199 | The Perth Mint The Australia 2001 Silver Millennium Coin Silver Coin Collection Midland, WA | cashconverters | read as: coin 2001 silver | AI: coin silver  (1) Perth Mint 2001 silver millennium coin | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/061100001254
+    id: cashconverters:061100001254 · key: d2qzhu · Claude: verified 2026-12-09
+- no sales yet | $199 | The Perth Mint 25th Anniversary Of Australia II 1983 -2008 Silver Coin Collection Midland, WA | cashconverters | read as: coin 2008 silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/061100001255
+    id: cashconverters:061100001255 · key: 1fry8es
+- no sales yet | $199 | The Perth Mint 25th Anniversary Of Americas Cup Victory 1983-2008 Silver Coin Collection Midland, WA | cashconverters | read as: coin 2008 silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/061100001256
+    id: cashconverters:061100001256 · key: 1blr40t
+- no sales yet | $249 | Bluey 2024 $1 Dollarbucks Uncirculated Ten Coin Collection Silver Coin Collection Midland, WA | cashconverters | read as: set 2024 $1 silver unc | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin-collection/061100001258
+    id: cashconverters:061100001258 · key: 14j5zn7
+- no sales yet | $99 | Coin Royal Australia Mnt Coin Brighton, SA | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/061400000394
+    id: cashconverters:061400000394 · key: rctbvi
+- no sales yet | $119 | Coin Australia Post Coin Brighton, SA | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/061400000414
+    id: cashconverters:061400000414 · key: uhigxi
+- no sales yet | $59 | Coin Australia Post Coin Brighton, SA | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/061400000437
+    id: cashconverters:061400000437 · key: uhigxi
+- no sales yet | $45 | 2014 Australia 5c Coin PCGS MS66 #3318 | ebay | read as: coin 2014 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/115043593227
+    id: ebay:115043593227 · key: j5yq8e
+- no sales yet | $45 | PCGS Sample Australia 2014 Five Cents 5c Elizabeth II - Cotton & Co Free Postage | ebay | read as: coin 2014 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/116650539544
+    id: ebay:116650539544 · key: 1b0u1db
+- no sales yet | $229.95 | Australia 2014 Royal Australian Mint Set 5c-10c-20c-50c-$1-$2 Gem Uncirculated | ebay | read as: mint_set 2014 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128120466776
+    id: ebay:128120466776 · key: uhc3ri
+- no sales yet | $168.26 | Royal Australian Mint 2014 Baby Set 5c-$1 Uncirculated Mint Set AU | ebay | read as: mint_set 2014 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128231467549
+    id: ebay:128231467549 · key: dk3mn4
+- no sales yet | $497.93 | Royal Australian Mint 2014 Six Coin Proof Set 2c 5c 10c 20c 50c | ebay | read as: proof_set 2014 50c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/138011570154
+    id: ebay:138011570154 · key: 1xa228g
+- no sales yet | $5.05 | 2014 5c Five Cent Uncirculated From Security Roll VERY SCARCE | ebay | read as: roll 2014 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/141880371480
+    id: ebay:141880371480 · key: 1udz5uz
+- no sales yet | $3.35 | 2014 AUSTRALIAN 5 CENT COIN - 5c - IN 2X2 COVER - NICE COIN | ebay | read as: coin 2014 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/156074355054
+    id: ebay:156074355054 · key: 1jx5yph
+- no sales yet | $27.2 | 2014 5 cents unopened Security bag of 40 x 5c uncirculated coins | ebay | read as: bag 2014 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/157582453350
+    id: ebay:157582453350 · key: 1wmxqvg
+- no sales yet | $0.67 | 10 x 5c 2014 Australian 5 cent Bulk | ebay | read as: coin 2014 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/163607335014
+    id: ebay:163607335014 · key: noco1o
+- no sales yet | $3.7 | 5c Coins 2014 Unc ex Mint Set. | ebay | read as: coin 2014 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168597672113
+    id: ebay:168597672113 · key: lnixnd
+- no sales yet | $219.27 | Royal Australian Mint 2014 Mint Set 5c-10c-20c-50c-$1 Uncirculated | ebay | read as: mint_set 2014 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/188684851537
+    id: ebay:188684851537 · key: 1a3io64
+- no sales yet | $3.95 | 2014 5c 5 Cent Coin in 2x2 Holder - Unc | ebay | read as: coin 2014 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/194743847838
+    id: ebay:194743847838 · key: 1s71jma
+- no sales yet | $270 | 2014 AUSTRALIAN RAM SPECIAL EDITION NUMBERED UNC 6 COIN SET 5c to $2 FREE AU POS | ebay | read as: mint_set 2014 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/256403235255
+    id: ebay:256403235255 · key: 1sb80j3
+- no sales yet | $4.6 | 2014 5c Australian Coin - 5 Cents | ebay | read as: coin 2014 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/266213640553
+    id: ebay:266213640553 · key: gp4udk
+- no sales yet | $3.95 | 2014 5c.Error/Variety.Chin Cud.Av.Circ.5 cent coin(LotE522p) | ebay | read as: coin 2014 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474527123
+    id: ebay:267474527123 · key: i5d577
+- no sales yet | $9.95 | 2014 5c.Error/Variety.Lip&Claw Cuds.EF.5 cent coin(LotE526p) | ebay | read as: coin 2014 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267747849712
+    id: ebay:267747849712 · key: reack9
+- no sales yet | $8.95 | 2014 5c.Error/Variety.Claw Cud.EF.5 cent coin(LotE526p) | ebay | read as: coin 2014 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267750153843
+    id: ebay:267750153843 · key: 17200fv
+- no sales yet | $3 | 2014 5c Australian Coin - Circulated - 5 Cents | ebay | read as: coin 2014 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/276774294433
+    id: ebay:276774294433 · key: 1ssq9gp
+- no sales yet | $85.65 | 2014 UNCIRCULATED 5c 10c 20c 50c COA AIATSIS $1Roo $1 ANZAC $2 DOVE $2 Elder (9) | ebay | read as: coin 2014 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/283966305850
+    id: ebay:283966305850 · key: tx0500
+- no sales yet | $4.5 | 2014 Australia Uncirculated 5c Five Cent Coin - Elizabeth II - Ex RAM Roll | ebay | read as: roll 2014 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/303286327402
+    id: ebay:303286327402 · key: 1dlukj6
+- no sales yet | $8.44 | 2014 - 2022 Australia 5c Five Cent Coins all Uncirculated Consec Date Run - 681 | ebay | read as: coin 2022 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307220701563
+    id: ebay:307220701563 · key: 18t4k43
+- no sales yet | $5.5 | 2014 Australia Five Cent Unc 5c Coin | ebay | read as: coin 2014 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/362134751486
+    id: ebay:362134751486 · key: 1k389sf
+- no sales yet | $258.26 | 2014 Australia Mint Set Uncirculated 5c 10c 20c 50c $1 Business Strike | ebay | read as: mint_set 2014 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377381033128
+    id: ebay:377381033128 · key: balsbf
+- no sales yet | $4.8 | Australia 2014 5 cent Echidna UNC - 5c brilliant coin from roll - #MR0514 26 | ebay | read as: roll 2014 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377483995803
+    id: ebay:377483995803 · key: 5sn7k0
+- no sales yet | $25.95 | 2014 5 cents unopened Security bag of 40 x 5c uncirculated coins | ebay | read as: bag 2014 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/392827798653
+    id: ebay:392827798653 · key: 1wmxqvg
+- no sales yet | $15 | 2014 Australia 5c Five Cents SD Variety | ebay | read as: coin 2014 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/397470464544
+    id: ebay:397470464544 · key: 1bpz4ou
+- no sales yet | $2.99 | 2014 Australian 5 Cent Coin - 5c - Great Condition | ebay | read as: coin 2014 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/405451009820
+    id: ebay:405451009820 · key: j55j0c
+- no sales yet | $140 | Royal Australian Mint 2014 Baby Proof Set - 5c to $2 Australian Proof Coins | ebay | read as: proof_set 2014 $2 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407416092713
+    id: ebay:407416092713 · key: phci87
+- no sales yet | $105 | 2013 Australian 5c Silver Decimal Proof PCGS - PR69DCAM | ebay | read as: coin 2013 5c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117036862829
+    id: ebay:117036862829 · key: 1x5qe3t
+- no sales yet | $8.5 | Australian 2013 Five Cent Coin In Holder Uncirculated Unc .5c Ex Mint Set Coins | ebay | read as: coin 2013 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/132186675721
+    id: ebay:132186675721 · key: 5anx13
+- no sales yet | $2509.95 | 2013 Australia 5c 99.99% Gold Proof 6.03g Coin - #5/500 | ebay | read as: coin 2013 5c 0.1939oz gold proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/135523225886
+    id: ebay:135523225886 · key: 176ynb0
+- no sales yet | $11.87 | 2013 Australia Year Set - 5c to 2 $ Coins (7 Circulated coins) | ebay | read as: mint_set 2013 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137940790189
+    id: ebay:137940790189 · key: 1jx5tle
+- no sales yet | $3.25 | 2013 5c VF Circulated Coin Five Cents | ebay | read as: coin 2013 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/157235732743
+    id: ebay:157235732743 · key: 4qmke7
+- no sales yet | $1.22 | 10 x 5c 2013 Australian 5 cent Bulk | ebay | read as: coin 2013 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/163607335004
+    id: ebay:163607335004 · key: 1emgv37
+- no sales yet | $56.66 | 2013 5c Echidna silver PCGS PR68 | ebay | read as: coin 2013 5c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168599715750
+    id: ebay:168599715750 · key: 1bhxicz
+- no sales yet | $3.95 | 2013 5c 5 Cent Coin in 2x2 Holder - Unc | ebay | read as: coin 2013 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/194743847499
+    id: ebay:194743847499 · key: 1wkjs99
+- no sales yet | $6.95 | 2013 5c Scarce Small Die Cracks.Claws.Uncirculated.5 cent(Lot2E1219E614) | ebay | read as: coin 2013 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227079951795
+    id: ebay:227079951795 · key: mpizr8
+- no sales yet | $4.98 | 3 x 2013 5c Small Die Cracks.Claws.Uncirculated.5 cent(LotE1219E614) | ebay | read as: coin 2013 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080036711
+    id: ebay:227080036711 · key: jsw13e
+- no sales yet | $3.95 | 2013,2014 5c.Average Circulated.5 cent coins(Lot2E424p) | ebay | read as: coin 2014 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080044133
+    id: ebay:227080044133 · key: ks2459
+- no sales yet | $9.95 | 2013 5c.Error/Variety.Rev.Extra Metal.EF.5 cent coin(LotE1021p) | ebay | read as: coin 2013 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080057558
+    id: ebay:227080057558 · key: kj6fry
+- no sales yet | $19.95 | 2013 5c.Error/Variety.Die Cracks+Cud Back of Hair.UNC.5 cent coin(LotR1E1021E614 | ebay | read as: coin 2013 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227662350743
+    id: ebay:227662350743 · key: 1nwigqp
+- no sales yet | $3.05 | 2013 5c Five Cent Uncirculated From Security Roll VERY SCARCE | ebay | read as: roll 2013 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/231585200064
+    id: ebay:231585200064 · key: y2e8z0
+- no sales yet | $7.9 | 2013 5c Five Cent EX Mint set | ebay | read as: coin 2013 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/233560883796
+    id: ebay:233560883796 · key: enry6o
+- no sales yet | $0.52 | 2013 Aust UNC 5c ARMAGUARD SECURITY BAG 40 COINS | ebay | read as: coin 2013 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/235300408573
+    id: ebay:235300408573 · key: 1ium8fg
+- no sales yet | $149.99 | 2013 5c Royal Australian Mint Echidna Fine Silver Proof Coin | ebay | read as: coin 2013 5c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/235300431889
+    id: ebay:235300431889 · key: 2sdgx2
+- no sales yet | $5.65 | Australian 2013 5c UNC in Flip with Description | ebay | read as: coin 2013 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/256269131583
+    id: ebay:256269131583 · key: 5ti6y9
+- no sales yet | $270 | 2013 AUSTRALIAN RAM SPECIAL EDITION NUMBERED UNC 6 COIN SET 5c to $2 FREE AU POS | ebay | read as: mint_set 2013 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/256403235252
+    id: ebay:256403235252 · key: pg8xvy
+- no sales yet | $2.46 | 2013 AUSTRALIAN 5 CENT COIN | QEII | ECHIDNA | 5C CIRCULATED | ebay | read as: coin 2013 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257483085122
+    id: ebay:257483085122 · key: 1suygmp
+- no sales yet | $4.6 | 2013 5c Australian Coin - Circulated - 5 Cents | ebay | read as: coin 2013 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/264310408164
+    id: ebay:264310408164 · key: 1evhia0
+- no sales yet | $9.95 | 2013 5c.Error/Variety.Obv.Die Deterioration.Av.Circ.5 cent coin(LotE1222p) | ebay | read as: coin 2013 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/266054736024
+    id: ebay:266054736024 · key: txnfna
+- no sales yet | $9.95 | 2013 5c.Error/Variety.Partially Filled SD.5 cent coin(LotRE725616) | ebay | read as: coin 2013 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267331730696
+    id: ebay:267331730696 · key: 7hclxf
+- no sales yet | $9.95 | 2013 5c.Error/Variety.Obv.Doubling.VF.5 cent coin(LotE1022p) | ebay | read as: coin 2013 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474440425
+    id: ebay:267474440425 · key: hti0sb
 
-## Last 3 days by source (419 steps)
+## Last 3 days by source (430 steps)
 - 35 shops: every step worked, 22212 kept
 - claude: 0/15 worked, 0 kept
     6× removed by Claude's check: die-cast model car, not a coin
@@ -709,14 +715,26 @@ shops: 4/4 worked, 18 kept
     2× UnknownHostException: Unable to resolve host "api.github.com": No address associated with hostname
 - report: 0/1 worked, 0 kept
     1× refresh report not saved: UnknownHostException: Unable to resolve host "api.github.com": No address associated with hostname
+- ebay_active: 112/128 worked, 4804 kept
+    8× Error: eBay keeps sending its error page (it limits how fast one visitor can search) – pausing eBay for 30 minutes, until <time>
+    8× Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
 - ebay_sold_sweep: 125/142 worked, 18135 kept
     17× eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-- ebay_active: 108/122 worked, 4660 kept
-    7× Error: eBay keeps sending its error page (it limits how fast one visitor can search) – pausing eBay for 30 minutes, until <time>
-    7× Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-- facebook: 29/29 worked, 10 kept
+- cashconverters: 1/1 worked, 198 kept
+- facebook: 31/31 worked, 11 kept
 
 ## Log, newest first (last 150 steps)
+2026-12-18T22:08:42Z | cashconverters | coin categories | 198
+2026-12-18T22:08:06Z | facebook | lunar silver coin | 1
+2026-12-18T22:07:41Z | facebook | 1oz silver koala | 0 | nothing found – page “Facebook”, 3235k characters, 0 listing links, 0 listings in its data, 0 prices in its text – starts “Marketplace Search results Notify Me Create new listing Filters Shepparton, Victoria · Within 500 km Sort by: Date liste” – says “ups Shepparton · 4 km Filters Notify Me No list
+2026-12-18T22:06:56Z | ebay_active | 2016 5c | 0 | Error: eBay keeps sending its error page (it limits how fast one visitor can search) – pausing eBay for 30 minutes, until 9:37 am
+2026-12-18T22:05:27Z | ebay_active | 2015 5c | 0 | Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+2026-12-18T22:05:12Z | ebay_active | 2014 5c | 35
+2026-12-18T22:04:53Z | ebay_active | 2013 5c | 47
+2026-12-18T22:04:37Z | ebay_active | 2012 5c | 28
+2026-12-18T22:04:19Z | ebay_active | 2011 5c | 34
+2026-12-18T22:04:17Z | shop | Guy Stuff | 0
+2026-12-18T22:04:17Z | shop | Prospect Stamps & Coins | 0
 2026-12-18T21:08:29Z | ebay_active | 2010 5c | 32
 2026-12-18T21:08:17Z | shop | The Coin Company | 1
 2026-12-18T21:08:17Z | ebay_active | 2009 5c | 57
@@ -856,14 +874,3 @@ shops: 4/4 worked, 18 kept
 2026-12-18T12:02:29Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 9 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
 2026-12-18T12:00:10Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 9 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
 2026-12-18T11:59:32Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 8 | 187 | 210 on the page, 117 new, 5 matched a catalogue coin
-2026-12-18T11:41:16Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 8 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-2026-12-18T11:39:01Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 8 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-2026-12-18T11:38:13Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 7 | 176 | 212 on the page, 87 new, 0 matched a catalogue coin
-2026-12-18T11:36:00Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 7 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-2026-12-18T11:35:17Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 6 | 182 | 207 on the page, 99 new, 4 matched a catalogue coin
-2026-12-18T11:32:57Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 6 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-2026-12-18T11:32:19Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 5 | 174 | 210 on the page, 91 new, 3 matched a catalogue coin
-2026-12-18T11:30:09Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 5 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-2026-12-18T11:29:32Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 4 | 181 | 212 on the page, 74 new, 3 matched a catalogue coin
-2026-12-18T11:27:29Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 4 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-2026-12-18T11:26:50Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 3 | 191 | 223 on the page, 105 new, 2 matched a catalogue coin
