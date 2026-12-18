@@ -1,25 +1,25 @@
 # Coin Hound 2.74 refresh report
-Written 2026-12-18T22:12:57Z (19 Dec, 9:12 am Sydney) · refresh slice started 2026-12-18T22:04:13Z, took 525 s
-Totals: {"ebay_active":144,"shops":0,"facebook":1,"cashconverters":198,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":6,"claude_removed":0,"alerts":7,"sold_prices":"452 coins, 989 sales"}
-Time taken (seconds): searching 489 · pricing 3 · reading pages 2 · checks and alerts 20
-Last problem: ebay_active (2016 5c): Error: eBay keeps sending its error page (it limits how fast one visitor can search) – pausing eBay for 30 minutes, until 9:37 am
-Stored: 15598 live · 14343 sold
+Written 2026-12-18T23:11:34Z (19 Dec, 10:11 am Sydney) · refresh slice started 2026-12-18T23:03:33Z, took 482 s
+Totals: {"ebay_active":59,"shops":0,"facebook":0,"cashconverters":177,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":1,"claude_removed":0,"alerts":0}
+Time taken (seconds): searching 451 · pricing 3 · reading pages 2 · checks and alerts 21
+Last problem: ebay_active (2017 5c): Error: eBay keeps sending its error page (it limits how fast one visitor can search) – pausing eBay for 30 minutes, until 10:35 am
+Stored: 15652 live · 14343 sold
 Sources on: ebay_sold, ebay_active, ebay_auctions, facebook, cashconverters, shops, auction_houses, lloyds
-eBay: PAUSED (blocked) until 2026-12-18T22:37:38Z
+eBay: PAUSED (blocked) until 2026-12-18T23:35:36Z
 Database: started 2026-12-17T12:03:00.388Z · settings put back from the phone's other storage on 2026-12-17T12:03:00.385Z · 10906 sold prices put back from the backup on 2026-12-17T13:10:08.393Z · backups: sold prices 14038 on 2026-12-18T18:12:58.512Z, settings 2026-12-18T12:12:27.312Z · storage kept when the phone is low on space: no (Android may still clear it)
-Your own work: copy outside the database from 2026-12-18T22:12:48.214Z (wants, want_notified, linked_owned) · list from Coin Collection never sent straight over · space: app uses 22 MB, room left for it 10,240 MB (2026-12-18T22:12:48.300Z)
+Your own work: copy outside the database from 2026-12-18T23:11:30.499Z (wants, want_notified, linked_owned) · list from Coin Collection never sent straight over · space: app uses 21 MB, room left for it 10,240 MB (2026-12-18T23:11:30.574Z)
 eBay developer keys: none (reading eBay's pages)
 Quick checks: every 30 min · last none yet
 Sold sweep (eBay sold listings, 240 a page): backfill finished 2026-12-18T20:03:22Z; pass 1 finished 2026-12-18T20:03:22Z · 124 pages read · 20,707 sales found, 2,552 new, 642 matched a catalogue coin · last error 2026-12-18T18:06:16Z: Coins, notes & bullion “australian bullion” · page 15: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-Searching every coin you need: 112 of 1943 done (started 2026-12-17T12:14:14.668Z)
+Searching every coin you need: 113 of 1943 done (started 2026-12-17T12:14:14.668Z)
 Past-sales scan (gap-filler: coins with under 3 sales after the sold sweep): 0 of 3371 searches done, 0 sales found (started 2026-12-18T20:03:27.879Z)
 Linked collection: 2078 wanted, 731 owned, catalogue 3356 · from the online list (made 2026-12-19T07:17)
 Sold prices shared with the collection app: 452 coins, 989 matched sales (155 coins with a confident price), last checked 2026-12-18T22:12:53.868Z
 eBay sales from the collection app: 1041 sales in its file (saved 2026-11-23T06:01:05.000Z), 1022 added
 Stored from: live listings first found from 2026-12-17 · sold records first found from 2026-12-17, sold dates from 2022-03-14 · 6 sales restored from the shared file
 Updates run: cleanup_noncoin_v13: {"at":"2026-12-17T12:03:00Z","removed":0} · bag_mint_letter_v1: {"at":"2026-12-17T12:03:00Z","listings":0} · no_demo_v1: {"at":"2026-12-17T12:03:00Z"} · shops_v2: {"at":"2026-12-17T12:03:00Z"} · scheduled_once: true
-Sold prices backup (logs/coinhound-sold.json read back): 985 sales in it (saved 2026-12-18T16:11:15.592Z), 6 added, checked 2026-12-18T22:12:37.157Z
-Claude's checks: last applied 2026-12-18T22:12:33Z (file from 2026-12-18T19:38:54Z) – 6 applied, 0 removed, 5 corrected, 1 verified
+Sold prices backup (logs/coinhound-sold.json read back): 989 sales in it (saved 2026-12-18T22:12:49.943Z), 6 added, checked 2026-12-18T23:11:19.004Z
+Claude's checks: last applied 2026-12-18T23:11:14Z (file from 2026-12-18T19:38:54Z) – 1 applied, 0 removed, 1 corrected, 0 verified
 
 ## Sold sweep
 Sold sweep (eBay sold listings, 240 a page): backfill finished 2026-12-18T20:03:22Z; pass 1 finished 2026-12-18T20:03:22Z · 124 pages read · 20,707 sales found, 2,552 new, 642 matched a catalogue coin · last error 2026-12-18T18:06:16Z: Coins, notes & bullion “australian bullion” · page 15: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
@@ -47,14 +47,14 @@ Sales matched to catalogue coins (all sold prices, last 365 days): 452 of 2809 c
 Categories eBay offered on these pages: Cyber Coins and Banknotes (3424)
 
 ## This refresh: 11 steps, 2 with problems
-cashconverters: 1/1 worked, 198 kept
-facebook: 2/2 worked, 1 kept
-ebay_active: 4/6 worked, 144 kept
+cashconverters: 1/1 worked, 177 kept
+facebook: 5/5 worked, 0 kept
+ebay_active: 1/3 worked, 59 kept
 shops: 2/2 worked, 0 kept
 
 ### Problems this refresh
-- ebay_active | 2016 5c | Error: eBay keeps sending its error page (it limits how fast one visitor can search) – pausing eBay for 30 minutes, until 9:37 am
-- ebay_active | 2015 5c | Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+- ebay_active | 2017 5c | Error: eBay keeps sending its error page (it limits how fast one visitor can search) – pausing eBay for 30 minutes, until 10:35 am
+- ebay_active | 2016 5c | Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
 
 ## Shops: 53 on · 32 working · 3 read but nothing found · 0 no online shop · 0 failing · 0 website gone · 18 not read yet
 - Edlins (edlins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages (15 pages) · read 15 pages but found no priced products
@@ -70,7 +70,7 @@ shops: 2/2 worked, 0 kept
       page: /?page_id=686 32703ch · h1 “Contact Information” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 menu-item-623×1 menu-item-home×1 · last tried 2026-12-17T12:03:38Z · last worked 2026-12-17T12:03:38Z
 - Cockatoo Coins (cockatoocoins.com.au): not read yet
 - Coins Australia (coinsaustralia.com.au): ok – 1 kept of 10 found, read through its site map, page by page (32 pages) · moved to https://www.coinsaustralia.com.au · last tried 2026-12-17T12:05:08Z · last worked 2026-12-17T12:05:08Z
-- Guy Stuff (guystuff.com.au): ok – 0 kept of 72 found, read through browsing its pages in the hidden browser (4 pages) · 72 priced products found, none kept (not Australian coins, or filtered out) · read in the hidden browser · last tried 2026-12-18T22:05:51Z · last worked 2026-12-18T22:05:51Z
+- Guy Stuff (guystuff.com.au): ok – 0 kept of 72 found, read through browsing its pages in the hidden browser (4 pages) · 72 priced products found, none kept (not Australian coins, or filtered out) · read in the hidden browser · last tried 2026-12-18T23:04:41Z · last worked 2026-12-18T23:04:41Z
 - Heritage Numismatics (heritagenumismatics.com.au): ok – 25 kept of 55 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · last tried 2026-12-17T19:14:30Z · last worked 2026-12-17T19:14:30Z
 - I.S. Wright (iswright.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages in the hidden browser (3 pages) · read 3 pages but found no priced products · moved to https://www.iswright.com.au · read in the hidden browser
       page: / 17447ch · h1 “” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0
@@ -86,8 +86,8 @@ shops: 2/2 worked, 0 kept
 - Newcastle Coins (newcastlecoins.com.au): ok – 243 kept of 251 found, read through browsing its pages (37 pages) · last tried 2026-12-17T16:05:37Z · last worked 2026-12-17T16:05:37Z
 - Online Coins & Collectables (onlinecoinsandcollectables.com.au): ok – 369 kept of 4434 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · moved to https://www.onlinecoinsandcollectables.com.au · last tried 2026-12-18T09:31:19Z · last worked 2026-12-18T09:31:19Z
 - Prospect Stamps & Coins (prospectstampsandcoins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages in the hidden browser (3 pages) · read 3 pages but found no priced products · read in the hidden browser
-      page: / 310173ch · h1 “Categories” · $ amounts 44 · price elements 154 · buy buttons 0 · cards read 0 · classes ty-menu__item×138 ty-menu__item-link×138 cm-menu-item-responsive×136 ty-menu__submenu-item-header×128 ty-menu__item-link--vertical×128 ty-price-num×52
-      page: /top-menu/help/product-limits.html 74224ch · h1 “Product Limits” · $ amounts 1 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
+      page: / 309510ch · h1 “Categories” · $ amounts 44 · price elements 154 · buy buttons 0 · cards read 0 · classes ty-menu__item×138 ty-menu__item-link×138 cm-menu-item-responsive×136 ty-menu__submenu-item-header×128 ty-menu__item-link--vertical×128 ty-price-num×52
+      page: /top-menu/help/product-limits.html 74223ch · h1 “Product Limits” · $ amounts 1 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
       page: /top-menu/shop-location.html 73360ch · h1 “Shop Location” · $ amounts 1 · price elements 0 · buy buttons 0 · cards read 0 · classes ty-menu__submenu-item×32 ty-text-links__item×9 ty-menu__item×9 ty-menu__item-link×9 cm-menu-item-responsive×8 ty-footer-menu__item×7
       page: /index.php?dispatch=product_features.compare: hidden browser: this refresh's pages are used up – more next refresh
       page: /coin-accessories-and-catalogues/album-and-binder-pages/renniks-premier-australia-two-dollar-2-coin-album.html: hidden browser: this refresh's pages are used up – more next refresh
@@ -95,7 +95,7 @@ shops: 2/2 worked, 0 kept
       page: /the-perth-mint/2012-products/: hidden browser: this refresh's pages are used up – more next refresh
       page: /coin-accessories-and-catalogues/: hidden browser: this refresh's pages are used up – more next refresh
       page: /coin-accessories-and-catalogues/australian-coin-size-guide/: hidden browser: this refresh's pages are used up – more next refresh
-      page: /coin-accessories-and-catalogues/album-and-binder-pages/: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-12-18T22:05:44Z · last worked 2026-12-18T22:05:44Z
+      page: /coin-accessories-and-catalogues/album-and-binder-pages/: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-12-18T23:04:35Z · last worked 2026-12-18T23:04:35Z
 - Sydney Coins & Jewellery (sydneycoins.com.au): ok – 121 kept of 157 found, read through its Shopify product feed · last tried 2026-12-17T19:14:45Z · last worked 2026-12-17T19:14:45Z
 - Town Hall Coins (townhallcoins.com): ok – 1790 kept of 2383 found, read through its Shopify product feed · last tried 2026-12-18T09:40:14Z · last worked 2026-12-18T09:40:14Z
 - Wynyard Coin Centre (wynyardcoins.com.au): ok – 2035 kept of 4690 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 5 left out until their page is read · last tried 2026-12-18T10:08:35Z · last worked 2026-12-18T10:08:35Z
@@ -204,6 +204,114 @@ shops: 2/2 worked, 0 kept
 ## Needs checking: 0 listings held back as too cheap to be real
 
 ## 250 most recent listings (newest first)
+- no sales yet | $179 | Royal Australian Mint Year Of The Snake Coin Gosford Buys & Loans Centre, NSW | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/052900088252
+    id: cashconverters:052900088252 · key: 171gx9p
+- no sales yet | $105 | The Perth Mint 1 Ounce 999 Silver Minted Bar Silver Bullion Broadmeadow, NSW | cashconverters | read as: bar 1oz silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/Bullion/054300036793
+    id: cashconverters:054300036793 · key: 1vmi6e9
+- no sales yet | $95 | 2015 Australian 5c Silver Decimal Proof PCGS - PR69DCAM | ebay | read as: coin 2015 5c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117239115402
+    id: ebay:117239115402 · key: uy18qn
+- no sales yet | $2.99 | 2015 5c Five Cent Uncirculated From Security Bag VERY SCARCE | ebay | read as: coin 2015 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127843317776
+    id: ebay:127843317776 · key: ag2yyr
+- no sales yet | $12.72 | 2015 Australia 5c Five Cent Coin - Echidna - taken from Mint set UNC | ebay | read as: coin 2015 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127891479309
+    id: ebay:127891479309 · key: 18vgzgj
+- no sales yet | $35.9 | 2015 5c Cotton & Co Coin Roll | ebay | read as: roll 2015 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128141903310
+    id: ebay:128141903310 · key: c3n59q
+- no sales yet | $12.8 | 2015 Australian Year Set 5c To $2 (7 Circulated Coin Set) | ebay | read as: mint_set 2015 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137271290112
+    id: ebay:137271290112 · key: fri43k
+- no sales yet | $6.45 | 2015 5c Five Cent Uncirculated From Security Roll VERY SCARCE | ebay | read as: roll 2015 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/142820722145
+    id: ebay:142820722145 · key: 1xc83ku
+- no sales yet | $125 | 2016,2017,2018,2019irb,2019jc,2020,2021 5c Echidna Cotton & Co Rolls x 7 | ebay | read as: roll 2016 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/157184398364
+    id: ebay:157184398364 · key: chdfoq
+- no sales yet | $3.26 | Australian 2015 5c Coin - Low Mintage | ebay | read as: coin 2015 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/158085611509
+    id: ebay:158085611509 · key: 3rozq4
+- no sales yet | $167.96 | Royal Australian Mint 2015 Baby Uncirculated Coin Mint Set 5c-50c $1 | ebay | read as: mint_set 2015 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/178439226606
+    id: ebay:178439226606 · key: 1gjdth8
+- no sales yet | $28.26 | 2015 Australian 5c Five Cent Echidna Roll | ebay | read as: roll 2015 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/185364855945
+    id: ebay:185364855945 · key: cchjsy
+- no sales yet | $5 | 2015 5c Five Cent Coin - No SD Error - Circulated. Free post | ebay | read as: coin 2015 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/188616907576
+    id: ebay:188616907576 · key: 32105a
+- no sales yet | $17.6 | 2015 5c Missing SD Error | ebay | read as: coin 2015 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/188976332872
+    id: ebay:188976332872 · key: 1kq0q7k
+- no sales yet | $5 | 2015 5c Coin - CIRC | ebay | read as: coin 2015 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/196474496794
+    id: ebay:196474496794 · key: 1gemc02
+- no sales yet | $7 | 2015 5c Coin "NO SD UNDER ECHIDNA" CIRCULATED | ebay | read as: coin 2015 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/197054938079
+    id: ebay:197054938079 · key: 1t55rvq
+- no sales yet | $3.95 | 2015 5c 5 Cent Coin in 2x2 Holder - Unc | ebay | read as: coin 2015 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/203544438492
+    id: ebay:203544438492 · key: 4re3rb
+- no sales yet | $4.95 | 2015 5c.Error/Variety.SD Filled.Av.Circ.5 cent coin(LotE1022p) | ebay | read as: coin 2015 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227456822741
+    id: ebay:227456822741 · key: 1520gb5
+- no sales yet | $6.95 | 2015 5c.Filled SD+Nose Cud Error.VF.5 cent coin(LotE1022p) | ebay | read as: coin 2015 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227465556461
+    id: ebay:227465556461 · key: 16tuz7i
+- no sales yet | $5.95 | 3 X 2015 Australian Five cent 5c coin, Echidna, UNC ex mint Roll, Comes In 2x2 | ebay | read as: roll 2015 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/234678034962
+    id: ebay:234678034962 · key: 6c2w45
+- no sales yet | $3.95 | 2 X 2015 Australian Five cent 5c coin, Echidna, UNC ex mint Roll, Comes In 2x2 | ebay | read as: roll 2015 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/236562590551
+    id: ebay:236562590551 · key: 1smq5k
+- no sales yet | $5 | 2015 5c Australian Coin - 5 Cents | ebay | read as: coin 2015 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/265952334081
+    id: ebay:265952334081 · key: g6ylf9
+- no sales yet | $9.95 | 2015 5c.Error/Variety.Filled SD.5 cent coin(LotRE725616) | ebay | read as: coin 2015 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267331731808
+    id: ebay:267331731808 · key: iv00hb
+- no sales yet | $39.95 | 2015 5c.Error/Variety.Obv.Rev.Die Clash Marks.VF.5 cent coin(LotRE522p) | ebay | read as: coin 2015 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267338820907
+    id: ebay:267338820907 · key: 1r46oj1
+- no sales yet | $39.95 | 2015 5c.EF.Rev.Die Clash Error.5 cent coin(LotE1022p) | ebay | read as: coin 2015 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267342697883
+    id: ebay:267342697883 · key: 1lz85ri
+- no sales yet | $5.95 | 2015 5c.Error/Variety. Chin Cud.Av.Circ.5 cent coin(LotE1222p) | ebay | read as: coin 2015 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474523177
+    id: ebay:267474523177 · key: uat338
+- no sales yet | $77.86 | Australia 2015 5c Silver Proof Coin - NO. 888 | ebay | read as: coin 2015 5c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267871290227
+    id: ebay:267871290227 · key: 1pt4j5p
+- no sales yet | $3 | 2015 5c Australian Coin - Circulated - 5 Cents | ebay | read as: coin 2015 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/276774295187
+    id: ebay:276774295187 · key: 7tabou
+- no sales yet | $140.99 | 2015 Australia Baby Mint RAM Set - Alphabet Series - 5c, 10c, 20c, 50c, $1 & $2 | ebay | read as: mint_set 2015 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/277033695725
+    id: ebay:277033695725 · key: 5vwey3
+- no sales yet | $3.49 | Australian 2015 5c coin - Low Mintage - IRB - 5 Cents | ebay | read as: coin 2015 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287022038240
+    id: ebay:287022038240 · key: azeu6z
+- no sales yet | $4.6 | Australia 2015 5 cent Echidna - UNC AU 5c X Roll Brilliant - #MR0515 26 | ebay | read as: roll 2015 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287374023500
+    id: ebay:287374023500 · key: 1o9pzkr
+- no sales yet | $5.25 | Australia 2015 5 cent Echidna from mint set - UNC AU 5c X M/set - #MS0515 26 | ebay | read as: coin 2015 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287681354632
+    id: ebay:287681354632 · key: 1drmy7s
+- no sales yet | $11.26 | 2015 Australia 5c Error Coin Missing SD very lighty circulated | ebay | read as: coin 2015 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/317835207664
+    id: ebay:317835207664 · key: xjdib2
+- no sales yet | $9 | 2015 5c Five Cent Uncirculated VERY SCARCE | ebay | read as: coin 2015 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327087784490
+    id: ebay:327087784490 · key: dcpzaf
+- no sales yet | $29.95 | 2015 5c Echidna Cotton & Co Certified Roll | ebay | read as: roll 2015 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/335121387803
+    id: ebay:335121387803 · key: 95nv5y
+- no sales yet | $39.95 | 2015 UNC 5c ECHIDNA SECURITY ROLL | ebay | read as: roll 2015 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/335121387804
+    id: ebay:335121387804 · key: c3lhuq
+- no sales yet | $29.69 | 2015 AUSTRALIAN 5c IRB Effigy Cotton & Co Roll Unc Coin Roll | ebay | read as: roll 2015 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336175965751
+    id: ebay:336175965751 · key: 1hnhh0
+- no sales yet | $34.48 | 2016 Uncirculated Changeover 3x Unc Coin Bag lot - 20c, 10c & 5c | ebay | read as: bag 2016 20c unc | AI: bag base  (1) three 2016 changeover unc coin bags: 20c, 10c and 5c | price not confirmed | https://www.ebay.com.au/itm/366878355248
+    id: ebay:366878355248 · key: 10n8an8 · Claude: corrected 2026-12-15
+- no sales yet | $6.99 | Missing SD 2015- 2019 JC 2016 Changeover 5c Five Cent VGC Circulated Set | ebay | read as: set 2015 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/376530305159
+    id: ebay:376530305159 · key: 1ra9y7j
+- no sales yet | $5.49 | 2015 5c Five Cent Coin - No SD Error - Circulated. Free post | ebay | read as: coin 2015 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377027324460
+    id: ebay:377027324460 · key: 32105a
+- no sales yet | $10 | 2015 Australia 5c/Cent Error Coin Missing SD (3) | ebay | read as: coin 2015 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/395604959690
+    id: ebay:395604959690 · key: 1k60136
+- no sales yet | $10 | 2015 Australia 5c/Cent Error Coin Missing SD (5) | ebay | read as: coin 2015 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/395604986548
+    id: ebay:395604986548 · key: 12v3914
+- no sales yet | $10 | 2015 Australia 5c/Cent Error Coin Missing SD (6) | ebay | read as: coin 2015 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/395605000990
+    id: ebay:395605000990 · key: 20z3gb
+- no sales yet | $12 | 2015 Australia 5c Five Cent Error Coin ( Missing S ). | ebay | read as: coin 2015 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/395605020438
+    id: ebay:395605020438 · key: n2aena
+- no sales yet | $5 | 2015 5c Five Cent (No SD) Circulated Coin | ebay | read as: coin 2015 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/397470116364
+    id: ebay:397470116364 · key: 1bkkkyz
+- no sales yet | $5.45 | 3 X 2015 Australian Five cent 5c coin, Echidna, UNC ex mint Roll, Comes In 2x2 | ebay | read as: roll 2015 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/403414359616
+    id: ebay:403414359616 · key: 6c2w45
+- no sales yet | $4.45 | 2 X 2015 Australian Five cent 5c coin, Echidna, UNC ex mint Roll, Comes In 2x2 | ebay | read as: roll 2015 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/403414362535
+    id: ebay:403414362535 · key: 1smq5k
+- no sales yet | $3.45 | 2015 Australian Five cent 5c coin, Echidna, UNC ex mint Roll, Comes In 2x2 | ebay | read as: roll 2015 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/403414364500
+    id: ebay:403414364500 · key: 1mxhz0i
+- no sales yet | $5.45 | 3 X 2015 Australian Five cent 5c coin, Echidna, UNC ex mint Roll, Comes In 2x2 | ebay | read as: roll 2015 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/403424863702
+    id: ebay:403424863702 · key: 6c2w45
+- no sales yet | $4.45 | 2 X 2015 Australian Five cent 5c coin, Echidna, UNC ex mint Roll, Comes In 2x2 | ebay | read as: roll 2015 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/403424867165
+    id: ebay:403424867165 · key: 1smq5k
+- no sales yet | $3.45 | 2015 Australian Five cent 5c coin, Echidna, UNC ex mint Roll, Comes In 2x2 | ebay | read as: roll 2015 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/403424868648
+    id: ebay:403424868648 · key: 1mxhz0i
+- no sales yet | $3.2 | 2015 AUSTRALIAN 5 CENT COIN - 5c - IN 2X2 COVER - NICE COIN | ebay | read as: coin 2015 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/404811614990
+    id: ebay:404811614990 · key: 1bg8jx4
+- no sales yet | $130.86 | 2015 Australia 5c Decimal Proof Coin PCGS PR70DCAM | ebay | read as: coin 2015 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407274862431
+    id: ebay:407274862431 · key: aqeaea
+- no sales yet | $35 | 2015 Australian 5c Five Cent Echidna Prosegur Coin Roll Unc | ebay | read as: roll 2015 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840063941609
+    id: ebay:840063941609 · key: 1sxa1c2
 - no sales yet | $139 | Perth Mint Australian Kookaburra 2013 1Oz 999 Silver 31.23G Silver Coin Victoria Park, WA | cashconverters | read as: bullion 2013 1oz silver | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/000200247333
     id: cashconverters:000200247333 · key: 4b9hni
 - no sales yet | $2199 | 21ct 6.45G Y/G 1907 Francaise Republique Liberte Egalite Fraternite 20 Fcs Coin Yellow Coin Osborne Park Buys & Loans Centre, WA | cashconverters | read as: coin 1907 | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/001100241512
@@ -596,116 +704,8 @@ shops: 2/2 worked, 0 kept
     id: cashconverters:061100001258 · key: 14j5zn7
 - no sales yet | $99 | Coin Royal Australia Mnt Coin Brighton, SA | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/061400000394
     id: cashconverters:061400000394 · key: rctbvi
-- no sales yet | $119 | Coin Australia Post Coin Brighton, SA | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/061400000414
-    id: cashconverters:061400000414 · key: uhigxi
-- no sales yet | $59 | Coin Australia Post Coin Brighton, SA | cashconverters | read as: coin | AI: not read | price not confirmed | https://www.cashconverters.com.au/shop/collectables-hobbies-toys/collectables/stamps-coins/coin/061400000437
-    id: cashconverters:061400000437 · key: uhigxi
-- no sales yet | $45 | 2014 Australia 5c Coin PCGS MS66 #3318 | ebay | read as: coin 2014 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/115043593227
-    id: ebay:115043593227 · key: j5yq8e
-- no sales yet | $45 | PCGS Sample Australia 2014 Five Cents 5c Elizabeth II - Cotton & Co Free Postage | ebay | read as: coin 2014 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/116650539544
-    id: ebay:116650539544 · key: 1b0u1db
-- no sales yet | $229.95 | Australia 2014 Royal Australian Mint Set 5c-10c-20c-50c-$1-$2 Gem Uncirculated | ebay | read as: mint_set 2014 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128120466776
-    id: ebay:128120466776 · key: uhc3ri
-- no sales yet | $168.26 | Royal Australian Mint 2014 Baby Set 5c-$1 Uncirculated Mint Set AU | ebay | read as: mint_set 2014 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128231467549
-    id: ebay:128231467549 · key: dk3mn4
-- no sales yet | $497.93 | Royal Australian Mint 2014 Six Coin Proof Set 2c 5c 10c 20c 50c | ebay | read as: proof_set 2014 50c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/138011570154
-    id: ebay:138011570154 · key: 1xa228g
-- no sales yet | $5.05 | 2014 5c Five Cent Uncirculated From Security Roll VERY SCARCE | ebay | read as: roll 2014 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/141880371480
-    id: ebay:141880371480 · key: 1udz5uz
-- no sales yet | $3.35 | 2014 AUSTRALIAN 5 CENT COIN - 5c - IN 2X2 COVER - NICE COIN | ebay | read as: coin 2014 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/156074355054
-    id: ebay:156074355054 · key: 1jx5yph
-- no sales yet | $27.2 | 2014 5 cents unopened Security bag of 40 x 5c uncirculated coins | ebay | read as: bag 2014 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/157582453350
-    id: ebay:157582453350 · key: 1wmxqvg
-- no sales yet | $0.67 | 10 x 5c 2014 Australian 5 cent Bulk | ebay | read as: coin 2014 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/163607335014
-    id: ebay:163607335014 · key: noco1o
-- no sales yet | $3.7 | 5c Coins 2014 Unc ex Mint Set. | ebay | read as: coin 2014 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168597672113
-    id: ebay:168597672113 · key: lnixnd
-- no sales yet | $219.27 | Royal Australian Mint 2014 Mint Set 5c-10c-20c-50c-$1 Uncirculated | ebay | read as: mint_set 2014 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/188684851537
-    id: ebay:188684851537 · key: 1a3io64
-- no sales yet | $3.95 | 2014 5c 5 Cent Coin in 2x2 Holder - Unc | ebay | read as: coin 2014 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/194743847838
-    id: ebay:194743847838 · key: 1s71jma
-- no sales yet | $270 | 2014 AUSTRALIAN RAM SPECIAL EDITION NUMBERED UNC 6 COIN SET 5c to $2 FREE AU POS | ebay | read as: mint_set 2014 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/256403235255
-    id: ebay:256403235255 · key: 1sb80j3
-- no sales yet | $4.6 | 2014 5c Australian Coin - 5 Cents | ebay | read as: coin 2014 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/266213640553
-    id: ebay:266213640553 · key: gp4udk
-- no sales yet | $3.95 | 2014 5c.Error/Variety.Chin Cud.Av.Circ.5 cent coin(LotE522p) | ebay | read as: coin 2014 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474527123
-    id: ebay:267474527123 · key: i5d577
-- no sales yet | $9.95 | 2014 5c.Error/Variety.Lip&Claw Cuds.EF.5 cent coin(LotE526p) | ebay | read as: coin 2014 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267747849712
-    id: ebay:267747849712 · key: reack9
-- no sales yet | $8.95 | 2014 5c.Error/Variety.Claw Cud.EF.5 cent coin(LotE526p) | ebay | read as: coin 2014 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267750153843
-    id: ebay:267750153843 · key: 17200fv
-- no sales yet | $3 | 2014 5c Australian Coin - Circulated - 5 Cents | ebay | read as: coin 2014 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/276774294433
-    id: ebay:276774294433 · key: 1ssq9gp
-- no sales yet | $85.65 | 2014 UNCIRCULATED 5c 10c 20c 50c COA AIATSIS $1Roo $1 ANZAC $2 DOVE $2 Elder (9) | ebay | read as: coin 2014 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/283966305850
-    id: ebay:283966305850 · key: tx0500
-- no sales yet | $4.5 | 2014 Australia Uncirculated 5c Five Cent Coin - Elizabeth II - Ex RAM Roll | ebay | read as: roll 2014 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/303286327402
-    id: ebay:303286327402 · key: 1dlukj6
-- no sales yet | $8.44 | 2014 - 2022 Australia 5c Five Cent Coins all Uncirculated Consec Date Run - 681 | ebay | read as: coin 2022 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307220701563
-    id: ebay:307220701563 · key: 18t4k43
-- no sales yet | $5.5 | 2014 Australia Five Cent Unc 5c Coin | ebay | read as: coin 2014 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/362134751486
-    id: ebay:362134751486 · key: 1k389sf
-- no sales yet | $258.26 | 2014 Australia Mint Set Uncirculated 5c 10c 20c 50c $1 Business Strike | ebay | read as: mint_set 2014 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377381033128
-    id: ebay:377381033128 · key: balsbf
-- no sales yet | $4.8 | Australia 2014 5 cent Echidna UNC - 5c brilliant coin from roll - #MR0514 26 | ebay | read as: roll 2014 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377483995803
-    id: ebay:377483995803 · key: 5sn7k0
-- no sales yet | $25.95 | 2014 5 cents unopened Security bag of 40 x 5c uncirculated coins | ebay | read as: bag 2014 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/392827798653
-    id: ebay:392827798653 · key: 1wmxqvg
-- no sales yet | $15 | 2014 Australia 5c Five Cents SD Variety | ebay | read as: coin 2014 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/397470464544
-    id: ebay:397470464544 · key: 1bpz4ou
-- no sales yet | $2.99 | 2014 Australian 5 Cent Coin - 5c - Great Condition | ebay | read as: coin 2014 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/405451009820
-    id: ebay:405451009820 · key: j55j0c
-- no sales yet | $140 | Royal Australian Mint 2014 Baby Proof Set - 5c to $2 Australian Proof Coins | ebay | read as: proof_set 2014 $2 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407416092713
-    id: ebay:407416092713 · key: phci87
-- no sales yet | $105 | 2013 Australian 5c Silver Decimal Proof PCGS - PR69DCAM | ebay | read as: coin 2013 5c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117036862829
-    id: ebay:117036862829 · key: 1x5qe3t
-- no sales yet | $8.5 | Australian 2013 Five Cent Coin In Holder Uncirculated Unc .5c Ex Mint Set Coins | ebay | read as: coin 2013 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/132186675721
-    id: ebay:132186675721 · key: 5anx13
-- no sales yet | $2509.95 | 2013 Australia 5c 99.99% Gold Proof 6.03g Coin - #5/500 | ebay | read as: coin 2013 5c 0.1939oz gold proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/135523225886
-    id: ebay:135523225886 · key: 176ynb0
-- no sales yet | $11.87 | 2013 Australia Year Set - 5c to 2 $ Coins (7 Circulated coins) | ebay | read as: mint_set 2013 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137940790189
-    id: ebay:137940790189 · key: 1jx5tle
-- no sales yet | $3.25 | 2013 5c VF Circulated Coin Five Cents | ebay | read as: coin 2013 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/157235732743
-    id: ebay:157235732743 · key: 4qmke7
-- no sales yet | $1.22 | 10 x 5c 2013 Australian 5 cent Bulk | ebay | read as: coin 2013 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/163607335004
-    id: ebay:163607335004 · key: 1emgv37
-- no sales yet | $56.66 | 2013 5c Echidna silver PCGS PR68 | ebay | read as: coin 2013 5c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168599715750
-    id: ebay:168599715750 · key: 1bhxicz
-- no sales yet | $3.95 | 2013 5c 5 Cent Coin in 2x2 Holder - Unc | ebay | read as: coin 2013 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/194743847499
-    id: ebay:194743847499 · key: 1wkjs99
-- no sales yet | $6.95 | 2013 5c Scarce Small Die Cracks.Claws.Uncirculated.5 cent(Lot2E1219E614) | ebay | read as: coin 2013 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227079951795
-    id: ebay:227079951795 · key: mpizr8
-- no sales yet | $4.98 | 3 x 2013 5c Small Die Cracks.Claws.Uncirculated.5 cent(LotE1219E614) | ebay | read as: coin 2013 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080036711
-    id: ebay:227080036711 · key: jsw13e
-- no sales yet | $3.95 | 2013,2014 5c.Average Circulated.5 cent coins(Lot2E424p) | ebay | read as: coin 2014 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080044133
-    id: ebay:227080044133 · key: ks2459
-- no sales yet | $9.95 | 2013 5c.Error/Variety.Rev.Extra Metal.EF.5 cent coin(LotE1021p) | ebay | read as: coin 2013 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227080057558
-    id: ebay:227080057558 · key: kj6fry
-- no sales yet | $19.95 | 2013 5c.Error/Variety.Die Cracks+Cud Back of Hair.UNC.5 cent coin(LotR1E1021E614 | ebay | read as: coin 2013 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227662350743
-    id: ebay:227662350743 · key: 1nwigqp
-- no sales yet | $3.05 | 2013 5c Five Cent Uncirculated From Security Roll VERY SCARCE | ebay | read as: roll 2013 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/231585200064
-    id: ebay:231585200064 · key: y2e8z0
-- no sales yet | $7.9 | 2013 5c Five Cent EX Mint set | ebay | read as: coin 2013 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/233560883796
-    id: ebay:233560883796 · key: enry6o
-- no sales yet | $0.52 | 2013 Aust UNC 5c ARMAGUARD SECURITY BAG 40 COINS | ebay | read as: coin 2013 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/235300408573
-    id: ebay:235300408573 · key: 1ium8fg
-- no sales yet | $149.99 | 2013 5c Royal Australian Mint Echidna Fine Silver Proof Coin | ebay | read as: coin 2013 5c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/235300431889
-    id: ebay:235300431889 · key: 2sdgx2
-- no sales yet | $5.65 | Australian 2013 5c UNC in Flip with Description | ebay | read as: coin 2013 5c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/256269131583
-    id: ebay:256269131583 · key: 5ti6y9
-- no sales yet | $270 | 2013 AUSTRALIAN RAM SPECIAL EDITION NUMBERED UNC 6 COIN SET 5c to $2 FREE AU POS | ebay | read as: mint_set 2013 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/256403235252
-    id: ebay:256403235252 · key: pg8xvy
-- no sales yet | $2.46 | 2013 AUSTRALIAN 5 CENT COIN | QEII | ECHIDNA | 5C CIRCULATED | ebay | read as: coin 2013 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257483085122
-    id: ebay:257483085122 · key: 1suygmp
-- no sales yet | $4.6 | 2013 5c Australian Coin - Circulated - 5 Cents | ebay | read as: coin 2013 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/264310408164
-    id: ebay:264310408164 · key: 1evhia0
-- no sales yet | $9.95 | 2013 5c.Error/Variety.Obv.Die Deterioration.Av.Circ.5 cent coin(LotE1222p) | ebay | read as: coin 2013 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/266054736024
-    id: ebay:266054736024 · key: txnfna
-- no sales yet | $9.95 | 2013 5c.Error/Variety.Partially Filled SD.5 cent coin(LotRE725616) | ebay | read as: coin 2013 5c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267331730696
-    id: ebay:267331730696 · key: 7hclxf
-- no sales yet | $9.95 | 2013 5c.Error/Variety.Obv.Doubling.VF.5 cent coin(LotE1022p) | ebay | read as: coin 2013 5c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267474440425
-    id: ebay:267474440425 · key: hti0sb
 
-## Last 3 days by source (430 steps)
+## Last 3 days by source (441 steps)
 - 35 shops: every step worked, 22212 kept
 - claude: 0/15 worked, 0 kept
     6× removed by Claude's check: die-cast model car, not a coin
@@ -715,15 +715,26 @@ shops: 2/2 worked, 0 kept
     2× UnknownHostException: Unable to resolve host "api.github.com": No address associated with hostname
 - report: 0/1 worked, 0 kept
     1× refresh report not saved: UnknownHostException: Unable to resolve host "api.github.com": No address associated with hostname
-- ebay_active: 112/128 worked, 4804 kept
-    8× Error: eBay keeps sending its error page (it limits how fast one visitor can search) – pausing eBay for 30 minutes, until <time>
-    8× Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+- ebay_active: 113/131 worked, 4863 kept
+    9× Error: eBay keeps sending its error page (it limits how fast one visitor can search) – pausing eBay for 30 minutes, until <time>
+    9× Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
 - ebay_sold_sweep: 125/142 worked, 18135 kept
     17× eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-- cashconverters: 1/1 worked, 198 kept
-- facebook: 31/31 worked, 11 kept
+- cashconverters: 2/2 worked, 375 kept
+- facebook: 36/36 worked, 11 kept
 
 ## Log, newest first (last 150 steps)
+2026-12-18T23:07:37Z | cashconverters | coin categories | 177
+2026-12-18T23:07:15Z | facebook | ngc australia | 0 | nothing found – page “(1) Facebook”, 3306k characters, 0 listing links, 0 listings in its data, 0 prices in its text – starts “Number of unread notifications 1 Marketplace Search results Notify Me Create new listing Filters Shepparton, Victoria · ” – says “ups Shepparton · 4 km Filters Notify Me No 
+2026-12-18T23:06:50Z | facebook | pcgs australia | 0 | nothing found – page “(1) Facebook”, 3305k characters, 0 listing links, 0 listings in its data, 0 prices in its text – starts “Number of unread notifications 1 Marketplace Search results Notify Me Create new listing Filters Shepparton, Victoria · ” – says “ups Shepparton · 4 km Filters Notify Me No 
+2026-12-18T23:06:28Z | facebook | gold bullion coin 1/10 oz | 0 | 1 found, none kept (not coins, or no price)
+2026-12-18T23:06:03Z | facebook | silver bullion coin 1oz | 0 | 3 found, none kept (not coins, or no price)
+2026-12-18T23:05:39Z | facebook | perth mint lunar gold | 0 | nothing found – page “(1) Facebook”, 3307k characters, 0 listing links, 0 listings in its data, 0 prices in its text – starts “Number of unread notifications 1 Marketplace Search results Notify Me Create new listing Filters Shepparton, Victoria · ” – says “ups Shepparton · 4 km Filters Notify Me No 
+2026-12-18T23:05:02Z | ebay_active | 2017 5c | 0 | Error: eBay keeps sending its error page (it limits how fast one visitor can search) – pausing eBay for 30 minutes, until 10:35 am
+2026-12-18T23:03:57Z | ebay_active | 2016 5c | 0 | Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+2026-12-18T23:03:39Z | ebay_active | 2015 5c | 59
+2026-12-18T23:03:37Z | shop | Guy Stuff | 0
+2026-12-18T23:03:37Z | shop | Prospect Stamps & Coins | 0
 2026-12-18T22:08:42Z | cashconverters | coin categories | 198
 2026-12-18T22:08:06Z | facebook | lunar silver coin | 1
 2026-12-18T22:07:41Z | facebook | 1oz silver koala | 0 | nothing found – page “Facebook”, 3235k characters, 0 listing links, 0 listings in its data, 0 prices in its text – starts “Marketplace Search results Notify Me Create new listing Filters Shepparton, Victoria · Within 500 km Sort by: Date liste” – says “ups Shepparton · 4 km Filters Notify Me No list
@@ -863,14 +874,3 @@ shops: 2/2 worked, 0 kept
 2026-12-18T13:07:15Z | facebook | australian mint set | 0 | 2 found, none kept (not coins, or no price)
 2026-12-18T13:06:51Z | facebook | australian proof set | 0 | 1 found, none kept (not coins, or no price)
 2026-12-18T13:06:14Z | ebay_active | 1970 5c | 0 | Error: eBay keeps sending its error page (it limits how fast one visitor can search) – pausing eBay for 30 minutes, until 12:36 am
-2026-12-18T13:05:02Z | ebay_active | 1969 5c | 0 | Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-2026-12-18T13:04:44Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 10 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-2026-12-18T13:03:51Z | shop | Guy Stuff | 0
-2026-12-18T13:03:51Z | shop | Prospect Stamps & Coins | 0
-2026-12-18T13:03:51Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 9 | 176 | 202 on the page, 70 new, 3 matched a catalogue coin
-2026-12-18T12:11:34Z | ebay_active | 1970 5c | 0 | Error: eBay keeps sending its error page (it limits how fast one visitor can search) – pausing eBay for 30 minutes, until 11:42 pm
-2026-12-18T12:10:15Z | ebay_active | 1969 5c | 0 | Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-2026-12-18T12:07:59Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 9 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-2026-12-18T12:02:29Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 9 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-2026-12-18T12:00:10Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 9 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-2026-12-18T11:59:32Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 8 | 187 | 210 on the page, 117 new, 5 matched a catalogue coin
