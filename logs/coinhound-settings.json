@@ -1,6 +1,6 @@
 {
  "app": "Coin Hound",
- "at": "2026-12-19T10:15:14.802Z",
+ "at": "2026-12-20T14:16:06.282Z",
  "settings": {
   "watch_terms": [
    "australian proof set",
@@ -154,7 +154,59 @@
   "notify_max_price": 5,
   "notify_max_per_run": 6,
   "ai_enabled": false,
-  "ai_key": ""
+  "ai_key": "",
+  "alert_rules": [
+   {
+    "id": "deals",
+    "name": "Deals",
+    "on": true,
+    "coins": "any",
+    "min_under": 25,
+    "min_sales": 0,
+    "min_price": null,
+    "max_price": null,
+    "marks": "any",
+    "denoms": [
+     "25c",
+     "30c",
+     "50c",
+     "$1",
+     "$2",
+     "$5",
+     "$10"
+    ],
+    "year_from": 1966,
+    "year_to": null,
+    "words": "",
+    "sources": [],
+    "type": "any"
+   },
+   {
+    "id": "need",
+    "name": "Coins I need",
+    "on": true,
+    "coins": "need",
+    "min_under": null,
+    "min_sales": 0,
+    "min_price": null,
+    "max_price": 10,
+    "marks": "any",
+    "denoms": [
+     "25c",
+     "30c",
+     "50c",
+     "$1",
+     "$2",
+     "$5",
+     "$10"
+    ],
+    "year_from": null,
+    "year_to": null,
+    "words": "",
+    "sources": [],
+    "type": "any"
+   }
+  ]
  },
  "userdata": {
   "kv": {
