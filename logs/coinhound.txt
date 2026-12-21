@@ -1,13 +1,13 @@
 # Coin Hound 2.78 refresh report
-Written 2026-12-21T06:14:59Z (21 Dec, 5:14 pm Sydney) · refresh slice started 2026-12-21T06:07:47Z, took 432 s
-Totals: {"shops":1,"ebay_active":185,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":3,"claude_removed":0,"alerts":7,"sold_prices":"498 coins, 1098 sales","backed_up":"settings"}
-Time taken (seconds): searching 376 · pricing 4 · reading pages 8 · checks and alerts 27
-Last problem: ebay_active (2022 $1): Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+Written 2026-12-21T06:22:26Z (21 Dec, 5:22 pm Sydney) · refresh full started 2026-12-21T05:35:05Z, took 2841 s
+Totals: {"ebay_active":481,"shops":10720,"shops_failed":1,"ebay_sold":212,"gumtree":0,"facebook":0,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":0,"claude_removed":0,"alerts":0}
+Time taken (seconds): searching 2796 · pricing 3 · reading pages 3 · checks and alerts 32
+Last problem: gumtree (australian proof set): Error: 403 from https://www.gumtree.com.au/s-australian+proof+set/k0?sort=date (the site asked for a bot check – try again later)
 Stored: 23974 live · 14987 sold
 Sources on: ebay_sold, ebay_active, ebay_auctions, gumtree, facebook, cashconverters, shops, auction_houses, lloyds
 eBay: not paused
 Database: started 2026-12-17T12:03:00.388Z · settings put back from the phone's other storage on 2026-12-17T12:03:00.385Z · 10906 sold prices put back from the backup on 2026-12-17T13:10:08.393Z · backups: sold prices 14802 on 2026-12-20T14:16:09.601Z, settings 2026-12-21T06:14:53.951Z · storage kept when the phone is low on space: no (Android may still clear it)
-Your own work: copy outside the database from 2026-12-21T06:14:42.837Z (wants, want_notified, linked_owned) · list from Coin Collection never sent straight over · space: app uses 29 MB, room left for it 10,240 MB (2026-12-21T06:14:42.881Z)
+Your own work: copy outside the database from 2026-12-21T06:22:20.341Z (wants, want_notified, linked_owned) · list from Coin Collection never sent straight over · space: app uses 31 MB, room left for it 10,240 MB (2026-12-21T06:22:20.414Z)
 eBay developer keys: none (reading eBay's pages)
 Quick checks: every 30 min · last none yet
 Sold sweep (eBay sold listings, 240 a page): backfill finished 2026-12-18T20:03:22Z; pass 2 finished 2026-12-20T18:09:20Z · 167 pages read · 24,244 sales found, 3,130 new, 1,089 matched a catalogue coin · last error 2026-12-20T04:33:42Z: Australian decimal coins $50–$100 · page 2: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
@@ -18,8 +18,8 @@ Sold prices shared with the collection app: 498 coins, 1098 matched sales (173 c
 eBay sales from the collection app: 1041 sales in its file (saved 2026-11-23T06:01:05.000Z), 1022 added
 Stored from: live listings first found from 2026-12-17 · sold records first found from 2026-12-17, sold dates from 2022-03-14 · 6 sales restored from the shared file
 Updates run: cleanup_noncoin_v13: {"at":"2026-12-17T12:03:00Z","removed":0} · bag_mint_letter_v1: {"at":"2026-12-17T12:03:00Z","listings":0} · no_demo_v1: {"at":"2026-12-17T12:03:00Z"} · shops_v2: {"at":"2026-12-17T12:03:00Z"} · scheduled_once: true
-Sold prices backup (logs/coinhound-sold.json read back): 1013 sales in it (saved 2026-12-20T22:17:04.686Z), 6 added, checked 2026-12-21T06:14:29.389Z
-Claude's checks: last applied 2026-12-21T06:14:23Z (file from 2026-12-20T19:39:48Z) – 3 applied, 0 removed, 0 corrected, 3 verified
+Sold prices backup (logs/coinhound-sold.json read back): 1098 sales in it (saved 2026-12-21T06:14:44.826Z), 6 added, checked 2026-12-21T06:22:03.909Z
+Claude's checks: last applied 2026-12-21T06:22:01Z (file from 2026-12-20T19:39:48Z) – 0 applied, 0 removed, 0 corrected, 0 verified
 
 ## Sold sweep
 Sold sweep (eBay sold listings, 240 a page): backfill finished 2026-12-18T20:03:22Z; pass 2 finished 2026-12-20T18:09:20Z · 167 pages read · 24,244 sales found, 3,130 new, 1,089 matched a catalogue coin · last error 2026-12-20T04:33:42Z: Australian decimal coins $50–$100 · page 2: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
@@ -46,12 +46,17 @@ Sales matched to catalogue coins (all sold prices, last 365 days): 498 of 2812 c
 - Coins, notes & bullion “australian bullion”: ? results · 1 pages · 211 sales, 49 new, 5 matched (2%) · reached sales already stored (before 2026-12-17) · newest sale 2026-12-21
 Categories eBay offered on these pages: Cyber Coins and Banknotes (3424)
 
-## This refresh: 13 steps, 1 with problems
-ebay_active: 8/9 worked, 185 kept
-shops: 4/4 worked, 1 kept
+## This refresh: 55 steps, 3 with problems
+ebay_active: 17/18 worked, 666 kept
+shops: 33/34 worked, 10721 kept
+facebook: 1/1 worked, 0 kept
+gumtree: 0/1 worked, 0 kept
+ebay_sold: 1/1 worked, 212 kept
 
 ### Problems this refresh
 - ebay_active | 2022 $1 | Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+- gumtree | australian proof set | Error: 403 from https://www.gumtree.com.au/s-australian+proof+set/k0?sort=date (the site asked for a bot check – try again later)
+- shop | Guardian Gold | Error: 403 from https://guardian-gold.com.au/ (the site asked for a bot check – try again later)
 
 ## Shops: 67 on · 33 working · 5 read but nothing found · 0 no online shop · 1 failing · 0 website gone · 28 not read yet
 - Guardian Gold (guardian-gold.com.au): FAILING 1× – Error: 403 from https://guardian-gold.com.au/ (the site asked for a bot check – try again later) · last tried 2026-12-21T05:38:35Z
@@ -152,7 +157,7 @@ shops: 4/4 worked, 1 kept
 - Ceylon Exchange (ceylonexchange.com.au): not read yet
 - SA Gold Traders (sagoldtraders.com.au): not read yet
 
-## Top 32 deals as the app shows them (best first)
+## Top 37 deals as the app shows them (best first)
 - 47% under | $35.46 vs usual $66.9, 4 sales, medium | Royal Australian Mint 2026 Australia 50c Decimal Uncirculated Queen Centenary | ebay | read as: coin 2026 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198861016676
     id: ebay:198861016676 · key: 1c0q5fl
 - 47% under | $12 vs usual $22.5, 2 sales, low | 2015 $1 ANZAC Centenary 'M' Counterstamp Uncirculated Coin | shop:Town Hall Coins | read as: coin 2015 $1 M mintmark unc | AI: coin base  (1) 2015 $1 ANZAC Centenary M counterstamp unc | price confirmed | https://townhallcoins.com/products/2015-1-anzac-centenary-m-counterstamp-uncirculated-coin
@@ -164,9 +169,13 @@ shops: 4/4 worked, 1 kept
     description read: Grade:: Uncirculated. Year:: 2022. Metal:: Aluminium Bronze. Diameter (approx):: 20.5mm. Coin Type: $2 Grade: Uncirculated Year: 2022 Mint: Royal Australian Mint Mintage: Unlimited Metal: Aluminium Bronze Diameter (approx): 20.5mm Mass (approx): 6.6g Obverse: Elizabeth II (Jody Clark) Reverse: The Tooth Fairy (Bronwyn Scott) The 2022 dated Tooth Fairy $2 coin presented in a beautifully 
 - 25% under | $3.85 vs usual $5.16, 3 sales, low | 2011 Australian 10c Ten Cent Coin Circulated | ebay | read as: coin 2011 10c circulated | AI: coin base  (1) 2011 Australian 10c Ten Cent Coin Circulated | price not confirmed | https://www.ebay.com.au/itm/366883269864
     id: ebay:366883269864 · key: 1fndnu1 · Claude: verified 2026-12-15
+- 25% under | $6.99 vs usual $9.3, 2 sales, low | 2019 Australian Red Kangaroo Silver Coin 1 oz Fine Silver Bullion Collectible Co | ebay | read as: bullion 2019 1oz silver circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/920243163601
+    id: ebay:920243163601 · key: 18j9o2g
 - 22% under | $803.6 vs usual $1024.7, 2 sales, low | 10oz ABC Bullion Silver Cast Bar | shop:Bullion Money | read as: bar 10oz silver | AI: bar silver 10 (1) ABC Bullion 10oz silver cast bar | page/description: {"metal":"silver","metal_by":"purity","weight_oz":10} | price not confirmed | https://bullionmoney.com.au/product/10-oz-abc-bullion-silver-bar/
     id: shop:bullionmoney.com.au:666 · key: sbgl45 · Claude: verified 2026-12-01
     description read: The ABC Bullion 10oz Silver Cast Bar is produced from 99.9% pure silver and features a traditional cast finish. Combining trusted Australian refining with a popular investment size, it is an ideal choice for investors seeking physical silver bullion.. ABC Bullion 10oz Silver Cast Bar. The ABC Bullion 10oz Silver Cast Bar is a popular choice for investors seeking physical silver bullion from one of Australia’s most trusted refiners. Made from 99.9% pure silver, this investment-grade bar combines recognised quality with a traditional cast finish.. Produced by ABC Bullion, each 10oz Silver Cast Bar is manufactured to strict refining standards and stamped with the ABC Bullion logo, weight, and p
+- 20% under | $7.49 vs usual $9.3, 2 sales, low | 2019 Australian Red Kangaroo Silver Coin 1 oz Fine Silver Bullion Collectible Co | ebay | read as: bullion 2019 1oz silver circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128066576502
+    id: ebay:128066576502 · key: 18j9o2g
 - 17% under | $25 vs usual $30, 3 sales, low | 1990 $5 Fraser/Higgins R212 Uncirculated Banknote | shop:Town Hall Coins | read as: note 1990 $5 unc | AI: banknote   (1) 1990 $5 Fraser/Higgins R212 Uncirculated Banknote | price confirmed | https://townhallcoins.com/products/1990-5-fraser-higgins-r212-uncirculated-banknote
     id: shop:townhallcoins.com:47788378489072 · key: naware · Claude: verified 2026-12-17
     description read: PLEASE NOTE: Prefix/Serial may vary to image. PLEASE NOTE: Prefix/Serial may vary to image. PLEASE NOTE: Prefix/Serial may vary to image. PLEASE NOTE: Prefix/Serial may vary to image. PLEASE NOTE: Prefix/Serial may vary to image..
@@ -184,6 +193,9 @@ shops: 4/4 worked, 1 kept
 - 13% under | $9.5 vs usual $10.95, 4 sales, medium | 1982 Australian 1 Dollar Note - Johnston/Stone - R78 - Uncirculated | shop:Loose Change Coins | read as: note 1982 $1 unc | AI: banknote   (1) 1982 Australian 1 Dollar Note - Johnston/Stone - R78 - Uncirculated | page/description: {"year":1982,"finish":"unc","banknote":true} | price confirmed | https://loosechangecoins.com.au/products/1982-australian-1-dollar-note-johnston-stone-r78-uncirculated-multiple-prefix-numbers-available
     id: shop:loosechangecoins.com.au:49475884646647 · key: 15lwj0c · Claude: verified 2026-12-17
     description read: 1982 Australian $1 Note - Johnston/Stone - R78 - Uncirculated Own a crisp piece of Australian history with this Uncirculated 1982 $1 note featuring the signatures of R.A. This is the final paper one dollar note issue, making it a highly collectible piece of currency history. Key Features and Specifications Year: 1982 (Final Paper $1 Note Issue) Condition: Uncirculated. Presentation: Supplied in a brand-new Lighthouse Basic Bank Note Sleeve for protection. category: Collectible Banknotes. 1982 Australian $1 Note - Johnston/Stone - R78 - Uncirculated Own a crisp piece of Australian history with this Uncirculated 1982 $1 note featuring the signatures of R.A. This is the final paper one dollar n
+- 10% under | $80.93 vs usual $89.95, 2 sales, low | 2026 Perth Mint Kookaburra Silver Coin - 1oz | shop:Bulk Bullion | read as: bullion 2026 1oz silver unc | AI: not read | page/description: {"metal":"silver","metal_by":"purity","weight_oz":1,"finish":"unc"} | price not confirmed | https://bulkbullion.com.au/products/2026-perth-mint-kookaburra-silver-coin-1oz
+    id: shop:bulkbullion.com.au:51819426283751 · key: 1uvmixa
+    description read: Ideally suited to the investor, this coin from the long-running Australian Kookaburra series is struck from 1oz of 99.99% pure silver with a superb new portrayal of the native bird in flight. Included in the design is the inscription ‘KOOKABURRA’, along with The Perth Mint’s ‘P’ mintmark, and the coin’s weight, purity, and 2026 year-date. The coin’s obverse bears the Dan Thorne effigy of His Majesty King Charles III, and the coin’s monetary denomination.. Contains: 1 troy ounce of .9999 pure silver. Country: Australia. Legal tender: 1 AUD. Condition: Uncirculated. Year of production: 2026. Diameter: 40.90mm. Category: Coin, Brand_Perth Mint, Condition_Uncirculated, Metal Type_Silver, Product
 - 10% under | $2421.52 vs usual $2683.5, 3 sales, low | 1KG Perth Mint Silver Cast Bar | shop:Bullion Money | read as: bar 32.1507oz silver | AI: bar silver 32.1507 (1) Perth Mint 1kg silver cast bar | page/description: {"metal":"silver","metal_by":"label"} | price not confirmed | https://bullionmoney.com.au/product/1kg-perth-mint-silver-bar/
     id: shop:bullionmoney.com.au:291 · key: z2rnzd · Claude: verified 2026-12-01
     description read: The 1kg Perth Mint Silver Cast Bar contains 1 kilogram of 99.9% pure silver and is produced by Australia’s internationally recognised Perth Mint. Featuring a classic cast finish, it is a trusted choice for long-term silver investors.. The 1kg Perth Mint Silver Cast Bar is a premium investment-grade bullion bar containing 1 kilogram of 99.99% pure silver. Each bar is individually cast and stamped with The Perth Mint’s Swan logo, together with its weight and 99.99% purity. Natural variations in finish, texture and appearance are characteristic of cast bullion bars and reflect the traditional manufacturing process.. As an LBMA-accredited refiner, Perth Mint silver bars are trusted by investors 
@@ -209,6 +221,8 @@ shops: 4/4 worked, 1 kept
     description read: Category: Silver - $1 $2 50c Proof.
 - 8% under | $13.88 vs usual $15, 2 sales, low | 2009 Australia Remembers Service Nurses 20c Coin UNC FREE Post | ebay | read as: coin 2009 20c unc | AI: coin base  (1) 2009 20c Australian Service Nurses unc | price not confirmed | https://www.ebay.com.au/itm/128053153178
     id: ebay:128053153178 · key: 180tnpv · Claude: verified 2026-12-02
+- 7% under | $107.04 vs usual $115, 4 sales, medium | Perth Mint 2022 Australian Kangaroo 1 oz Silver Bullion Coin .9999 | ebay | read as: bullion 2022 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128235641403
+    id: ebay:128235641403 · key: jdmgcz
 - 6% under | $30 vs usual $32, 2 sales, low | 2026 $2 The Last Post C Mintmark Coloured Unc Card | shop:Coins & Collectables Victoria | read as: coin 2026 $2 C mintmark unc | AI: coin base  (1) 2026 $2 Last Post coloured C mintmark unc | price not confirmed | https://collectablesemporium.au/products/2026-2-the-last-post-c-mintmark-coloured-unc-card
     id: shop:coinsandcollectables.com.au:68006469370101 · key: fs96m4 · Claude: verified 2026-11-30
     description read: This striking $2 coloured coin commemorates the Last Post, and the Australian soldiers who have made the ultimate sacrifice in service of their country.
@@ -216,6 +230,8 @@ shops: 4/4 worked, 1 kept
     id: ebay:198871467507 · key: 1s3vzu1 · Claude: verified 2026-12-18
 - 5% under | $20 vs usual $20.99, 3 sales, low | 2010 RAM Uncirculated 2 Coin Set – $1 and 20c – Burke & Wills Expedition | ebay | read as: mint_set 2010 $1 unc | AI: mint_set base  (1) 2010 RAM Burke & Wills $1 and 20c unc 2-coin set | price not confirmed | https://www.ebay.com.au/itm/336945784418
     id: ebay:336945784418 · key: 17gfyqm · Claude: verified 2026-12-19
+- 4% under | $110.26 vs usual $115, 4 sales, medium | 2022 1oz Silver Australian Kangaroo Perth Mint Coin | ebay | read as: bullion 2022 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/860215525851
+    id: ebay:860215525851 · key: cnothy
 - 4% under | $164.6 vs usual $170.91, 2 sales, low | 2026 Australia $2 'C' Mintmark The Last Post Silver Proof | ebay | read as: coin 2026 $2 silver C mintmark proof | AI: coin silver  (1) 2026 Australia $2 'C' Mintmark The Last Post Silver Proof | price not confirmed | https://www.ebay.com.au/itm/800976304997
     id: ebay:800976304997 · key: 403z8x · Claude: verified 2026-12-18
 - 3% under | $155 vs usual $159.7, 2 sales, low | The Last Post 2026 $2 C Mintmark Coloured Silver Proof Coin COA #1286 | ebay | read as: coin 2026 $2 silver C mintmark proof | AI: coin silver  (1) 2026 Last Post $2 C mintmark coloured silver proof | price not confirmed | https://www.ebay.com.au/itm/900178105070
@@ -603,19 +619,19 @@ shops: 4/4 worked, 1 kept
     id: ebay:800584157199 · key: tfjmea
 - no sales yet | $299 | Australia PROOF COIN SETS x 6 Excellent Condition NO BOXES OR CERTIFICATES | ebay | read as: proof_set proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128260917353
     id: ebay:128260917353 · key: 61xwtl
-- no sales yet | $127.9 | 2021 Royal Australian Mint 6 Coin Proof Set 50th Anniv Aust. Aboriginal Flag | ebay | read as: proof_set 2021 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147735411962
+- no sales yet | $141.34 | 2021 Royal Australian Mint 6 Coin Proof Set 50th Anniv Aust. Aboriginal Flag | ebay | read as: proof_set 2021 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147735411962
     id: ebay:147735411962 · key: 4gt1kc
-- no sales yet | $74.9 | 2007 RAM Year of the Surf Lifesaver 6 Coin Proof Set – Factory Sealed w/ COA | ebay | read as: proof_set 2007 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147735485616
+- no sales yet | $88.34 | 2007 RAM Year of the Surf Lifesaver 6 Coin Proof Set – Factory Sealed w/ COA | ebay | read as: proof_set 2007 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147735485616
     id: ebay:147735485616 · key: 3pf85v
 - no sales yet | $74.9 | 1990 Royal Australian Mint 8-Coin Proof Set w/ COA & Yathalamarra Waterhole Box | ebay | read as: proof_set 1990 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147735508440
     id: ebay:147735508440 · key: laxujv
-- no sales yet | $80.2 | 2008 Royal Australian Mint Six Coin Proof Set International Year of Planet Earth | ebay | read as: proof_set 2008 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147735533937
+- 47% over | $88.46 vs usual $60.15, 2 sales, low | 2008 Royal Australian Mint Six Coin Proof Set International Year of Planet Earth | ebay | read as: proof_set 2008 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147735533937
     id: ebay:147735533937 · key: qcse6d
 - no sales yet | $112 | 2022 Royal Australian Mint 6 Coin Proof Year Set Frontline Workers RAM Boxed | ebay | read as: proof_set 2022 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147735549975
     id: ebay:147735549975 · key: 8gz3u0
-- no sales yet | $419.4 | 2016 Royal Australian Mint Six Coin Proof Set The Changeover 50 Years Decimal | ebay | read as: proof_set 2016 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147735591126
+- no sales yet | $427.66 | 2016 Royal Australian Mint Six Coin Proof Set The Changeover 50 Years Decimal | ebay | read as: proof_set 2016 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147735591126
     id: ebay:147735591126 · key: 6h6moz
-- no sales yet | $58.1 | 1985 Australia Proof Coin Set Royal Australian Mint | ebay | read as: proof_set 1985 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147736705571
+- 32% over | $58.1 vs usual $44, 4 sales, medium | 1985 Australia Proof Coin Set Royal Australian Mint | ebay | read as: proof_set 1985 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147736705571
     id: ebay:147736705571 · key: 1y9plm2
 - no sales yet | $58.1 | 1986 Australia Proof Coin Set Royal Australian Mint 7 Coin Blue Wallet Card | ebay | read as: proof_set 1986 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147736724750
     id: ebay:147736724750 · key: 72jrcq
@@ -623,23 +639,23 @@ shops: 4/4 worked, 1 kept
     id: ebay:147736782602 · key: 1t5s8wj
 - no sales yet | $22 | 2006 Australia 1 Cent 1c Proof Coin QEII GEM FDC - Ex- Proof Set | ebay | read as: proof_set 2006 1c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147737025412
     id: ebay:147737025412 · key: qrbbkm
-- no sales yet | $48.35 | 1984 Australia Proof Coin Set Royal Australian Mint 6 Coins Foam Case & Card | ebay | read as: proof_set 1984 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147737781825
+- 10% over | $48.35 vs usual $44, 2 sales, low | 1984 Australia Proof Coin Set Royal Australian Mint 6 Coins Foam Case & Card | ebay | read as: proof_set 1984 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147737781825
     id: ebay:147737781825 · key: mxz7kc
-- no sales yet | $48.35 | 1984 Australia Proof Coin Set Royal Australian Mint 6 Coins Foam Case & Card | ebay | read as: proof_set 1984 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147737826587
+- 10% over | $48.35 vs usual $44, 2 sales, low | 1984 Australia Proof Coin Set Royal Australian Mint 6 Coins Foam Case & Card | ebay | read as: proof_set 1984 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147737826587
     id: ebay:147737826587 · key: mxz7kc
-- no sales yet | $48.35 | 1984 Australia Proof Coin Set Royal Australian Mint 6 Coins Foam Case & Card | ebay | read as: proof_set 1984 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147737827676
+- 10% over | $48.35 vs usual $44, 2 sales, low | 1984 Australia Proof Coin Set Royal Australian Mint 6 Coins Foam Case & Card | ebay | read as: proof_set 1984 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147737827676
     id: ebay:147737827676 · key: mxz7kc
 - no sales yet | $48.35 | 1983 Australia Proof Coin Set Royal Australian Mint 6 Coins Foam Case & Card | ebay | read as: proof_set 1983 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147737830182
     id: ebay:147737830182 · key: dju4it
-- no sales yet | $90.8 | AUSTRALIA 1992 PROOF COIN SET NEW $1 OLYMPIC GAMES COIN | ebay | read as: proof_set 1992 $1 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168936547779
+- no sales yet | $100.4 | AUSTRALIA 1992 PROOF COIN SET NEW $1 OLYMPIC GAMES COIN | ebay | read as: proof_set 1992 $1 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168936547779
     id: ebay:168936547779 · key: qans9j
 - no sales yet | $4785 | Perth Mint 2019 Suicide Squad Proof 3-Coin Set ☆Sealed Never Opened | ebay | read as: proof_set 2019 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168938543191
     id: ebay:168938543191 · key: rsj11e
 - no sales yet | $233.9 | Royal Australian Mint 2019 The Rum Rebellion 1808 $5 Silver 0.999 Proof | ebay | read as: coin 2019 $5 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227668753083
     id: ebay:227668753083 · key: 3thoqn
-- no sales yet | $95 | 70th Anniversary D-Day Golden Proof Crown Coin Collection Box & COA 6 Coin Set | ebay | read as: set crown proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237263118107
+- no sales yet | $109.95 | 70th Anniversary D-Day Golden Proof Crown Coin Collection Box & COA 6 Coin Set | ebay | read as: set crown proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237263118107
     id: ebay:237263118107 · key: v05deb
-- no sales yet | $58.1 | 1987 Royal Australian Mint Proof Coin Set 7 Coins Original Folder & Card | ebay | read as: proof_set 1987 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287806753436
+- 56% over | $58.1 vs usual $37.31, 4 sales, medium | 1987 Royal Australian Mint Proof Coin Set 7 Coins Original Folder & Card | ebay | read as: proof_set 1987 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287806753436
     id: ebay:287806753436 · key: d6kye
 - no sales yet | $63.4 | 1986 Royal Australian Mint Proof Coin Set International Year of Peace $1 | ebay | read as: proof_set 1986 $1 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287806781748
     id: ebay:287806781748 · key: 1h908m8
@@ -649,61 +665,61 @@ shops: 4/4 worked, 1 kept
     id: ebay:287807925939 · key: 85nkx9
 - no sales yet | $58.1 | 1986 Royal Australian Mint Proof Coin Set 7 Coins Blue Wallet Info Card | ebay | read as: proof_set 1986 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287807937179
     id: ebay:287807937179 · key: bsaxgl
-- no sales yet | $58.1 | 1988 Australia Proof Coin Set Royal Australian Mint 8 Coin Folder Card | ebay | read as: proof_set 1988 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287807982855
+- 16% over | $58.1 vs usual $50, 6 sales, medium | 1988 Australia Proof Coin Set Royal Australian Mint 8 Coin Folder Card | ebay | read as: proof_set 1988 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287807982855
     id: ebay:287807982855 · key: w4jqia
-- no sales yet | $175.6 | Royal Australian Mint 2004 Australia's Coins Six Coin Proof Set | ebay | read as: proof_set 2004 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287808205193
+- 33% over | $183.11 vs usual $137.5, 4 sales, medium | Royal Australian Mint 2004 Australia's Coins Six Coin Proof Set | ebay | read as: proof_set 2004 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287808205193
     id: ebay:287808205193 · key: ctcgb7
 - no sales yet | $48.35 | 1983 Australia Proof Coin Set Royal Australian Mint 6 Coins Foam Case & Card | ebay | read as: proof_set 1983 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287809406153
     id: ebay:287809406153 · key: dju4it
 - no sales yet | $48.35 | 1983 Australia Proof Coin Set Royal Australian Mint 6 Coins Foam Case & Card | ebay | read as: proof_set 1983 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287809406841
     id: ebay:287809406841 · key: dju4it
-- no sales yet | $499.8 | 2006 Year Fine Silver Proof 8-Coin Set, totaling 61.62g | ebay | read as: proof_set 2006 1.9811oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307343268283
+- no sales yet | $513.24 | 2006 Year Fine Silver Proof 8-Coin Set, totaling 61.62g | ebay | read as: proof_set 2006 1.9811oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307343268283
     id: ebay:307343268283 · key: 11oht6v
-- no sales yet | $233.9 | 2027 RAM Bluey Cricket $1 Coloured Silver Proof Coin & UNC Card 2-Coin Set | ebay | read as: proof_set 2027 $1 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327515239855
+- no sales yet | $251.72 | 2027 RAM Bluey Cricket $1 Coloured Silver Proof Coin & UNC Card 2-Coin Set | ebay | read as: proof_set 2027 $1 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327515239855
     id: ebay:327515239855 · key: rzbh54
-- no sales yet | $12 | 1997 AUSTRALIA PROOF 10 CENT COIN FROM A PROOF SET. | ebay | read as: coin 1997 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336951060309
+- no sales yet | $17.5 | 1997 AUSTRALIA PROOF 10 CENT COIN FROM A PROOF SET. | ebay | read as: coin 1997 10c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336951060309
     id: ebay:336951060309 · key: ql0x12
-- no sales yet | $159.5 | 2007 Baby Proof Coin set. Special set that includes scarce Mob of Roos $1 proof. | ebay | read as: proof_set 2007 $1 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366892192848
+- no sales yet | $171.4 | 2007 Baby Proof Coin set. Special set that includes scarce Mob of Roos $1 proof. | ebay | read as: proof_set 2007 $1 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366892192848
     id: ebay:366892192848 · key: 1d828ew
-- no sales yet | $44.99 | 1986 Royal Australian Mint Proof Year Coin Set International Year of Peace $1 | ebay | read as: proof_set 1986 $1 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366894233349
+- no sales yet | $54.59 | 1986 Royal Australian Mint Proof Year Coin Set International Year of Peace $1 | ebay | read as: proof_set 1986 $1 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366894233349
     id: ebay:366894233349 · key: 1ntsxd5
-- no sales yet | $240 | 2002 the Accession 3 Coin Set with COA & Box | ebay | read as: set 2002 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377746713957
+- no sales yet | $253.44 | 2002 the Accession 3 Coin Set with COA & Box | ebay | read as: set 2002 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377746713957
     id: ebay:377746713957 · key: yt56x6
-- no sales yet | $140 | 2023 Australian 20c Wind Up Platypus Baby Set Proof Coin PCGS PR70DCAM | ebay | read as: proof_set 2023 20c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407445168705
+- no sales yet | $150 | 2023 Australian 20c Wind Up Platypus Baby Set Proof Coin PCGS PR70DCAM | ebay | read as: proof_set 2023 20c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407445168705
     id: ebay:407445168705 · key: w914g0
 - no sales yet | $17.58 | 2023 5 Cent coin Uncirculated From PROOF Set Australia decimal | ebay | read as: coin 2023 5c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801059069281
     id: ebay:801059069281 · key: 1jrhfx0
-- no sales yet | $423.64 | Royal Australian Mint 2021 $5 The Earth & Beyond Milky Way 0.9999 Silver Proof | ebay | read as: coin 2021 $5 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801063887394
+- no sales yet | $431.9 | Royal Australian Mint 2021 $5 The Earth & Beyond Milky Way 0.9999 Silver Proof | ebay | read as: coin 2021 $5 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801063887394
     id: ebay:801063887394 · key: 1rez5xe
-- no sales yet | $180.9 | 2023 AUSSIE BIG THINGS - SET OF 10 $1 PROOF COINS & COA. | ebay | read as: proof_set 2023 $1 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/820503108676
+- no sales yet | $189.16 | 2023 AUSSIE BIG THINGS - SET OF 10 $1 PROOF COINS & COA. | ebay | read as: proof_set 2023 $1 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/820503108676
     id: ebay:820503108676 · key: fsfdva
-- no sales yet | $190 | 2015 50c C Mint 50.50 Fifty Years Proof Two Coin Set Royal Australian Mint 1966 | ebay | read as: proof_set 1966 50c C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900185164958
+- no sales yet | $206.5 | 2015 50c C Mint 50.50 Fifty Years Proof Two Coin Set Royal Australian Mint 1966 | ebay | read as: proof_set 1966 50c C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900185164958
     id: ebay:900185164958 · key: p53u9i
-- no sales yet | $50 | 1992 Australia 6 Coin Proof Set (Barcelona Olympics) | ebay | read as: proof_set 1992 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/920272016860
+- no sales yet | $62.5 | 1992 Australia 6 Coin Proof Set (Barcelona Olympics) | ebay | read as: proof_set 1992 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/920272016860
     id: ebay:920272016860 · key: 1vtx92f
-- no sales yet | $180 | #XX. SIX(6) AUSTRALIAN PROOF COIN SETS 1980 to 1985, SEE DESCRIPTION | ebay | read as: proof_set 1980 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/920277867630
+- no sales yet | $192 | #XX. SIX(6) AUSTRALIAN PROOF COIN SETS 1980 to 1985, SEE DESCRIPTION | ebay | read as: proof_set 1980 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/920277867630
     id: ebay:920277867630 · key: 1pzmigi
-- no sales yet | $180.9 | 2003 Australian Baby Proof Coin Set - Royal Australian Mint Boxed | ebay | read as: proof_set 2003 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940181266723
+- no sales yet | $189.16 | 2003 Australian Baby Proof Coin Set - Royal Australian Mint Boxed | ebay | read as: proof_set 2003 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940181266723
     id: ebay:940181266723 · key: 9fhd2t
-- no sales yet | $191.5 | 1991 Australian Kookaburra Proof Issue 1oz 0.999 Silver Coin w/ COA Case | ebay | read as: bullion 1991 1oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940183907125
+- no sales yet | $199.76 | 1991 Australian Kookaburra Proof Issue 1oz 0.999 Silver Coin w/ COA Case | ebay | read as: bullion 1991 1oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940183907125
     id: ebay:940183907125 · key: tqtvnr
-- no sales yet | $212.7 | 1993 Australian Kookaburra Proof Issue 1oz 0.999 Silver Coin w/ COA Case | ebay | read as: bullion 1993 1oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940183932356
+- no sales yet | $220.96 | 1993 Australian Kookaburra Proof Issue 1oz 0.999 Silver Coin w/ COA Case | ebay | read as: bullion 1993 1oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940183932356
     id: ebay:940183932356 · key: 1f8urjp
-- no sales yet | $5400 | 2001 PROOF PLATINUM KOALA SET NUMBER 004 OF JUST 171 SETS RARE PT PERTH MINT SET | ebay | read as: proof_set 2001 platinum proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960328737956
+- no sales yet | $5418 | 2001 PROOF PLATINUM KOALA SET NUMBER 004 OF JUST 171 SETS RARE PT PERTH MINT SET | ebay | read as: proof_set 2001 platinum proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960328737956
     id: ebay:960328737956 · key: yia98h
-- no sales yet | $79.5 | 1982 "XII Commonwealth Games Brisbane" PROOF silver $10 coin set complete. | ebay | read as: proof_set 1982 $10 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960329051928
+- no sales yet | $91.4 | 1982 "XII Commonwealth Games Brisbane" PROOF silver $10 coin set complete. | ebay | read as: proof_set 1982 $10 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960329051928
     id: ebay:960329051928 · key: 1w8tods
-- no sales yet | $27.5 | 1988 proof 20 cent coin in 2 x 2 coin holder from proof set. Only 104,518 minted | ebay | read as: coin 1988 20c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960329103444
+- no sales yet | $15.95 | 1988 proof 20 cent coin in 2 x 2 coin holder from proof set. Only 104,518 minted | ebay | read as: coin 1988 20c proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960329103444
     id: ebay:960329103444 · key: 3ev71o
-- no sales yet | $170.3 | Royal Australian Mint 2027 $1 Bluey Cricket 0.999 Silver Proof Multi-colour | ebay | read as: coin 2027 $1 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960329247883
+- no sales yet | $178.56 | Royal Australian Mint 2027 $1 Bluey Cricket 0.999 Silver Proof Multi-colour | ebay | read as: coin 2027 $1 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960329247883
     id: ebay:960329247883 · key: 1al4nw2
 - no sales yet | $498.9 | 1993 Masterpieces in Silver RAM Set The Explorers 92.5% Silver 5.32oz ASW | ebay | read as: set 1993 5.32oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960329703109
     id: ebay:960329703109 · key: y2gftb
 - no sales yet | $498.9 | 1994 Masterpieces in Silver - The Explorers 92.5% Silver 5.32oz ASW RAM Set | ebay | read as: set 1994 5.32oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960329758445
     id: ebay:960329758445 · key: 5tvovv
-- no sales yet | $101.4 | AUSTRALIAN 1991 UNCIRCULATED COIN SET 25 YEARS OF DECIMAL CURRENCY | ebay | read as: mint_set 1991 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960332460166
+- no sales yet | $111 | AUSTRALIAN 1991 UNCIRCULATED COIN SET 25 YEARS OF DECIMAL CURRENCY | ebay | read as: mint_set 1991 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960332460166
     id: ebay:960332460166 · key: s42si5
-- no sales yet | $286.9 | Australia 2006 Melbourne Commonwealth Games Three Coin Proof Set- COA #492 | ebay | read as: proof_set 2006 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960333026005
+- no sales yet | $304.72 | Australia 2006 Melbourne Commonwealth Games Three Coin Proof Set- COA #492 | ebay | read as: proof_set 2006 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960333026005
     id: ebay:960333026005 · key: 1d10404
 - no sales yet | $10 | Andrew Crellin ∣ Sterling & Currency ∣ Perth Rare Coin Dealer | shop:Sterling & Currency | read as: coin | AI: not read | price not confirmed | https://www.sterlingcurrency.com.au/andrew-crellin/
     id: shop:www.sterlingcurrency.com.au:02fb665e58155981 · key: cb0yx3
