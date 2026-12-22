@@ -1,29 +1,30 @@
 # Coin Hound 2.79 refresh report
-Written 2026-12-22T18:16:13Z (23 Dec, 5:16 am Sydney) · refresh slice started 2026-12-22T18:09:23Z, took 411 s
-Totals: {"ebay_sold_sweep":240,"shops":4392,"ebay_active":405,"pages_read":1,"removed_after_reading":0,"ended":0,"claude_checked":0,"claude_removed":0,"alerts":1,"backed_up":"15129 sales"}
-Time taken (seconds): searching 360 · pricing 3 · reading pages 13 · checks and alerts 22
-Stored: 18269 live · 15129 sold
+Written 2026-12-22T22:16:17Z (23 Dec, 9:16 am Sydney) · refresh slice started 2026-12-22T22:07:50Z, took 507 s
+Totals: {"ebay_active":756,"shops_failed":2,"shops":3019,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":259,"claude_removed":2,"alerts":7,"sold_prices":"509 coins, 1133 sales"}
+Time taken (seconds): searching 458 · pricing 4 · reading pages 6 · checks and alerts 25
+Last problem: sold sweep: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+Stored: 18663 live · 15109 sold
 Sources on: ebay_sold, ebay_active, ebay_auctions, gumtree, facebook, cashconverters, shops, auction_houses, lloyds
 eBay: not paused
 Database: started 2026-12-17T12:03:00.388Z · settings put back from the phone's other storage on 2026-12-17T12:03:00.385Z · 10906 sold prices put back from the backup on 2026-12-17T13:10:08.393Z · backups: sold prices 15129 on 2026-12-22T18:16:03.601Z, settings 2026-12-21T22:14:32.550Z · storage kept when the phone is low on space: no (Android may still clear it)
-Your own work: copy outside the database from 2026-12-22T18:16:01.672Z (wants, want_notified, linked_owned) · list from Coin Collection sent 2026-12-21T22:56:22 · space: app uses 29 MB, room left for it 10,240 MB (2026-12-22T18:16:01.747Z)
+Your own work: copy outside the database from 2026-12-22T22:16:04.338Z (wants, want_notified, linked_owned) · list from Coin Collection sent 2026-12-23T06:25:52 · space: app uses 29 MB, room left for it 10,240 MB (2026-12-22T22:16:04.409Z)
 eBay developer keys: none (reading eBay's pages)
 Quick checks: every 30 min · last none yet
-Sold sweep (eBay sold listings, 240 a page): backfill finished 2026-12-18T20:03:22Z; pass 3: 12 of 19 searches done, 7 left · 197 pages read · 26,044 sales found, 3,345 new, 1,442 matched a catalogue coin · last error 2026-12-20T04:33:42Z: Australian decimal coins $50–$100 · page 2: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-Searching every coin you need: 432 of 1930 done (started 2026-12-17T12:14:14.668Z)
-Past-sales scan (gap-filler: coins with under 3 sales after the sold sweep): 1 of 3346 searches done, 2 sales found (started 2026-12-18T20:03:27.879Z)
-Linked collection: 2067 wanted, 749 owned, catalogue 3363 · from the online list (made 2026-12-22T10:26:00)
-Sold prices shared with the collection app: 510 coins, 1139 matched sales (177 coins with a confident price), last checked 2026-12-22T14:14:48.893Z
+Sold sweep (eBay sold listings, 240 a page): backfill finished 2026-12-18T20:03:22Z; pass 3: 12 of 19 searches done, 7 left · 197 pages read · 26,044 sales found, 3,345 new, 1,442 matched a catalogue coin · last error 2026-12-22T22:07:56Z: Australian decimal coins $250+ · page 1: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+Searching every coin you need: 451 of 1924 done (started 2026-12-17T12:14:14.668Z)
+Past-sales scan (gap-filler: coins with under 3 sales after the sold sweep): 1 of 3341 searches done, 2 sales found (started 2026-12-18T20:03:27.879Z)
+Linked collection: 2061 wanted, 755 owned, catalogue 3363 · from the online list (made 2026-12-23T06:26:53)
+Sold prices shared with the collection app: 509 coins, 1133 matched sales (176 coins with a confident price), last checked 2026-12-22T22:16:12.806Z
 eBay sales from the collection app: 1041 sales in its file (saved 2026-11-23T06:01:05.000Z), 1022 added
 Stored from: live listings first found from 2026-12-17 · sold records first found from 2026-12-17, sold dates from 2022-03-14 · 6 sales restored from the shared file
 Updates run: cleanup_noncoin_v13: {"at":"2026-12-17T12:03:00Z","removed":0} · bag_mint_letter_v1: {"at":"2026-12-17T12:03:00Z","listings":0} · no_demo_v1: {"at":"2026-12-17T12:03:00Z"} · shops_v2: {"at":"2026-12-17T12:03:00Z"} · shops_v3: {"at":"2026-12-21T10:08:08Z","back_to_plain":3} · scheduled_once: true
-Sold prices backup (logs/coinhound-sold.json read back): 1139 sales in it (saved 2026-12-22T14:14:44.584Z), 6 added, checked 2026-12-22T18:15:48.854Z
-Claude's checks: last applied 2026-12-22T18:15:46Z (file from 2026-12-21T20:02:45Z) – 0 applied, 0 removed, 0 corrected, 0 verified
+Sold prices backup (logs/coinhound-sold.json read back): 1139 sales in it (saved 2026-12-22T14:14:44.584Z), 6 added, checked 2026-12-22T22:15:52.308Z
+Claude's checks: last applied 2026-12-22T22:15:46Z (file from 2026-12-22T19:41:06Z) – 259 applied, 2 removed, 69 corrected, 188 verified
 
 ## Sold sweep
-Sold sweep (eBay sold listings, 240 a page): backfill finished 2026-12-18T20:03:22Z; pass 3: 12 of 19 searches done, 7 left · 197 pages read · 26,044 sales found, 3,345 new, 1,442 matched a catalogue coin · last error 2026-12-20T04:33:42Z: Australian decimal coins $50–$100 · page 2: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+Sold sweep (eBay sold listings, 240 a page): backfill finished 2026-12-18T20:03:22Z; pass 3: 12 of 19 searches done, 7 left · 197 pages read · 26,044 sales found, 3,345 new, 1,442 matched a catalogue coin · last error 2026-12-22T22:07:56Z: Australian decimal coins $250+ · page 1: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
 Fast backfill (charging and on Wi-Fi, app open): not running · last 2026-12-18T12:08:12Z · stopped: backing off · 10 pages this session
-Sales matched to catalogue coins (all sold prices, last 365 days): 510 of 2816 catalogue coins have matched sales (1139 sales); 123 have 3 or more, 177 a confident price
+Sales matched to catalogue coins (all sold prices, last 365 days): 509 of 2816 catalogue coins have matched sales (1133 sales); 123 have 3 or more, 176 a confident price
 - Australian decimal coins $0–$1: ? results · 3 pages · 180 sales, 54 new, 45 matched (25%) · eBay repeated the last page (end of results) · newest sale 2026-12-21
 - Australian decimal coins $1–$2: ? results · 5 pages · 300 sales, 50 new, 61 matched (20%) · eBay repeated the last page (end of results) · newest sale 2026-12-21
 - Australian decimal coins $2–$3: ? results · 2 pages · 120 sales, 0 new, 10 matched (8%) · eBay repeated the last page (end of results) · newest sale 2026-12-21
@@ -45,14 +46,24 @@ Sales matched to catalogue coins (all sold prices, last 365 days): 510 of 2816 c
 - Coins, notes & bullion “australian bullion”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1 · newest sale 2026-12-21
 Categories eBay offered on these pages: Cyber Coins and Banknotes (3424)
 
-## This refresh: 19 steps, 0 with problems
-ebay_active: 7/7 worked, 405 kept
-shops: 8/8 worked, 4392 kept
-ebay_sold_sweep: 4/4 worked, 226 kept
+## This refresh: 28 steps, 5 with problems
+claude: 0/2 worked, 0 kept
+ebay_active: 19/19 worked, 756 kept
+shops: 4/6 worked, 3019 kept
+ebay_sold_sweep: 0/1 worked, 0 kept
 
-## Shops: 67 on · 45 working · 4 read but nothing found · 3 no online shop · 2 failing · 0 website gone · 13 not read yet
+### Problems this refresh
+- claude | 2003 Australian Bushranger Proof 4 Coin Collection | removed by Claude's check: Cook Islands issue, not Australian
+- claude | Coronavirus Remembering 2020 Australia $2 Coin. Obscure private issue Covid 19 | removed by Claude's check: private issue / novelty, not RAM
+- shop | Colonial Coins & Medals | Error: coinmedalshop.com.au: couldn't read this site (no product feed or sitemap, and no pages could be opened)
+- shop | Smits Stamps & Coins | Error: smitsstampsandcoinswa.com.au: couldn't read this site (no product feed or sitemap, and no pages could be opened)
+- ebay_sold_sweep | Australian decimal coins $250+ · page 1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+
+## Shops: 67 on · 46 working · 3 read but nothing found · 3 no online shop · 4 failing · 0 website gone · 11 not read yet
 - Cockatoo Coins (cockatoocoins.com.au): FAILING 1× – Error: cockatoocoins.com.au: couldn't read this site (no product feed or sitemap, and no pages could be opened) · last tried 2026-12-21T22:11:53Z
 - Adelaide Exchange (adelaide-exchange.com.au): FAILING 1× – Error: product pages have no readable price data – e.g. http://www.adelaide-exchange.com.au/ActivityFeed/MyProfile.aspx: HTTP 200, 51763 chars, ended at https://www.adelaide-exchange.com.au/Default.aspx · title “Adelaide Exchange Jewellers” · JSON-LD: none · itemprop price: none · meta price: none · first  – and browsing its pages (25) found no priced products either · last tried 2026-12-22T10:10:37Z
+- Colonial Coins & Medals (coinmedalshop.com.au): FAILING 1× – Error: coinmedalshop.com.au: couldn't read this site (no product feed or sitemap, and no pages could be opened) · last tried 2026-12-22T22:12:17Z
+- Smits Stamps & Coins (smitsstampsandcoinswa.com.au): FAILING 1× – Error: smitsstampsandcoinswa.com.au: couldn't read this site (no product feed or sitemap, and no pages could be opened) · last tried 2026-12-22T22:12:02Z
 - Edlins (edlins.com.au): NO ONLINE SHOP – 0 kept of 0 found, read through browsing its pages (15 pages) · no online shop found: 15 pages, no "Add to cart" and no prices – checked again weekly
       page: / 33291ch · h1 “EDLINS” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 menu-item-623×1 menu-item-home×1
       page: /?page_id=476 42910ch · h1 “Auction Catalogue” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 current-menu-item×1 page_item×1
@@ -78,8 +89,8 @@ ebay_sold_sweep: 4/4 worked, 226 kept
 - Sydney Coins & Jewellery (sydneycoins.com.au): ok – 121 kept of 157 found, read through its Shopify product feed · last tried 2026-12-22T14:13:08Z · last worked 2026-12-22T14:13:08Z
 - Town Hall Coins (townhallcoins.com): ok – 1781 kept of 2368 found, read through its Shopify product feed · last tried 2026-12-22T18:14:22Z · last worked 2026-12-22T18:14:22Z
 - Wynyard Coin Centre (wynyardcoins.com.au): ok – 2071 kept of 4732 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 5 left out until their page is read · last tried 2026-12-22T18:14:46Z · last worked 2026-12-22T18:14:46Z
-- John Platts Stamps & Coins (jpsnc.com.au): NOTHING FOUND – 0 kept of 0 found, read through its site map, page by page (1 pages) · read 1 pages but found no priced products · moved to https://www.jpsnc.com.au · read in the hidden browser · last tried 2026-12-22T18:12:51Z · last worked 2026-12-22T18:12:51Z
-- Loose Change Coins (loosechangecoins.com.au): ok – 456 kept of 1152 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 563 left out until their page is read · last tried 2026-12-21T05:42:41Z · last worked 2026-12-21T05:42:41Z
+- John Platts Stamps & Coins (jpsnc.com.au): ok – 4 kept of 4 found, read through its site map, page by page (9 pages) · moved to https://www.jpsnc.com.au · read in the hidden browser · last tried 2026-12-22T22:12:17Z · last worked 2026-12-22T22:12:17Z
+- Loose Change Coins (loosechangecoins.com.au): ok – 455 kept of 1150 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 563 left out until their page is read · last tried 2026-12-22T22:13:52Z · last worked 2026-12-22T22:13:52Z
 - Peter Strich Stamps & Coins (peterstrich.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages (10 pages) · read 10 pages but found no priced products
       page: / 21357ch · h1 “Shows in 2027 – Bring your collection for a free v” · $ amounts 1 · price elements 0 · buy buttons 0 · cards read 0 · classes page_item×7 blocks-gallery-item×5 page-item-4×1 current_page_item×1 page-item-2615×1 page-item-3145×1
       page: /?page_id=3145 24860ch · h1 “” · $ amounts 2 · price elements 0 · buy buttons 0 · cards read 0 · classes page_item×7 page-item-4×1 page-item-2615×1 page-item-3145×1 current_page_item×1 page-item-7×1
@@ -93,9 +104,9 @@ ebay_sold_sweep: 4/4 worked, 226 kept
       page: /?page_id=1500 13873ch · h1 “Do you Give Valuations?” · $ amounts 4 · price elements 0 · buy buttons 0 · cards read 0 · classes page_item×7 page-item-4×1 page-item-2615×1 page-item-3145×1 page-item-7×1 page-item-13×1 · last tried 2026-12-22T06:09:04Z · last worked 2026-12-22T06:09:04Z
 - The Coin Collection (coincollect.com.au): ok – 1 kept of 2 found, read through browsing its pages in the hidden browser (8 pages) · read in the hidden browser · last tried 2026-12-22T10:09:27Z · last worked 2026-12-22T10:09:27Z · waiting for its turn to be browsed since 2026-12-22T14:12:18Z
 - The Purple Penny (thepurplepenny.com): ok – 489 kept of 1198 found, read through its WooCommerce product feed · moved to https://www.thepurplepenny.com · last tried 2026-12-21T10:10:23Z · last worked 2026-12-21T10:10:23Z
-- Tasmanian Numismatics (tasmaniannumismatics.com.au): ok – 2522 kept of 2995 found, read through its WooCommerce product feed · last tried 2026-12-21T05:43:31Z · last worked 2026-12-21T05:43:31Z
+- Tasmanian Numismatics (tasmaniannumismatics.com.au): ok – 2521 kept of 2994 found, read through its WooCommerce product feed · last tried 2026-12-22T22:15:11Z · last worked 2026-12-22T22:15:11Z
 - The Coin & Stamp Place (thestampplace.com): ok – 145 kept of 265 found, read through its WooCommerce product feed · last tried 2026-12-22T18:14:46Z · last worked 2026-12-22T18:14:46Z
-- Bulk Bullion (bulkbullion.com.au): ok – 39 kept of 95 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · last tried 2026-12-21T05:42:46Z · last worked 2026-12-21T05:42:46Z
+- Bulk Bullion (bulkbullion.com.au): ok – 39 kept of 93 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · last tried 2026-12-22T22:13:35Z · last worked 2026-12-22T22:13:35Z
 - Downies (www.downies.com): ok – 1151 kept of 2633 found, read through its Shopify product feed · last tried 2026-12-21T05:43:31Z · last worked 2026-12-21T05:43:31Z
 - Max Stern & Co (maxstern.com.au): ok – 13 kept of 16 found, read through its site map, page by page (18 pages) · moved to https://www.maxstern.com.au · last tried 2026-12-21T05:59:15Z · last worked 2026-12-21T05:59:15Z
 - Melbourne Coins & Collectables (melbournecoinco.com): ok – 52 kept of 899 found, read through its Shopify product feed · last tried 2026-12-21T05:43:40Z · last worked 2026-12-21T05:43:40Z
@@ -139,14 +150,12 @@ ebay_sold_sweep: 4/4 worked, 226 kept
       page: /catalog/ 479848ch · h1 “404 PAGE NOT FOUND” · $ amounts 23 · price elements 0 · buy buttons 0 · cards read 0 · classes ant-space-item×6 topbar-link-item×2 topbar-item×2 ant-select-compact-item×1 ant-select-compact-first-item×1 ant-input-compact-item×1
       page: /?post_type=product 600983ch · h1 “” · $ amounts 24 · price elements 0 · buy buttons 0 · cards read 0 · classes ant-space-item×15 ant-card×7 ant-card-bordered×7 ant-card-body×7 ant-card-hoverable×6 ant-card-cover×3
       page: /index.php?route=product/search&search=coin&limit=100: hidden browser: this refresh's pages are used up – more next refresh
-      page: /catalogsearch/result/?q=coin: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-12-22T18:10:25Z · last worked 2026-12-22T18:10:25Z
+      page: /catalogsearch/result/?q=coin: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-12-22T18:10:25Z · last worked 2026-12-22T18:10:25Z · waiting for its turn to be browsed since 2026-12-22T22:10:18Z
 - Sterling & Currency (www.sterlingcurrency.com.au): ok – 23 kept of 71 found, read through its site map, page by page (72 pages) · last tried 2026-12-21T06:03:06Z · last worked 2026-12-21T06:03:06Z
 - Vintage Coins & Banknotes (vintagecoinsandbanknotes.com.au): ok – 23 kept of 612 found, read through its Shopify product feed · moved to https://www.vintagecoinsandnotes.com.au · last tried 2026-12-21T05:59:42Z · last worked 2026-12-21T05:59:42Z
 - Coins & Collectables Victoria (coinsandcollectables.com.au): ok – 95 kept of 263 found, read through its Shopify product feed · 1 stand-in price replaced from the product page · moved to https://collectablesemporium.au · last tried 2026-12-21T05:59:48Z · last worked 2026-12-21T05:59:48Z
 - Imperial Numismatics (imperialnumismatics.com.au): ok – 39 kept of 495 found, read through its WooCommerce product feed · last tried 2026-12-21T06:00:20Z · last worked 2026-12-21T06:00:20Z
-- Colonial Coins & Medals (coinmedalshop.com.au): not read yet · waiting for its turn to be browsed since 2026-12-21T10:10:24Z
 - WA Coins (wacoins.com.au): ok – 333 kept of 675 found, read through its WooCommerce product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · moved to https://www.wacoins.com.au · last tried 2026-12-21T06:01:23Z · last worked 2026-12-21T06:01:23Z
-- Smits Stamps & Coins (smitsstampsandcoinswa.com.au): not read yet · waiting for its turn to be browsed since 2026-12-21T10:10:31Z
 - Rainbow Rarities (rainbowrarities.com): not read yet · waiting for its turn to be browsed since 2026-12-21T10:11:03Z
 - Ancient Coin Traders (ancientcointraders.com): not read yet · waiting for its turn to be browsed since 2026-12-21T10:11:05Z
 - Romanorvm (romanorum.com.au): not read yet · waiting for its turn to be browsed since 2026-12-21T10:11:05Z
@@ -172,11 +181,11 @@ ebay_sold_sweep: 4/4 worked, 226 kept
 - Ceylon Exchange (ceylonexchange.com.au): not read yet · waiting for its turn to be browsed since 2026-12-22T02:13:18Z
 - SA Gold Traders (sagoldtraders.com.au): not read yet · waiting for its turn to be browsed since 2026-12-22T02:13:22Z
 
-## Top 54 deals as the app shows them (best first)
+## Top 55 deals as the app shows them (best first)
 - 47% under | $12 vs usual $22.5, 2 sales, low | 2015 $1 ANZAC Centenary 'M' Counterstamp Uncirculated Coin | shop:Town Hall Coins | read as: coin 2015 $1 M mintmark unc | AI: coin base  (1) 2015 $1 ANZAC Centenary M counterstamp unc | price confirmed | https://townhallcoins.com/products/2015-1-anzac-centenary-m-counterstamp-uncirculated-coin
     id: shop:townhallcoins.com:46862549549296 · key: 1l9mneg · Claude: verified 2026-11-30
-- 38% under | $67.26 vs usual $108.32, 2 sales, low | Royal Australian Mint 2009 International Year of Astronomy 2-Coin Proof Set | ebay | read as: proof_set 2009 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117548532907
-    id: ebay:117548532907 · key: 1duh2gd
+- 38% under | $67.26 vs usual $108.32, 2 sales, low | Royal Australian Mint 2009 International Year of Astronomy 2-Coin Proof Set | ebay | read as: proof_set 2009 proof | AI: proof_set   (1) 2009 RAM International Year of Astronomy 2-coin proof set | price not confirmed | https://www.ebay.com.au/itm/117548532907
+    id: ebay:117548532907 · key: 1duh2gd · Claude: verified 2026-12-22
 - 38% under | $16.45 vs usual $26.4, 3 sales, low | 2004 Australian $5 Eureka Stockade 1st Coloured Coin Perth Mint Uncirculated | ebay | read as: coin 2004 $5 unc | AI: coin base  (1) 2004 $5 Eureka Stockade coloured unc | price not confirmed | https://www.ebay.com.au/itm/128255907178
     id: ebay:128255907178 · key: wayoof · Claude: verified 2026-12-21
 - 38% under | $73.15 vs usual $117.3, 2 sales, low | 1oz ABC Bullion Eureka Silver Coin | shop:Australian Bullion Company | read as: bullion 1oz silver | AI: bullion_coin silver 1 (1) ABC Bullion 1oz silver Eureka round (not legal tender), years vary | page/description: {"metal":"silver","metal_by":"label","weight_oz":1} | price not confirmed | https://www.australianbullioncompany.com.au/product/1oz-abc-bullion-eureka-silver-coin/
@@ -184,8 +193,8 @@ ebay_sold_sweep: 4/4 worked, 226 kept
     description read: The 1oz ABC Bullion Eureka Silver Coin contains 1 Troy Ounce of 99.95% pure investment-grade silver, offering investors a distinctly Australian silver bullion product from ABC Bullion’s signature Eureka collection.. Produced by ABC Refinery, the Eureka range captures the spirit of the Eureka Rebellion, a defining moment in Australian gold mining history. The coin features the Eureka Digger standing proudly with his newly discovered nugget, and is struck to an exceptionally high finish from silver sourced wholly within Australia. Please note that coins are not individually encapsulated, and years and designs vary depending on available stock.. Why Invest in the 1oz ABC Bullion Eureka Silver C
 - 36% under | $16 vs usual $24.95, 4 sales, medium | 2017 2c Stuart Devlin - Revisiting a Vision | shop:Newcastle Coins | read as: coin 2017 2c unc | AI: coin base  (1) 2017 2c Stuart Devlin Revisiting a Vision | price not confirmed | http://newcastlecoins.com.au/index.php?route=product/product&path=59_92&product_id=938
     id: shop:newcastlecoins.com.au:ba1512c6c1495c71 · key: 1wnc1h3 · Claude: verified 2026-12-01
-- 31% under | $19.99 vs usual $28.9, 3 sales, low | 2009 International Year of Astronomy - UNC 2 Coin Mint Set $1 & 20 Cents | ebay | read as: mint_set 2009 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960143406431
-    id: ebay:960143406431 · key: 156rwi0
+- 31% under | $19.99 vs usual $28.9, 3 sales, low | 2009 International Year of Astronomy - UNC 2 Coin Mint Set $1 & 20 Cents | ebay | read as: mint_set 2009 $1 unc | AI: mint_set base  (1) 2009 Year of Astronomy 2-coin unc set, $1 & 20c | price not confirmed | https://www.ebay.com.au/itm/960143406431
+    id: ebay:960143406431 · key: 156rwi0 · Claude: verified 2026-12-22
 - 26% under | $78.87 vs usual $106.7, 4 sales, medium | Perth Mint Kangaroo 1 oz Silver Bar | shop:As Good As Gold | read as: bar 1oz silver | AI: bar silver 1 (1) Perth Mint Kangaroo 1oz silver minted bar | page/description: {"metal":"silver","metal_by":"purity","weight_oz":1} | price not confirmed | https://asgoodasgold.com.au/products/perth-mint-kangaroo-1-oz-silver-bar
     id: shop:asgoodasgold.com.au:42269765697605 · key: 88kd85 · Claude: verified 2026-11-27
     description read: The Perth Mint Kangaroo 1 oz Silver Bar offers investors a tangible asset that combines exceptional purity with iconic Australian design. Crafted by the esteemed Perth Mint, renowned for its commitment to quality and security, this silver minted bar is an excellent choice for diversifying your investment portfolio.​. Exceptional Purity. Each bar contains 1 troy oz of .9999 pure silver, ensuring that investors hold a high-quality bullion asset. The bar’s impeccable purity is a testament to the Perth Mint’s world-class manufacturing processes, offering a reliable and trusted option for those investing in physical silver.. To combat counterfeiting and enhance security, the Perth Mint Kangaroo 1
@@ -194,35 +203,30 @@ ebay_sold_sweep: 4/4 worked, 226 kept
     description read: Grade:: Uncirculated. Year:: 2022. Metal:: Aluminium Bronze. Diameter (approx):: 20.5mm. Coin Type: $2 Grade: Uncirculated Year: 2022 Mint: Royal Australian Mint Mintage: Unlimited Metal: Aluminium Bronze Diameter (approx): 20.5mm Mass (approx): 6.6g Obverse: Elizabeth II (Jody Clark) Reverse: The Tooth Fairy (Bronwyn Scott) The 2022 dated Tooth Fairy $2 coin presented in a beautifully 
 - 26% under | $72.87 vs usual $97.93, 10 sales, high | 1 oz Silver Kangaroo Coin 2026 | shop:Guardian Gold | read as: bullion 2026 1oz silver | AI: bullion_coin silver 1 (1) 2026 Perth Mint 1oz silver Kangaroo | price not confirmed | https://guardian-gold.com.au/product/1oz-silver-kangaroo-coin-2026/
     id: shop:guardian-gold.com.au:bbaaff0f7b9d896d · key: d4ufnh · Claude: verified 2026-12-21
-- 25% under | $44 vs usual $59, 2 sales, low | Australia 1993 $2 Johnston Stone R88 Consecutive Run of 3 About Uncirculated | ebay | read as: coin 1993 $2 unc | AI: not read | page/description: {"denom":"$2"} | price confirmed | https://www.ebay.com.au/itm/800789196707
-    id: ebay:800789196707 · key: 32ksmu
-    description read: Seller notes: “About Uncirculated”. Composition: Paper. Region of Origin: Australia/ Oceania. Country of Origin: Australia. Face Value: $2. Item specifics Seller notes “About Uncirculated” Composition Paper Set N/A Era 1990s Materials sourced from Australia Region of Origin Australia/ Oceania Signatures Johnston Stone Country of Origin Australia Face Value $2 Postage: AU $9.00 Australia Post Flat Rate Satchel (Extra Small) . See details Item description from the seller All Notes in About Uncirculated Condition. All Notes in About Uncirculated Condition. Category: Collectables & Art / Collectables & Art / Coins / Coins / Notes / Notes / Australian / Australian.
 - 24% under | $776.3 vs usual $1024.7, 2 sales, low | 10oz ABC Bullion Silver Cast Bar | shop:Bullion Money | read as: bar 10oz silver | AI: bar silver 10 (1) ABC Bullion 10oz silver cast bar | page/description: {"metal":"silver","metal_by":"purity","weight_oz":10} | price not confirmed | https://bullionmoney.com.au/product/10-oz-abc-bullion-silver-bar/
     id: shop:bullionmoney.com.au:666 · key: sbgl45 · Claude: verified 2026-12-01
     description read: The ABC Bullion 10oz Silver Cast Bar is produced from 99.9% pure silver and features a traditional cast finish. Combining trusted Australian refining with a popular investment size, it is an ideal choice for investors seeking physical silver bullion.. ABC Bullion 10oz Silver Cast Bar. The ABC Bullion 10oz Silver Cast Bar is a popular choice for investors seeking physical silver bullion from one of Australia’s most trusted refiners. Made from 99.9% pure silver, this investment-grade bar combines recognised quality with a traditional cast finish.. Produced by ABC Bullion, each 10oz Silver Cast Bar is manufactured to strict refining standards and stamped with the ABC Bullion logo, weight, and p
 - 22% under | $34.95 vs usual $45, 2 sales, low | 2013 50c 50th Anniversary of Surfing in Australia Unc Coin in Card | shop:Coin City | read as: coin 2013 50c unc | AI: coin base  (1) 2013 50c 50th Anniversary of Surfing in Australia Unc Coin in Card | page/description: {"denom":"50c","finish":"unc"} | price not confirmed | https://coincity.com.au/products/2013-50c-50th-anniversary-of-surfing-in-australia-unc-coin-in-card
     id: shop:coincity.com.au:47817424896321 · key: 10r0qbg · Claude: verified 2026-11-08
     description read: Denomination : 50c. Quality : Uncirculated. Metal : Cupro Nickel. Diameter : 31.51 mm.
-- 22% under | $81 vs usual $103.52, 2 sales, low | 1oz Perth Mint Year of the Goat Silver Coin – 2027 | shop:Gold Bullion Australia | read as: bullion 2027 1oz silver | AI: not read | page/description: {"metal":"silver","metal_by":"label","weight_oz":1} | price not confirmed | https://www.goldbullionaustralia.com.au/product/1oz-perth-mint-year-of-the-goat-silver-coin-2027/
-    id: shop:goldbullionaustralia.com.au:80401 · key: 1mp60j1
+- 22% under | $81 vs usual $103.52, 2 sales, low | 1oz Perth Mint Year of the Goat Silver Coin – 2027 | shop:Gold Bullion Australia | read as: bullion 2027 1oz silver | AI: bullion_coin silver 1 (1) 2027 Perth Mint Lunar III Goat 1oz silver bullion | page/description: {"metal":"silver","metal_by":"label","weight_oz":1} | price not confirmed | https://www.goldbullionaustralia.com.au/product/1oz-perth-mint-year-of-the-goat-silver-coin-2027/
+    id: shop:goldbullionaustralia.com.au:80401 · key: 1mp60j1 · Claude: verified 2026-12-22
     description read: The 1oz Perth Mint Year of the Goat Silver Coin 2027 contains 1 Troy Ounce of 99.99% pure investment-grade silver, offering investors a silver bullion coin from one of Australia’s most recognised precious metals mints.. Produced by The Perth Mint as part of the Australian Lunar Series III, the 2027 release celebrates the Year of the Goat, the eighth animal of the lunar zodiac. Combining investment-grade silver with a distinctive annual design and a limited mintage of 300,000, it appeals to both investors and collectors of the Australian Lunar Series.. Why Invest in the 1oz Perth Mint Year of the Goat Silver Coin?▾ 99.99% pure investment-grade silver. Contains 1 Troy Ounce of fine silver. Fea
 - 22% under | $77.37 vs usual $99, 11 sales, high | 1 oz Perth Mint Silver Kookaburra Coin 2026 | shop:Guardian Gold | read as: bullion 2026 1oz silver | AI: bullion_coin silver 1 (1) 2026 Perth Mint 1oz silver Kookaburra | price not confirmed | https://guardian-gold.com.au/product/1oz-perth-mint-silver-kookaburra-coin-2026/
     id: shop:guardian-gold.com.au:e81b0536784db501 · key: x4odvl · Claude: verified 2026-12-21
-- 22% under | $79.55 vs usual $101.4, 3 sales, low | 1oz Perth Mint Koala Silver Coin – 2026 | shop:Gold Bullion Australia | read as: bullion 2026 1oz silver | AI: not read | page/description: {"metal":"silver","metal_by":"label","weight_oz":1} | price not confirmed | https://www.goldbullionaustralia.com.au/product/1oz-perth-mint-koala-silver-coin-2026/
-    id: shop:goldbullionaustralia.com.au:80003 · key: 1fn4zr0
+- 22% under | $79.55 vs usual $101.4, 3 sales, low | 1oz Perth Mint Koala Silver Coin – 2026 | shop:Gold Bullion Australia | read as: bullion 2026 1oz silver | AI: bullion_coin silver 1 (1) 2026 Perth Mint Koala 1oz silver bullion | page/description: {"metal":"silver","metal_by":"label","weight_oz":1} | price not confirmed | https://www.goldbullionaustralia.com.au/product/1oz-perth-mint-koala-silver-coin-2026/
+    id: shop:goldbullionaustralia.com.au:80003 · key: 1fn4zr0 · Claude: verified 2026-12-22
     description read: The 1oz Perth Mint Koala Silver Coin 2026 contains 1 Troy Ounce of 99.99% pure investment-grade silver, combining investment-grade bullion with the latest annual design in one of The Perth Mint’s most popular wildlife series.. Produced by The Perth Mint since 2007, the Australian Koala series features a new portrayal of the beloved koala each year. Why Invest in the 1oz Perth Mint Koala Silver Coin?▾ 99.99% pure investment-grade silver. Contains 1 Troy Ounce of fine silver. Australian legal tender. 1oz Perth Mint Koala Silver Coin 2026: Metal: Silver: Purity: 99.99% (9999): 1 Troy Ounce: Silver Bullion Coin: Face Value: Year: Maximum Diameter 40.90mm × Thickness 3.50mm: The koala is one of A
-- 19% under | $80.55 vs usual $99, 11 sales, high | 1oz Perth Mint Kookaburra Silver Coin – 2026 | shop:Gold Bullion Australia | read as: bullion 2026 1oz silver | AI: not read | page/description: {"metal":"silver","metal_by":"label","weight_oz":1} | price not confirmed | https://www.goldbullionaustralia.com.au/product/1oz-perth-mint-kookaburra-silver-coin-2026/
-    id: shop:goldbullionaustralia.com.au:76274 · key: 1t5jwpm
+- 19% under | $80.55 vs usual $99, 11 sales, high | 1oz Perth Mint Kookaburra Silver Coin – 2026 | shop:Gold Bullion Australia | read as: bullion 2026 1oz silver | AI: bullion_coin silver 1 (1) 2026 Perth Mint Kookaburra 1oz silver bullion | page/description: {"metal":"silver","metal_by":"label","weight_oz":1} | price not confirmed | https://www.goldbullionaustralia.com.au/product/1oz-perth-mint-kookaburra-silver-coin-2026/
+    id: shop:goldbullionaustralia.com.au:76274 · key: 1t5jwpm · Claude: verified 2026-12-22
     description read: The 1oz Perth Mint Kookaburra Silver Coin 2026 contains 1 Troy Ounce of 99.99% pure investment-grade silver, making it one of the most recognised and collected silver bullion coins in the world.. Produced by The Perth Mint since 1990, the Australian Kookaburra is the Mint’s longest-running bullion series and features a new depiction of the iconic laughing kookaburra each year. The 2026 release is limited to a mintage of 500,000 coins and is supplied in a protective capsule, appealing equally to investors seeking premium silver bullion and collectors building a long-term series.. Why Invest in the 1oz Perth Mint Kookaburra Silver Coin?▾ 99.99% pure investment-grade silver. Contains 1 Troy Oun
 - 17% under | $83.87 vs usual $101.4, 7 sales, medium | 1 oz Perth Mint Silver Lunar Goat Coin 2027 | shop:Guardian Gold | read as: bullion 2027 1oz silver | AI: bullion_coin silver 1 (1) 2027 Perth Mint Lunar Goat 1oz silver | price not confirmed | https://guardian-gold.com.au/product/1oz-silver-lunar-goat-coin-2027/
     id: shop:guardian-gold.com.au:2a6f845073569088 · key: 1thitdw · Claude: verified 2026-12-21
-- 17% under | $19.99 vs usual $24, 2 sales, low | 2021 Australian Ambulance Services $2 C Mintmark UNC coin on RAM Card | ebay | read as: coin 2021 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366893619635
-    id: ebay:366893619635 · key: 5kvt9g
 - 17% under | $25 vs usual $30, 3 sales, low | 1990 $5 Fraser/Higgins R212 Uncirculated Banknote | shop:Town Hall Coins | read as: note 1990 $5 unc | AI: banknote   (1) 1990 $5 Fraser/Higgins R212 Uncirculated Banknote | price confirmed | https://townhallcoins.com/products/1990-5-fraser-higgins-r212-uncirculated-banknote
     id: shop:townhallcoins.com:47788378489072 · key: naware · Claude: verified 2026-12-17
     description read: PLEASE NOTE: Prefix/Serial may vary to image. PLEASE NOTE: Prefix/Serial may vary to image. PLEASE NOTE: Prefix/Serial may vary to image. PLEASE NOTE: Prefix/Serial may vary to image. PLEASE NOTE: Prefix/Serial may vary to image..
-- 14% under | $79.5 vs usual $92.92, 2 sales, low | 1oz Perth Mint Horse Rectangular Silver Coin – 2026 | shop:Gold Bullion Australia | read as: bullion 2026 1oz silver | AI: not read | page/description: {"metal":"silver","metal_by":"label","weight_oz":1} | price not confirmed | https://www.goldbullionaustralia.com.au/product/1oz-perth-mint-dragon-rectangular-silver-coin-random-dates-copy/
-    id: shop:goldbullionaustralia.com.au:76740 · key: 1h5ywjs
+- 14% under | $79.5 vs usual $92.92, 2 sales, low | 1oz Perth Mint Horse Rectangular Silver Coin – 2026 | shop:Gold Bullion Australia | read as: bullion 2026 1oz silver | AI: bullion_coin silver 1 (1) 2026 Perth Mint Lunar Horse 1oz silver rectangular coin | page/description: {"metal":"silver","metal_by":"label","weight_oz":1} | price not confirmed | https://www.goldbullionaustralia.com.au/product/1oz-perth-mint-dragon-rectangular-silver-coin-random-dates-copy/
+    id: shop:goldbullionaustralia.com.au:76740 · key: 1h5ywjs · Claude: verified 2026-12-22
     description read: The Perth Mint 1oz Lunar Horse Rectangular Silver Coin 2026 contains 1 Troy Ounce of 99.99% pure investment-grade silver, celebrating the Year of the Horse in a distinctive rectangular format.. With a limited mintage of 300,000 and supplied in a protective capsule, it appeals to both silver investors and collectors of lunar-themed coins.. Why Invest in the Perth Mint 1oz Lunar Horse Rectangular Silver Coin?▾ 99.99% pure investment-grade silver. Contains 1 Troy Ounce of fine silver. Features the 2026 Year of the Horse design. Australian legal tender. Perth Mint 1oz Lunar Horse Rectangular Silver Coin 2026: Metal: Silver: Purity: 99.99% (9999): 1 Troy Ounce: Rectangular Silver Bullion Coin: Fa
 - 14% under | $27.5 vs usual $32, 2 sales, low | 2026 $2 The Last Post ‘C’ Mintmark Coloured Uncirculated Coin | shop:Direct Coins | read as: coin 2026 $2 C mintmark unc | AI: coin base  (1) 2026 $2 Last Post coloured C mintmark unc, Al-Br not silver | page/description: {"metal":"silver","metal_by":"label","denom":"$2"} | price confirmed | https://directcoins.com.au/products/2026-2-the-last-post-c-mintmark-coloured-uncirculated-coin
     id: shop:directcoins.com.au:67831090413887 · key: 10bn80l · Claude: corrected 2026-12-17
@@ -252,17 +256,20 @@ ebay_sold_sweep: 4/4 worked, 226 kept
 - 10% under | $2412 vs usual $2683.5, 3 sales, low | 1kg – Perth Mint Silver Cast Bar | shop:Gold Stackers | read as: bar 32.1507oz silver | AI: bar silver 32.1507 (1) Perth Mint 1kg silver cast bar | page/description: {"metal":"silver","metal_by":"purity"} | price not confirmed | https://www.goldstackers.com.au/product/1kg-perth-mint-silver-cast-bar/
     id: shop:goldstackers.com.au:33068 · key: 1gzmciu · Claude: verified 2026-11-27
     description read: 99.9% pure silver. Weight and purity guaranteed. Metal Content – 1000g. Fineness (% purity) – 99.99 %. Silver cast bar. These 99.99% bullion cast bars are stamped with The Perth Mint’s London Bullion Market Association registered mark, a symbol of international tradability.. As of May 2023, the 1 kilo silver cast bar will feature as re-styled identification stamp. For additional clarity, the bar’s weight and purity are stated in larger letters which now read ‘1 KILO FINE SILVER 9999’.. The 1 kilo silver cast bars can be purchased individually and are also available in securely fastened monster boxes of 10 bars per box.. Silver bars are traditionally the most popular forms of precious metal p
-- 10% under | $79.25 vs usual $88.07, 2 sales, low | Perth Mint 1oz Silver 2026 Dragon Rectangular Coin | shop:Imperial Bullion | read as: bullion 2026 1oz silver | AI: not read | page/description: {"metal":"silver","metal_by":"label","weight_oz":1} | price not confirmed | https://imperialbullion.com.au/product/perth-mint-2026-dragon-silver-bullion-1-oz/
-    id: shop:imperialbullion.com.au:8432 · key: 29nwfq
+- 10% under | $79.25 vs usual $88.07, 2 sales, low | Perth Mint 1oz Silver 2026 Dragon Rectangular Coin | shop:Imperial Bullion | read as: bullion 2026 1oz silver | AI: bullion_coin silver 1 (1) 2026 Perth Mint Dragon 1oz silver rectangular coin | page/description: {"metal":"silver","metal_by":"label","weight_oz":1} | price not confirmed | https://imperialbullion.com.au/product/perth-mint-2026-dragon-silver-bullion-1-oz/
+    id: shop:imperialbullion.com.au:8432 · key: 29nwfq · Claude: verified 2026-12-22
     description read: A bar-shaped coin struck from 1oz of 99.99% pure silver, this superb investment piece portrays a striking design of a mythical beast that has been feared and revered for millennia.. A bar-shaped coin struck from 1oz of 99.99% pure silver, this superb investment piece portrays a striking design of a mythical beast that has been feared and revered for millennia.. Purity: 99.99% pure silver, ensuring the utmost value and refinement.. Weight: 1 Troy Ounce (Minimum: 31.107 grams). Also included are the coin’s weight, purity, monetary denomination and 2026 year-date.. Included in the design is The Perth Mint’s ‘P’ mintmark.. Note: Always store silver bullion in a safe and secure location. Purchase
+- 10% under | $18 vs usual $19.99, 2 sales, low | 2026 50c Uncirculated Coin - 75th Anniversary Battle of Kapyong | shop:Loose Change Coins | read as: coin 2026 50c unc | AI: coin base  (1) 2026 50c Uncirculated Coin - 75th Anniversary Battle of Kapyong | page/description: {"metal":null,"metal_by":"label","year":2026,"denom":"50c","finish":"unc"} | price not confirmed | https://loosechangecoins.com.au/products/2026-50c-uncirculated-coin-75th-anniversary-battle-of-kapyong
+    id: shop:loosechangecoins.com.au:50619872510199 · key: 16f0ju · Claude: verified 2026-12-11
+    description read: 2026 50c 75th Anniversary of the Battle of Kapyong – Uncirculated Coin. Commemorate a pivotal moment of the Korean War with this 2026 50c uncirculated coin from the Royal Australian Mint. Official Legal Tender: Issued as Australian 50c legal tender.. Year: 2026. Denomination: 50c. Metal Content: Cupro-Nickel (CuNi). Diameter: 31.51mm. Finish: Uncirculated. The coin is struck to the Mint's high uncirculated finish and comes professionally packaged in a protective capsule and presentation card. Condition Note:. Uncirculated Quality: The coin is in brand new, uncirculated condition as issued by the Royal Australian Mint.. Packaging: Please note that while the coin is in uncirculated condition, 
 - 10% under | $22.5 vs usual $24.95, 4 sales, medium | 2c 2017 Stuart Devlin - Revisiting A Vision UNC | shop:Wynyard Coin Centre | read as: coin 2017 2c unc | AI: coin base  (1) 2017 2c Stuart Devlin Revisiting a Vision unc | price not confirmed | https://wynyardcoins.com.au/products/2c-2017-stuart-devlin-unc
     id: shop:wynyardcoins.com.au:36538870464680 · key: cfvhx9 · Claude: verified 2026-11-30
     description read: This never before struck Australian 2017 bronze 21mm two cent "Kangaroo and Joey" is based on Mr Stuart Devlin's original 1966 design concept and this unique type has been issued by the Royal Australian Mint.. Available only in uncirculated quality in original Royal Australian Mint packaging..
 - 10% under | $60 vs usual $66.42, 8 sales, high | 2022 $2 Australian Honey Bee Coloured C Mintmark Uncirculated Coin in RAM Card | shop:Coin City | read as: coin 2022 $2 C mintmark unc | AI: coin base  (1) 2022 $2 Honey Bee coloured C mintmark unc | page/description: {"metal":null,"metal_by":"label","denom":"$2","finish":"unc"} | price not confirmed | https://coincity.com.au/products/2022-2-australian-honey-bee-coloured-c-mintmark-uncirculated-coin-in-ram-card
     id: shop:coincity.com.au:47817850585409 · key: 1vfjjbc · Claude: verified 2026-11-30
     description read: 2022 $2 Australian Honey Bee Coloured C Mintmark Uncirculated Coin in RAM Card. Despite their small size and short lifespan, honey bees not only produce delicious honey, they are also regarded as a valuable agricultural commodity of providing free pollination services, resulting in superior quality harvest and increased yield. Across Australia, there are approximately 20,000 registered beekeepers who operate more than 640,000 hives, producing up to 30,000 tonnes of honey each year.. Australian Legal Tender Each coin's obverse features the effigy of Her Majesty Queen Elizabeth II designed by Jody Clark.. Features a 'C' Mintmark to denote Canberra, the place of minting.. Denomination : $2. Qua
-- 10% under | $79.5 vs usual $88.07, 2 sales, low | 1oz Perth Mint Dragon Rectangular Silver Coin – 2026 | shop:Gold Bullion Australia | read as: bullion 2026 1oz silver | AI: not read | page/description: {"metal":"silver","metal_by":"label","weight_oz":1} | price not confirmed | https://www.goldbullionaustralia.com.au/product/1oz-perth-mint-dragon-rectangular-silver-coin-2026/
-    id: shop:goldbullionaustralia.com.au:78651 · key: 1qaxsv4
+- 10% under | $79.5 vs usual $88.07, 2 sales, low | 1oz Perth Mint Dragon Rectangular Silver Coin – 2026 | shop:Gold Bullion Australia | read as: bullion 2026 1oz silver | AI: bullion_coin silver 1 (1) 2026 Perth Mint Dragon 1oz silver rectangular coin | page/description: {"metal":"silver","metal_by":"label","weight_oz":1} | price not confirmed | https://www.goldbullionaustralia.com.au/product/1oz-perth-mint-dragon-rectangular-silver-coin-2026/
+    id: shop:goldbullionaustralia.com.au:78651 · key: 1qaxsv4 · Claude: verified 2026-12-22
     description read: The Perth Mint 1oz Dragon Rectangular Silver Coin 2026 contains 1 Troy Ounce of 99.99% pure investment-grade silver, combining investment-grade bullion with one of the most culturally significant designs in The Perth Mint’s range.. With a limited mintage of 250,000 and supplied in a protective capsule, it appeals to both silver investors and collectors.. Why Invest in the Perth Mint 1oz Dragon Rectangular Silver Coin?▾ 99.99% pure investment-grade silver. Contains 1 Troy Ounce of fine silver. Australian legal tender. Perth Mint 1oz Dragon Rectangular Silver Coin 2026: Metal: Silver: Purity: 99.99% (9999): 1 Troy Ounce: Rectangular Silver Bullion Coin: Face Value: Year: The design also incorp
 - 9% under | $15 vs usual $16.45, 11 sales, high | 1984 $1 Proof Coin -First Dollar Coin | shop:The Purple Penny | read as: coin 1984 $1 proof | AI: coin base  (1) 1984 $1 proof single in case | price not confirmed | https://www.thepurplepenny.com/product/1984-one-dollar-proof-coin/
     id: shop:thepurplepenny.com:6184 · key: f6mz1y · Claude: verified 2026-12-13
@@ -285,26 +292,28 @@ ebay_sold_sweep: 4/4 worked, 226 kept
 - 6% under | $30 vs usual $32, 2 sales, low | 2026 $2 The Last Post C Mintmark Coloured Unc Card | shop:Coins & Collectables Victoria | read as: coin 2026 $2 C mintmark unc | AI: coin base  (1) 2026 $2 Last Post coloured C mintmark unc | price not confirmed | https://collectablesemporium.au/products/2026-2-the-last-post-c-mintmark-coloured-unc-card
     id: shop:coinsandcollectables.com.au:68006469370101 · key: fs96m4 · Claude: verified 2026-11-30
     description read: This striking $2 coloured coin commemorates the Last Post, and the Australian soldiers who have made the ultimate sacrifice in service of their country.
-- 6% under | $80.2 vs usual $85, 2 sales, low | 2008 International Year of Planet Earth Proof 2 Coin Set | ebay | read as: proof_set 2008 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147606866316
-    id: ebay:147606866316 · key: f7qwfu
+- 6% under | $80.2 vs usual $85, 2 sales, low | 2008 International Year of Planet Earth Proof 2 Coin Set | ebay | read as: proof_set 2008 proof | AI: proof_set   (1) 2008 International Year of Planet Earth 2-coin proof set | price not confirmed | https://www.ebay.com.au/itm/147606866316
+    id: ebay:147606866316 · key: f7qwfu · Claude: verified 2026-12-22
 - 5% under | $81.4 vs usual $86, 3 sales, low | 1oz – Perth Mint Kangaroo Silver Coin (Year 2026) | shop:Gold Stackers | read as: bullion 2026 1oz silver | AI: bullion_coin silver 1 (1) 2026 Perth Mint 1oz silver Kangaroo | page/description: {"metal":"silver","metal_by":"purity","weight_oz":1} | price not confirmed | https://www.goldstackers.com.au/product/perth-mint-2026-kangaroo-silver-coin-1-oz/
     id: shop:goldstackers.com.au:32486 · key: 127u974 · Claude: verified 2026-12-21
     description read: 99.99% pure silver. Metal Content – 1 oz. Fineness (% purity) – 99.99. Dimensions – Diameter 40.90mm, Thickness 3.50mm. Struck from 1oz of 99.99% pure silver, this top-selling bullion coin has consistently been a popular choice for investors and stackers. Inscriptions on a wavy-lined border include ‘AUSTRALIAN KANGAROO’ and the coin’s weight, purity, and year-date, together with The Perth Mint’s ‘P’ mintmark.. The price of Silver, like many other commodities, tends to be driven by a combination of supply and demand metrics as well as speculation. Whilst the price of Silver is well known for being more volatile than Gold due to its smaller market size, lower market liquidity as well as ever-c
 - 4% under | $110.26 vs usual $115, 4 sales, medium | 2022 1oz Silver Australian Kangaroo Perth Mint Coin | ebay | read as: bullion 2022 1oz silver | AI: bullion_coin silver 1 (1) 2022 Perth Mint 1oz silver Kangaroo | price not confirmed | https://www.ebay.com.au/itm/860215525851
     id: ebay:860215525851 · key: cnothy · Claude: verified 2026-12-21
+- 3% under | $29.49 vs usual $30.49, 2 sales, low | AU 2026 $2 The Last Post Remembrance Day 'C' Mintmark Coloured Coin on Card | ebay | read as: coin 2026 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168917739068
+    id: ebay:168917739068 · key: 16d4cb0
 - 3% under | $150 vs usual $154.4, 2 sales, low | 2016 Fifty Years of Decimal Currency ‘The Changeover’ 6-coin Mint Set | shop:Southern Cross Coins | read as: mint_set 2016 unc | AI: mint_set base  (1) 2016 Changeover 6-coin mint set | price not confirmed | https://southerncrosscoins.com.au/product/2016-fifty-years-of-decimal-currency-the-changeover-6-coin-mint-set/
     id: shop:southerncrosscoins.com.au:9236 · key: nmexu1 · Claude: verified 2026-12-20
-- 3% under | $616.43 vs usual $632, 2 sales, low | Royal Australian Mint 2018 30th Anniversary $2 Coin Mint Set Aluminium Bronze | ebay | read as: mint_set 2018 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168939867795
-    id: ebay:168939867795 · key: 1kivmak
 - 3% under | $39 vs usual $40, 2 sales, low | 2024 50c 50th Anniversary of Countdown Coloured Uncirculated Coin | shop:Town Hall Coins | read as: coin 2024 50c unc | AI: coin base  (1) 2024 50c Countdown 50th anniversary coloured unc | price not confirmed | https://townhallcoins.com/products/2024-50c-50th-anniversary-of-countdown-coloured-uncirculated-coin
     id: shop:townhallcoins.com:47788810076400 · key: 1waa6mb · Claude: verified 2026-12-09
 - 3% under | $17.5 vs usual $17.95, 3 sales, low | 50c 2023 Sydney Opera House 50th Anniversary - Al/Bronze UNC | shop:Wynyard Coin Centre | read as: coin 2023 50c unc | AI: coin base  (1) 2023 50c Sydney Opera House 50th Al-Br unc | price not confirmed | https://wynyardcoins.com.au/products/50c-2023-sydney-opera-house-50th-anniversary-unc
     id: shop:wynyardcoins.com.au:44000272679129 · key: 1tfzb4y · Claude: verified 2026-11-27
     description read: Al/Bronze . Uncirculated (UNC).
-- 2% under | $53.8 vs usual $54.95, 2 sales, low | RAM 2021 $2 Tooth Fairy Coin UNC Carded | ebay | read as: coin 2021 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307344453457
-    id: ebay:307344453457 · key: 8wqd1j
-- 2% under | $53.85 vs usual $54.95, 2 sales, low | 2021 Royal Australian Mint Tooth Fairy $2 Coin Uncirculated In Card RAM | ebay | read as: coin 2021 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940184250657
-    id: ebay:940184250657 · key: 2dz4ft
+- 2% under | $53.8 vs usual $54.95, 2 sales, low | RAM 2021 $2 Tooth Fairy Coin UNC Carded | ebay | read as: coin 2021 $2 unc | AI: coin base  (1) 2021 RAM Tooth Fairy $2 on card | price not confirmed | https://www.ebay.com.au/itm/307344453457
+    id: ebay:307344453457 · key: 8wqd1j · Claude: verified 2026-12-22
+- 2% under | $53.85 vs usual $54.95, 2 sales, low | 2021 Royal Australian Mint Tooth Fairy $2 Coin Uncirculated In Card RAM | ebay | read as: coin 2021 $2 unc | AI: coin base  (1) 2021 RAM Tooth Fairy $2 on card | price not confirmed | https://www.ebay.com.au/itm/940184250657
+    id: ebay:940184250657 · key: 2dz4ft · Claude: verified 2026-12-22
+- 2% under | $29.99 vs usual $30.49, 2 sales, low | Australia: 2026 $2 The Last Post Remembrance Day 'C' Mintmark Coloured Coin | ebay | read as: coin 2026 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198850790318
+    id: ebay:198850790318 · key: eucqmr
 - 2% under | $59 vs usual $59.95, 2 sales, low | 1966 $20 Coombs/Wilson R401F Fine Banknote | shop:Town Hall Coins | read as: note 1966 $20 circulated | AI: banknote   (1) 1966 $20 circulated banknote | price not confirmed | https://townhallcoins.com/products/1966-20-coombs-wilson-r401f-fine-banknote
     id: shop:townhallcoins.com:68238386036788 · key: 367nvg · Claude: verified 2026-12-16
     description read: PLEASE NOTE: Prefix/Serial may vary to image..
@@ -313,537 +322,577 @@ ebay_sold_sweep: 4/4 worked, 226 kept
 - 1% under | $972.1 vs usual $983.6, 2 sales, low | 5g Perth Mint Kangaroo Gold Minted Bar | shop:Australian Bullion Company | read as: bar 0.1608oz gold | AI: bar gold 0.1608 (1) Perth Mint 5g Kangaroo gold minted bar | page/description: {"metal":"gold","metal_by":"label","weight_oz":0.1608} | price not confirmed | https://www.australianbullioncompany.com.au/product/5g-perth-mint-kangaroo-gold-minted-bar/
     id: shop:www.australianbullioncompany.com.au:3119652 · key: 196rpxj · Claude: verified 2026-11-23
     description read: The 5g Perth Mint Kangaroo Gold Minted Bar contains 5 grams of 99.99% pure investment-grade gold, offering investors a practical way to add physical gold from one of the world’s most recognised precious metals refiners.. Manufactured by The Perth Mint, this precision minted gold bar features a premium finish and is supplied in tamper-evident packaging for added security and authenticity. The 5g denomination is well suited to investors building a physical gold holding progressively while benefiting from the global recognition of The Perth Mint.. Why Invest in the 5g Perth Mint Kangaroo Gold Minted Bar?▾ 99.99% pure investment-grade gold. Contains 5g (0.1608 Troy Ounces) of fine gold. 5g Perth
+- 0% under | $159.6 vs usual $159.7, 3 sales, low | 2026 The Last Post $2 C Mintmark Coloured Silver Proof Coin | ebay | read as: coin 2026 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117568544644
+    id: ebay:117568544644 · key: jiag4n
 
 ## Needs checking: 1 listing held back as too cheap to be real
 - 47% under | $35.46 vs usual $66.9, 4 sales, medium | Royal Australian Mint 2026 Australia 50c Decimal Uncirculated Queen Centenary | ebay | read as: coin 2026 50c unc | AI: coin base  (1) 2026 50c QEII Centenary unc | price not confirmed | HELD BACK: its photo shows a gold-coloured coin, but the sales it's compared with show silver-coloured ones – probably not the same coin | https://www.ebay.com.au/itm/198861016676
     id: ebay:198861016676 · key: 1c0q5fl · Claude: verified 2026-12-21
 
 ## 250 most recent listings (newest first)
-- no sales yet | $242.16 | Royal Australian Mint 2022 $2 Remembrance Day 'C' Coloured Unc AlBr Decimal | ebay | read as: coin 2022 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/138021153042
-    id: ebay:138021153042 · key: 1987k71
-- no sales yet | $6.87 | Sealed 5-Coin RAM 2024 $2 War Animals Remembrance Purple Poppy Coloured 5 Coins | ebay | read as: coin 2024 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147734301914
-    id: ebay:147734301914 · key: 106r59u
-- no sales yet | $66.42 | 2026 $2 ANZAC Day Dawn of Service – Lest We Forget – Postal Numismatic Cover PNC | ebay | read as: pnc 2026 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147734327021
-    id: ebay:147734327021 · key: 1mealau
-- no sales yet | $45.17 | 2022 Royal Australian Mint UNC Coin Set with Australia's Frontline Workers $2 | ebay | read as: mint_set 2022 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147739329677
-    id: ebay:147739329677 · key: 1izgyht
-- no sales yet | $105 | 2026 $2 Coloured Crocodile Our Animals Our Country Limited Edition PNC 2022/4500 | ebay | read as: pnc 2022 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168935066314
-    id: ebay:168935066314 · key: ufusu8
-- no sales yet | $35 | 2022 RAM Australia's Frontline Workers $2 Coloured Unc Coin on Card | ebay | read as: coin 2022 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198878482544
-    id: ebay:198878482544 · key: 1mc6sh6
-- no sales yet | $25 | 2022 RAM Peacekeeping 75th Anniversary Coloured Unc $2 Coin | ebay | read as: coin 2022 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198878502515
-    id: ebay:198878502515 · key: 11syuu8
-- no sales yet | $158.3 | Australia 2022-C Honey Bee Colourised $2 Decimal Coin PCGS MS68 | ebay | read as: coin 2022 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237258844472
-    id: ebay:237258844472 · key: 188o8za
-- no sales yet | $179.6 | 2022 Australian Honey Bee $2 Coin Roll - 25 Coins in Plastic Tube | ebay | read as: roll 2022 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237264941789
-    id: ebay:237264941789 · key: 1gsgf8p
-- no sales yet | $124.5 | 2022 Australian Frontline Workers $2 Coin Roll - 25 Coins in Plastic Tube | ebay | read as: roll 2022 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237264953267
-    id: ebay:237264953267 · key: o0m4d4
-- no sales yet | $25.21 | Royal Australian Mint 2022 Australia $2 Henry Lawson Edge of a Plain Unc | ebay | read as: coin 2022 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257904544413
-    id: ebay:257904544413 · key: kz06zp
-- no sales yet | $6 | 2022 $2 Frontline Workers Coloured Coin in CAPSULE UNC Ex RAM Bag Aus Coins. | ebay | read as: coin 2022 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267875455303
-    id: ebay:267875455303 · key: 59k2vt
-- 46% over | $39.6 vs usual $27.09, 2 sales, low | 2022 Australia Commonwealth Games Birmingham $2 Coin Collection Folder UNC Set | ebay | read as: mint_set 2022 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267878864535
-    id: ebay:267878864535 · key: 1k6pr7d
-- no sales yet | $54.77 | Unopened Bag Commonwealth Games Team $2 Coins $50, 1 bag | ebay | read as: coin $50 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267879309695
-    id: ebay:267879309695 · key: 1gthwyv
-- no sales yet | $40.38 | 2022 $2 75th Anniversary of Peacekeeping – Uncirculated Coin Bag | ebay | read as: bag 2022 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287809050160
-    id: ebay:287809050160 · key: y7o0cc
-- no sales yet | $40.38 | 2022 Frontline Workers $2 Coloured Coin – Uncirculated Coin Bag | ebay | read as: bag 2022 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287809268883
-    id: ebay:287809268883 · key: 1cybx7u
-- 8% over | $71.5 vs usual $66.42, 8 sales, high | Royal Australian Mint 2022 Australia $2 Honey Bee C Mintmark Coloured Unc Coin | ebay | read as: coin 2022 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287811200008
-    id: ebay:287811200008 · key: 1l8wybz
-- no sales yet | $22.8 | RAM 2022 $2 Australia's Frontline Workers Coin UNC Carded | ebay | read as: coin 2022 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307341518421
-    id: ebay:307341518421 · key: qxxfml
-- no sales yet | $128.25 | 2022 Australian 75th Anniversary Of Peacekeeping $2 Coin RAM Roll Unc | ebay | read as: roll 2022 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307345376395
-    id: ebay:307345376395 · key: eyre7
-- no sales yet | $13.54 | 2022 Australia $2 Australias Frontline Workers Business Strike Al-Br Coin | ebay | read as: coin 2022 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336946031885
-    id: ebay:336946031885 · key: 2m2hc3
-- no sales yet | $9.88 | 🔥2022 UNC🔥 "$2 TEAM AUSTRALIA: -A- -U- -S- COMMONWEALTH GAMES (x3 COINS)🔥 | ebay | read as: coin 2022 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336947028400
-    id: ebay:336947028400 · key: gos5pm
-- no sales yet | $11.79 | $2 2022 Commonwealth Games All 3 Letters A U S lightly circulated | ebay | read as: coin 2022 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336947515132
-    id: ebay:336947515132 · key: 1cs6pqj
-- no sales yet | $61.96 | Australia 2022 $2 Honey Bee Coloured Coin PCGS MS65 | ebay | read as: coin 2022 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366890312306
-    id: ebay:366890312306 · key: 1jgw724
-- no sales yet | $65.25 | Australia 2022 Honey Bee $2 Coloured Coin PCGS MS66 graded | ebay | read as: coin 2022 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366890493423
-    id: ebay:366890493423 · key: gmaiqg
-- no sales yet | $3.6 | 2022 Socceroos $2 coin lot. 5 x UNC uncirculated coins | ebay | read as: coin 2022 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366890515529
-    id: ebay:366890515529 · key: 1k40odx
-- 33% over | $26.99 vs usual $20.28, 2 sales, low | 2022 $2 C Mint 75th Anniversary of Peacekeeping Carded RAM Coin | ebay | read as: coin 2022 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366893612624
-    id: ebay:366893612624 · key: qzf242
-- no sales yet | $388.26 | 2022-C Australia $2 Remembrance Day Poppy PCGS MS66 Gold Shield Coin #59425540 | ebay | read as: coin 2022 $2 gold unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801058740843
-    id: ebay:801058740843 · key: tjbdum
-- no sales yet | $428.26 | 2022-C Australia $2 Remembrance Day Poppy PCGS MS67 Gold Shield #59425545 | ebay | read as: coin 2022 $2 gold unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801058855857
-    id: ebay:801058855857 · key: 3scwx3
-- no sales yet | $428.26 | 2022-C Australia $2 Remembrance Day Poppy PCGS MS67 Gold Shield Coin #59425544 | ebay | read as: coin 2022 $2 gold unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801058920091
-    id: ebay:801058920091 · key: 1a2slm7
-- no sales yet | $428.26 | 2022-C Australia $2 Remembrance Day Poppy PCGS MS67 Gold Shield Coin #59425543 | ebay | read as: coin 2022 $2 gold unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801058989092
-    id: ebay:801058989092 · key: rbcr5y
-- no sales yet | $428.26 | 2022-C $2 Remembrance Day Poppy Coin PCGS MS67 Gold Shield Australia #59425542 | ebay | read as: coin 2022 $2 gold unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801059072959
-    id: ebay:801059072959 · key: 1fsmniv
-- no sales yet | $428.26 | 2022-C Australia $2 Remembrance Day Poppy PCGS MS67 Gold Shield Coin #59425546 | ebay | read as: coin 2022 $2 gold unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801059147244
-    id: ebay:801059147244 · key: 10dhek5
-- no sales yet | $428.26 | 2022-C Australia $2 Remembrance Day Poppy PCGS MS67 Gold Shield NFC #59425547 | ebay | read as: coin 2022 $2 gold unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801059356865
-    id: ebay:801059356865 · key: oxl9wc
-- no sales yet | $428.26 | 2022 Australia $2 Remembrance Day Poppy PCGS MS67 Gold Shield Coin #59425539 | ebay | read as: coin 2022 $2 gold unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801059405553
-    id: ebay:801059405553 · key: uwbojr
-- no sales yet | $158.7 | 2022-C Australia $2 Honey Bee PCGS MS68 Multi-Colour Decimal Coin | ebay | read as: coin 2022 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/820495621072
-    id: ebay:820495621072 · key: v3y4c5
-- no sales yet | $86 | 2022 Australia 2 Dollar Honey Bee Coloured Coin PCGS MS66 grade - Free Postage | ebay | read as: coin 2022 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/880224430248
-    id: ebay:880224430248 · key: 12zpvhe
-- no sales yet | $995 | 2022 $2 DOLLAR RED POPPY REMEMBRANCE DAY MS69 C MINT MARK PCGS GRADED TOP | ebay | read as: coin 2022 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900179373140
-    id: ebay:900179373140 · key: xylbxn
-- no sales yet | $9.52 | 2022 75th Anniversary of Peacekeeping $2 Colour Coin Unc comes in 2x2 #258 | ebay | read as: coin 2022 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900187805532
-    id: ebay:900187805532 · key: 1nyxja0
-- no sales yet | $875 | 2003 Australian Bushranger Proof 4 Coin Collection | shop:Wynyard Coin Centre | read as: set 2003 silver proof | AI: not read | page/description: {"metal":"silver","metal_by":"purity"} | price not confirmed | https://wynyardcoins.com.au/products/2003-australian-bushranger-proof-4-coin-collection
-    id: shop:wynyardcoins.com.au:45954126250201 · key: 11lpaq5
-    description read: 2003 Australian Bushranger Proof 4 Coin Collection. 0.999 Pure Silver. Two Ounce. Proof. Category: Cook Islands, Perth Mint, Silver.
-- no sales yet | $50 | $1 2026 60th Anniversary Decimal Currency 'S' Sydney Counterstamp Set of 5 | shop:Wynyard Coin Centre | read as: set 2026 $1 SET mintmark | AI: not read | price not confirmed | https://wynyardcoins.com.au/products/1-2026-60th-anniversary-decimal-currency-a-adelaide-counterstamp-set-of-6
-    id: shop:wynyardcoins.com.au:52382587584729 · key: lncwsb
-    description read: This commemorative uncirculated $1 reflects six decades of Australia’s decimal coinage journey, celebrating both everyday circulation issues and the iconic designs that have captured the nation’s imagination. Uncirculated (UNC).
-- no sales yet | $5 | 2021 $2 Ambulance emergency Service Australian coloured two dollar coin | ebay | read as: coin 2021 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117576399261
-    id: ebay:117576399261 · key: 1ooshmk
-- no sales yet | $5 | 2021 $2 Ambulance emergency Service Australian coloured two dollar coin,,,, | ebay | read as: coin 2021 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117576401573
-    id: ebay:117576401573 · key: olu6a4
-- no sales yet | $5.2 | 2021 Australian $2 Two Dollar Indigenous Military Service coin LIGHTLY CIRC | ebay | read as: coin 2021 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117576407445
-    id: ebay:117576407445 · key: 1psntyk
-- no sales yet | $100 | 3 X2021 30th Anniversary of The Wiggles,Coloured $2 & $1,Six Coin Collection Set | ebay | read as: set 2021 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128258804475
-    id: ebay:128258804475 · key: 1d0czb7
-- no sales yet | $56.9 | 2021 50 Cents RAAF Centenary P-40 KITTYHAWK Choice UNC in 2x2 Holder | ebay | read as: coin 2021 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128260788802
-    id: ebay:128260788802 · key: 18f43m8
-- no sales yet | $6.99 | 2021 $1 Wiggles Coin - Circulated - Comes In 2x2 - FREE POST #A- | ebay | read as: coin 2021 $1 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128264042580
-    id: ebay:128264042580 · key: 1nju27k
-- no sales yet | $49.24 | Royal Australian Mint 2021 The Wiggles 30 Years $2 $1 Mint Set AlBr | ebay | read as: mint_set 2021 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/138017622861
-    id: ebay:138017622861 · key: 1mjmq3n
-- 44% over | $78.99 vs usual $54.95, 2 sales, low | Australia 2021 $2 Two Dollars Tooth Fairy RAM Card Uncirculated Coin In Card | ebay | read as: coin 2021 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/138020976478
-    id: ebay:138020976478 · key: 1k8nb5f
-- no sales yet | $159 | 2021 Australia Aboriginal Flag 50th Coloured $2 Dollars UNC Coin RAM ROLL | ebay | read as: roll 2021 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168933961104
-    id: ebay:168933961104 · key: 1uvg0tx
-- no sales yet | $13.96 | AUSTRALIAN GREAT AUSSIE COIN HUNT 2 - 2021 $1 KOALA ALPHABET LETTER K RED CARD | ebay | read as: coin 2021 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168940267309
-    id: ebay:168940267309 · key: 1yl3c8k
-- no sales yet | $161.9 | 2021 $2 Ambulance Services Royal Australian Mint Roll-Heads/Tails-In Coin Tube✨ | ebay | read as: roll 2021 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198874302014
-    id: ebay:198874302014 · key: 1uwufil
-- no sales yet | $164 | 2021 INDIGENOUS MILITARY SERVICE UNC $2 ROLL WITH TUBE COTTON AND CO | ebay | read as: roll 2021 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206781043044
-    id: ebay:206781043044 · key: tflq2c
-- no sales yet | $5.4 | 2 x 2021 The Wiggles - Wags the Dog $2 Coin - aUNC - FREE POSTAGE 📮 | ebay | read as: coin 2021 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227665585109
-    id: ebay:227665585109 · key: s3jnzn
-- no sales yet | $35.46 | Australia 2021 $2 Coloured Elizabeth II 50th Anniversary Aboriginal Flag Coin | ebay | read as: coin 2021 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227670193377
-    id: ebay:227670193377 · key: 139nos9
-- no sales yet | $26.47 | 🔥2021 - 2025 UNC🔥 "$2 COINS: "First Nations Coin Collection" (x3 COINS)🔥 | ebay | read as: set 2021 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237255518167
-    id: ebay:237255518167 · key: d2zjwx
-- no sales yet | $5.1 | 2021 The Great Aussie Coin Hunt 2 🇦🇺 $1 Coin- "K" For KOALA | ebay | read as: coin 2021 $1 K mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237256223733
-    id: ebay:237256223733 · key: 1gf8uwr
-- no sales yet | $77.86 | Australia 2021 C Mintmark Indigenous Military Service $2 Coin PCGS MS67 | ebay | read as: coin 2021 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237258554680
-    id: ebay:237258554680 · key: ajzl0i
-- no sales yet | $63.26 | 2021 Australian $2 Aboriginal Flag 50th Anniversary Coloured PCGS MS65 | ebay | read as: coin 2021 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237258637145
-    id: ebay:237258637145 · key: 1ahx852
-- no sales yet | $37.79 | 2021 $2 Wiggles Australian coloured circulated coin set - 4 coins | ebay | read as: set 2021 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237263167743
-    id: ebay:237263167743 · key: nwbml5
-- no sales yet | $5.5 | 2021 $2 COIN INDIGENOUS MILITARY SERVICE -UNC from RAM roll in capsule | ebay | read as: roll 2021 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267875456070
-    id: ebay:267875456070 · key: 1i7kj7y
-- no sales yet | $8.5 | VINTAGE AUSTRALIAN TWO DOLLAR COIN 2021 AMBULANCE SERVICE $2 MONEY | ebay | read as: coin 2021 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267875457651
-    id: ebay:267875457651 · key: u1y90q
-- no sales yet | $7.9 | 1x 2021 $2 ambulance service CIRC coin Australia | ebay | read as: coin 2021 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267878250974
-    id: ebay:267878250974 · key: waj0so
-- no sales yet | $7 | 2021 Great Aussie Coin Hunt 2 $1 Dollar Coin - O Sydney Opera House - In 2x2 | ebay | read as: coin 2021 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287803739512
-    id: ebay:287803739512 · key: 10qiis
-- no sales yet | $249.59 | Australia 2021 $2 Coloured Coin Rolls x2 Indigenous Military & Ambulance Service | ebay | read as: roll 2021 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287811227050
-    id: ebay:287811227050 · key: ri3drb
-- 2% under | $53.8 vs usual $54.95, 2 sales, low | RAM 2021 $2 Tooth Fairy Coin UNC Carded | ebay | read as: coin 2021 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307344453457
-    id: ebay:307344453457 · key: 8wqd1j
-- no sales yet | $29.99 | 2021 Australian $2 Indigenous Military RAM Bag Unc | ebay | read as: coin 2021 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307345376839
-    id: ebay:307345376839 · key: 8kc0z0
-- no sales yet | $14.85 | 2021 Australia $2 Australian Aboriginal Flag Coloured Coin C Al-Br Limit 30,000 | ebay | read as: coin 2021 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336947391330
-    id: ebay:336947391330 · key: 5ostl7
-- no sales yet | $132 | Australia 2021 Aboriginal Flag $2 Proof PCGS PR69DCAM | ebay | read as: coin 2021 $2 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366889832859
-    id: ebay:366889832859 · key: 1nfatgb
-- no sales yet | $125 | 2021-C $2 Indigenous Military Service PCGS MS68 | ebay | read as: coin 2021 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366891487714
-    id: ebay:366891487714 · key: 15rkrhq
-- 17% under | $19.99 vs usual $24, 2 sales, low | 2021 Australian Ambulance Services $2 C Mintmark UNC coin on RAM Card | ebay | read as: coin 2021 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366893619635
-    id: ebay:366893619635 · key: 5kvt9g
-- no sales yet | $3.2 | 2021 $2 Blue Wiggles Wags The Dog Australian two dollar coloured nice coin | ebay | read as: coin 2021 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366895972248
-    id: ebay:366895972248 · key: 1x1fl9w
-- no sales yet | $63.25 | Australia 2021 Indigenous Military Service $2 Coloured Coin PCGS MS66 graded | ebay | read as: coin 2021 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366896423932
-    id: ebay:366896423932 · key: eeq4n
-- no sales yet | $9.48 | 2021 $2 YELLOW WIGGLES DOROTHY THE DINOSAUR AUSTRALIAN TWO DOLLAR COIN RARE CIRC | ebay | read as: coin 2021 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377751813331
-    id: ebay:377751813331 · key: ce9jkj
-- no sales yet | $108.26 | 2021 Australia $2 Tooth Fairy PCGS MS67 Gold Shield Graded Coin #59425502 | ebay | read as: coin 2021 $2 gold unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801059583455
-    id: ebay:801059583455 · key: 1vs6opr
-- no sales yet | $407.52 | Perth Mint 2021 ANDA Lunar Year of the Ox 2oz .9999 Silver Proof Coloured | ebay | read as: bullion 2021 2oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801067714374
-    id: ebay:801067714374 · key: 1js7152
-- no sales yet | $87 | 2 official Australia PNC’s of The Wiggles from 2021 #36 #37 Limited To 7,500 | ebay | read as: pnc 2021 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/820507694535
-    id: ebay:820507694535 · key: 1htw0lq
-- no sales yet | $51.36 | Royal Australian Mint 2021 Australia $2 C Defending Country Coloured Unc | ebay | read as: coin 2021 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/880218696927
-    id: ebay:880218696927 · key: 13p1ikb
-- no sales yet | $86.22 | 2021 Great Aussie Coin Hunt 2 $1 A-Z Complete 26 Coin Set Official Folder UNC | ebay | read as: set 2021 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/880219130655
-    id: ebay:880219130655 · key: 1908y9r
-- no sales yet | $49.95 | 2021 Ginger Meggs 100 Years of Adventure 2 x $1 Coloured Coin Set | ebay | read as: set 2021 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/880224618655
-    id: ebay:880224618655 · key: 1f0f57m
-- no sales yet | $20.8 | RAM 2021 $2 Australian Aboriginal Flag Coin UNC Carded | ebay | read as: coin 2021 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900179378213
-    id: ebay:900179378213 · key: na7qfm
-- no sales yet | $24.8 | RAM 2021 $2 Indigenous Military Service Coin UNC Carded | ebay | read as: coin 2021 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900179392944
-    id: ebay:900179392944 · key: ewghpl
-- no sales yet | $11.14 | 2021 UNC Indigenous Military Service $2 coin Two Dollar *comes in capsule #256 | ebay | read as: coin 2021 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900187739654
-    id: ebay:900187739654 · key: 3wd4bt
-- no sales yet | $9.52 | 2021 ambulace service 2 dollar coin uncirculated comes in 2x2 #260 | ebay | read as: coin 2021 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900187851751
-    id: ebay:900187851751 · key: i6k00i
-- no sales yet | $13.84 | 2021 Aboriginal Flag 2 Dollar Coloured COIN Australia decimal in a 2x2 #262 | ebay | read as: coin 2021 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900187945907
-    id: ebay:900187945907 · key: 5ve5k6
-- no sales yet | $121.6 | 2021 $2 Indigenous Military Services Two Dollar Coin Roll Cotton & Co Certified | ebay | read as: roll 2021 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940179274656
-    id: ebay:940179274656 · key: 1khrol2
-- 2% under | $53.85 vs usual $54.95, 2 sales, low | 2021 Royal Australian Mint Tooth Fairy $2 Coin Uncirculated In Card RAM | ebay | read as: coin 2021 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940184250657
-    id: ebay:940184250657 · key: 2dz4ft
-- no sales yet | $77.74 | Uncirculated Set 2021 Great Aussie Coin Hunt 2 Folder & 26 Uncirculated Coins | ebay | read as: mint_set 2021 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940186637060
-    id: ebay:940186637060 · key: 7pr2bp
-- no sales yet | $268.95 | Australia 2021 Aboriginal Flag $2 Proof PCGS PR70 TOP POP | ebay | read as: coin 2021 $2 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960326346817
-    id: ebay:960326346817 · key: 1qrjb2u
-- no sales yet | $267.95 | 2021 $2 Two Dollar Queen QEII 6th Portrait Proof Coin PCGS PR70DCAM Top Pop | ebay | read as: coin 2021 $2 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960331939632
-    id: ebay:960331939632 · key: 97jnt1
-- no sales yet | $7.8 | 2021 The Great Aussie Coin Hunt 2 🇦🇺 $1 Coin- "S" For SYDNEY HARBOUR BRIDGE | ebay | read as: coin 2021 $1 S mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960338168769
-    id: ebay:960338168769 · key: 1ay9jn1
-- no sales yet | $30.26 | ⭐️2020 Australia $2 Coloured Coin Australian Olympic Team ⭐️Courage | ebay | read as: coin 2020 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117573205890
-    id: ebay:117573205890 · key: tqezlx
-- no sales yet | $105.95 | 2020 50 Cents JAGUAR MARK 1 SUPERCAR Choice UNC in 2x2 Coin Holder SCARCE! | ebay | read as: coin 2020 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128263450497
-    id: ebay:128263450497 · key: 4d797n
-- no sales yet | $106.16 | Australia 2020 $2 Decimal Coin 75 Years End of Second World War Coloured | ebay | read as: coin 2020 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/138019336023
-    id: ebay:138019336023 · key: li804m
-- no sales yet | $89.99 | 2020 75th Anniversary of The End Of WWII $2 C Mintmark Coin On Card RAM VGC | ebay | read as: coin 2020 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/138022910003
-    id: ebay:138022910003 · key: ckd7k9
-- no sales yet | $170.95 | 2020 $2 Firefighters Royal Australian Mint Roll-Heads/Tails-In Coin Tube✨ | ebay | read as: roll 2020 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198874086017
-    id: ebay:198874086017 · key: 156cbdk
-- no sales yet | $4.79 | 2020 $2 Coin - Olympics Tokyo (Resilience) - Circulated IN 2X2 FLIP lot 3 | ebay | read as: coin 2020 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237256155676
-    id: ebay:237256155676 · key: 5egacm
-- no sales yet | $5.2 | Firefighters 2020 Two Dollar Coloured Coin $2 Fire Fighters Australia Rare. nice | ebay | read as: coin 2020 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237256158123
-    id: ebay:237256158123 · key: 10hia4
-- no sales yet | $5.89 | Firefighters 2020 Two Dollar Coloured Coin $2 Fire Fighters Australia Rare. | ebay | read as: coin 2020 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237256240300
-    id: ebay:237256240300 · key: i45n67
-- no sales yet | $77.86 | Australia 2020-C $2 Firefighters Colorized C Mint Mark Coin PCGS Graded MS67 | ebay | read as: coin 2020 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237258626670
-    id: ebay:237258626670 · key: a3jueu
-- no sales yet | $56.76 | Australia 2020 $2 75th Ann End of WWII Coloured Coin PCGS MS65 | ebay | read as: coin 2020 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237258861221
-    id: ebay:237258861221 · key: 1ra8b9y
-- no sales yet | $47.21 | Royal Australian Mint 2020 $2 C Mintmark End of WWII 75th Coloured UNC RAM | ebay | read as: coin 2020 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257904596087
-    id: ebay:257904596087 · key: qhlskz
-- no sales yet | $8.5 | 2025 Australia $2 Poppy Wreath 80 Years On WWII Coloured Coin in Capsule UNC | ebay | read as: coin 2025 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267875453415
-    id: ebay:267875453415 · key: 18oe120
-- no sales yet | $13.7 | 2020 Paralympics Australia $2 coloued unc Coin | ebay | read as: coin 2020 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267879051395
-    id: ebay:267879051395 · key: zv8xfc
-- no sales yet | $23.7 | Australian Coins: 2020 Olympic Team Collection Set of 5 $2 UNC | ebay | read as: set 2020 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267879053419
-    id: ebay:267879053419 · key: 4n4gud
-- no sales yet | $44.62 | 2020 Australia's Firefighters $2 coin – Uncirculated Coin RAM Bag | ebay | read as: coin 2020 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287808983159
-    id: ebay:287808983159 · key: y0dp1n
-- no sales yet | $22.8 | RAM 2020 $2 Australia's Firefighters BRAVE Coin UNC Carded | ebay | read as: coin 2020 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307341519708
-    id: ebay:307341519708 · key: oh9k6f
-- no sales yet | $29.8 | RAM 2020 $2 75 Years - End of Second World War Coin UNC Carded | ebay | read as: coin 2020 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307341521770
-    id: ebay:307341521770 · key: ej4pea
-- no sales yet | $47.7 | 3x 2020 Australian Firefighters $2 RAM Coloured Coin Bag (5 Coins) | ebay | read as: bag 2020 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307341899219
-    id: ebay:307341899219 · key: 1xmdo72
-- no sales yet | $3.54 | 2024 Australian 20c Coin King Charles III UNC Ex Mint Bag in 2x2 Holder #A28 | ebay | read as: coin 2024 20c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307344162038
-    id: ebay:307344162038 · key: 1dxpzdf
-- no sales yet | $209.8 | RAM 2020 $2 Tooth Fairy Coin UNC Carded | ebay | read as: coin 2020 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307344453119
-    id: ebay:307344453119 · key: 14tmqga
-- no sales yet | $8.19 | 2020 $2 RAM Mint BOX of 25 Carded Coins Paralympic Coloured UNC | ebay | read as: coin 2020 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307344541809
-    id: ebay:307344541809 · key: 1krggmk
-- no sales yet | $35 | 2020 Australian $2 End of WW2 RAM Bag | ebay | read as: coin 2020 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307345376638
-    id: ebay:307345376638 · key: 2f5jc1
-- no sales yet | $35 | 2020 Australian $2 End of WW2 RAM Bag Unc | ebay | read as: coin 2020 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307345376751
-    id: ebay:307345376751 · key: 1vxbylx
-- no sales yet | $16.53 | 2026 $2 "Bingo – Hooray | ebay | read as: coin 2026 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336946030118
-    id: ebay:336946030118 · key: 98dpk5
-- no sales yet | $13.96 | 2020 Australia $2 Firefighters Elizabeth II Multi-Coloured Aluminium Bronze Coin | ebay | read as: coin 2020 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336946037472
-    id: ebay:336946037472 · key: 1spc9ok
-- no sales yet | $4.79 | 2020 $2 Olympic PASSION Coin is circulated LOT15 | ebay | read as: coin 2020 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336950010973
-    id: ebay:336950010973 · key: 8qv02j
-- no sales yet | $11.99 | Coronavirus Remembering 2020 Australia $2 Coin. Obscure private issue Covid 19 | ebay | read as: coin 2020 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366890428950
-    id: ebay:366890428950 · key: 1brzj92
-- no sales yet | $7.99 | 2020 Australia $2 coin ICC Women's T20 World Cup Cricket on RAM card | ebay | read as: coin 2020 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366890488476
-    id: ebay:366890488476 · key: g2xhqx
-- 19% over | $25.99 vs usual $21.9, 5 sales, medium | 2020 Australia Firefighters $2 C Mintmark UNC coin on RAM Card | ebay | read as: coin 2020 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366890500253
-    id: ebay:366890500253 · key: f7mup1
-- no sales yet | $4.6 | 2020 $2 TOKYO PARALYMPIC LIZZIE TEAM SET TO SOAR TWO DOLLAR QUEEN COIN CIRC,,,. | ebay | read as: set 2020 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366895966895
-    id: ebay:366895966895 · key: 1wqgrbn
-- no sales yet | $56.66 | 2020 Australia $2 Decimal Coin 75th Ann End of WWII PCGS MS62 | ebay | read as: coin 2020 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377746875543
-    id: ebay:377746875543 · key: x5cq3z
-- no sales yet | $77.86 | 2020 RAM $2 MS65 Australia Firefighters Coloured Uncirculated Coin | ebay | read as: coin 2020 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377748534310
-    id: ebay:377748534310 · key: 12d2u5p
-- no sales yet | $7.7 | 2020 & 2021 set x2 $1 DONATION DOLLAR - CIRC Australian coin one dollar | ebay | read as: set 2020 $1 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407443145652
-    id: ebay:407443145652 · key: we5l2o
-- no sales yet | $43.25 | 2020 Australian $2 Dollar Tokyo Olympic Coloured 5 Coin Set Folder | ebay | read as: set 2020 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407449570782
-    id: ebay:407449570782 · key: wmawnj
-- no sales yet | $83.26 | 2020 $2 Women's T20 World Cup Colorized PCGS MS66 Gold Shield Coin #59425501 | ebay | read as: coin 2020 $2 gold unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801059535350
-    id: ebay:801059535350 · key: z5pwc5
-- no sales yet | $744 | RARE 2020 $2 Love is Precious 1 Oz Silver Color Coin Birds of Paradise Romantic | ebay | read as: coin 2020 $2 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/820512409390
-    id: ebay:820512409390 · key: qajk5f
-- no sales yet | $19.95 | 2020 ICC Women’s T20 World Cup Cricket Coloured $2 Coin In Official RAM Folder | ebay | read as: set 2020 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840233470565
-    id: ebay:840233470565 · key: 15bxlot
-- no sales yet | $24.95 | 2020 Brave - Australia's Firefighters $2 Dollar Coin Uncirculated Carded | ebay | read as: coin 2020 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840233470630
-    id: ebay:840233470630 · key: cmj5tf
-- no sales yet | $38.11 | 2020 Australia $2 Coloured Commemorative 6 Coins Set - Tokyo Olympic Cir | ebay | read as: set 2020 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840241413923
-    id: ebay:840241413923 · key: 1overkw
-- no sales yet | $4.7 | Australia $2 Coloured Coin 2020 Olympic Team “Striving” lightly Circ. | ebay | read as: coin 2020 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/880219308698
-    id: ebay:880219308698 · key: 1g95zoa
-- no sales yet | $51.8 | RAM 2020 $2 Aboriginal Elder Coin UNC 0n RARE Corona Virus Card - Only 923 made | ebay | read as: coin 2020 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900179393259
-    id: ebay:900179393259 · key: 1d69ozj
-- no sales yet | $9.52 | 2020 Australian 75th Anniversary of The End of WWII $2 Uncirculated in 2x2 #261 | ebay | read as: coin 2020 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900187861932
-    id: ebay:900187861932 · key: 1ku7yef
-- no sales yet | $2030 | Australia 2020 2 Two Dollars Coin - 2020 Australian Olympic Team | ebay | read as: coin 2020 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/920279619736
-    id: ebay:920279619736 · key: 1eocgca
-- no sales yet | $55.85 | 2020 $2 Coin C Mintmark 75th Anniversary End Of WW2 Dove Peace Coloured UNC RAM | ebay | read as: coin 2020 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940184249731
-    id: ebay:940184249731 · key: 1ei6c73
-- no sales yet | $5.79 | 2019 $2 POLICE REMEMBRANCE AUSTRALIAN TWO DOLLAR COLOURED QUEEN COIN CIRC .... | ebay | read as: coin 2019 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117576387231
-    id: ebay:117576387231 · key: muxgfh
-- no sales yet | $170 | 2019 POLICE REMEMBRANCE DAY - RARE SEALED BAG OF 25 UNC COLOURED $2 COINS | ebay | read as: bag 2019 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128262676673
-    id: ebay:128262676673 · key: 1qu183u
-- no sales yet | $63.98 | 2019 Australia - 100 Years of Repatriation PNC $2 Coloured coin | ebay | read as: pnc 2019 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128263624128
-    id: ebay:128263624128 · key: y8pdjr
-- no sales yet | $19.99 | 2019 1c 1 Cent Mr Squiggle Coin in 2x2 Holder - Ex Set Choice Unc #2 | ebay | read as: set 2019 1c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128263993207
-    id: ebay:128263993207 · key: wkdtyi
-- no sales yet | $37.33 | Australia 2019 $2 Decimal One Hundred Years of Repatriation Elizabeth II Coin | ebay | read as: coin 2019 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/138019336574
-    id: ebay:138019336574 · key: fzbmnq
-- no sales yet | $18.69 | Australia 2019 $2 Decimal Coin Mr Squiggle - Blackboard Bimetallic | ebay | read as: coin 2019 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/138019338874
-    id: ebay:138019338874 · key: 1wm4ogj
-- no sales yet | $6.1 | Australia $2 Police Remembrance Coin 2019 x5 in RAM bag. Very low mintage of 2m | ebay | read as: coin 2019 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/138022765010
-    id: ebay:138022765010 · key: fy5ige
-- no sales yet | $6.99 | 2019 $2 POLICE REMEMBRANCE AUSTRALIAN TWO DOLLAR COLOURED QUEEN COIN CIRC | ebay | read as: coin 2019 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168929190089
-    id: ebay:168929190089 · key: 18l9vnz
-- no sales yet | $110 | 2019 $2 Police Remembrance Coins. Ram Bag Of 25 UNC | ebay | read as: bag 2019 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168941875912
-    id: ebay:168941875912 · key: 65mge4
-- no sales yet | $5.7 | AUSTRALIA $2 TWO DOLLAR 2019 MR SQUIGGLE BILL QEII ERA COLLECTOR COIN LOW MINTAG | ebay | read as: coin 2019 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206781092072
-    id: ebay:206781092072 · key: 1hi06ns
-- no sales yet | $5.4 | 2019 2 x Police Remembrance $2 Coins - Lightly Circ - FREE POSTAGE 📮 | ebay | read as: coin 2019 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227665571674
-    id: ebay:227665571674 · key: lasodg
-- no sales yet | $5.4 | 2020 2 x Firefighters $2 Coins - Lightly Circulated - FREE POSTAGE 📮 | ebay | read as: coin 2020 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227665573373
-    id: ebay:227665573373 · key: 17tchqo
-- no sales yet | $15.99 | VINTAGE AUSTRALIAN TWO DOLLAR COIN 2019 MR SQUIGGLE $2 MONEY | ebay | read as: coin 2019 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267873120659
-    id: ebay:267873120659 · key: 1qttvdi
-- no sales yet | $77.09 | C-Mint $2 PCGS MS67 x 4 Slabs 2019-2025 in PCGS Holder | ebay | read as: coin 2025 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287804342026
-    id: ebay:287804342026 · key: 1pg0l5e
-- no sales yet | $206.5 | RAM Mint Roll 2019 $2 JC Aboriginal Elder QEII Coin in Tube with Sticker H/H UNC | ebay | read as: roll 2019 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307335543941
-    id: ebay:307335543941 · key: 17642dn
-- no sales yet | $34.99 | 2019 Australian $2 Coin "Wallabies Australia Colorized" PCGS MS64 | ebay | read as: coin 2019 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307335620880
-    id: ebay:307335620880 · key: lpqnis
-- no sales yet | $7.8 | RARE 2019 Australian $2 Two Dollar Colour Coin - ‘Mr Squiggle BLACKBOARD’ | ebay | read as: coin 2019 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307335738308
-    id: ebay:307335738308 · key: 30gupl
-- no sales yet | $20.8 | RAM 2019 $2 Repatriation Centenary Coin on Custom Card UNC in Capsule | ebay | read as: coin 2019 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307336162684
-    id: ebay:307336162684 · key: 1sco2cx
-- no sales yet | $24.8 | RAM 2019 $2 Police Remembrance Coin on Custom Card UNC in Capsule | ebay | read as: coin 2019 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307336196427
-    id: ebay:307336196427 · key: p3gyzn
-- no sales yet | $38.99 | 2019 Australian $2 Police Remembrance Coin – RAM Bag of 5 Coins | ebay | read as: bag 2019 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307341128312
-    id: ebay:307341128312 · key: 103bbco
-- no sales yet | $433.26 | 2019 Perth Mint Australian Kookaburra 2-Coin 2oz 0.9999 Silver ANDA Box | ebay | read as: bullion 2019 2oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327513846194
-    id: ebay:327513846194 · key: 1lewvy
-- no sales yet | $17.69 | Australia 2019 $2 Police Remembrance Coloured Two Dollars Al-Br Business | ebay | read as: coin 2019 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336940452865
-    id: ebay:336940452865 · key: 1pip5eg
-- no sales yet | $38.95 | 🔥2019-2022 UNC🔥 $2 Emergency Services: Police, Ambulance,Fire (x4 Coin Set)🔥 | ebay | read as: set 2019 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336946996664
-    id: ebay:336946996664 · key: 14arsx3
-- no sales yet | $51.31 | 🔥2019 UNC🔥 "$2 COIN: "MR SQUIGGLE" - (4 COIN SET) -🔥 | ebay | read as: set 2019 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336947024096
-    id: ebay:336947024096 · key: 1ex9wey
-- no sales yet | $5.1 | 2019 $2 MR SQUIGGLE BILL AUSTRALIAN TWO DOLLAR COLOURED COIN QUEEN RARE CIRC.... | ebay | read as: coin 2019 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336953066732
-    id: ebay:336953066732 · key: 1unuz8v
-- no sales yet | $8.5 | 2019 POLICE Remembrance 2 Dollar Coin Uncirculated Fresh From Roll In 2x2 | ebay | read as: roll 2019 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366880651187
-    id: ebay:366880651187 · key: 8huv1s
-- no sales yet | $61.25 | Australia 2019 Wallabies $2 Coloured Coin PCGS MS66 graded | ebay | read as: coin 2019 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366890227234
-    id: ebay:366890227234 · key: 1en4zp3
-- no sales yet | $7.49 | 2019 Rugby World Cup Australian Wallabies $2 Coin RAM Card | ebay | read as: coin 2019 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366890487874
-    id: ebay:366890487874 · key: 3m2i5v
-- no sales yet | $43.77 | 2019 Special Edition $2 Two Dollars Coin Australian Edition - Very Collectable | ebay | read as: coin 2019 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366891369259
-    id: ebay:366891369259 · key: 11oi499
-- no sales yet | $7.73 | Lot of 5 Australian Coloured 2 Dollar Coins Matildas Squiggle Wiggles 2020 | ebay | read as: coin 2020 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377737312750
-    id: ebay:377737312750 · key: 1mga4rr
-- no sales yet | $10.94 | 2019 Australia $2 Colour Coin Wallabies Australia World Cup -#3 | ebay | read as: coin 2019 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/820485929136
-    id: ebay:820485929136 · key: 16b1f2r
-- no sales yet | $83.96 | 2019 Police Remembrance $2 Coins x25 SEALED RAM Mint Security Bag UNC | ebay | read as: coin 2019 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/880218798792
-    id: ebay:880218798792 · key: fa9aiv
-- no sales yet | $176.5 | C&C Certified Roll 2019 $2 Police Remembrance Coin in Tube with Sticker H/T | ebay | read as: roll 2019 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900171043745
-    id: ebay:900171043745 · key: 1rrghaq
-- no sales yet | $27.8 | RAM 2019 $2 Repatriation Centenary Coin UNC Carded | ebay | read as: coin 2019 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900179379284
-    id: ebay:900179379284 · key: 41b67q
-- no sales yet | $12.76 | 2019 $2 ANZAC 100 Years of Repatriation Australian UNCIR comes in 2x2 #257 | ebay | read as: coin 2019 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900187755467
-    id: ebay:900187755467 · key: sncizi
-- no sales yet | $5.2 | 2019 50c International Year Of Indigenous Languages Rare 2.0m comes in 2x2 #268 | ebay | read as: coin 2019 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900188138505
-    id: ebay:900188138505 · key: 4g1f2v
-- no sales yet | $60.75 | 2019 $2 Australian Commemorative Police Remembrance Day PNC & 5 Coin RAM Bag UNC | ebay | read as: pnc 2019 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940167200185
-    id: ebay:940167200185 · key: 21isnh
-- no sales yet | $56.75 | 2019 Australian $2 Coin PNC Repatriation 100 Years Australia Post Two Dollar | ebay | read as: pnc 2019 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940184250417
-    id: ebay:940184250417 · key: 1q2h5xk
-- no sales yet | $7.22 | UNC 2018-2022 $2 Coloured two dollar coin pack Queen effigy RAM (9 Coins) | ebay | read as: coin 2022 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117570744360
-    id: ebay:117570744360 · key: 4e0vuq
-- no sales yet | $23.9 | 🔥RARE.🔥2018 Australia $2 Coloured Coin Lest We Forget, Eternal Flame🔥 | ebay | read as: coin 2018 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117573555803
-    id: ebay:117573555803 · key: yuz963
-- no sales yet | $189 | 2018 Australia Remembrance Day Poppy 30th Ann. $2 Coin PCGS MS67 | ebay | read as: coin 2018 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128250278614
-    id: ebay:128250278614 · key: mwqzxw
-- no sales yet | $65 | 2018 Australia 50 Yrs Decimal Currency Changeover 30th Ann. $2 Coin PCGS MS67 | ebay | read as: coin 2018 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128250337547
-    id: ebay:128250337547 · key: fe27yi
-- no sales yet | $70 | 2018 Australia 4th Portrait $2 Coin PCGS MS67 | ebay | read as: coin 2018 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128250347310
-    id: ebay:128250347310 · key: 2uxwhe
-- no sales yet | $99 | 2018 Australia Lest We Forget - War Graves 30th Ann. $2 Coin PCGS MS67 | ebay | read as: coin 2018 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128250354900
-    id: ebay:128250354900 · key: l39uvh
-- no sales yet | $275 | 2018 Australia Queen's Coronation 30th Ann. $2 Coin PCGS MS67 | ebay | read as: coin 2018 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128250386051
-    id: ebay:128250386051 · key: 12wswgl
-- no sales yet | $99 | 2018 Australia Lest We Forget Eternal Flame $2 Coin PCGS MS67 | ebay | read as: coin 2018 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128250398549
-    id: ebay:128250398549 · key: 1dllyyi
-- no sales yet | $6.99 | 2018 $2 LEST WE FORGET CIRCULATED COIN RAM MINT x 1 | ebay | read as: coin 2018 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128256286225
-    id: ebay:128256286225 · key: 433ect
-- no sales yet | $56.66 | 2018 2 Dollars Invictus Games Coins- Mixed 12 Coin Lot. | ebay | read as: coin 2018 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/138009129469
-    id: ebay:138009129469 · key: 1fjzabq
-- no sales yet | $6.63 | Lot Of 3 2019 Police Remembrance $2 Coins. Circulated In Good Condition. | ebay | read as: coin 2019 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/138009142525
-    id: ebay:138009142525 · key: sjig3i
-- no sales yet | $7.52 | 2018 Australia $2 Eternal Flame. Lot of 5 in Capsules. Lightly Circulated. | ebay | read as: coin 2018 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/138009209899
-    id: ebay:138009209899 · key: 14jcdud
-- no sales yet | $103.17 | chipped/ cracked / damaged Australia 2018 $2 Decimal Coin Invictus Games Sydney | ebay | read as: coin 2018 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/138019332533
-    id: ebay:138019332533 · key: 1ajwnrd
-- no sales yet | $4 | 2018 $2 ANZAC Remembrance Eternal Flame Coin - Circ. 10 coins | ebay | read as: coin 2018 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147729968729
-    id: ebay:147729968729 · key: 18rnrgk
-- no sales yet | $325 | 2018 $1 Dragon & Phoenix 1oz Silver Proof BOX / COA / COIN Mintage: 2,500 | ebay | read as: coin 2018 $1 1oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168929915620
-    id: ebay:168929915620 · key: 1h6u4hf
-- 3% under | $616.43 vs usual $632, 2 sales, low | Royal Australian Mint 2018 30th Anniversary $2 Coin Mint Set Aluminium Bronze | ebay | read as: mint_set 2018 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168939867795
-    id: ebay:168939867795 · key: 1kivmak
-- no sales yet | $369.45 | 2018 $2 Eternal Flame Royal Australian Mint Roll-Heads/Tails-In Coin Tube✨ | ebay | read as: roll 2018 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198874058220
-    id: ebay:198874058220 · key: 1ouaqbp
-- no sales yet | $355 | 2018 RAM 30th $2 Coin 'S' Privy Mark Proof Coin | ebay | read as: coin 2018 $2 S mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198878499974
-    id: ebay:198878499974 · key: 1ys60v9
-- no sales yet | $1890.96 | $2 Australian Coin - Eternal flame - 2018 | ebay | read as: coin 2018 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227664520337
-    id: ebay:227664520337 · key: 5dqvgn
-- no sales yet | $5.4 | 2 x 2018 Invictus Games $2 Coin - Circulated - In 2x2 Coin Holder - FREE POST 📮 | ebay | read as: coin 2018 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227665596097
-    id: ebay:227665596097 · key: jptgoj
-- no sales yet | $10.02 | 🔥2018 / 2019 UNC🔥 "$2 COIN: "Repatriation / Armistice" (x2 COINS)🔥 | ebay | read as: coin 2019 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237255507835
-    id: ebay:237255507835 · key: 1ovoxp
-- no sales yet | $5 | $2 2018 ETERNAL FLAME Coloured $2 Coin CIRC COIN | ebay | read as: coin 2018 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237259566854
-    id: ebay:237259566854 · key: 18dw8x2
-- no sales yet | $43.09 | 2018 Australian $2 Commonwealth Games coloured circulated coin Set - 3 coins | ebay | read as: set 2018 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237263055264
-    id: ebay:237263055264 · key: pz063b
-- no sales yet | $7.35 | 2018 Commonwealth Games Team $2 Dollar coloured Coin good circulated condition | ebay | read as: coin 2018 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287801381916
-    id: ebay:287801381916 · key: a6toc8
-- no sales yet | $19.35 | Royal Australian Mint 2018 $2 ‘Resourceful’ 100 Years of ANZAC Coin | ebay | read as: coin 2018 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287802306426
-    id: ebay:287802306426 · key: 1xefysn
-- no sales yet | $53.26 | 2018 Australian $2 Coin "Armistice Centenary" PCGS MS64 | ebay | read as: coin 2018 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307335840785
-    id: ebay:307335840785 · key: zh02mm
-- no sales yet | $43.8 | RAM 2018 $2 Eternal Flame Lest We Forget Coin UNC Carded | ebay | read as: coin 2018 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307341520546
-    id: ebay:307341520546 · key: p9q37j
-- no sales yet | $4.79 | 2018 -Eternal Flame- $2 Coin in 2x2 flip virtually unc | ebay | read as: coin 2018 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366895919032
-    id: ebay:366895919032 · key: 1ptc5h
-- no sales yet | $428.25 | 2018 Australia 30th Anniversary $2 Coin Set/Folder -11 Coins Only, No Red Poppy | ebay | read as: set 2018 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377751363481
-    id: ebay:377751363481 · key: o5qmuy
-- no sales yet | $1058.96 | 2018 Australia $2 Commonwealth Games Team Coloured Decimal Coin, Al-Bronze | ebay | read as: coin 2018 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801050883670
-    id: ebay:801050883670 · key: pgt1s7
-- no sales yet | $150.69 | 2018-C Australia $2 Armistice Centenary PCGS MS68 Bi-Metallic | ebay | read as: coin 2018 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/820495570864
-    id: ebay:820495570864 · key: 1q74a94
-- no sales yet | $16.9 | 2018 Australia $2 Coin ARMISTICE REMEMBRANCE DAY RED POPPY - Cir | ebay | read as: coin 2018 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/820503058224
-    id: ebay:820503058224 · key: 1fyccu7
-- no sales yet | $156.9 | Australia 2018 50 Cents AC/DC Choice UNC in 2x2 Coin Holder LIMITED ISSUE | ebay | read as: coin 2018 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840221176945
-    id: ebay:840221176945 · key: 11kqz4g
-- no sales yet | $2090.7 | 2018 RAM $2 30th Anniversary Twelve Coin Collection Folder Coloured Uncirculated | ebay | read as: set 2018 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840233564452
-    id: ebay:840233564452 · key: 4jesy5
-- no sales yet | $136.16 | Royal Australian Mint 2018 Lest We Forget Eternal Flame $2 C Coloured Unc | ebay | read as: coin 2018 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840238963074
-    id: ebay:840238963074 · key: 1tukwvm
-- no sales yet | $167 | 2018 ETERNAL FLAME $2 COINS - SEALED MINT BAG OF 25 COINS | ebay | read as: bag 2018 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/880213692423
-    id: ebay:880213692423 · key: 9clkf1
-- no sales yet | $110.46 | 2018 Eternal Flame $2 Coins x25 SEALED RAM Mint Security Bag UNC | ebay | read as: coin 2018 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/880218805816
-    id: ebay:880218805816 · key: aawsaf
-- no sales yet | $27.8 | RAM 2018 $2 Eternal Flame Coin on Custom Card UNC in Capsule | ebay | read as: coin 2018 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900171888113
-    id: ebay:900171888113 · key: 1xwi611
-- no sales yet | $34.8 | RAM 2018 $2 Invictus Games Coin UNC Carded | ebay | read as: coin 2018 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900179302555
-    id: ebay:900179302555 · key: 4k3qmm
-- no sales yet | $599.8 | 2018 $2 RAM Mint 30th Anniversary Set UNC Twelve Coins Folder | ebay | read as: set 2018 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900183816113
-    id: ebay:900183816113 · key: 11qzkv8
-- no sales yet | $5.2 | 2018 50 Cent Coin - circulated - Coat Of Arms - Scarce 5.4m - Comes In 2x2 #270 | ebay | read as: coin 2018 50c circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900188230884
-    id: ebay:900188230884 · key: unbupi
-- no sales yet | $95.95 | 2018 $2 Armistice Centenary Remembrance Day Coloured UNC Coin RAM C Mintmark | ebay | read as: coin 2018 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940184250259
-    id: ebay:940184250259 · key: lnmet1
-- no sales yet | $9.8 | $2 2017 Rosemary, Remembrance day, Australian great condition in 2x2 | ebay | read as: coin 2017 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117565053582
-    id: ebay:117565053582 · key: 3i4zfb
-- no sales yet | $5.3 | 2017 $2.00 REMEMBRANCE DAY COLOURED COIN CIRCULATED lot 2 | ebay | read as: coin 2017 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117576386945
-    id: ebay:117576386945 · key: 4zofc5
-- no sales yet | $5.3 | 2017 $2.00 REMEMBRANCE DAY COLOURED COIN CIRCULATED | ebay | read as: coin 2017 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117576477624
-    id: ebay:117576477624 · key: bqbl4g
-- no sales yet | $17.96 | 2017 $2 Possum Magic Australian Two dollar Coloured 3 Coin set RARE CIRC | ebay | read as: set 2017 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117577274163
-    id: ebay:117577274163 · key: 9jwwe5
-- no sales yet | $114 | 2017 ANZAC Centenary Set of 14 Coins UNC in 2x2 Coin Holders + FREE Album Page | ebay | read as: set 2017 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128246546828
-    id: ebay:128246546828 · key: 1nmql1f
-- no sales yet | $39.95 | 2017 $2 Lest We Forget Mosaic ANZAC Coloured UNC Coin Downies Carded Australia | ebay | read as: coin 2017 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128253959960
-    id: ebay:128253959960 · key: 6ljyeb
-- no sales yet | $310.95 | 2017 $2 Anzac Lest We Forget Royal Australian Mint Roll-Heads/Tails-In Coin Tube | ebay | read as: roll 2017 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198861364643
-    id: ebay:198861364643 · key: 3uzo2w
-- no sales yet | $39 | 2017 RAM Lest We Forget Hall of Memory Coloured Uncirculated $2 Coin | ebay | read as: coin 2017 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198884997288
-    id: ebay:198884997288 · key: jdwa6q
-- no sales yet | $19.31 | Australia 2017 $2 Remembrance Day Colourised Coin Aluminium Bronze Decimal | ebay | read as: coin 2017 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227658400564
-    id: ebay:227658400564 · key: 12hg3f8
-- no sales yet | $239.99 | 2 ounce Year of the Rooster 2017 Perth Mint Silver Coin 9999 | ebay | read as: bullion 2017 2oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227667122942
-    id: ebay:227667122942 · key: 6fzcep
-- 141% over | $60.06 vs usual $24.95, 4 sales, medium | 2017 2 Cent STUART DEVLIN “Revisiting A Vision“ UNC COIN ON CARD | ebay | read as: coin 2017 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227670310795
-    id: ebay:227670310795 · key: 1pghwgj
-- no sales yet | $106.48 | 2017 $2 Remembrance Day 'C' Mintmark Rosemary Coloured Coin UNC RAM Folder | ebay | read as: coin 2017 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237252135834
-    id: ebay:237252135834 · key: nx58jm
-- no sales yet | $459.08 | Australia 2017 $2 Remembrance Day Coloured Uncirculated Coin Mint Roll | ebay | read as: roll 2017 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267871388856
-    id: ebay:267871388856 · key: djg51m
-- no sales yet | $10.02 | 2017 Remembrance- Ring Of Rosemary $2 UNC Coloured coin, from RAM 5 coin bag | ebay | read as: coin 2017 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267878233832
-    id: ebay:267878233832 · key: 1orf3m8
-- no sales yet | $5.95 | 2017 Australian Anzac Eternal Flame $2 Coin Two Dollars Lest We Forget - CIRC | ebay | read as: coin 2017 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287791999240
-    id: ebay:287791999240 · key: 14307g3
-- no sales yet | $7.44 | 2017 $2 Remembrance coloured Coin Lest We Forget. VGC circulated mosaic | ebay | read as: coin 2017 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287801375393
-    id: ebay:287801375393 · key: r38qez
-- no sales yet | $133.5 | PCGS Graded Coin Slab MS67 2017-C $2 Remembrance Day RAM | ebay | read as: coin 2017 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307332631302
-    id: ebay:307332631302 · key: gb2d9o
-- no sales yet | $7.4 | 2017 $2 Mosaic Lest We Forget ANZAC AUSTRALIAN Two Dollar Coloured Coin | ebay | read as: coin 2017 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307332792552
-    id: ebay:307332792552 · key: y1aabj
-- no sales yet | $7 | 2017 $2 PURPLE POSSUM MAGIC HUSH CAN SEE HER TAIL TWO DOLLAR COIN CIRC RARE | ebay | read as: coin 2017 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307334035569
-    id: ebay:307334035569 · key: c1ke1r
-- no sales yet | $33.8 | RAM 2017 $2 Rosemary Remembrance Coin on Custom Card UNC in Capsule | ebay | read as: coin 2017 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307336247190
-    id: ebay:307336247190 · key: 10xfo2f
-- no sales yet | $38.8 | RAM 2017 $2 Remembrance Day Rosemary Coin UNC Carded | ebay | read as: coin 2017 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307341444831
-    id: ebay:307341444831 · key: ru1jys
-- no sales yet | $6 | 2017 $2 PURPLE POSSUM MAGIC HUSH CAN SEE HER TAIL AUSTRALIA TWO DOLLAR COIN CIRC | ebay | read as: coin 2017 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327509406041
-    id: ebay:327509406041 · key: a8bf7n
-- no sales yet | $68.25 | Australia 2017 Remembrance Day $2 Coin PCGS MS66 | ebay | read as: coin 2017 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366875843040
-    id: ebay:366875843040 · key: rn6kho
-- no sales yet | $78.25 | Australia 2017 Possum Magic Visible Hush $2 Coin PCGS MS66 graded | ebay | read as: coin 2017 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366875844878
-    id: ebay:366875844878 · key: 1duxbtk
-- no sales yet | $78.25 | Australia 2017 Possum Magic Hush's Tail $2 Coin PCGS MS66 graded | ebay | read as: coin 2017 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366875845341
-    id: ebay:366875845341 · key: rd9oyc
-- no sales yet | $180.25 | 2017 $2 Lest We Forget Mosaic Cotton and Co H/T Uncirculated Roll with tube | ebay | read as: roll 2017 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366876331044
-    id: ebay:366876331044 · key: ahi7ix
-- no sales yet | $432.96 | Australia Lest We Forget 2017 $2 Uncirculated 25-Coin Security Bag | ebay | read as: coin 2017 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366882128845
-    id: ebay:366882128845 · key: 1c8kxky
-- no sales yet | $68.25 | 2017 Lest We Forget Centenary of WWI $2 Coin C Mintmark PNC | ebay | read as: pnc 2017 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366890521458
-    id: ebay:366890521458 · key: j2v3ah
-- 28% over | $31.99 vs usual $24.95, 4 sales, medium | 2017 Stuart Devlin Revisiting a Vision 2c Bronze UNC Uncirculated Coin | ebay | read as: coin 2017 2c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366893636606
-    id: ebay:366893636606 · key: 26d6zy
-- no sales yet | $5.2 | 2017 $2 Mosaic Lest We Forget ANZAC Two Dollar Coloured lightly circ | ebay | read as: coin 2017 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366895979135
-    id: ebay:366895979135 · key: bkrwqe
-- no sales yet | $63.81 | 2017 Australia $2 Remembrance coin RAM MINT 5 coin satchel | ebay | read as: coin 2017 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377746991048
-    id: ebay:377746991048 · key: me4z7b
-- no sales yet | $83.86 | Royal Australian Mint 2017 $2 Coloured Mintmark Uncirculated Coin Lest We Forget | ebay | read as: coin 2017 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407430190435
-    id: ebay:407430190435 · key: 12b8sex
-- no sales yet | $529 | Australia 2017 Planetary Coins Venus. TOP POP.PCGS MS70RD - 2-c | ebay | read as: coin 2017 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407443134453
-    id: ebay:407443134453 · key: 1xku1jn
-- no sales yet | $215.69 | 2017-C Australian $2 Remembrance Day Coin PCGS MS67 | ebay | read as: coin 2017 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801028830280
-    id: ebay:801028830280 · key: o9t7dd
-- no sales yet | $99.09 | 2017 Australian $2 Remembrance Day Coloured Coin PCGS MS64 Gold Shield | ebay | read as: coin 2017 $2 gold unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801028830476
-    id: ebay:801028830476 · key: 6mvqgk
-- no sales yet | $77.89 | 2017 Australian $2 Remembrance Day Coloured Coin PCGS MS63 Gold Shield | ebay | read as: coin 2017 $2 gold unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801028830510
-    id: ebay:801028830510 · key: 1irgurl
+- no sales yet | $49.95 | 2025 $1 Year of the Snake Uncirculated 2 Coin Set - Lunar Series | shop:John Platts Stamps & Coins | read as: mint_set 2025 $1 unc | AI: not read | price not confirmed | https://www.jpsnc.com.au/product/2025-$1-Year-of-the-Snake-Uncirculated-2-Coin-Set-Lunar-Series
+    id: shop:jpsnc.com.au:084ec60bad60b3c7 · key: bsltko
+    description read: This two-coin set celebrates the Year of the Snake and is an auspicious and traditional gift or collectible for Lunar New Year. People born in the year of the Snake are said to be wise, calm and observant. This two-coin set celebrates the Year of the Snake and is an auspicious and traditional gift or collectible for Lunar New Year. People born in the year of the Snake are said to be wise, calm and observant. This two-coin set celebrates the Year of the Snake and is an auspicious and traditional gift or collectible for Lunar New Year. People born in the year of the Snake are said to be wise, calm and observant.
+- no sales yet | $25 | 2025 $2 Toothfairy | shop:John Platts Stamps & Coins | read as: coin 2025 $2 | AI: not read | price not confirmed | https://www.jpsnc.com.au/product/2025-$2-Toothfairy
+    id: shop:jpsnc.com.au:99d6cabbd72cb5bc · key: xk2urk
+    description read: 2025 Tooth Fairy $2 in original RAM card Uncirculated For generations, the Tooth Fairy has brought joy to Australian children, turning the loss of a baby tooth into a magical moment. For centuries, this beloved tradition has delighted families, with parents adding their own touches of wonder — sprinkling glitter or leaving notes alongside coins. 2025 Tooth Fairy $2 in original RAM card Uncirculated For generations, the Tooth Fairy has brought joy to Australian children, turning the loss of a baby tooth into a magical moment. For centuries, this beloved tradition has delighted families, with parents adding their own touches of wonder — sprinkling glitter or leaving notes alongside coins. 2025
+- no sales yet | $24.71 | 2018 20c Coin - The Anzac Spirit Values - PATRIOTIC | ebay | read as: coin 2018 20c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/204367159832
+    id: ebay:204367159832 · key: 1twobhk
+- no sales yet | $213.44 | 2026 $2 The Last Post C Mintmark Coloured Silver Proof Coin RAM Remembrance Day | ebay | read as: coin 2026 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137968672196
+    id: ebay:137968672196 · key: 1v0ria2
+- no sales yet | $178.6 | The Last Post - $2 Silver Proof C Mintmark Coin | ebay | read as: coin $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168885621828
+    id: ebay:168885621828 · key: 1vg7enn
+- 47% over | $47 vs usual $32, 2 sales, low | 2026 Australia $2 The Last Post C Mintmark Coloured Uncirculated Coin | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198832886999
+    id: ebay:198832886999 · key: 1hp8m35
+- no sales yet | $51.36 | The Last Post Remembrance 2026 $2 Coin - C Mintmark - Coloured Uncirculated | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206727579543
+    id: ebay:206727579543 · key: 6y6r8m
+- no sales yet | $58.44 | 2026 The Last post C mintmarked $2 coloured coin, Royal Australian Mint | ebay | read as: coin 2026 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227629632356
+    id: ebay:227629632356 · key: 1glnvj6
+- no sales yet | $56.66 | RAM 2026 The Last Post Remembrance $2 'C' Mintmark UNC Coloured Coin In Card | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287809746497
+    id: ebay:287809746497 · key: f069d0
+- no sales yet | $209 | 2026 $2 The Last Post C Mintmark Coloured Silver Proof Coin RAM In Hand | ebay | read as: coin 2026 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366831803371
+    id: ebay:366831803371 · key: nqpyzt
+- no sales yet | $208.25 | 2026 The Last Post Remembrance $2 Silver Proof Coin - 'C' Mintmark | ebay | read as: coin 2026 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407389347666
+    id: ebay:407389347666 · key: qmtstg
+- 82% over | $58.26 vs usual $32, 2 sales, low | 2026 Australian $2 Coin - The Last Post C Mintmark Coloured Uncirculated | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800995006226
+    id: ebay:800995006226 · key: 8t1agc
+- 277% over | $115 vs usual $30.49, 2 sales, low | Australia: 2026 $2 The Last Post Remembrance Day 'C' Mintmark Coloured Coin | ebay | read as: coin 2026 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/820386372576
+    id: ebay:820386372576 · key: eucqmr
+- 32% over | $209.99 vs usual $159.7, 3 sales, low | 2026 Australia $2 The Last Post C Mintmark Coloured Silver Proof Coin- FREE SHIP | ebay | read as: coin 2026 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900125819650
+    id: ebay:900125819650 · key: k6164y
+- no sales yet | $231.56 | 2026 $2 The Last Post Complete 3pc Set Silver Proof C Mintmark UNC Coin & PNC | ebay | read as: pnc 2026 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900142237513
+    id: ebay:900142237513 · key: 7yxha6
+- no sales yet | $220.96 | 2026 The Last Post Remembrance $2 Silver Proof Coin - 'C' Mintmark | ebay | read as: coin 2026 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940121149982
+    id: ebay:940121149982 · key: qmtstg
+- no sales yet | $40 | Australia: $2 The Last Post Carded (2026)("C" Mintmark) | ebay | read as: coin 2026 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960248071998
+    id: ebay:960248071998 · key: xn1xxj
+- no sales yet | $8.63 | The Last Post Remembrance 2026 Two Dollar Purple Coloured $2 Coin Australia UNC | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/138013451609
+    id: ebay:138013451609 · key: 1709axn
+- 46% over | $233.43 vs usual $159.7, 3 sales, low | 2026 Australia $2 The Last Post ‘C’ Mintmark Coloured Silver Proof Coin 99.9% Ag | ebay | read as: coin 2026 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/138013859708
+    id: ebay:138013859708 · key: ngxhm0
+- 3% under | $29.49 vs usual $30.49, 2 sales, low | AU 2026 $2 The Last Post Remembrance Day 'C' Mintmark Coloured Coin on Card | ebay | read as: coin 2026 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168917739068
+    id: ebay:168917739068 · key: 16d4cb0
+- no sales yet | $166.9 | 2026 The Last Post Remembrance $2 Silver Proof Coin - 'C' Mintmark | ebay | read as: coin 2026 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168939995519
+    id: ebay:168939995519 · key: qmtstg
+- 2% under | $29.99 vs usual $30.49, 2 sales, low | Australia: 2026 $2 The Last Post Remembrance Day 'C' Mintmark Coloured Coin | ebay | read as: coin 2026 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198850790318
+    id: ebay:198850790318 · key: eucqmr
+- no sales yet | $139.99 | 2026 $2 The Last Post Remembrance Day Limited Edition PNC coin cover 0642/1111 | ebay | read as: pnc 2026 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198857719734
+    id: ebay:198857719734 · key: qr2bi1
+- 5% over | $167.96 vs usual $159.7, 3 sales, low | Royal Australian Mint 2026 $2 C Mintmark The Last Post Coloured Silver Proof | ebay | read as: coin 2026 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198876954937
+    id: ebay:198876954937 · key: 1o0rmxb
+- no sales yet | $199.95 | 2026 $2 The Last Post Silver ‘C’ Mintmark Coloured Silver Proof Coin in Hand ✅✅ | ebay | read as: coin 2026 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206777312980
+    id: ebay:206777312980 · key: 1uqbcih
+- no sales yet | $12.4 | 2026 $2 The Last Post Coin Uncirculated Ex Premium Mint Roll Single Coin | ebay | read as: roll 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227660001966
+    id: ebay:227660001966 · key: tmlkq6
+- no sales yet | $141.46 | 2026 The Last Post Remembrance Day $2 Limited Edition Impressions PNC | ebay | read as: pnc 2026 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237252040567
+    id: ebay:237252040567 · key: c468bc
+- 7% over | $32.49 vs usual $30.49, 2 sales, low | Australia: 2026 $2 The Last Post Remembrance Day 'C' Mintmark Coloured Coin | ebay | read as: coin 2026 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257888559015
+    id: ebay:257888559015 · key: eucqmr
+- no sales yet | $138.26 | 2026 $2 The Last Post Impressions Limited Edition 1111 PNC Remembrance Day | ebay | read as: pnc 2026 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257890125372
+    id: ebay:257890125372 · key: 9tmzz0
+- no sales yet | $237.26 | 2026 The Last Post $2 Silver Proof Coin & 'C' Mintmark Coloured Coin Set. | ebay | read as: set 2026 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257897895753
+    id: ebay:257897895753 · key: 1i33yee
+- no sales yet | $50 | 2026 $2 Coloured Coin - The Last Post Remembrance Day - PNC | ebay | read as: pnc 2026 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257904779290
+    id: ebay:257904779290 · key: eknc1o
+- no sales yet | $194.92 | Australia 2026-C $2 The Last Post Coloured Silver Proof Coin | ebay | read as: coin 2026 $2 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267871294390
+    id: ebay:267871294390 · key: 150bkkx
+- no sales yet | $19.74 | 2026 AUS Remembrance The Last Post $2 Coloured Coin UNC | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287784042772
+    id: ebay:287784042772 · key: gyzbio
+- no sales yet | $190.5 | 2026 Australia $2 The Last Post 'C' mintmark + Premium Mint Roll PACKAGE | ebay | read as: roll 2026 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287788677126
+    id: ebay:287788677126 · key: jj8q4b
+- no sales yet | $190.5 | The Last Post Mint Roll PACKAGE + 2026 Australia $2 The Last Post 'C' mintmark | ebay | read as: roll 2026 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287788681697
+    id: ebay:287788681697 · key: 18wysdp
+- no sales yet | $35.5 | 2026 $2 The Last Post Coloured remembrance Uncirculated 4 x Coin -From Mint Roll | ebay | read as: roll 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287788691531
+    id: ebay:287788691531 · key: 9goaa4
+- no sales yet | $294.12 | 2026 The Last Post $2 Silver Proof Coin and $2 coin roll | ebay | read as: roll 2026 $2 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287797576477
+    id: ebay:287797576477 · key: em5rq5
+- no sales yet | $8.99 | UNC 2026 $2 The Last Post Remembrance Two dollar Coloured Coin ex roll – PRESALE | ebay | read as: roll 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307334551195
+    id: ebay:307334551195 · key: 1jpyycc
+- no sales yet | $198.9 | 🪙 2026 AUS Remembrance The Last Post $2 Coloured PNC Impression 2PC SET UNC 💥 | ebay | read as: pnc 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336935019708
+    id: ebay:336935019708 · key: 1lvj77t
+- no sales yet | $10.66 | 🔥2026 UNC🔥 "$2 THE LAST POST x4 COINS🔥 | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336936569355
+    id: ebay:336936569355 · key: 1sldc7m
+- no sales yet | $40 | 4xUNC 2026 $2 ‘Last Post’ Remembrance Two dollar Coloured Coin Ex Roll gloved⭐️ | ebay | read as: roll 2026 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407426010495
+    id: ebay:407426010495 · key: 5tchzb
+- no sales yet | $141.85 | 2026 $2 Remembrance The Last Post Purple UNC PREMIUM RAM ROLL H/T Two dollar. | ebay | read as: roll 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407428919405
+    id: ebay:407428919405 · key: 1nv3y8o
+- 25% over | $200 vs usual $159.7, 3 sales, low | 2026 Australia $2 The Last Post ‘C’ Mintmark Coloured Silver Proof Coin | ebay | read as: coin 2026 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407442369114
+    id: ebay:407442369114 · key: i6nefi
+- no sales yet | $189.16 | 2026 The Last Post Remembrance $2 Silver Proof Coin - 'C' Mintmark | ebay | read as: coin 2026 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407442826416
+    id: ebay:407442826416 · key: qmtstg
+- no sales yet | $305.76 | 2026 Australia $2 The Last Post Coloured C-Mint Silver Proof &AlBr UNC plus Roll | ebay | read as: roll 2026 $2 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801033169958
+    id: ebay:801033169958 · key: 3t6ae2
+- no sales yet | $56.66 | Royal Australian Mint 2026 Australia $2 The Last Post Multi-Colour Unc Coin | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/820456062563
+    id: ebay:820456062563 · key: 1yxld8e
+- no sales yet | $56.66 | 2026 Australian $2 The Last Post Multi-Colour AlBr Decimal Coin Uncirculated | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/820456066619
+    id: ebay:820456066619 · key: q5e3cw
+- no sales yet | $39.7 | 2026 $2 The Last Post Multi-colour AlBr Uncirculated Carded Coin | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/860226384635
+    id: ebay:860226384635 · key: 7ltzg4
+- no sales yet | $8.6 | 2026 $2 The Last Post Remembrance UNC Purple Two Dollar Coin ex Premium RAM Roll | ebay | read as: roll 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900171884959
+    id: ebay:900171884959 · key: 1wo2skt
+- no sales yet | $8.7 | 2026 UNC Australian $2 Coin Colored Last Post Remembrance (ex RAM Premium Roll) | ebay | read as: roll 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/920233573324
+    id: ebay:920233573324 · key: 3ye41h
+- no sales yet | $185 | 2026 $2 The Last Post Impressions 1111 PNC + Standard Remembrance Day PNC | ebay | read as: pnc 2026 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/920238686519
+    id: ebay:920238686519 · key: 164xt37
+- no sales yet | $183.85 | 2026 The Last Post Remembrance $2 Silver Proof Coin - 'C' Mintmark | ebay | read as: coin 2026 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960313104144
+    id: ebay:960313104144 · key: qmtstg
+- no sales yet | $425 | 2026 - C Mintmark Dawn Service Colorized AG Silver Proof $2 Coin PCGS PR70DCAM | ebay | read as: coin 2026 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128204373284
+    id: ebay:128204373284 · key: 12h2ydp
+- no sales yet | $37.82 | Dawn Service C Mintmark Lest We Forget2026 Two Dollar $2 Coloured Coin New UNC | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168877748837
+    id: ebay:168877748837 · key: 1acsv9n
+- no sales yet | $46.06 | 2026 Australia $2 'C' Mintmark Dawn Service Lest We Forget Unc AlBr | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198787258376
+    id: ebay:198787258376 · key: 1c7woae
+- no sales yet | $524.6 | 2026 - C Mintmark Dawn Service Colorized AG Silver Proof $2 Coin PCGS PR70DCAM | ebay | read as: coin 2026 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198807408649
+    id: ebay:198807408649 · key: 12h2ydp
+- 40% over | $49 vs usual $34.95, 4 sales, medium | 2026 $2 'C' Mintmark Coloured ANZAC Dawn Service UNC 100000 Mint ✅FREE POST✅ | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206656328773
+    id: ebay:206656328773 · key: 13rwbv1
+- no sales yet | $42.48 | NEW - DAWN SERVICE ANZAC DAY LEST WE FORGET $2 COLOURED COIN RAM C MINTMARK 2026 | ebay | read as: coin 2026 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237215251455
+    id: ebay:237215251455 · key: 1kyur7p
+- no sales yet | $46.06 | 2026 $2 C Mintmark Coloured Uncirculated Coin Dawn Service Lest We Forget | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287691052783
+    id: ebay:287691052783 · key: 17kict4
+- no sales yet | $35 | 2026 $2 Coloured Unc. 'C' Mintmark Coin: "Dawn Service - Lest We Forget." | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307294917174
+    id: ebay:307294917174 · key: 1i2432c
+- no sales yet | $33.9 | Australia 2026 $2 Dawn Service "C" Mintmark Coloured Uncirculated Coin | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336883346638
+    id: ebay:336883346638 · key: 1ur3b49
+- no sales yet | $273.96 | 2026 C Mint mark Coloured $2.00 Dawn Service Coin | ebay | read as: coin 2026 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366821704372
+    id: ebay:366821704372 · key: 191wrjq
+- no sales yet | $183.26 | 🪙 2026 Australia $2 C Mintmark Dawn Service - Silver Proof Coin | ebay | read as: coin 2026 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366832162139
+    id: ebay:366832162139 · key: vfntea
+- no sales yet | $34.55 | Royal Australian Mint 2026 $2 Dawn Service UNC C Mintmark Card | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407330441272
+    id: ebay:407330441272 · key: 18sg56x
+- no sales yet | $38.8 | Royal Australian Mint 2026 $2 Dawn Service C Mintmark Coloured Uncirculated | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/820268137019
+    id: ebay:820268137019 · key: 15zs21n
+- no sales yet | $32.6 | 2026 $2 Coloured Uncirculated Coin C Mintmark Dawn Service Display Card | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/820313638017
+    id: ebay:820313638017 · key: 1glnahz
+- 7% over | $34.09 vs usual $32, 2 sales, low | Royal Australian Mint 2026 Dawn Service Lest We Forget $2 'C' Mintmark UNC | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840077079946
+    id: ebay:840077079946 · key: yqynhe
+- no sales yet | $36.89 | 2026 $2 Dawn Service Lest We Forget C Mintmark Colourised Uncirculated Coin | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840112953911
+    id: ebay:840112953911 · key: ru2au4
+- no sales yet | $108.95 | 2026 $2 Remembrance DAWN SERVICE+THE LAST POST ‘C’ Mintmark Choice UNC | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840122973436
+    id: ebay:840122973436 · key: e2m429
+- no sales yet | $69.9 | 2026 $2 Remembrance Coloured Coin DAWN SERVICE ‘C’ Mintmark Choice UNC | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840122975421
+    id: ebay:840122975421 · key: 1lk430t
+- no sales yet | $69.9 | 2026 $2 Remembrance ANZAC Dawn Service C Mintmark UNC Coin on Card | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840142813568
+    id: ebay:840142813568 · key: p8wbio
+- no sales yet | $41.9 | 2026 ANZAC Dawn Service $2 C Mintmark UNC Coin on Card | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900055185406
+    id: ebay:900055185406 · key: 1mrpxz3
+- no sales yet | $36.02 | Royal Australian Mint 2026 $2 Dawn Service UNC C Mintmark Card | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900061528384
+    id: ebay:900061528384 · key: 18sg56x
+- no sales yet | $51.31 | 2026 $2 Dawn Service Lest We Forget 'C' Mintmark Coloured Coin Card RAM | ebay | read as: coin 2026 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/920065630363
+    id: ebay:920065630363 · key: 1a2hjn1
+- no sales yet | $35.99 | 2026 $2 ‘C’ Mintmark Dawn Service Coloured UNCIRCULATED Coin on RAM Card | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940036524816
+    id: ebay:940036524816 · key: 6d0mat
+- 50% over | $47.95 vs usual $32, 2 sales, low | 2026 $2 RAM Lest We Forget Dawn Service C Mintmark UNC Carded Coin | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960178425563
+    id: ebay:960178425563 · key: ptyr2x
+- no sales yet | $95 | Australia 2026 Dawn Service $2 Coloured Coin PCGS MS66 #2068 | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117556176100
+    id: ebay:117556176100 · key: 8dqu2m
+- no sales yet | $425 | 2026 Dawn Service C Mintmark Silver Proof $2 PCGS PR70DCAM Eq Top Pop #2070 | ebay | read as: coin 2026 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117556197018
+    id: ebay:117556197018 · key: 1erhah4
+- no sales yet | $425 | 2026 C Mintmark Dawn Service Silver Proof $2 PCGS PR70DCAM Eq Top Pop #2072 | ebay | read as: coin 2026 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117556197401
+    id: ebay:117556197401 · key: vnfs74
+- no sales yet | $75 | Australia 2026 C Mintmark Dawn Service $2 Coloured Coin PCGS MS66 #2096 | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117556199583
+    id: ebay:117556199583 · key: 1398pmf
+- no sales yet | $95 | Australia 2026 C Mintmark Dawn Service $2 Coloured Coin PCGS MS67 #2097 | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117556199947
+    id: ebay:117556199947 · key: 1mqrb6v
+- no sales yet | $95 | Australia 2026 C Mintmark Dawn Service $2 Coloured Coin PCGS MS67 #2098 | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117556200164
+    id: ebay:117556200164 · key: as8pba
+- no sales yet | $95 | Australia 2026 C Mintmark Dawn Service $2 Coloured Coin PCGS MS67 #2102 | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117556201302
+    id: ebay:117556201302 · key: 16wsesa
+- no sales yet | $210 | 2026 Australia $2 Dawn Service C Mintmark Coloured Silver Proof Lest We Forget | ebay | read as: coin 2026 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117567095500
+    id: ebay:117567095500 · key: 13dbnhx
+- no sales yet | $425 | 2026 Dawn Service C Mintmark Silver Proof $2 PCGS PR70DCAM Eq Top Pop #2069 | ebay | read as: coin 2026 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128232278698
+    id: ebay:128232278698 · key: 1mdbage
+- no sales yet | $425 | 2026 C Mintmark Dawn Service Silver Proof $2 PCGS PR70DCAM Eq Top Pop #2071 | ebay | read as: coin 2026 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128232324181
+    id: ebay:128232324181 · key: 1hbjkzl
+- no sales yet | $95 | Australia 2026 C Mintmark Dawn Service $2 Coloured Coin PCGS MS67 #2094 | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128232327000
+    id: ebay:128232327000 · key: idjooa
+- no sales yet | $95 | Australia 2026 C Mintmark Dawn Service $2 Coloured Coin PCGS MS67 #2095 | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128232327132
+    id: ebay:128232327132 · key: 1d1g44t
+- no sales yet | $95 | Australia 2026 C Mintmark Dawn Service $2 Coloured Coin PCGS MS67 #2099 | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128232327839
+    id: ebay:128232327839 · key: 15g54rt
+- no sales yet | $125 | Australia 2026 C Mintmark Dawn Service $2 Coloured Coin PCGS MS68 #2100 | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128232328094
+    id: ebay:128232328094 · key: 1k2bc39
+- no sales yet | $75 | Australia 2026 C Mintmark Dawn Service $2 Coloured Coin PCGS MS66 #2101 | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128232328302
+    id: ebay:128232328302 · key: q8vss0
+- no sales yet | $125 | 2026 - C Mintmark Australia Dawn Service Colorized $2 Coin PCGS MS68 - 58917030 | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128249789125
+    id: ebay:128249789125 · key: rq4foa
+- no sales yet | $125 | 2026 - C Mintmark Australia Dawn Service Colorized $2 Coin PCGS MS68 - 55812662 | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128254164218
+    id: ebay:128254164218 · key: 1nuivs4
+- no sales yet | $329 | 2026 - C Mintmark Dawn Service Colorized AG Silver Proof $2 Coin PCGS PR69DCAM | ebay | read as: coin 2026 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128254194899
+    id: ebay:128254194899 · key: nj2lnb
+- no sales yet | $212.7 | 2026 Australia $2 Dawn Service C Mintmark Coloured Silver Proof Lest We Forget | ebay | read as: coin 2026 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128257872156
+    id: ebay:128257872156 · key: 13dbnhx
+- no sales yet | $280 | 2026 $2 Coloured ‘C’ Mintmark Silver Proof Dawn Service Anzac ✅SHIPS SAME DAY✅ | ebay | read as: coin 2026 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137995574425
+    id: ebay:137995574425 · key: 1y1i2i7
+- no sales yet | $130 | 2026 $2 Coloured Coin Roll - Dawn Service Anzac ✅SHIPS SAME DAY✅ | ebay | read as: roll 2026 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137995574434
+    id: ebay:137995574434 · key: b4grgs
+- no sales yet | $60 | 2026 $2 Coloured C Mintmark Card - Dawn Service Anzac ✅SHIPS SAME DAY✅ | ebay | read as: coin 2026 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137995574445
+    id: ebay:137995574445 · key: 5xkwlg
+- no sales yet | $117.26 | Australia 2026 C Mintmark Dawn Service $2 Coloured Coin PCGS MS68 | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/138015304454
+    id: ebay:138015304454 · key: gwpwjd
+- no sales yet | $257.26 | Australia 2026 C Mintmark Dawn Service $2 Coloured Coin PCGS MS69 | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/138015310407
+    id: ebay:138015310407 · key: 1l9xj1y
+- no sales yet | $37.8 | 2026 Dawn Service 2 Dollar Coin | ebay | read as: coin 2026 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147718996761
+    id: ebay:147718996761 · key: 1lvbyp1
+- no sales yet | $9.95 | UNC 2026 $2 DAWN SERVICE LEST WE FORGET COLORED $2 DOLLAR COIN EX PREMIUM ROLL. | ebay | read as: roll 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147724026372
+    id: ebay:147724026372 · key: 88nd3j
+- no sales yet | $30.16 | Australia 2026 $2 Two Dollars ANZAC Day Dawn Service UNC carded | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168908906550
+    id: ebay:168908906550 · key: qkkyzp
+- no sales yet | $26.14 | 2026 $2 DAWN SERVICE - ANZAC " C" MINT COLOURED UNC COIN ON CARD IN STOCK | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168917753015
+    id: ebay:168917753015 · key: 19262yf
+- no sales yet | $189.11 | Dawn Service, Lest We Forget - $2 coloured silver proof 2026 coin #8679/10000 | ebay | read as: coin 2026 $2 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168919623389
+    id: ebay:168919623389 · key: cwr478
+- no sales yet | $6.17 | 2026 Australia UNC $2 Colour Coin War Dawn Service 1 RAM BAG (5 Coins) | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168924184331
+    id: ebay:168924184331 · key: 6mksby
+- no sales yet | $27.2 | UNC 2026 $2 DAWN SERVICE LEST WE FORGET COLOURED TWO DOLLAR COIN Free postage | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227655220739
+    id: ebay:227655220739 · key: 3rh8t2
+- no sales yet | $27.2 | UNC 2026 $2 DAWN SERVICE LEST WE FORGET COLOURED TWO DOLLAR COIN Free postage | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227655221376
+    id: ebay:227655221376 · key: 3rh8t2
+- no sales yet | $27.2 | UNC 2026 $2 DAWN SERVICE LEST WE FORGET COLOURED TWO DOLLAR COIN Free postage | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227655222394
+    id: ebay:227655222394 · key: 3rh8t2
+- no sales yet | $12.47 | 🔥2026 UNC🔥 "$2 DAWN SERVICE" Remembrance Two dollar Coloured Coin EX ROLL🔥 | ebay | read as: roll 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237226350626
+    id: ebay:237226350626 · key: 1fyxkot
+- no sales yet | $10.56 | 🔥2026 UNC🔥 "$2 DAWN SERVICE" Remembrance Two dollar Coloured Coin x 2 COINS🔥 | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237227138965
+    id: ebay:237227138965 · key: 4jvebx
+- no sales yet | $10.02 | UNC 2026 $2 DAWN SERVICE LEST WE FORGET COLOURED TWO DOLLAR COIN | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287782336128
+    id: ebay:287782336128 · key: q7dwgb
+- no sales yet | $27.3 | 2x 2026 $2 Dawn Service 'C' Mintmark Coloured Uncirculated Coin Carded | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327515904000
+    id: ebay:327515904000 · key: 8ww872
+- no sales yet | $808.26 | Mixed 15 2026 PCGS Australia $2 Dawn Service Colourised Al-Br PCGS | ebay | read as: coin 2026 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327516591674
+    id: ebay:327516591674 · key: 3drs6a
+- no sales yet | $10.66 | 🔥2026 UNC🔥 "$2 DAWN SERVICE x4 COINS🔥 | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336936571559
+    id: ebay:336936571559 · key: 138y52c
+- no sales yet | $22.92 | 2026 Australian $2 Dawn Service "Lest We Forget" Coloured Coin | ebay | read as: coin 2026 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336946036238
+    id: ebay:336946036238 · key: 1wpqcz7
+- no sales yet | $29.99 | 2026 Dawn Service Lest We Forget $2 UNC coin on RAM Card | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366893664531
+    id: ebay:366893664531 · key: z9upyj
+- no sales yet | $17.69 | Australian ANZAC Coin Lot x5 2025 $2 Poppy 2026 $2 Dawn Service C Mintmark | ebay | read as: coin 2026 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407414470204
+    id: ebay:407414470204 · key: pxctwp
+- no sales yet | $72.56 | 2026 Australia $2 Dawn Service Colourised AlBr Coin PCGS MS65 Slabbed | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407418489185
+    id: ebay:407418489185 · key: ixe7bq
+- no sales yet | $9.85 | 2026 $2 DAWN SERVICE LEST WE FORGET UNC COLOURED TWO DOLLAR COIN EX RAM Bag. | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407419017050
+    id: ebay:407419017050 · key: 1j2p4qs
+- no sales yet | $44.98 | 2026 Australia $2 Dawn Service 'C' Mintmark Coloured Uncirculated Coin – Royal A | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801025065117
+    id: ebay:801025065117 · key: sj0m6g
+- no sales yet | $100.15 | 2026 Australian $2 Dawn Service Coin – Colorized – PCGS MS66 | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801028830178
+    id: ebay:801028830178 · key: 3rspn
+- no sales yet | $142.55 | 2026-C Australian $2 Dawn Service Coloured Coin – PCGS MS67 | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801028851026
+    id: ebay:801028851026 · key: kjcrg7
+- no sales yet | $220.96 | 2026 Coloured Silver Proof $2 Coin 0.999 Dawn Service Lest We Forget | ebay | read as: coin 2026 $2 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801037094148
+    id: ebay:801037094148 · key: 1mwzemx
+- no sales yet | $93.26 | 2026 Australia $2 Dawn Service Coloured Coin PCGS MS65 2026-C NFC #59425511 | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801062728954
+    id: ebay:801062728954 · key: 1556b6
+- no sales yet | $98.26 | 2026-C Ausi $2 Dawn Service Coloured Coin PCGS MS67 NFC Gold Shield #59425516 | ebay | read as: coin 2026 $2 gold unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801062768700
+    id: ebay:801062768700 · key: ua9xoe
+- no sales yet | $98.26 | 2026 Aus $2 Dawn Service AIBr Colorized PCGS MS67 Gold Shield Coin #59425515 | ebay | read as: coin 2026 $2 gold unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801062785144
+    id: ebay:801062785144 · key: 194i081
+- no sales yet | $334.6 | 2026-C $2 Australia Dawn Service Colour Silver Proof Coin - PCGS PR69DCAM | ebay | read as: coin 2026 $2 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840197962381
+    id: ebay:840197962381 · key: 1jc6c2s
+- no sales yet | $260.18 | Royal Australian Mint 2026 Dawn Service $2 0.999 Silver Proof Coin Boxed | ebay | read as: coin 2026 $2 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900148506279
+    id: ebay:900148506279 · key: 1akvmb8
+- no sales yet | $6.8 | 2025 aUNC $2 Remembering WWII 80 Years On Remembrance Red Poppy Wreath Coin | ebay | read as: coin 2025 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117508443416
+    id: ebay:117508443416 · key: 1epsysf
+- no sales yet | $440 | 2025 - C Remembering WWII Poppy Wreath Silver Proof Colorized $2 PCGS PR70DCAM | ebay | read as: coin 2025 $2 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128204358585
+    id: ebay:128204358585 · key: 1yz3zn5
+- no sales yet | $200 | 10 Bags Of 5 X 2025 $2 Coloured 80 YearsThe Second World War, Poppy Wreath Coins | ebay | read as: bag 2025 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128238933496
+    id: ebay:128238933496 · key: mc3qgj
+- no sales yet | $355 | 2025 - C Remembering WWII Poppy Wreath Silver Proof Colorized $2 PCGS PR69DCAM | ebay | read as: coin 2025 $2 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128245275369
+    id: ebay:128245275369 · key: tt9y63
+- no sales yet | $21.51 | Australia 2025 $2 Poppy Wreath Coin WWII 80th Anniversary | ebay | read as: coin 2025 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128259400654
+    id: ebay:128259400654 · key: pwygao
+- no sales yet | $430 | 2025 - C Remembering WWII Poppy Wreath Silver Proof Colorized $2 PCGS PR70DCAM ! | ebay | read as: coin 2025 $2 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128259553401
+    id: ebay:128259553401 · key: yqgnh2
+- no sales yet | $425 | 2025 - C Remembering WWII Poppy Wreath Silver Proof $2 Coin PCGS PR70DCAM | ebay | read as: coin 2025 $2 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128259556555
+    id: ebay:128259556555 · key: fblpo1
+- no sales yet | $60 | 2025 $2 Remembrance 80th Anniversary of WWII poppy wreath PNC ✅SHIPS SAME DAY✅ | ebay | read as: pnc 2025 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137995574426
+    id: ebay:137995574426 · key: ifmd6v
+- no sales yet | $540.6 | 2025 - C Remembering WWII Poppy Wreath Silver Proof Colorized $2 PCGS PR70DCAM | ebay | read as: coin 2025 $2 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198832317509
+    id: ebay:198832317509 · key: 1yz3zn5
+- no sales yet | $87.6 | 2024 and 2025 $2 Remembrance Purple Poppy & Poppy Wreath PNCs | ebay | read as: coin 2025 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198832345189
+    id: ebay:198832345189 · key: anebjr
+- no sales yet | $16.39 | Poppy Wreath Remembering WWII Coloured Red Remembrance $2 Coin Australia - CIRC | ebay | read as: coin $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206699991826
+    id: ebay:206699991826 · key: vqxg51
+- no sales yet | $11.95 | 2025 Australian $2 Poppy Wreath Coloured Coin 80 Years WWII Remembrance | ebay | read as: coin 2025 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227605168450
+    id: ebay:227605168450 · key: 1eb6gei
+- no sales yet | $6.5 | 2025 WWII 80 Years Remembrance Red Poppy Wreath $2 Coin - aUNC - FREE POST 📮 | ebay | read as: coin 2025 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227628722837
+    id: ebay:227628722837 · key: 1hkvgo4
+- no sales yet | $56.95 | Royal Australian Mint 2025 $2 C Mint Poppy Wreath Coloured Uncirculated Card | ebay | read as: coin 2025 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227643031464
+    id: ebay:227643031464 · key: 17q77ln
+- no sales yet | $6.5 | 2025 80th Anniversary WWII Poppy Wreath Coloured $2 Coin aUNC | FREE POSTAGE 📮 | ebay | read as: coin 2025 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227665675486
+    id: ebay:227665675486 · key: lojhye
+- no sales yet | $5.5 | 3 x 2025 80th Anniversary WWII Poppy Wreath Coloured $2 Coin aUNC |FREE POST 📮 | ebay | read as: coin 2025 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227665677075
+    id: ebay:227665677075 · key: 1f86k7e
+- no sales yet | $5.5 | 3 x 2025 WWII 80 Years Remembrance Red Poppy Wreath $2 Coins -aUNC |FREE POST 📮 | ebay | read as: coin 2025 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227667357172
+    id: ebay:227667357172 · key: 1xr2e2x
+- no sales yet | $170 | Australia 2025 Poppy Wreath $2 Coloured Uncirculated Mint Roll of 25 Coins | ebay | read as: roll 2025 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237178306689
+    id: ebay:237178306689 · key: mlp6su
+- no sales yet | $205.06 | 2025 Impressions $2 PNC Rememberence 80th Anniversary End of WWII Poppy Wreath | ebay | read as: pnc 2025 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237189081372
+    id: ebay:237189081372 · key: 1sq08f8
+- no sales yet | $83.26 | Australia 2025 $2 Poppy Wreath Remembrance WWII C Mint Coin PCGS MS68 | ebay | read as: coin 2025 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237236959674
+    id: ebay:237236959674 · key: 1h6v6a7
+- no sales yet | $457.34 | 2025 - C Remembering WWII Poppy Wreath Silver Proof Colorized $2 PCGS PR70DCAM | ebay | read as: coin 2025 $2 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237258774305
+    id: ebay:237258774305 · key: 1yz3zn5
+- no sales yet | $40.7 | 2025 Australia WWII 80th Anniversary Poppy Wreath $2 Colour Aluminium-Bronze Unc | ebay | read as: coin 2025 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267842151112
+    id: ebay:267842151112 · key: 1xow82h
+- no sales yet | $240.04 | 2025 END WW2 80TH ANNIV REMEBRANCE COLOURED $2 POPPIES WREATH SILVER PROOF COIN | ebay | read as: coin 2025 $2 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267859404942
+    id: ebay:267859404942 · key: e2d3el
+- no sales yet | $224 | 2025 RAM $2 Remembrance 80th Anniversary Poppy Wreath Coin Roll + $1 Coin Roll | ebay | read as: roll 2025 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267868815911
+    id: ebay:267868815911 · key: u0mfy8
+- no sales yet | $50.83 | 2025 $2 C-Mint Poppy Wreath Coin - Remembering the Second World War 80 Years On | ebay | read as: coin 2025 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287780856731
+    id: ebay:287780856731 · key: 17ku9e6
+- no sales yet | $14.07 | 2025 Australian Remembrance Day $2 coin - Poppy Wreath | ebay | read as: coin 2025 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366841743044
+    id: ebay:366841743044 · key: hjnuw0
+- no sales yet | $12.02 | 2025 Australian $2 Coin, Coloured POPPY WREATH. | ebay | read as: coin 2025 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407409325669
+    id: ebay:407409325669 · key: 2ey0on
+- no sales yet | $9.5 | $2 2025 Remembering 80 Years WWII Red Poppy Wreath aUNC Remembrance Coin. | ebay | read as: coin 2025 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407419019691
+    id: ebay:407419019691 · key: 13b0h7u
+- no sales yet | $21.43 | 2025 Australian $2 Poppy Wreath Coloured Coin – WWII 80th Anniversary | ebay | read as: coin 2025 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801025061337
+    id: ebay:801025061337 · key: im63ty
+- no sales yet | $28.96 | $2 2025 Remembering 80 Years WWII UNC Red Poppy Wreath Lest We Forget Ex RAM Bag | ebay | read as: coin 2025 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/820489487938
+    id: ebay:820489487938 · key: rdhkpl
+- no sales yet | $160.5 | 2025 UNC $2 Coloured Poppy Wreath 80th Anniversary WWII Premium Coin Roll H/T | ebay | read as: roll 2025 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840127292232
+    id: ebay:840127292232 · key: 1ftl8vg
+- no sales yet | $507.6 | 2025-C $2 Remembering WWII Poppy Wreath Silver Proof Colorized - PCGS PR70DCAM | ebay | read as: coin 2025 $2 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840221425263
+    id: ebay:840221425263 · key: g1z9go
+- no sales yet | $54.95 | 2025 $2 Poppy Wreath PNC - Remembrance - 80th Ann of the End of WWII | ebay | read as: pnc 2025 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/860134950783
+    id: ebay:860134950783 · key: wu2nn4
+- no sales yet | $6 | 2025 $2 Poppy Wreath - 80 Years WWII. Circulated coin. Free postage. | ebay | read as: coin 2025 $2 circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/860202234815
+    id: ebay:860202234815 · key: 1tji5ss
+- no sales yet | $14.93 | 2025 $2 Two Dollar - Remembering WWII 80 Years Poppy Wreath - Ex Mint Roll aUNC | ebay | read as: roll 2025 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/860219898109
+    id: ebay:860219898109 · key: 1xaerdz
+- no sales yet | $19 | FIVE X $2 2025 Uncirculated Wreath Poppy 80 Years WWII. Two Dollar Colour Coins | ebay | read as: coin 2025 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/880217532443
+    id: ebay:880217532443 · key: 1g8y4se
+- no sales yet | $7.89 | New $2 2025 Uncirculated Wreath Poppy 80 Years WWII. Two Dollar Colour Coin | ebay | read as: coin 2025 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960185695107
+    id: ebay:960185695107 · key: t7efmd
+- no sales yet | $165 | Australia 2025 C Mintmark $2 Poppy Wreath Coloured Coin PCGS MS69 #2306 | ebay | read as: coin 2025 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117305254706
+    id: ebay:117305254706 · key: edhswt
+- no sales yet | $95 | Australia 2025 C Mintmark $2 Poppy Wreath Coloured Coin PCGS MS68 #2308 | ebay | read as: coin 2025 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117305254764
+    id: ebay:117305254764 · key: 115odxo
+- no sales yet | $495 | 2025 C Mintmark $2 Poppy Wreath Silver Proof PCGS PR70DCAM Eq Top Pop #2312 | ebay | read as: coin 2025 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117305254855
+    id: ebay:117305254855 · key: 1c68tv6
+- no sales yet | $495 | 2025 C Mintmark $2 Poppy Wreath Silver Proof PCGS PR70DCAM Eq Top Pop #2316 | ebay | read as: coin 2025 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117305255059
+    id: ebay:117305255059 · key: 1xs0lxi
+- no sales yet | $165 | Australia 2025 C Mintmark Poppy Wreath $2 Coloured Coin PCGS MS69 #8071 | ebay | read as: coin 2025 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117354096036
+    id: ebay:117354096036 · key: yypsoq
+- no sales yet | $165 | Australia 2025 C Mintmark Poppy Wreath $2 Coloured Coin PCGS MS69 #8073 | ebay | read as: coin 2025 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117354096093
+    id: ebay:117354096093 · key: 18n9k58
+- no sales yet | $88 | 2025 - C Mintmark Australia Remembering WWII Poppy Wreath Colorized $2 PCGS MS68 | ebay | read as: coin 2025 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127924369666
+    id: ebay:127924369666 · key: 1h8ndux
+- no sales yet | $130 | 2025 - C Mintmark Australia Remembering WWII Poppy Wreath Colorized $2 PCGS MS69 | ebay | read as: coin 2025 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127941084514
+    id: ebay:127941084514 · key: mkqyee
+- no sales yet | $95 | Australia 2025 C Mintmark $2 Poppy Wreath Coloured Coin PCGS MS68 #2307 | ebay | read as: coin 2025 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127977751139
+    id: ebay:127977751139 · key: 1ejsa6h
+- no sales yet | $95 | Australia 2025 C Mintmark $2 Poppy Wreath Coloured Coin PCGS MS68 #2309 | ebay | read as: coin 2025 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127977751220
+    id: ebay:127977751220 · key: 1vuc8zr
+- no sales yet | $165 | Australia 2025 C Mintmark $2 Poppy Wreath Coloured Coin PCGS MS69 #2311 | ebay | read as: coin 2025 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127977751318
+    id: ebay:127977751318 · key: 1w4ab1x
+- no sales yet | $495 | 2025 C Mintmark $2 Poppy Wreath Silver Proof PCGS PR70DCAM Eq Top Pop #2313 | ebay | read as: coin 2025 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127977751503
+    id: ebay:127977751503 · key: 7t17cl
+- no sales yet | $495 | 2025 C Mintmark $2 Poppy Wreath Silver Proof PCGS PR70DCAM Eq Top Pop #2314 | ebay | read as: coin 2025 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127977751542
+    id: ebay:127977751542 · key: 7qp6mg
+- no sales yet | $495 | 2025 C Mintmark $2 Poppy Wreath Silver Proof PCGS PR70DCAM Eq Top Pop #2317 | ebay | read as: coin 2025 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127977751809
+    id: ebay:127977751809 · key: teszex
+- no sales yet | $165 | Australia 2025 C Mintmark Poppy Wreath $2 Coloured Coin PCGS MS69 #8072 | ebay | read as: coin 2025 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128021873191
+    id: ebay:128021873191 · key: 4atd87
+- no sales yet | $96.14 | 2025 $2 Poppy Wreath C Mintmark MS68 PCGS 80 years Remembrance | ebay | read as: coin 2025 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128207996545
+    id: ebay:128207996545 · key: 3e7fap
+- no sales yet | $32.5 | 2025 $2 'C' Mintmark Coloured Poppy Wreath Coin/RAM Card 80th Anniversary WWII | ebay | read as: coin 2025 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128239191096
+    id: ebay:128239191096 · key: exrk92
+- no sales yet | $571.5 | 2024 & 2025 $2 ‘C’ Mintmark .999 Silver Proof Coins, Poppy Wreath/War Animals | ebay | read as: coin 2025 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137898246822
+    id: ebay:137898246822 · key: 1xmjr4q
+- no sales yet | $60 | 2025 $2 Remembrance 80th Ann. of WWII poppy wreath C MINT MARK ✅SHIPS SAME DAY✅ | ebay | read as: coin 2025 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137995574427
+    id: ebay:137995574427 · key: oljzul
+- no sales yet | $56.67 | 3X 2025 $2 Remembrance 80th Ann. WWII poppy wreath C MINT MARK On Card ✅IN HAND✅ | ebay | read as: coin 2025 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137995574443
+    id: ebay:137995574443 · key: reyir9
+- no sales yet | $63 | 2025 “C” MINTMARK COLOURED UNCIRCULATED RED POPPY WREATH COMMEMORATIVE $2 COIN. | ebay | read as: coin 2025 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147004862607
+    id: ebay:147004862607 · key: imo1n0
+- no sales yet | $37.95 | 2025 $2 C Mintmark 80th Anniversary End of WWII Red Poppy Wreath RAM Card | ebay | read as: coin 2025 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/167977729484
+    id: ebay:167977729484 · key: q5n6z6
+- no sales yet | $38.64 | 2025 $2 Remembrance 80th Anniversary of WWII poppy wreath " C" Mint Mark On Card | ebay | read as: coin 2025 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168318266019
+    id: ebay:168318266019 · key: f3gpxo
+- 62% over | $56.66 vs usual $34.95, 3 sales, low | 2025 $2 C Mintmark Coloured 80th Anniversary WWII Poppy Wreath Coin UNC | ebay | read as: coin 2025 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168687793217
+    id: ebay:168687793217 · key: gocdjd
+- no sales yet | $249 | 2025 $2 Poppy Wreath WWII 80 Years On C Mintmark Coloured Silver Proof Coin RAM | ebay | read as: coin 2025 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168877109511
+    id: ebay:168877109511 · key: 1y7xfa1
+- no sales yet | $239.6 | 2025-C $2 MS68 Remembrance WWII Poppy Wreath C Mintmark PCGS | ebay | read as: coin 2025 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/178347100090
+    id: ebay:178347100090 · key: 1f37ka5
+- no sales yet | $45 | 2025 Poppy Wreath 80th Anniversary WWII 'C' Mintmark $2 Coloured Coin in Card | ebay | read as: coin 2025 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/188269036347
+    id: ebay:188269036347 · key: ygdwxk
+- no sales yet | $291.2 | 2025 $2 80 Years On WWII Poppy Wreath C Mintmark Coloured Silver Proof RAM | ebay | read as: coin 2025 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198663362063
+    id: ebay:198663362063 · key: 1rk1o02
+- no sales yet | $52 | 2025 'C' Mintmark $2 Poppy Wreath 80th Anni WWII Coloured Coin in Card NEW | ebay | read as: coin 2025 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206669971797
+    id: ebay:206669971797 · key: sjha8c
+- 54% over | $53.7 vs usual $34.95, 3 sales, low | 2025 80th Anniversary of WWII $2 'C' Mintmark Coloured Coin – Poppy Wreath - UNC | ebay | read as: coin 2025 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227162517263
+    id: ebay:227162517263 · key: sye67i
+- no sales yet | $45 | Australia 2025 Poppy Wreath 80th Anniversary $2 ‘C’ Mintmark Coloured Uncircu... | ebay | read as: coin 2025 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/236634937824
+    id: ebay:236634937824 · key: 184r63k
+- no sales yet | $49.9 | 2025 Poppy Wreath 80th Anniversary WWII 'C' Mintmark $2 Coloured Coin in Card | ebay | read as: coin 2025 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257615425505
+    id: ebay:257615425505 · key: ygdwxk
+- no sales yet | $35.15 | 2025 $2 80 Years on Remembering the Second World War - Poppy Wreath 'C' Mintmark | ebay | read as: coin 2025 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257854621119
+    id: ebay:257854621119 · key: v5ou9v
+- no sales yet | $110 | 2025 - C Mintmark Australia Remembering WWII Poppy Wreath Colorized $2 PCGS MS68 | ebay | read as: coin 2025 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257861422284
+    id: ebay:257861422284 · key: 1h8ndux
+- no sales yet | $252.76 | 2025 80 YEARS ON WWII POPPY WREATH $2 'C' MINTMARK COLOUR FINE SILVER PROOF COIN | ebay | read as: coin 2025 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267784607764
+    id: ebay:267784607764 · key: sokdms
+- no sales yet | $39.9 | 2025 $2 Coloured Poppy Wreath Coin in Card 'C' Mintmark WWII 80th Anniversary | ebay | read as: coin 2025 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267838193752
+    id: ebay:267838193752 · key: 1jwz7ko
+- no sales yet | $46.3 | 2025 ‘C’ Mintmark $2 Poppy Wreath - 80 Years On Coloured Uncirculated Coin! | ebay | read as: coin 2025 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267858334107
+    id: ebay:267858334107 · key: md4yco
+- no sales yet | $167.96 | 2025 - C Mintmark Australia Remembering WWII Poppy Wreath Colorized $2 PCGS MS69 | ebay | read as: coin 2025 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/278433151701
+    id: ebay:278433151701 · key: mkqyee
+- 60% over | $39.99 vs usual $25, 4 sales, medium | 2025 80 YEARS ON WWII POPPY WREATH $2 'C' MINTMARK COLOUR UNCIRCULATED COIN CARD | ebay | read as: coin 2025 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298426783026
+    id: ebay:298426783026 · key: y52eu0
+- 108% over | $72.56 vs usual $34.95, 3 sales, low | 2025 80th Anniversary WWII "C" Mint Mark Coloured Poppy Wreath Unc $2 Coin. | ebay | read as: coin 2025 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298541342720
+    id: ebay:298541342720 · key: 1n4t39h
+- no sales yet | $49.95 | WW2 Remembrance C mintmark UNC $2 Poppy Wreath Coin Card. Royal Australian Mint. | ebay | read as: coin $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/306647693695
+    id: ebay:306647693695 · key: bfnal
+- no sales yet | $65.5 | 2025 $2 “C” mintmark Poppy Wreath 80 Years On Remembering the Second World War | ebay | read as: coin 2025 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/306701302263
+    id: ebay:306701302263 · key: pm4ikh
+- no sales yet | $36.26 | 2025 $2 Remembrance 80th Ann of WWII Red poppy wreath C Mintmark coin In card | ebay | read as: coin 2025 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/306943895599
+    id: ebay:306943895599 · key: vqfgyj
+- no sales yet | $57.5 | 2025 Remembrance 80th Anniversary of WWII $2 Red Poppy Wreath C Mintmark Carded. | ebay | read as: coin 2025 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/318316185838
+    id: ebay:318316185838 · key: nc12et
+- no sales yet | $43.5 | 2025 'C' Mintmark $2 Poppy Wreath 80th Anniversary WWII Coloured Coin on Card | ebay | read as: coin 2025 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/318494248442
+    id: ebay:318494248442 · key: 1g27zca
+- no sales yet | $242.11 | 2025 80 YEARS ON WWII POPPY WREATH $2 'C' MINTMARK COLOUR FINE SILVER PROOF COIN | ebay | read as: coin 2025 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/318710882259
+    id: ebay:318710882259 · key: sokdms
+- no sales yet | $73.43 | ✅IN HAND ✅ 2025 $2 Remembrance 80th Ann of WWII poppy wreath C MINT MARK | ebay | read as: coin 2025 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336413203917
+    id: ebay:336413203917 · key: iz55u6
+- no sales yet | $51.5 | 2025 Poppy Wreath 80th Anniversary WWII 'C' Mintmark $2 Coloured Coin in Card | ebay | read as: coin 2025 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366623355060
+    id: ebay:366623355060 · key: ygdwxk
+- no sales yet | $99.99 | Australia 2025 80 years Remembrance Poppy Wreath $2 C Mintmark PCGS MS68 | ebay | read as: coin 2025 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/398125932629
+    id: ebay:398125932629 · key: oxnxdx
+- no sales yet | $73.26 | 2025 UNC Coloured $2 Poppy Wreath ‘C’ Mintmark 80 Years On Coin on Card RAM | ebay | read as: coin 2025 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/398198916594
+    id: ebay:398198916594 · key: 1ou3zx4
+- 122% over | $55.6 vs usual $25, 4 sales, medium | 2025 80 Years On WWII Poppy Wreath $2 'C' Mintmark Colour Uncirculated Coin Card | ebay | read as: coin 2025 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/398239890274
+    id: ebay:398239890274 · key: bib0c8
+- no sales yet | $35 | 2025 Poppy Wreath 80th Anniversary WWII 'C' Mintmark $2 Coloured Coin in Card | ebay | read as: coin 2025 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/398290579680
+    id: ebay:398290579680 · key: ygdwxk
+- no sales yet | $51 | 2025 Poppy Wreath 80th Anniversary WWII 'C' Mintmark $2 Coloured Coin in Card | ebay | read as: coin 2025 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/398315497643
+    id: ebay:398315497643 · key: ygdwxk
+- no sales yet | $45.49 | 2025 WWII poppy wreath $2 C Mintmark Coin in Card | ebay | read as: coin 2025 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/406784570412
+    id: ebay:406784570412 · key: 1uulzj1
+- no sales yet | $69.8 | 2025 $2 C Mintmark 80th Anniversary End of WWII Red Poppy Wreath RAM Card | ebay | read as: coin 2025 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/406896007315
+    id: ebay:406896007315 · key: q5n6z6
+- no sales yet | $141 | 2025 $2 Poppy Wreath C Mintmark MS68 PCGS 80 years Remembrance | ebay | read as: coin 2025 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/406923111198
+    id: ebay:406923111198 · key: 3e7fap
+- no sales yet | $45.26 | 2025 ‘C’ Mintmark $2 Poppy Wreath - 80 Years On Coloured Uncirculated Coin | ebay | read as: coin 2025 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407032773514
+    id: ebay:407032773514 · key: glujjl
+- no sales yet | $60 | 2025 Australia Coloured ‘C' Mintmark $2 Remembering WWII 80 Years Poppy Wreath | ebay | read as: coin 2025 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407438107066
+    id: ebay:407438107066 · key: 66q798
+- no sales yet | $66.82 | 2026 $2 BUNC C MINTMARK DAWN SERVICE CARDED & 2025 $2 UNC POPPY WREATH IN HOLDER | ebay | read as: coin 2026 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800549721879
+    id: ebay:800549721879 · key: l12nzu
+- no sales yet | $34 | 2025 Poppy Wreath 80th Anniversary WWII 'C' Mintmark $2 Coloured Coin in Card | ebay | read as: coin 2025 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/880204951242
+    id: ebay:880204951242 · key: ygdwxk
+- 94% over | $27.2 vs usual $14, 2 sales, low | 2025 $2 Torres Strait Islander Flag C Mintmark Coloured Uncirculated Coin | ebay | read as: coin 2025 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117348173759
+    id: ebay:117348173759 · key: 96r801
+- no sales yet | $25 | 2025 30th of the Torres Strait Islander Flag - $2 'C' Mintmark Coin in Card- UNC | ebay | read as: coin 2025 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127654452636
+    id: ebay:127654452636 · key: 11q2cx
+- 173% over | $40.99 vs usual $14.99, 2 sales, low | 2025 $2 Torres Strait Islander Flag ‘C' Mintmark Coloured Coin 30th Anniversary | ebay | read as: coin 2025 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127728480647
+    id: ebay:127728480647 · key: 1ty2k8e
+- no sales yet | $25 | 2025 RAM $2 30 Yrs of the Torres Strait Islander Flag 'C' Mintmark Coin | ebay | read as: coin 2025 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137004906719
+    id: ebay:137004906719 · key: 1q3dzke
+- no sales yet | $27 | Torres Strait Islander C Mintmark Flag 30 Years Two Dollar $2 Coin Australia UNC | ebay | read as: coin $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137126873937
+    id: ebay:137126873937 · key: qkc9i1
+- 1560% over | $174.6 vs usual $10.52, 2 sales, low | 2025 Torres Strait Islander Flag 30th Anniversary $2 C Mintmark Silver Coin | ebay | read as: coin 2025 $2 silver C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/157479239173
+    id: ebay:157479239173 · key: g189ud
+- no sales yet | $157.26 | 2025 $2 Torres Strait Islander Flag 'C' Mintmark Coloured Fine Silver Proof Coin | ebay | read as: coin 2025 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/158144219079
+    id: ebay:158144219079 · key: aozlz7
+- 138% over | $24.99 vs usual $10.52, 2 sales, low | 2025 30th Anniversary of the Torres Strait Islander Flag - $2 'C' Mintmark Coin | ebay | read as: coin 2025 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168167555021
+    id: ebay:168167555021 · key: bfz6xv
+- no sales yet | $61.96 | 2025-C $2 Torres Strait Islander Flag PCGS MS68 Colour Coin C Mintmark | ebay | read as: coin 2025 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168675606318
+    id: ebay:168675606318 · key: ukpk4c
+- no sales yet | $30.21 | 2025 $2 AlBr 'C' MINTMARK 30TH ANN TORRES STRAIT ISLANDER FLAG UNCIRCULATED COIN | ebay | read as: coin 2025 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168700328627
+    id: ebay:168700328627 · key: 1hb2crz
+- no sales yet | $145 | 2025 $2 Torres Strait Islander Flag C Mintmark Coloured Silver Proof Coin RAM | ebay | read as: coin 2025 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168877108450
+    id: ebay:168877108450 · key: 1y31l3v
+- 2325% over | $255.12 vs usual $10.52, 2 sales, low | Torres Strait Islander Flag 30th Anniversary 2025 $2 C Mintmark Silver Coin ✅✅ | ebay | read as: coin 2025 $2 silver C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/177591274806
+    id: ebay:177591274806 · key: yqeeal
+- no sales yet | $29.95 | 2025 RAM $2 30 Yrs of the Torres Strait Islander Flag 'C' Mintmark Coin | ebay | read as: coin 2025 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/188239901323
+    id: ebay:188239901323 · key: 1q3dzke
+- no sales yet | $27.23 | 2025 $2 30th Anniversary of the Torres Strait Islander Flag C Mintmark Coin x5 | ebay | read as: coin 2025 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198440873902
+    id: ebay:198440873902 · key: 1flofu5
+- no sales yet | $199 | 2025 - $2 Torres Strait Islander Flag 'C' Mintmark Silver Proof Coin - 7500 mint | ebay | read as: coin 2025 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/205809839772
+    id: ebay:205809839772 · key: 1mnl754
+- no sales yet | $170 | 2025 $2 Torres Strait Islander Flag 'C' Mintmark Coloured Fine Silver Proof Coin | ebay | read as: coin 2025 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206384509107
+    id: ebay:206384509107 · key: aozlz7
+- no sales yet | $36.8 | 2025 $2 Flag "C' Mintmark Carded Coloured Coin Torres Strait Islander | ebay | read as: coin 2025 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206408378364
+    id: ebay:206408378364 · key: 1j97muy
+- no sales yet | $44.1 | 2025 $2 Flag "C' Mintmark Carded Coloured Coin Torres Strait Islander | ebay | read as: coin 2025 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206491741276
+    id: ebay:206491741276 · key: 1j97muy
+- no sales yet | $22.5 | 2025 $2 Torres Strait Islander Flag 'C' Mintmark Coloured Coin In Card | ebay | read as: coin 2025 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227421728125
+    id: ebay:227421728125 · key: j4dv8d
+- 36% over | $19 vs usual $14, 2 sales, low | 2025 $2 Torres Strait Islander Flag 'C' Mintmark Coloured Unc Coin Carded..... | ebay | read as: coin 2025 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227649008507
+    id: ebay:227649008507 · key: 1puh4vh
+- no sales yet | $27.5 | Torres Strait Islander Flag 2025 $2 'C' Mintmark Coin | ebay | read as: coin 2025 $2 C mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/236605098680
+    id: ebay:236605098680 · key: bxq4z5
+- no sales yet | $168.26 | x2 2025 Australia $2 Torres Strait Islander Flag $2 C Mintmark Proof Silver Coin | ebay | read as: coin 2025 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237078190790
+    id: ebay:237078190790 · key: 15frafm
+- no sales yet | $70.49 | 2025-C Mintmark MS68 $2 first Strike Torres Strait Islander Flag Coin , RARE. | ebay | read as: coin 2025 $2 C mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257431017198
+    id: ebay:257431017198 · key: om2a74
+- no sales yet | $192.9 | 2025 $2 Torres Strait Islander Flag 'C' Mintmark Coloured Fine Silver Proof Coin | ebay | read as: coin 2025 $2 silver C mintmark proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257851749637
+    id: ebay:257851749637 · key: aozlz7
 
-## Last 3 days by source (358 steps)
-- 49 shops: every step worked, 26166 kept
+## Last 3 days by source (380 steps)
+- 49 shops: every step worked, 27395 kept
+- claude: 0/8 worked, 0 kept
+    3× removed by Claude's check: Tuvalu issue, not Australian
+    1× removed by Claude's check: Cook Islands issue, not Australian
+    1× removed by Claude's check: private issue / novelty, not RAM
+- shop Colonial Coins & Medals: 0/1 worked, 0 kept
+    1× Error: coinmedalshop.com.au: couldn't read this site (no product feed or sitemap, and no pages could be opened)
+- shop Smits Stamps & Coins: 0/1 worked, 0 kept
+    1× Error: smitsstampsandcoinswa.com.au: couldn't read this site (no product feed or sitemap, and no pages could be opened)
 - shop Adelaide Exchange: 0/1 worked, 0 kept
     1× Error: product pages have no readable price data – e.g. http://www.adelaide-exchange.com.au/ActivityFeed/MyProfile.aspx: HTTP 200, 51763 chars, ended at https://www.adelaide-exchange.com.au/Default.as
-- claude: 0/6 worked, 0 kept
-    3× removed by Claude's check: Tuvalu issue, not Australian
-    1× removed by Claude's check: Palau issue, not Australian
-    1× removed by Claude's check: priced like a replica ($6.99 for 1oz silver)
 - shop Cockatoo Coins: 0/1 worked, 0 kept
     1× Error: cockatoocoins.com.au: couldn't read this site (no product feed or sitemap, and no pages could be opened)
 - gumtree: 0/1 worked, 0 kept
     1× Error: 403 from https://www.gumtree.com.au/s-australian+proof+set/k0?sort=date (the site asked for a bot check – try again later)
 - shop Guardian Gold: 1/2 worked, 45 kept
     1× Error: 403 from https://guardian-gold.com.au/ (the site asked for a bot check – try again later)
-- ebay_sold_sweep: 53/54 worked, 3816 kept
-    1× eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-- ebay_active: 186/187 worked, 8406 kept
+- ebay_sold_sweep: 50/52 worked, 3640 kept
+    2× eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+- ebay_active: 205/206 worked, 9340 kept
     1× Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
 - facebook: 1/1 worked, 0 kept
 - ebay_sold: 2/2 worked, 214 kept
 
 ## Log, newest first (last 150 steps)
+2026-12-22T22:15:46Z | claude | 2003 Australian Bushranger Proof 4 Coin Collection | -1 | removed by Claude's check: Cook Islands issue, not Australian
+2026-12-22T22:15:46Z | claude | Coronavirus Remembering 2020 Australia $2 Coin. Obscure private issue Covid 19 | -1 | removed by Claude's check: private issue / novelty, not RAM
+2026-12-22T22:12:20Z | ebay_active | 2018 20c ANZAC Spirit Curious | 2
+2026-12-22T22:12:17Z | shop | Tasmanian Numismatics | 2521
+2026-12-22T22:12:17Z | shop | Bulk Bullion | 39
+2026-12-22T22:12:09Z | ebay_active | 2018 20c ANZAC Spirit Brave | 0
+2026-12-22T22:12:06Z | shop | Loose Change Coins | 455
+2026-12-22T22:11:56Z | ebay_active | 2018 20c ANZAC Spirit Patriotic | 3
+2026-12-22T22:11:43Z | ebay_active | 2018 20c ANZAC Spirit Disciplined | 2
+2026-12-22T22:11:29Z | ebay_active | 2018 20c ANZAC Spirit Honest | 3
+2026-12-22T22:11:17Z | ebay_active | 2018 20c ANZAC Spirit Knowledgeable | 2
+2026-12-22T22:11:04Z | ebay_active | 2026 $2 Last C mintmark | 62
+2026-12-22T22:10:49Z | ebay_active | 2026 $2 Last | 62
+2026-12-22T22:10:27Z | ebay_active | 2026 $2 Dawn Service C mintmark | 63
+2026-12-22T22:10:23Z | shop | John Platts Stamps & Coins | 4
+2026-12-22T22:10:13Z | ebay_active | 2026 $2 Dawn Service | 63
+2026-12-22T22:10:00Z | ebay_active | 2025 $2 Poppy Wreath | 63
+2026-12-22T22:09:47Z | ebay_active | 2025 $2 Poppy Wreath C mintmark | 63
+2026-12-22T22:09:33Z | ebay_active | 2025 $2 Torres Strait Islander Flag C mintmark | 63
+2026-12-22T22:09:17Z | ebay_active | 2024 $2 War Animals Remembrance | 63
+2026-12-22T22:09:04Z | ebay_active | 2023 $2 Vietnam War C mintmark | 61
+2026-12-22T22:08:54Z | ebay_active | 2013 $2 Coronation Purple stripes | 3
+2026-12-22T22:08:41Z | ebay_active | 2026 $2 | 55
+2026-12-22T22:08:30Z | ebay_active | 2025 $2 | 63
+2026-12-22T22:08:14Z | ebay_active | 2024 $2 | 60
+2026-12-22T22:07:56Z | shop | Colonial Coins & Medals | 0 | Error: coinmedalshop.com.au: couldn't read this site (no product feed or sitemap, and no pages could be opened)
+2026-12-22T22:07:56Z | shop | Smits Stamps & Coins | 0 | Error: smitsstampsandcoinswa.com.au: couldn't read this site (no product feed or sitemap, and no pages could be opened)
+2026-12-22T22:07:56Z | ebay_sold_sweep | Australian decimal coins $250+ · page 1 | -1 | eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
+2026-12-22T19:28:01Z | ebay_active | 2024 $2 War Animals Remembrance | 63
+2026-12-22T19:27:33Z | ebay_active | 2023 $2 Vietnam War C mintmark | 61
+2026-12-22T19:26:15Z | ebay_active | 2013 $2 Coronation Purple stripes | 3
+2026-12-22T19:25:55Z | ebay_active | 2026 $2 | 55
+2026-12-22T19:24:21Z | ebay_active | 2025 $2 | 63
+2026-12-22T19:24:10Z | ebay_active | 2024 $2 | 61
 2026-12-22T18:14:24Z | ebay_active | 2022 $2 | 53
 2026-12-22T18:14:22Z | shop | The Coin & Stamp Place | 145
 2026-12-22T18:14:05Z | ebay_active | 2021 $2 | 61
@@ -960,37 +1009,3 @@ ebay_sold_sweep: 4/4 worked, 226 kept
 2026-12-21T10:09:43Z | shop | The Purple Penny | 489
 2026-12-21T10:09:05Z | ebay_sold_sweep | Australian decimal coins $0–$1 · page 2 | 59 | 60 on the page, 6 new, 15 matched a catalogue coin
 2026-12-21T10:08:12Z | shop | Guardian Gold | 45
-2026-12-21T10:08:12Z | shop | Guy Stuff | 30
-2026-12-21T10:08:12Z | ebay_sold_sweep | Australian decimal coins $0–$1 · page 1 | 59 | 60 on the page, 47 new, 16 matched a catalogue coin
-2026-12-21T06:12:39Z | ebay_active | 2018 $1 Convict Era B mintmark | 1
-2026-12-21T06:12:24Z | shop | Bullion Now | 1
-2026-12-21T06:12:19Z | ebay_active | 1999 $1 Last Anzacs | 61
-2026-12-21T06:11:58Z | ebay_active | 1995 $1 Waltzing Matilda S mintmark | 28
-2026-12-21T06:11:34Z | ebay_active | 1995 $1 Waltzing Matilda M mintmark | 23
-2026-12-21T06:11:13Z | shop | Queensland Mint | 0
-2026-12-21T06:11:11Z | ebay_active | 2026 $1 60th Anniversary of Decimal Currency Mintmark privy set | 0
-2026-12-21T06:10:40Z | ebay_active | 2000 $1 mule Double rim | 3
-2026-12-21T06:10:06Z | ebay_active | 2025 $1 Big Things two-coin | 27
-2026-12-21T06:09:25Z | ebay_active | 2023 $1 Big Things Giant Murray Cod | 42
-2026-12-21T06:08:08Z | ebay_active | 2022 $1 | 0 | Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-2026-12-21T06:08:04Z | shop | Guy Stuff | 0
-2026-12-21T06:08:04Z | shop | Prospect Stamps & Coins | 0
-2026-12-21T06:03:44Z | facebook | australian proof set | 0 | 1 found, none kept (not coins, or no price)
-2026-12-21T06:03:42Z | gumtree | australian proof set | 0 | Error: 403 from https://www.gumtree.com.au/s-australian+proof+set/k0?sort=date (the site asked for a bot check – try again later)
-2026-12-21T06:01:21Z | ebay_active | australian proof set | 59
-2026-12-21T06:00:43Z | shop | WA Coins | 333
-2026-12-21T05:59:48Z | shop | Imperial Numismatics | 39
-2026-12-21T05:59:42Z | shop | Coins & Collectables Victoria | 95
-2026-12-21T05:59:36Z | shop | Vintage Coins & Banknotes | 23
-2026-12-21T05:59:30Z | shop | Sterling & Currency | 23
-2026-12-21T05:59:17Z | shop | The Coin Company | 3
-2026-12-21T05:59:17Z | ebay_sold | australian proof set | 212
-2026-12-21T05:59:15Z | shop | Swan Bullion | 17
-2026-12-21T05:59:15Z | shop | Direct Coins | 132
-2026-12-21T05:43:40Z | shop | Coin City | 955
-2026-12-21T05:43:35Z | shop | Southern Cross Coins | 227
-2026-12-21T05:43:31Z | shop | Melbourne Coins & Collectables | 52
-2026-12-21T05:43:31Z | shop | Mint Coin Shop | 118
-2026-12-21T05:42:59Z | ebay_active | 2019 $1 | 51
-2026-12-21T05:42:46Z | shop | Max Stern & Co | 13
-2026-12-21T05:42:41Z | shop | Downies | 1151
