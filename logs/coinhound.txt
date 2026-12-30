@@ -1,24 +1,24 @@
 # Coin Hound 2.85 refresh report
-Written 2026-12-30T06:15:16Z (30 Dec, 5:15 pm Sydney) · refresh slice started 2026-12-30T06:07:58Z, took 439 s
-Totals: {"ebay_active":90,"shops":3431,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":0,"claude_removed":0,"alerts":0,"sold_prices":"1198 coins, 5052 sales"}
-Time taken (seconds): searching 386 · pricing 3 · reading pages 7 · checks and alerts 23
-Stored: 16510 live · 23349 sold
+Written 2026-12-30T10:15:27Z (30 Dec, 9:15 pm Sydney) · refresh slice started 2026-12-30T10:07:40Z, took 468 s
+Totals: {"ebay_active":154,"shops":283,"shops_failed":1,"pages_read":3,"removed_after_reading":0,"ended":0,"claude_checked":1,"claude_removed":0,"alerts":2}
+Time taken (seconds): searching 347 · pricing 3 · reading pages 34 · checks and alerts 70
+Stored: 16353 live · 23347 sold
 Sources on: ebay_sold, ebay_active, ebay_auctions, gumtree, facebook, cashconverters, shops, auction_houses, lloyds
 eBay: not paused
 Database: started 2026-12-17T12:03:00.388Z · settings put back from the phone's other storage on 2026-12-17T12:03:00.385Z · 10906 sold prices put back from the backup on 2026-12-17T13:10:08.393Z · backups: sold prices 23349 on 2026-12-30T03:28:38.034Z, settings 2026-12-28T18:16:27.685Z · storage kept when the phone is low on space: no (Android may still clear it)
-Your own work: copy outside the database from 2026-12-30T06:14:56.975Z (wants, want_notified, linked_owned, 1 hidden) · list from Coin Collection sent 2026-12-28T20:23:31 · space: app uses 38 MB, room left for it 10,240 MB (2026-12-30T06:14:57.056Z)
+Your own work: copy outside the database from 2026-12-30T10:15:15.075Z (wants, want_notified, linked_owned, 1 hidden) · list from Coin Collection sent 2026-12-28T20:23:31 · space: app uses 60 MB, room left for it 10,240 MB (2026-12-30T10:15:15.273Z)
 eBay developer keys: none (reading eBay's pages)
 Quick checks: every 30 min · last none yet
 Sold sweep (eBay sold listings, 240 a page): backfill finished 2026-12-18T20:03:22Z; pass 5 finished 2026-12-30T03:22:25Z · 294 pages read · 32,980 sales found, 4,439 new, 2,298 matched a catalogue coin · last error 2026-12-29T22:11:02Z: Coins, notes & bullion “perth mint” · page 1: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-Searching every coin you need: 893 of 1926 done (started 2026-12-17T12:14:14.668Z)
+Searching every coin you need: 914 of 1926 done (started 2026-12-17T12:14:14.668Z)
 Past-sales scan (gap-filler: coins with under 3 sales after the sold sweep): 1 of 3091 searches done, 2 sales found (started 2026-12-18T20:03:27.879Z)
-Linked collection: 2066 wanted, 794 owned, catalogue 3409 · from the online list (made 2026-12-29T09:21:10)
+Linked collection: 2066 wanted, 794 owned, catalogue 3409 · from the online list (made 2026-12-30T19:38:08)
 Sold prices shared with the collection app: 1198 coins, 5052 matched sales (712 coins with a confident price), last checked 2026-12-30T06:15:11.532Z
 eBay sales from the collection app: 8271 sales in its file (saved 2026-12-28T07:32:15.869Z), 8169 added
 Stored from: live listings first found from 2026-12-17 · sold records first found from 2026-12-17, sold dates from 2022-03-14 · 6 sales restored from the shared file
 Updates run: cleanup_noncoin_v13: {"at":"2026-12-17T12:03:00Z","removed":0} · bag_mint_letter_v1: {"at":"2026-12-17T12:03:00Z","listings":0} · no_demo_v1: {"at":"2026-12-17T12:03:00Z"} · shops_v2: {"at":"2026-12-17T12:03:00Z"} · shops_v3: {"at":"2026-12-21T10:08:08Z","back_to_plain":3} · alerts_not_owned_v1: {"at":"2026-12-22T23:44:45Z","rules":2} · scheduled_once: true
-Sold prices backup (logs/coinhound-sold.json read back): 5059 sales in it (saved 2026-12-29T22:20:03.467Z), 6 added, checked 2026-12-30T06:14:43.635Z
-Claude's checks: last applied 2026-12-30T06:14:41Z (file from 2026-12-29T19:39:44Z) – 0 applied, 0 removed, 0 corrected, 0 verified
+Sold prices backup (logs/coinhound-sold.json read back): 5052 sales in it (saved 2026-12-30T06:14:59.534Z), 6 added, checked 2026-12-30T10:14:32.944Z
+Claude's checks: last applied 2026-12-30T10:14:20Z (file from 2026-12-29T19:39:44Z) – 1 applied, 0 removed, 0 corrected, 1 verified
 
 ## Sold sweep
 Sold sweep (eBay sold listings, 240 a page): backfill finished 2026-12-18T20:03:22Z; pass 5 finished 2026-12-30T03:22:25Z · 294 pages read · 32,980 sales found, 4,439 new, 2,298 matched a catalogue coin · last error 2026-12-29T22:11:02Z: Coins, notes & bullion “perth mint” · page 1: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
@@ -45,15 +45,18 @@ Sales matched to catalogue coins (all sold prices, last 365 days): 1198 of 2860 
 - Coins, notes & bullion “australian bullion”: ? results · 1 pages · 187 sales, 87 new, 7 matched (4%) · reached sales already stored (before 2026-12-25) · newest sale 2026-12-30
 Categories eBay offered on these pages: Cyber Coins and Banknotes (3424)
 
-## This refresh: 28 steps, 0 with problems
-ebay_active: 21/21 worked, 90 kept
-shops: 7/7 worked, 3431 kept
+## This refresh: 28 steps, 1 with problems
+ebay_active: 21/21 worked, 154 kept
+shops: 6/7 worked, 283 kept
 
-## Shops: 67 on · 46 working · 6 read but nothing found · 8 no online shop · 7 failing · 0 website gone · 0 not read yet
+### Problems this refresh
+- shop | Smits Stamps & Coins | Error: smitsstampsandcoinswa.com.au: couldn't read this site (no product feed or sitemap, and no pages could be opened)
+
+## Shops: 67 on · 48 working · 4 read but nothing found · 8 no online shop · 7 failing · 0 website gone · 0 not read yet
 - Cockatoo Coins (cockatoocoins.com.au): FAILING 4× (skipped until its daily retry) – Error: cockatoocoins.com.au: couldn't read this site (no product feed or sitemap, and no pages could be opened) · last tried 2026-12-29T14:15:08Z
 - Adelaide Exchange (adelaide-exchange.com.au): FAILING 2× – Error: adelaide-exchange.com.au: couldn't read this site (no product feed or sitemap, and no pages could be opened) · last tried 2026-12-29T06:09:50Z · last worked 2026-12-25T02:10:51Z · waiting for its turn to be browsed since 2026-12-30T06:12:33Z
 - Colonial Coins & Medals (coinmedalshop.com.au): FAILING 3× (skipped until its daily retry) – Error: coinmedalshop.com.au: couldn't read this site (no product feed or sitemap, and no pages could be opened) · last tried 2026-12-27T22:12:11Z · waiting for its turn to be browsed since 2026-12-29T04:09:02Z
-- Smits Stamps & Coins (smitsstampsandcoinswa.com.au): FAILING 3× (skipped until its daily retry) – Error: smitsstampsandcoinswa.com.au: couldn't read this site (no product feed or sitemap, and no pages could be opened) · last tried 2026-12-27T18:13:58Z · waiting for its turn to be browsed since 2026-12-29T04:08:58Z
+- Smits Stamps & Coins (smitsstampsandcoinswa.com.au): FAILING 4× (skipped until its daily retry) – Error: smitsstampsandcoinswa.com.au: couldn't read this site (no product feed or sitemap, and no pages could be opened) · last tried 2026-12-30T10:11:43Z
 - The Coin Chest (the-coin-chest.com): FAILING 4× (skipped until its daily retry) – Error: 403 from https://the-coin-chest.com/ (the site asked for a bot check – try again later) · last tried 2026-12-28T09:24:01Z · waiting for its turn to be browsed since 2026-12-29T14:13:25Z
 - Royal Bullion (royalbullion.com.au): FAILING 1× – Error: royalbullion.com.au: couldn't read this site (no product feed or sitemap, and no pages could be opened) · last tried 2026-12-28T10:10:29Z · last worked 2026-12-23T10:11:40Z · waiting for its turn to be browsed since 2026-12-29T22:12:17Z
 - SA Gold Traders (sagoldtraders.com.au): FAILING 3× (skipped until its daily retry) – Error: sagoldtraders.com.au: couldn't read this site (no product feed or sitemap, and no pages could be opened) · last tried 2026-12-28T18:12:25Z · waiting for its turn to be browsed since 2026-12-29T22:15:17Z
@@ -75,14 +78,14 @@ shops: 7/7 worked, 3431 kept
 - I.S. Wright (iswright.com.au): NO ONLINE SHOP – 0 kept of 0 found, read through browsing its pages (3 pages) · no online shop found: 3 pages, no "Add to cart" and no prices – checked again weekly · moved to https://www.iswright.com.au
       page: / 16412ch · h1 “” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0
       page: /?post_type=product 16412ch · h1 “” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0
-      page: /?s=coin&post_type=product 16412ch · h1 “” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · last tried 2026-12-22T02:10:08Z · last worked 2026-12-22T02:10:08Z · waiting for its turn to be browsed since 2026-12-29T04:08:47Z
+      page: /?s=coin&post_type=product 16412ch · h1 “” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · last tried 2026-12-30T10:08:05Z · last worked 2026-12-30T10:08:05Z
 - Newcastle Coins (newcastlecoins.com.au): ok – 0 kept of 50 found, read through browsing its pages (40 pages) · 50 priced products found, none kept (not Australian coins, or filtered out) · last tried 2026-12-28T22:09:25Z · last worked 2026-12-28T22:09:25Z · waiting for its turn to be browsed since 2026-12-30T03:24:58Z
 - Online Coins & Collectables (onlinecoinsandcollectables.com.au): ok – 366 kept of 4432 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · moved to https://www.onlinecoinsandcollectables.com.au · last tried 2026-12-29T22:16:01Z · last worked 2026-12-29T22:16:01Z
 - Prospect Stamps & Coins (prospectstampsandcoins.com.au): ok – 21 kept of 21 found, read through browsing its pages in the hidden browser (6 pages) · read in the hidden browser · last tried 2026-12-29T22:12:14Z · last worked 2026-12-29T22:12:14Z · waiting for its turn to be browsed since 2026-12-30T03:24:16Z
 - Sydney Coins & Jewellery (sydneycoins.com.au): ok – 121 kept of 156 found, read through its Shopify product feed · last tried 2026-12-29T22:14:39Z · last worked 2026-12-29T22:14:39Z
 - Town Hall Coins (townhallcoins.com): ok – 1779 kept of 2363 found, read through its Shopify product feed · last tried 2026-12-29T22:16:01Z · last worked 2026-12-29T22:16:01Z
 - Wynyard Coin Centre (wynyardcoins.com.au): ok – 2075 kept of 4716 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 5 left out until their page is read · last tried 2026-12-29T22:17:09Z · last worked 2026-12-29T22:17:09Z
-- John Platts Stamps & Coins (jpsnc.com.au): NOTHING FOUND – 0 kept of 0 found, read through its site map, page by page (1 pages) · read 1 pages but found no priced products · moved to https://www.jpsnc.com.au · read in the hidden browser · last tried 2026-12-30T06:12:08Z · last worked 2026-12-30T06:12:08Z
+- John Platts Stamps & Coins (jpsnc.com.au): ok – 2 kept of 2 found, read through its site map, page by page (4 pages) · moved to https://www.jpsnc.com.au · read in the hidden browser · last tried 2026-12-30T10:12:56Z · last worked 2026-12-30T10:12:56Z
 - Loose Change Coins (loosechangecoins.com.au): ok – 436 kept of 1119 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 562 left out until their page is read · last tried 2026-12-30T06:13:31Z · last worked 2026-12-30T06:13:31Z
 - Peter Strich Stamps & Coins (peterstrich.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages (10 pages) · read 10 pages but found no priced products
       page: / 21357ch · h1 “Shows in 2027 – Bring your collection for a free v” · $ amounts 1 · price elements 0 · buy buttons 0 · cards read 0 · classes page_item×7 blocks-gallery-item×5 page-item-4×1 current_page_item×1 page-item-2615×1 page-item-3145×1
@@ -103,10 +106,10 @@ shops: 7/7 worked, 3431 kept
 - Downies (www.downies.com): ok – 1135 kept of 2585 found, read through its Shopify product feed · last tried 2026-12-30T03:26:54Z · last worked 2026-12-30T03:26:54Z
 - Max Stern & Co (maxstern.com.au): ok – 0 kept of 5 found, read through its site map, page by page (5 pages) · 5 priced products found, none kept (not Australian coins, or filtered out) · moved to https://www.maxstern.com.au · last tried 2026-12-29T06:12:47Z · last worked 2026-12-29T06:12:47Z
 - Melbourne Coins & Collectables (melbournecoinco.com): ok – 27 kept of 864 found, read through its Shopify product feed · last tried 2026-12-30T03:26:23Z · last worked 2026-12-30T03:26:23Z
-- Mint Coin Shop (mintcoinshop.com.au): ok – 115 kept of 239 found, read through its Shopify product feed · last tried 2026-12-29T06:10:11Z · last worked 2026-12-29T06:10:11Z
+- Mint Coin Shop (mintcoinshop.com.au): ok – 114 kept of 238 found, read through its Shopify product feed · last tried 2026-12-30T10:12:17Z · last worked 2026-12-30T10:12:17Z
 - Southern Cross Coins (southerncrosscoins.com.au): ok – 227 kept of 333 found, read through its WooCommerce product feed · last tried 2026-12-29T14:13:20Z · last worked 2026-12-29T14:13:20Z
 - Coin City (coincity.com.au): ok – 953 kept of 1287 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · last tried 2026-12-29T06:11:23Z · last worked 2026-12-29T06:11:23Z
-- Direct Coins (directcoins.com.au): ok – 127 kept of 309 found, read through its Shopify product feed · last tried 2026-12-29T06:10:23Z · last worked 2026-12-29T06:10:23Z
+- Direct Coins (directcoins.com.au): ok – 127 kept of 309 found, read through its Shopify product feed · last tried 2026-12-30T10:12:38Z · last worked 2026-12-30T10:12:38Z
 - Mint Coins (mintcoins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages (10 pages) · read 10 pages but found no priced products
       page: / 130172ch · h1 “” · $ amounts 1 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×15 menu-item-type-post_type×15 menu-item-object-page×15 hfe-menu-item×15 e-grid×10 menu-item-home×3
       page: /?post_type=product 130172ch · h1 “” · $ amounts 1 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×15 menu-item-type-post_type×15 menu-item-object-page×15 hfe-menu-item×15 e-grid×10 menu-item-home×3
@@ -118,7 +121,7 @@ shops: 7/7 worked, 3431 kept
       page: /collectables/ 124826ch · h1 “” · $ amounts 2 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×15 menu-item-type-post_type×15 menu-item-object-page×15 hfe-menu-item×15 e-grid×3 menu-item-home×3
       page: /contact-us/ 84747ch · h1 “” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×15 menu-item-type-post_type×15 menu-item-object-page×15 hfe-menu-item×15 e-grid×3 menu-item-home×3
       page: /jewellery/ 104971ch · h1 “” · $ amounts 1 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×15 menu-item-type-post_type×15 menu-item-object-page×15 hfe-menu-item×15 e-grid×3 menu-item-home×3 · last tried 2026-12-29T04:08:41Z · last worked 2026-12-29T04:08:41Z · waiting for its turn to be browsed since 2026-12-30T03:25:42Z
-- Swan Bullion (swanbullion.com): ok – 38 kept of 126 found, read through its WooCommerce product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · last tried 2026-12-29T06:10:41Z · last worked 2026-12-29T06:10:41Z
+- Swan Bullion (swanbullion.com): ok – 39 kept of 140 found, read through its WooCommerce product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · last tried 2026-12-30T10:13:00Z · last worked 2026-12-30T10:13:00Z
 - The Coin Company (thecoincompany.com.au): ok – 1 kept of 1 found, read through its site map, page by page (4 pages) · last tried 2026-12-29T14:15:15Z · last worked 2026-12-29T14:15:15Z
 - The Perth Mint (www.perthmint.com): ok – 0 kept of 1 found, read through its site map, page by page (2 pages) · 1 priced products found, none kept (not Australian coins, or filtered out) · last tried 2026-12-29T14:15:26Z · last worked 2026-12-29T14:15:26Z
 - Royal Australian Mint eShop (eshop.ramint.gov.au): NO ONLINE SHOP – 0 kept of 0 found, read through browsing its pages in the hidden browser (8 pages) · no online shop found: 8 pages, no "Add to cart" and no prices – checked again weekly · read in the hidden browser
@@ -143,7 +146,7 @@ shops: 7/7 worked, 3431 kept
       page: /1921-Kookaburra-Penny-Type-12-Uncirculated-with-attractive-light-toning-and-orig~116659 105306ch · h1 “1921 Kookaburra Penny, Type 12” · $ amounts 4 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×17 me-FlexGrid×4 prod-alt-view×2 prod-title×2 prodsimple×1 prod×1
       page: /Australia-s-proof-sovereigns-and-proof-half-sovereigns-are-extremely-rare-This-a~33059 226820ch · h1 “Australia's proof sovereigns and proof half sovere” · $ amounts 2 · price elements 0 · buy buttons 0 · cards read 0 · classes item×40 menu-item×17 me-FlexGrid×4 me-BlockGrid×1
       page: /The-1855-Sydney-Mint-Sovereign-and-1855-Sydney-Mint-Half-Sovereign-Australia-s-f~30667 137038ch · h1 “The 1855 Sydney Mint Sovereign and 1855 Sydney Min” · $ amounts 9 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×17 item×10 me-FlexGrid×4 me-BlockGrid×1 · last tried 2026-12-25T06:09:14Z · last worked 2026-12-25T06:09:14Z
-- Drake Sterling Numismatics (www.drakesterling.com): ok – 0 kept of 1 found, read through browsing its pages in the hidden browser (8 pages) · 1 priced products found, none kept (not Australian coins, or filtered out) · read in the hidden browser · last tried 2026-12-30T06:09:08Z · last worked 2026-12-30T06:09:08Z
+- Drake Sterling Numismatics (www.drakesterling.com): ok – 0 kept of 1 found, read through browsing its pages in the hidden browser (8 pages) · 1 priced products found, none kept (not Australian coins, or filtered out) · read in the hidden browser · last tried 2026-12-30T06:09:08Z · last worked 2026-12-30T06:09:08Z · waiting for its turn to be browsed since 2026-12-30T10:11:43Z
 - Sterling & Currency (www.sterlingcurrency.com.au): ok – 1 kept of 14 found, read through its site map, page by page (21 pages) · last tried 2026-12-29T18:15:28Z · last worked 2026-12-29T18:15:28Z
 - Vintage Coins & Banknotes (vintagecoinsandbanknotes.com.au): ok – 23 kept of 612 found, read through its Shopify product feed · moved to https://www.vintagecoinsandnotes.com.au · last tried 2026-12-29T14:13:53Z · last worked 2026-12-29T14:13:53Z
 - Coins & Collectables Victoria (coinsandcollectables.com.au): ok – 96 kept of 264 found, read through its Shopify product feed · 1 stand-in price replaced from the product page · moved to https://collectablesemporium.au · last tried 2026-12-29T14:14:07Z · last worked 2026-12-29T14:14:07Z
@@ -198,7 +201,7 @@ shops: 7/7 worked, 3431 kept
 - ABC Bullion (www.abcbullion.com.au): ok – 0 kept of 8 found, read through browsing its pages in the hidden browser (4 pages) · 8 priced products found, none kept (not Australian coins, or filtered out) · read in the hidden browser · last tried 2026-12-29T18:13:16Z · last worked 2026-12-29T18:13:16Z · waiting for its turn to be browsed since 2026-12-29T22:12:14Z
 - Bullion Now (bullionnow.com.au): ok – 0 kept of 6 found, read through its site map, page by page (7 pages) · 6 priced products found, none kept (not Australian coins, or filtered out) · last tried 2026-12-29T18:17:05Z · last worked 2026-12-29T18:17:05Z
 - Gold Stackers (goldstackers.com.au): ok – 26 kept of 65 found, read through its WooCommerce product feed · moved to https://www.goldstackers.com.au · last tried 2026-12-29T18:15:24Z · last worked 2026-12-29T18:15:24Z
-- Bullionmark (bullionmark.com.au): NOTHING FOUND – 0 kept of 0 found, read through its site map, page by page (1 pages) · read 1 pages but found no priced products · read in the hidden browser · last tried 2026-12-30T06:12:10Z · last worked 2026-12-30T06:12:10Z
+- Bullionmark (bullionmark.com.au): ok – 1 kept of 3 found, read through its site map, page by page (4 pages) · read in the hidden browser · last tried 2026-12-30T10:13:00Z · last worked 2026-12-30T10:13:00Z
 - Imperial Bullion (imperialbullion.com.au): ok – 7 kept of 9 found, read through its site map, page by page (20 pages) · last tried 2026-12-29T18:17:12Z · last worked 2026-12-29T18:17:12Z
 - Gold Bullion Australia (goldbullionaustralia.com.au): ok – 19 kept of 69 found, read through its WooCommerce product feed · moved to https://www.goldbullionaustralia.com.au · last tried 2026-12-29T18:15:38Z · last worked 2026-12-29T18:15:38Z
 - City Gold Bullion (citygoldbullion.com.au): ok – 9 kept of 14 found, read through its site map, page by page (16 pages) · last tried 2026-12-29T18:17:13Z · last worked 2026-12-29T18:17:13Z
@@ -230,8 +233,9 @@ shops: 7/7 worked, 3431 kept
       page: /worldwide-money-transfers/ 37471ch · h1 “Worldwide Money Transfers” · $ amounts 1 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×15 menu-item-type-post_type×12 menu-item-object-page×12 menu-item-has-children×3 menu-item-type-custom×2 menu-item-object-custom×2 · last tried 2026-12-24T02:10:01Z · last worked 2026-12-24T02:10:01Z
 
 ## Top 112 deals as the app shows them (best first)
-- 64% under | $3.6 vs usual $9.99, 2 sales, low | 2019 50c International Year of Indigenous Languages | ebay | read as: coin 2019 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117586940953
-    id: ebay:117586940953 · key: 1719a3
+- 64% under | $3.6 vs usual $9.99, 2 sales, low | 2019 50c International Year of Indigenous Languages | ebay | read as: coin 2019 50c | AI: not read | page/description: {"metal":null,"metal_by":"label","year":2019} | price confirmed | https://www.ebay.com.au/itm/117586940953
+    id: ebay:117586940953 · key: m88v7y
+    description read: Condition: Ungraded - Fine to Very Fine: Not professionally graded. Composition: Aluminium Bronze. Year: 2019. Region of Origin: Australia. Item specifics Condition Ungraded - Fine to Very Fine: Not professionally graded Coin Type Decimal Composition Aluminium Bronze Set 50c Year 2019 Era 2000s Strike Type Business Materials sourced from Australia Region of Origin Australia Colour RB Postage: Free Australia Post Domestic Regular Letter 
 - 60% under | $10 vs usual $24.95, 2 sales, low | 2004 5 Dollar Uncirculated Coin Tasmania Bicentenary | shop:Sterling & Currency | read as: coin 2004 $5 unc | AI: coin base  (1) 2004 5 Dollar Uncirculated Coin Tasmania Bicentenary | price confirmed | https://www.sterlingcurrency.com.au/2004-5-dollar-uncirculated-coin-tasmania-bicentena
     id: shop:www.sterlingcurrency.com.au:760bcb52a2b94b68 · key: 1974gcu · Claude: verified 2026-12-28
     description read: 2004 5 Dollar Uncirculated Coin Tasmania Bicentenary Obverse: Elizabeth II to right, legend around Reverse: Lady Nelson brig in full sail, superimposed on the map of Tasmania Composition: AlBr | Diameter: 38.74mm | Weight: 20.005g Mintage: 18,561 T This 5 dollar coin commemorates the Bicentenary of  Category: Home / Home / / Coins / Coins / / Royal Australian Mint Decimal Coins / Royal Australian Mint Decimal Coins / / Silver Coins / Silver Coins / / 2004 5 Dollar Uncirculated Coin Tasmania Bicentenary / 2004 5 Dollar Uncirculated Coin Tasmania Bicentenary. 2004 5 Dollar Uncirculated Coin Tasmania Bicentenary Obverse: Elizabeth II to right, legend around Reverse: Lady Nelson brig in full sai
@@ -248,13 +252,14 @@ shops: 7/7 worked, 3431 kept
     id: shop:prospectstampsandcoins.com.au:ef64b107315a78b6 · key: 1smu56e · Claude: corrected 2026-12-27
 - 33% under | $8 vs usual $11.95, 3 sales, low | 50c 1991 Rams Head UNC - 25th Anniversary Decimal Currency | shop:Wynyard Coin Centre | read as: coin 1991 50c unc | AI: coin base  (1) 50c 1991 Rams Head UNC - 25th Anniversary Decimal Currency | price not confirmed | https://wynyardcoins.com.au/products/50c-1991-rams-head-loose-unc
     id: shop:wynyardcoins.com.au:36529578868904 · key: 1lwabhx · Claude: verified 2026-12-28
+- 32% under | $57.6 vs usual $84.5, 2 sales, low | 2026 $2 Matildas Coloured Proof Coin – RAM – Limited Mintage 7500 | ebay | read as: coin 2026 $2 proof | AI: coin base  (1) 2026 $2 Matildas Coloured Proof Coin – RAM – Limited Mintage 7500 | page/description: {"metal":null,"metal_by":"label","year":2026,"denom":"$2","finish":"proof"} | price confirmed | https://www.ebay.com.au/itm/327515871308
+    id: ebay:327515871308 · key: 1xfanf5 · Claude: verified 2026-12-28
+    description read: Condition: Ungraded - Uncirculated: Not professionally graded. Composition: Aluminium‑Bronze (AlBr). Strike Type: Proof. Region of Origin: Australia. Country of Origin: Australia. Item specifics Condition Ungraded - Uncirculated: Not professionally graded Coin Type Decimal Composition Aluminium‑Bronze (AlBr) Era 2000s Strike Type Proof Materials sourced from Australia Region of Origin Australia Country of Origin Australia Collection: AU $6.81 Click & Collect - Select store at See details Item description from the seller 2026 Australia CommBank Matildas UNC Coloured $2 Proof Coin A premium Royal Australian Mint release celebrating the CommBank Matildas, struck to Proof quality with a bold col
 - 30% under | $6.99 vs usual $9.99, 2 sales, low | "RARE" 2019 Australian 50c 'International Year of Indigenous Languages' Coin. | ebay | read as: coin 2019 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/116476479985
     id: ebay:116476479985 · key: 1tmwehw
 - 27% under | $77.45 vs usual $106.7, 4 sales, medium | Perth Mint Kangaroo 1 oz Silver Bar | shop:As Good As Gold | read as: bar 1oz silver | AI: bar silver 1 (1) Perth Mint Kangaroo 1 oz Silver Bar | page/description: {"metal":"silver","metal_by":"purity","weight_oz":1} | price not confirmed | https://asgoodasgold.com.au/products/perth-mint-kangaroo-1-oz-silver-bar
     id: shop:asgoodasgold.com.au:42269765697605 · key: 88kd85 · Claude: verified 2026-12-29
     description read: The Perth Mint Kangaroo 1 oz Silver Bar offers investors a tangible asset that combines exceptional purity with iconic Australian design. Crafted by the esteemed Perth Mint, renowned for its commitment to quality and security, this silver minted bar is an excellent choice for diversifying your investment portfolio.​. Exceptional Purity. Each bar contains 1 troy oz of .9999 pure silver, ensuring that investors hold a high-quality bullion asset. The bar’s impeccable purity is a testament to the Perth Mint’s world-class manufacturing processes, offering a reliable and trusted option for those investing in physical silver.. To combat counterfeiting and enhance security, the Perth Mint Kangaroo 1
-- 27% under | $61.6 vs usual $84.5, 2 sales, low | 2026 $2 Matildas Coloured Proof Coin – RAM – Limited Mintage 7500 | ebay | read as: coin 2026 $2 proof | AI: coin base  (1) 2026 $2 Matildas Coloured Proof Coin – RAM – Limited Mintage 7500 | price not confirmed | https://www.ebay.com.au/itm/327515871308
-    id: ebay:327515871308 · key: 1lq0vuf · Claude: verified 2026-12-28
 - 26% under | $40.76 vs usual $55, 5 sales, medium | 2000 Millennium 50 Cent Coin - Incused Flag 50c RARE | ebay | read as: coin 2000 50c | AI: coin base  (1) 2000 Millennium 50 Cent Coin - Incused Flag 50c RARE | price not confirmed | https://www.ebay.com.au/itm/168442925307
     id: ebay:168442925307 · key: n17tvh · Claude: verified 2026-12-29
 - 26% under | $10 vs usual $13.5, 5 sales, medium | 1988 $5 New Parliament House Uncirculated Coin | shop:Town Hall Coins | read as: coin 1988 $5 unc | AI: coin base  (1) 1988 $5 New Parliament House Uncirculated Coin | price confirmed | https://townhallcoins.com/products/1988-5-new-parliament-house-uncirculated-coin
@@ -514,6 +519,263 @@ shops: 7/7 worked, 3431 kept
 ## Needs checking: 0 listings held back as too cheap to be real
 
 ## 250 most recent listings (newest first)
+- no sales yet | $15 | 2021 1/10th oz Perth Mint Lunar Ox Gold Coin | BULLIONMARK | shop:Bullionmark | read as: bullion 2021 0.1oz gold | AI: not read | page/description: {"metal":"gold","metal_by":"purity"} | price not confirmed | https://bullionmark.com.au/shop/product/1-10th-oz-lunar-2021-year-of-the-ox-gold-coin
+    id: shop:bullionmark.com.au:7fc9b25a56e8714d · key: rbqbe7
+    description read: Product Description Specifications Buy the 2021 1/10oz Perth Mint Lunar Series III Year of the Ox Gold Coin. Struck from 99.99% pure gold, featuring an ox amid bamboo design and Queen Elizabeth II obverse. Buy the 2021 1/10oz Perth Mint Lunar Series III Year of the Ox Gold Coin. Struck from 99.99% pure gold, featuring an ox amid bamboo design and Queen Elizabeth II obverse. Category: Home / Buy / Bullion / Gold / Gold Coins / 2021 1/10th oz Lunar Series III Year of the Ox Gold Coin.
+- no sales yet | $50.59 | Australia: 2016 Holden 60 Years 1968 HK Monaro GTS Coloured 50c PNC-8000 Made ! | ebay | read as: pnc 1968 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117227956952
+    id: ebay:117227956952 · key: 1v3yn70
+- no sales yet | $49.5 | 2016 Holden PNC Issue 1968 HK Holden Monaro GTS with Coloured UNC 50c RAM Coin! | ebay | read as: pnc 1968 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/135285559450
+    id: ebay:135285559450 · key: 14kvoq8
+- 174% over | $88.95 vs usual $32.5, 2 sales, low | 2016 " HK Monaro " RAM 50 cent UNC 50c Coin Holden Heritage | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/143969439866
+    id: ebay:143969439866 · key: 5m0uko
+- no sales yet | $40.76 | Australia: 2016 Holden 60 Years 1968 HK Monaro GTS Coloured 50c PNC-8000 Made ! | ebay | read as: pnc 1968 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147686083911
+    id: ebay:147686083911 · key: 1v3yn70
+- no sales yet | $61.95 | 2016 PNC COMMEMORATIVE COLOURED 50C COIN **1968 HK HOLDEN MONARO GTS** | ebay | read as: pnc 1968 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/204677298668
+    id: ebay:204677298668 · key: 1xdunia
+- no sales yet | $64.99 | 2016 1968 HK Holden Monaro PNC with Coloured 50c Coin | ebay | read as: pnc 1968 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/256305528294
+    id: ebay:256305528294 · key: 1agrhwu
+- no sales yet | $46.95 | Australia 2016 50c "Holden HK Monaro" Heritage Series - UNC - #MC5016 26 | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287367416667
+    id: ebay:287367416667 · key: edqlp4
+- no sales yet | $53.26 | Royal Australian Mint 2016 Holden Heritage HK Monaro 50c Colour Carded Coin UNC | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298644122262
+    id: ebay:298644122262 · key: 1v1iosz
+- no sales yet | $60 | 2016 50c Holden Heritage Collection "HK Monaro" colored/carded unc coin | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327333039549
+    id: ebay:327333039549 · key: caoggp
+- no sales yet | $49.95 | AUSTRALIA POST 2016 UNC 50c 160 YEARS OF HOLDEN:1968 HK HOLDEN MONARO GTS PNC | ebay | read as: pnc 1968 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/376355609460
+    id: ebay:376355609460 · key: 1jyg7du
+- no sales yet | $64.08 | 2016 Australia 50c Holden Heritage HK Monaro Multi-Coloured CuNi Decimal UNC | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800934081965
+    id: ebay:800934081965 · key: xjs3pb
+- no sales yet | $50.95 | 2016 50c Holden Heritage Collection "HK Monaro" colored/carded unc coin | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/920110180138
+    id: ebay:920110180138 · key: caoggp
+- no sales yet | $208.75 | Perth Mint 1g Gold Minted Bar | shop:Swan Bullion | read as: bar 0.0322oz gold | AI: bar gold 0.0322 (1) Perth Mint 1g gold minted bar | price not confirmed | https://swanbullion.com/product/perth-mint-1g-gold-minted-bar/
+    id: shop:swanbullion.com:3285 · key: 16k7y1p · Claude: verified 2026-11-30
+    description read: Perth Mint 1g Gold Minted Bar. Produced in eight sizes, gold bullion minted bars portray a struck version of The Perth Mint’s LBMA registered mark on the front and kangaroo-shaped motifs on the back. Gold Content: (Troy oz): Fineness: (% purity): It was established in 1899 as a branch of Britain’s Royal Mint in response to the discovery of rich gold deposits in Western Australia. Its primary purpose was to refine gold mined in the region and to mint gold sovereigns and half sovereigns for use throughout the British Empire.. The Perth Mint played a crucial role in the development of Western Australia’s gold industry, providing a local facility for gold refining and coin production that signif
+- no sales yet | $2264.65 | Perth Mint 1 Kilo Silver Bar | shop:Swan Bullion | read as: bar 32.1507oz silver | AI: not read | price not confirmed | https://swanbullion.com/product/perth-mint-1-kilo-silver-bar/
+    id: shop:swanbullion.com:412360 · key: 1mtty4a
+    description read: Perth Mint 1 Kilo Silver Bar. The Perth Mint is pleased to announce the identification stamps on its 1 Kilo Silver Cast Bar have been restyled.. For additional clarity, the bar’s weight and purity are stated in larger letters which now read ‘1 KILO FINE SILVER 9999’.. The Perth Mint 1 Kilo Silver Cast Bars bear the inscription, ‘1 KILO FINE SILVER 9999’. As well as The Perth Mint’s LBMA-registered swan logo, each bar is stamped with its weight and purity.. Silver Content: (Troy oz): Fineness: (% purity): It was established in 1899 as a branch of Britain’s Royal Mint in response to the discovery of rich gold deposits in Western Australia. Its primary purpose was to refine gold mined in the re
+- no sales yet | $53.69 | 2016 HOLDEN HERITAGE 50C HOLDEN FB COLOUR UNCIRCULATED COIN ON ORIGINAL CARD | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117300902647
+    id: ebay:117300902647 · key: 1s33807
+- no sales yet | $57.5 | 2016 HOLDEN HERITAGE COLLECTION FB 50c COLOUR PRINTED UNCIRCULATED COIN IN CARD | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/166568230275
+    id: ebay:166568230275 · key: kdorfk
+- no sales yet | $46 | Australia 2016 50 Cents Holden FB 1960 /1961 coloured coin UNC 50c - #MC5016 26 | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287394384618
+    id: ebay:287394384618 · key: 14psu40
+- no sales yet | $50.26 | Royal Australian Mint 2016 Holden Heritage FB 50c Coloured Carded Coin UNC | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298644197083
+    id: ebay:298644197083 · key: 1rw24sd
+- no sales yet | $50 | 2016 50c Holden Heritage Collection "FB" colored/carded UNC coin | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327333039021
+    id: ebay:327333039021 · key: 1m9b1wg
+- no sales yet | $79.98 | 2016 UNC 50c HOLDEN HERITAGE COLLECTION FB COIN IN FOLDER | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336147407341
+    id: ebay:336147407341 · key: 1yoryy7
+- no sales yet | $61.96 | Royal Australian Mint 2016 Holden Heritage FB 50c Coloured Unc Mint Set | ebay | read as: mint_set 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377644642487
+    id: ebay:377644642487 · key: 15v6fyz
+- no sales yet | $40.95 | Australia: 2016 50c Holden Heritage FB 1960-1961 Coloured Coin in RAM Card | ebay | read as: coin 2016 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/920110180103
+    id: ebay:920110180103 · key: 1e96m4o
+- no sales yet | $31.9 | Australian 2016 Holden FB Coloured 50c Coin Holden Heritage in RAM Card UNC | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940058714394
+    id: ebay:940058714394 · key: foy610
+- no sales yet | $79.98 | 2016 UNC 50c HOLDEN HERITAGE COLLECTION EH COIN IN FOLDER | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336595820513
+    id: ebay:336595820513 · key: fqag58
+- no sales yet | $95 | 2016 Australia 50c Coin 'Holden Heritage - FC' PCGS MS69 #8027 | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/115042052244
+    id: ebay:115042052244 · key: 45jcvu
+- no sales yet | $95 | Australia 2016 Holden FC 50c Coloured Coin PCGS MS69 #8035 | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128021870036
+    id: ebay:128021870036 · key: u7r6fy
+- no sales yet | $57.5 | 2016 HOLDEN HERITAGE COLLECTION FC 50c COLOUR PRINTED UNCIRCULATED COIN IN CARD | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/166568231635
+    id: ebay:166568231635 · key: lm4tkh
+- no sales yet | $48.26 | Royal Australian Mint 2016 Holden Heritage FC 50c Coloured Carded UNC | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298644181334
+    id: ebay:298644181334 · key: 1724uxb
+- no sales yet | $50 | 2016 50c Holden Heritage Collection "FC" colored/carded UNC coin | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327333038516
+    id: ebay:327333038516 · key: j3obep
+- no sales yet | $66.98 | 2016 UNC 50c HOLDEN HERITAGE COLLECTION FC COIN IN FOLDER CARD | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336585754291
+    id: ebay:336585754291 · key: 2szdv8
+- no sales yet | $55 | 2016 UNC 50c HOLDEN HERITAGE COLLECTION FC COIN IN FOLDER CARD | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366908405579
+    id: ebay:366908405579 · key: 2szdv8
+- no sales yet | $48.3 | 2016 FC HOLDEN HERITAGE COLLECTION 1958-1960 50c COLOURED UNC COIN RAM | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/397536413457
+    id: ebay:397536413457 · key: 1hb53hy
+- no sales yet | $45 | 2016 Australian Coloured 50c Holden Heritage Collection FC Uncirculated Coin | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/860225260779
+    id: ebay:860225260779 · key: vc7k3t
+- no sales yet | $42.16 | 2016 HOLDEN HERITAGE COLLECTION FE -50c COLOUR PRINTED UNCIRCULATED COIN IN CARD | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/116640460189
+    id: ebay:116640460189 · key: 1jbd0dc
+- no sales yet | $57.5 | 2016 HOLDEN HERITAGE COLLECTION FE 50c COLOUR PRINTED UNCIRCULATED COIN IN CARD | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/166568230286
+    id: ebay:166568230286 · key: 6ktxsj
+- no sales yet | $41.7 | 34710 2016 FE HOLDEN HERITAGE COLLECTION 1956-1958 50c COLOURED UNC COIN RAM | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/189038345409
+    id: ebay:189038345409 · key: nzum2q
+- no sales yet | $75 | Australia 2016 Holden Heritage FE 50c Coloured Coin PCGS MS68 #6597 | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/266994871177
+    id: ebay:266994871177 · key: abd7s9
+- no sales yet | $115 | 2016 Australia 50c Holden Heritage FE PCGS MS69 Copper-Nickel | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298323119877
+    id: ebay:298323119877 · key: hwab6u
+- no sales yet | $50.26 | Royal Australian Mint 2016 Holden Heritage FE Coloured 50c Colour carded coin | ebay | read as: coin 2016 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298644148879
+    id: ebay:298644148879 · key: kjp5ha
+- no sales yet | $50 | 2016 50c Holden Heritage Collection "FE" colored/carded UNC coin | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327333038173
+    id: ebay:327333038173 · key: ywz57z
+- no sales yet | $69.98 | 2016 UNC 50c HOLDEN HERITAGE COLLECTION FE COIN ON CARD IN FOLDER | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/335121386416
+    id: ebay:335121386416 · key: 1x9mawp
+- no sales yet | $41.94 | 34710 2016 FE HOLDEN HERITAGE COLLECTION 1956-1958 50c COLOURED UNC COIN RAM | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/374927510477
+    id: ebay:374927510477 · key: nzum2q
+- no sales yet | $48.3 | 34710 2016 FE HOLDEN HERITAGE COLLECTION 1956-1958 50c COLOURED UNC COIN RAM | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/397536401314
+    id: ebay:397536401314 · key: nzum2q
+- no sales yet | $140.5 | 2016 50c 1953 FJ Holden PNC x 2, PLUS MATCHBOX FJ HOLDEN *RARE* | ebay | read as: pnc 1953 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117529666420
+    id: ebay:117529666420 · key: xc8yiz
+- no sales yet | $95 | 2016 Australia 50c Coin 'Holden Heritage - FJ' PCGS MS69 #8023 | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/124948649300
+    id: ebay:124948649300 · key: 124k3qz
+- no sales yet | $125 | 2016 Holden 160 Years 1953 FJ Holden - 50c Coloured Coin PNC | ebay | read as: pnc 1953 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/145620590556
+    id: ebay:145620590556 · key: 153d4q3
+- no sales yet | $62.1 | 2016 50c '160 Years of Holden-1953 FJ Holden' PNC | ebay | read as: pnc 1953 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/224981286804
+    id: ebay:224981286804 · key: 1cwpit0
+- no sales yet | $58.7 | 2016 50c - 160 Years Of Holden- 1953 FJ Holden PNC postal Van | ebay | read as: pnc 1953 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/225592576104
+    id: ebay:225592576104 · key: 1d6t10p
+- no sales yet | $58.21 | 2016 Holden 160 Years 1953 FJ Holden - 50c Coloured Coin PNC | ebay | read as: pnc 1953 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257589501977
+    id: ebay:257589501977 · key: 153d4q3
+- no sales yet | $39.99 | 2016 1953 FJ Holden PNC with Coloured 50c Coin ONLY 8,000 | ebay | read as: pnc 1953 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257865702687
+    id: ebay:257865702687 · key: 1ire3zh
+- no sales yet | $47 | 2016 Heritage Holden Collection 50c PNC - 1953 FJ Holden | ebay | read as: pnc 1953 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267449488846
+    id: ebay:267449488846 · key: pxo0f3
+- no sales yet | $44.9 | 2016 Holden Heritage PNC Collection 1953 FJ PMG Postal Van Coloured 50c Coin | ebay | read as: pnc 1953 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267808439694
+    id: ebay:267808439694 · key: nntzf4
+- no sales yet | $162.66 | 2016 50c '160 YEARS OF HOLDEN’ 1953 FJ HOLDEN 1968 HK MONARO GTS PNC PAIR. UNC. | ebay | read as: pnc 1953 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/276116345640
+    id: ebay:276116345640 · key: inrm30
+- no sales yet | $114.96 | 2016 Australia 50c Holden Heritage Collection Coin Covers x2 FJ HK Monaro GTS | ebay | read as: pnc 2016 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287720593899
+    id: ebay:287720593899 · key: 1jd4ifd
+- no sales yet | $115 | 2016 Australia 50c Holden Heritage FJ Colorized PCGS MS69 | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298323118104
+    id: ebay:298323118104 · key: 5z64h0
+- no sales yet | $50.26 | Royal Australian Mint 2016 Holden Heritage FJ 50c Coloured Carded Coin UNC | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298644176086
+    id: ebay:298644176086 · key: 15fqe91
+- no sales yet | $154.7 | 2016 Australia 50c Coin 'Holden Heritage - FJ' PCGS MS69 TOP POP | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/304759689388
+    id: ebay:304759689388 · key: nhrwa1
+- no sales yet | $50 | 2016 50c Holden Heritage Collection "FJ" colored/carded UNC coin | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327333037636
+    id: ebay:327333037636 · key: vh8cew
+- no sales yet | $95 | 2016 Holden Heritage FJ Fifty Cents 50c Coloured Coin PCGS MS69 #0976 | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/335237335522
+    id: ebay:335237335522 · key: 1jbb63r
+- no sales yet | $57.9 | 2016 Holden 160 Years 1953 FJ Holden - 50c Coloured Coin PNC ........ | ebay | read as: pnc 1953 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/394418485014
+    id: ebay:394418485014 · key: 1ljbexd
+- no sales yet | $95 | 2016 Australia 50c Coin 'Holden Heritage 48 215 FX' PCGS MS69 #8028 | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/115042054162
+    id: ebay:115042054162 · key: q0wfop
+- no sales yet | $95 | Australia 2016 Holden 48 215 FX 50c Coloured Coin PCGS MS69 #8046 | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117354094837
+    id: ebay:117354094837 · key: 1pcvfl
+- no sales yet | $100.5 | Holden 48-215(FX)2016 Uncirculated 50c piece w Biante 1:64 Holden FX model car | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127975360088
+    id: ebay:127975360088 · key: 18hrr05
+- no sales yet | $46.7 | 2016 AUSTRALIA HERITAGE HOLDEN COLLECTION 48-215 FX 50c CENT COIN UNC CARDED | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/189038305080
+    id: ebay:189038305080 · key: 1t50snw
+- no sales yet | $55.45 | 2016 50c Holden Heritage Collection 48-215 (FX) Classic Car Coin in Card UNC PNC | ebay | read as: pnc 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/193709349846
+    id: ebay:193709349846 · key: r1akd0
+- no sales yet | $391.7 | 2016 SET 8 50c HOLDEN HERITAGE COINS MONARO TORANA FJ FE FC EH HK HQ HX VC FX | ebay | read as: set 2016 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198250021321
+    id: ebay:198250021321 · key: 1d17zqg
+- no sales yet | $105.5 | Holden 48-215(FX) 2016 Uncirculated 50c & Biante 1:64 Holden FX model car | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/205821591740
+    id: ebay:205821591740 · key: 1rjh556
+- no sales yet | $95 | Australia 2016 Holden 48 215 FX 50c Coloured Coin PCGS MS69 #6595 | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/235749094094
+    id: ebay:235749094094 · key: ixkyqo
+- no sales yet | $319.94 | 2016 SET 11 50c HOLDEN HERITAGE COINS MONARO TORANA FJ FE FC EH HK HQ HX VC FX | ebay | read as: set 2016 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/296599742265
+    id: ebay:296599742265 · key: 17hpygm
+- no sales yet | $47.26 | Royal Australian Mint 2016 Holden Heritage 48-215 (FX) 50c Coloured UNC Coin | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298644212982
+    id: ebay:298644212982 · key: 1ikynv4
+- no sales yet | $154.7 | 2016 Australia Holden Heritage FX 50c Coloured Coin PCGS MS69 TOP POP | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/304759690333
+    id: ebay:304759690333 · key: syy4yp
+- no sales yet | $401.7 | 2016 SET 11 50c HOLDEN HERITAGE COINS MONARO TORANA FJ FE FC EH HK HQ HX VC FX | ebay | read as: set 2016 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307326122622
+    id: ebay:307326122622 · key: 17hpygm
+- no sales yet | $57.5 | 2016 HOLDEN HERITAGE COLLECTION FX 50c COLOUR PRINTED UNCIRCULATED COIN IN CARD | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/315120805671
+    id: ebay:315120805671 · key: 1uot1se
+- no sales yet | $32.5 | HOLDEN FX 48 -218 50c RAM coin w/ folder. | ebay | read as: coin 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/318476591622
+    id: ebay:318476591622 · key: 1sc5ncs
+- no sales yet | $50 | 2016 50c Holden Heritage Collection 48-215 (FX) colored/carded UNC coin | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327333035564
+    id: ebay:327333035564 · key: i4pq0o
+- no sales yet | $47.9 | 2016 UNC 50c HERITAGE COLLECTION HOLDEN 48-215(FX) COIN ON CARD | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/335121385604
+    id: ebay:335121385604 · key: 93xkep
+- no sales yet | $45.74 | Royal Australian Mint 2016 Australia 50c Holden Heritage 48-215 (FX) CuNi UNC | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336793231089
+    id: ebay:336793231089 · key: 1lsap75
+- no sales yet | $55 | 2016 RAM Holden Heritage Collection Colourized UNC 50c Pack. 48-215 (FX) | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366908405583
+    id: ebay:366908405583 · key: zst8d8
+- no sales yet | $45.12 | 2016 RAM Holden Heritage Collection Colourized UNC 50c Pack. 48-215 (FX) | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/397547330766
+    id: ebay:397547330766 · key: zst8d8
+- no sales yet | $170.23 | Royal Australian Mint 2016 Holden Heritage 48-215 (FX) Coloured 50c Mint | ebay | read as: coin 2016 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/860186650479
+    id: ebay:860186650479 · key: 9snys1
+- no sales yet | $59.98 | 2015 RAM $1 UNC Moments that Matter NRL Premiership Season Coin On Card | ebay | read as: coin 2015 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/235300411035
+    id: ebay:235300411035 · key: 8rhbk2
+- no sales yet | $46.17 | 2015 RAM $1 UNC Moments that Matter NRL Premiership Season Coin On Card | ebay | read as: coin 2015 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/276290739147
+    id: ebay:276290739147 · key: 8rhbk2
+- no sales yet | $41.85 | 2015 $1- Custodians of the Game - AFL Premiership Season "M" Counterstamp Coin | ebay | read as: coin 2015 $1 M mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147732924746
+    id: ebay:147732924746 · key: 1yokks8
+- no sales yet | $19.95 | 2015 $1- Custodians of the Game - AFL Premiership Season "M" Counterstamp Coin | ebay | read as: coin 2015 $1 M mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206743384695
+    id: ebay:206743384695 · key: 1yokks8
+- no sales yet | $45 | 2015 Royal Collection Longest-Reigning Commonwealth Monarch 50c UNC Coin | ebay | read as: coin 2015 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137595045100
+    id: ebay:137595045100 · key: 2h2d6h
+- no sales yet | $93.5 | 2015 Royal Collection Longest Reigning Commonwealth Monarch 50c UNC coin carded | ebay | read as: coin 2015 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/157367461756
+    id: ebay:157367461756 · key: 1jcvo4h
+- no sales yet | $68.5 | 2015 Royal Collection Longest Reigning Commonwealth Monarch 50c UNC coin carded | ebay | read as: coin 2015 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/178296809209
+    id: ebay:178296809209 · key: 1jcvo4h
+- no sales yet | $69.95 | 2015 RAM Longest Reigning Commonwealth Monarch 50c 50 Cent Coin Card - Unc | ebay | read as: coin 2015 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198425218392
+    id: ebay:198425218392 · key: i4hq0l
+- no sales yet | $69.95 | 2015 RAM Longest Reigning Commonwealth Monarch 50c 50 Cent Coin - Unc | ebay | read as: coin 2015 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206311185020
+    id: ebay:206311185020 · key: 1ihfs9z
+- no sales yet | $61.96 | 50c 2015 Longest Reigning Monarch UNC | ebay | read as: coin 2015 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227579645907
+    id: ebay:227579645907 · key: 1j9rpy2
+- no sales yet | $40 | Royal Australian Mint 2015 50c Decimal Coin Unc Longest Reigning Monarch | ebay | read as: coin 2015 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267737486501
+    id: ebay:267737486501 · key: p0kfc9
+- no sales yet | $55.5 | 2015 RAM Longest Reigning Monarch 50c Uncirculated in Original Card | ebay | read as: coin 2015 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267827935966
+    id: ebay:267827935966 · key: hout89
+- no sales yet | $65.45 | Australia 2015 QE 11 the Longest Reigning Commonwealth Monarch 50c Coin Pristine | ebay | read as: coin 2015 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287045459041
+    id: ebay:287045459041 · key: mdi770
+- no sales yet | $57 | 2015 50 Cent - Longest Reigning Commonwealth Monarch - 50c Carded Coin | ebay | read as: coin 2015 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/318004237661
+    id: ebay:318004237661 · key: 1fg6wmb
+- no sales yet | $73.95 | 2015 50c Longest - Reigning Commonwealth Monarch Carded Coin:Unc | ebay | read as: coin 2015 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327218895850
+    id: ebay:327218895850 · key: wtiyz7
+- no sales yet | $68.44 | 2015 LONGEST REIGNING COMMONWEALTH MONARCH 50c CARDED COIN "UNC" | ebay | read as: coin 2015 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800441654292
+    id: ebay:800441654292 · key: 19a4cpa
+- no sales yet | $79 | 2015 50c Longest Reigning Commonwealth Monarch - Carded Mintage: 50,000 | ebay | read as: coin 2015 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840075409071
+    id: ebay:840075409071 · key: 1iwfe04
+- no sales yet | $36.95 | PNC Australia 2015 Birth of a Princess HRH Charlotte RAM 50c Commemorative Coin | ebay | read as: pnc 2015 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/375237626949
+    id: ebay:375237626949 · key: 1edncwz
+- no sales yet | $22 | 2015 Australia Netball World Cup Sydney 2015 RAM 20c Coin UNC | ebay | read as: coin 2015 20c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/116536585369
+    id: ebay:116536585369 · key: 7a8v8r
+- no sales yet | $24.85 | 2015 RAM UNC 20c Coin in Card - Netball World Cup | ebay | read as: coin 2015 20c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117470379715
+    id: ebay:117470379715 · key: 1ti1nl1
+- no sales yet | $60 | Royal Australian Mint Netball world cup 2015 uncirculated 20c Coin | ebay | read as: coin 2015 20c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/124834631924
+    id: ebay:124834631924 · key: uu6hmd
+- no sales yet | $31.75 | Australia: 2015 Netball World Cup 20c in Official Mint Card | ebay | read as: coin 2015 20c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127891045036
+    id: ebay:127891045036 · key: 1qrca0k
+- no sales yet | $20 | 2015 Australia 20c Sydney Netball World Cup Stamp & Coin PNC - RAM | ebay | read as: pnc 2015 20c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/154096645355
+    id: ebay:154096645355 · key: 179tv7w
+- no sales yet | $40 | 2015 RAM Sydney Netball World Cup 20c S Counterstamp uncirculated coin card | ebay | read as: coin 2015 20c S mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/157576656416
+    id: ebay:157576656416 · key: 1iiuza
+- no sales yet | $38.45 | 2015 NETBALL WORLD CUP SYDNEY STAMP FIRST DAY COVER 20c COIN PNC | ebay | read as: pnc 2015 20c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/166568231608
+    id: ebay:166568231608 · key: ud70z0
+- no sales yet | $23 | 2015 RAM Netball World Cup Sydney 20c Coin and Stamp PNC | ebay | read as: pnc 2015 20c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/175896459945
+    id: ebay:175896459945 · key: 11zyk7i
+- no sales yet | $20.45 | 2015 Netball World Cup Sydney 20c 20 Cent RAM Coin on Card - Unc | ebay | read as: coin 2015 20c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/197907450502
+    id: ebay:197907450502 · key: rf4lhd
+- no sales yet | $40.45 | 2015 Netball World Cup Sydney 20c 20 Cent RAM Counterstamp S Coin on Card - Unc | ebay | read as: coin 2015 20c S mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198423133876
+    id: ebay:198423133876 · key: ixmq6r
+- no sales yet | $25 | 2015 - 3 x 20c carded coins - Netball World Cup, Coo-ee March & Magna Carta | ebay | read as: coin 2015 20c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/205719303052
+    id: ebay:205719303052 · key: p739x6
+- no sales yet | $80 | Netball world Cup ANDA 2015 20c coin. Only 150 Minted. FREE REGISTERED POST | ebay | read as: coin 2015 20c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/226423779776
+    id: ebay:226423779776 · key: 15qh24g
+- no sales yet | $29.2 | 2015 20c x 2 Uncirculated Carded Coins Netball World Cup Sydney Counterstamp x 1 | ebay | read as: coin 2015 20c X mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227212286023
+    id: ebay:227212286023 · key: 1o178t8
+- no sales yet | $16.7 | 2013 20c Uncirculated Coin & FDI Netball World Cup Sydney | ebay | read as: coin 2013 20c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227238417986
+    id: ebay:227238417986 · key: bwrq7x
+- no sales yet | $64.8 | Netball world Cup ANDA 2015 20c coin. Only 150 Minted. FREE REGISTERED POST | ebay | read as: coin 2015 20c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227684631119
+    id: ebay:227684631119 · key: 15qh24g
+- no sales yet | $54.94 | 2015 20c Netball World Cup Sydney 2015 UNC coin "S" mintmark carded | ebay | read as: coin 2015 20c S mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/286278942839
+    id: ebay:286278942839 · key: uhwlhq
+- no sales yet | $17.49 | 2015 Netball World Cup 20c coin PNC. Issue 13. L/E 9000. Cost $19.95. | ebay | read as: pnc 2015 20c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298681135402
+    id: ebay:298681135402 · key: 16eddlp
+- no sales yet | $42.49 | 2015 20c Netball World Cup Sydney 2015 UNC coin "S" mintmark carded | ebay | read as: coin 2015 20c S mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298681623267
+    id: ebay:298681623267 · key: uhwlhq
+- no sales yet | $20.49 | 2015 20c Netball World Cup Sydney 2015 UNC coin carded | ebay | read as: coin 2015 20c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298681623277
+    id: ebay:298681623277 · key: 8wki44
+- no sales yet | $20.95 | AUSTRALIA - 2015 'NETBALL WORLD CUP' PNC RAM 20c Coin [D7933] | ebay | read as: pnc 2015 20c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/305006839396
+    id: ebay:305006839396 · key: 1p881ep
+- no sales yet | $39.95 | 2015 Netball World Cup Sydney 'S' Counterstamp 20c Unc Coin RAM | ebay | read as: coin 2015 20c S mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/317983707946
+    id: ebay:317983707946 · key: sj6ya7
+- no sales yet | $21 | 2015 Netball World Cup 20c coin PNC. Issue 13. L/E 9000. Australia | ebay | read as: pnc 2015 20c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/318794030432
+    id: ebay:318794030432 · key: 2vseey
+- no sales yet | $25.5 | 2015 Australia 20c Netball World Cup PNC Coin Stamp Cover RAM | ebay | read as: pnc 2015 20c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366543861290
+    id: ebay:366543861290 · key: wuk53m
+- no sales yet | $32.5 | 2015 20c Netball World Cup PNC | ebay | read as: pnc 2015 20c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/398176552198
+    id: ebay:398176552198 · key: jh77gz
+- no sales yet | $25.95 | 2015 RAM - NETBALL WORLD CUP SYDNEY - 20c Uncirculated Coin [Carded] | ebay | read as: coin 2015 20c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/820033637722
+    id: ebay:820033637722 · key: n4o55j
+- no sales yet | $40.95 | 2015 RAM - NETBALL WORLD CUP 'S' COUNTERSTAMP - 20c Uncirculated Coin [Carded] | ebay | read as: coin 2015 20c S mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/820033646470
+    id: ebay:820033646470 · key: 116nvqd
+- no sales yet | $21.86 | Royal Australian Mint Netball World Cup Sydney 2015 20c Uncirculated CuNi | ebay | read as: coin 2015 20c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840057712930
+    id: ebay:840057712930 · key: 1s0vlnb
+- no sales yet | $16.95 | 2015 Netball World Cup Sydney - 20c Commemorative Coin Ram PNC | ebay | read as: pnc 2015 20c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940038183989
+    id: ebay:940038183989 · key: 1fmnni9
 - no sales yet | $149.6 | 2016 RAM 50c 50 Cent Australia at War Vietnam War Coloured Coin on Card - Unc | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168782046647
     id: ebay:168782046647 · key: 1avogcy
 - no sales yet | $173.54 | 2016 50 CENT AUSTRALIA AT WAR VIETNAM WAR COIN IN CARD UNIRCULATED - RARE | ebay | read as: coin 2016 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/177975781265
@@ -764,263 +1026,11 @@ shops: 7/7 worked, 3431 kept
     id: ebay:197652685060 · key: 1wcmv6w
 - no sales yet | $82.99 | Australia: 2025 50c Coloured UNC Christmas Decoration Festive Floral Set of 5 | ebay | read as: set 2025 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198804009816
     id: ebay:198804009816 · key: 1pelol7
-- no sales yet | $196.8 | 2024 CHRISTMAS FESTIVE FLORALS 50c SILVER PROOF COIN | ebay | read as: coin 2024 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/205112953789
-    id: ebay:205112953789 · key: 1rutc48
-- 57% over | $201.2 vs usual $127.9, 4 sales, medium | 2024 Festive Florals Christmas Coloured 50c Silver Proof RAM Coin NO.1689 | ebay | read as: coin 2024 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227494772086
-    id: ebay:227494772086 · key: dqsm0a
-- no sales yet | $40.38 | Australia 2024 Christmas Festive Florals RAM 50c UNC in Orange Coloured Card | ebay | read as: coin 2024 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/256707795905
-    id: ebay:256707795905 · key: 1h4a474
-- no sales yet | $23.33 | 2023 + 2024 + 2024 50c festive florals christmas coins royal Aus mint 15 coins | ebay | read as: coin 2024 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257209275080
-    id: ebay:257209275080 · key: 1vclxzp
-- no sales yet | $40.38 | Australia 2024 Christmas Festive Florals RAM 50c UNC in White Coloured Card | ebay | read as: coin 2024 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267057113668
-    id: ebay:267057113668 · key: vfkw61
-- no sales yet | $34.45 | 💫2024 Christmas 50c Festive Florals Postal Numismatic Cover (PNC) | ebay | read as: pnc 2024 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267099090955
-    id: ebay:267099090955 · key: 8i3xsu
-- 33% over | $169.95 vs usual $127.9, 4 sales, medium | 2024 RAM 50c Christmas Festive Florals 50c Coloured Fine Silver Proof Coin | ebay | read as: coin 2024 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/286906095421
-    id: ebay:286906095421 · key: z80rbd
-- 31% over | $167.26 vs usual $127.9, 4 sales, medium | CHRISTMAS 2024 FESTIVE FLORALS 50c COLOURED FINE SILVER PROOF COIN | ebay | read as: coin 2024 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/286942849639
-    id: ebay:286942849639 · key: 1o7hguz
-- no sales yet | $164.4 | 2024 50c Fine Silver Proof Coin Christmas Festive Florals✅ | ebay | read as: coin 2024 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287043872764
-    id: ebay:287043872764 · key: ox3d2d
-- 30% over | $166.82 vs usual $127.9, 4 sales, medium | 2024 RAM 50c Christmas Festive Florals 50c Coloured Fine Silver Proof Coin | ebay | read as: coin 2024 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287418189755
-    id: ebay:287418189755 · key: z80rbd
-- no sales yet | $72 | 2024 Christmas Festive Florals Decoration 50c Coloured Coin & Xmas Florals PNC | ebay | read as: pnc 2024 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/317699025016
-    id: ebay:317699025016 · key: 1a4584p
-- no sales yet | $164.78 | 2024 RAM 50c Christmas Festive Florals Coloured Fine Silver Proof Coin-Rare | ebay | read as: coin 2024 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/318841695355
-    id: ebay:318841695355 · key: r2dfv2
-- no sales yet | $129.55 | Set Of 5x 50c 2024 NEW RAM Release Christmas Festive Florals UNC - In Hand | ebay | read as: set 2024 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/326457716949
-    id: ebay:326457716949 · key: 1ed4v9a
-- no sales yet | $179.95 | 2024 50c Fine Silver Proof Coin Christmas Festive Florals | ebay | read as: coin 2024 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/326457717023
-    id: ebay:326457717023 · key: 1n4bhbm
-- no sales yet | $149 | 🎄🎄🪙 Australian 2024 50c Coin Christmas Festive Florals 5pc Set UNC RAM | ebay | read as: set 2024 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/335648725048
-    id: ebay:335648725048 · key: 1g47qqi
-- 9% over | $139 vs usual $127.9, 4 sales, medium | 2024 Festive Florals Christmas Coloured 50c 999 Silver Proof RAM Coin | ebay | read as: coin 2024 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336641392600
-    id: ebay:336641392600 · key: 1rv13ik
-- no sales yet | $180.65 | 2024 50c Fine Silver Proof Coin Christmas Festive Florals | ebay | read as: coin 2024 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/358219529466
-    id: ebay:358219529466 · key: 1n4bhbm
-- no sales yet | $99.95 | 2025 Festive Florals Colour Set of 5 x Christmas UNC 50c Coins, #DPD | ebay | read as: set 2025 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/365845514815
-    id: ebay:365845514815 · key: 1lp44fg
-- 25% over | $160.1 vs usual $127.9, 4 sales, medium | CHRISTMAS 2024 FESTIVE FLORALS 50c COLOURED FINE SILVER PROOF COIN | ebay | read as: coin 2024 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366533503904
-    id: ebay:366533503904 · key: 1o7hguz
-- 32% over | $169.38 vs usual $127.9, 4 sales, medium | 2024 RAM Christmas Festive Florals Coloured 50c Fine Silver Proof Coin | ebay | read as: coin 2024 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/376979645784
-    id: ebay:376979645784 · key: 10ghpcj
-- 94% over | $247.95 vs usual $127.9, 4 sales, medium | 2024 Christmas Festive Florals Coloured 50c Fine Silver Proof Coin | ebay | read as: coin 2024 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/387459204840
-    id: ebay:387459204840 · key: mxfyeb
-- no sales yet | $40.98 | 2024 Christmas Festive Florals 50c Uncirculate in Orange Coloured Card | ebay | read as: coin 2024 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/387560870996
-    id: ebay:387560870996 · key: 1a5y8hd
-- no sales yet | $40.98 | 2024 White RAM 50c Christmas Festive Florals 50c Coloured CoinsW | ebay | read as: coin 2024 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/387560877632
-    id: ebay:387560877632 · key: t1e4wb
-- no sales yet | $40.98 | 2024 Yellow RAM 50c Christmas Festive Florals 50c Coloured Coins | ebay | read as: coin 2024 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/387560880003
-    id: ebay:387560880003 · key: a1oivj
-- no sales yet | $40.98 | 2024 Green RAM 50c Christmas Festive Florals 50c Coloured CoinsGree | ebay | read as: coin 2024 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/387560905122
-    id: ebay:387560905122 · key: ommxe7
-- 66% over | $211.98 vs usual $127.9, 4 sales, medium | 2024 CHRISTMAS FESTIVE FLORALS 50C COLOURED FINE SILVER PROOF COIN RAM | ebay | read as: coin 2024 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/387574100965
-    id: ebay:387574100965 · key: ex5q8f
-- 40% over | $179 vs usual $127.9, 4 sales, medium | 2024 RAM 50c Christmas Festive Florals 50c Coloured Fine Silver Proof Coin | ebay | read as: coin 2024 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/388705592999
-    id: ebay:388705592999 · key: z80rbd
-- no sales yet | $75.91 | PAIR 2024 and 2025 UNC 50c Coin- RAM Christmas TWO Festive Florals SPECIAL | ebay | read as: coin 2025 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/389359511773
-    id: ebay:389359511773 · key: 1cz9kk1
-- 32% over | $169.3 vs usual $127.9, 4 sales, medium | CHRISTMAS 2024 FESTIVE FLORALS 50c COLOURED FINE SILVER PROOF COIN | ebay | read as: coin 2024 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/406558012392
-    id: ebay:406558012392 · key: 1o7hguz
-- no sales yet | $169.3 | 2024 Australia Christmas Festive Florals 50c Uncirculated Coin- Set of 5 | ebay | read as: mint_set 2024 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/406558070011
-    id: ebay:406558070011 · key: m9ydm3
-- no sales yet | $77.86 | 2024 UNC Aussie 50c Christmas Festive Florals coin | ebay | read as: coin 2024 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407413554871
-    id: ebay:407413554871 · key: rocn7l
-- no sales yet | $44 | Australia 2024 Festive Florals Coloured Christmas 50c Uncirculated | ebay | read as: coin 2024 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800500727152
-    id: ebay:800500727152 · key: 1ty49m8
-- 29% over | $165 vs usual $127.9, 4 sales, medium | 2024 Australia 50c Christmas Festive Florals Coloured Fine Silver Proof Coin | ebay | read as: coin 2024 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/820141090540
-    id: ebay:820141090540 · key: 9sufc9
-- no sales yet | $125.56 | 2024 50c UNC Coloured Christmas Decoration Festive Florals Coins. | ebay | read as: coin 2024 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/820244902996
-    id: ebay:820244902996 · key: i69e4z
-- 49% over | $191 vs usual $127.9, 4 sales, medium | 2024 50c Christmas Festive Florals Coloured Silver Proof Coin | ebay | read as: coin 2024 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/820411642770
-    id: ebay:820411642770 · key: 1ljzzh9
-- no sales yet | $205.2 | 2024 50c Christmas Festive Florals Coloured Silver (18.24g) Proof Coin - | ebay | read as: coin 2024 50c 0.5864oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840137693542
-    id: ebay:840137693542 · key: ull0br
-- no sales yet | $51.36 | 2024 Christmas Festive Floral RAM 50c 50 Cent Coloured Coin - Red Unc | ebay | read as: coin 2024 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/860138864349
-    id: ebay:860138864349 · key: 1djlb90
-- no sales yet | $51.36 | 2024 Christmas Festive Floral RAM 50c 50 Cent Coloured Coin - Green Unc | ebay | read as: coin 2024 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/860139040934
-    id: ebay:860139040934 · key: jooq1g
-- no sales yet | $74.68 | 2024 Christmas 50c Festive Floral Orange Bundle UNC RAM Coin Collectible | ebay | read as: coin 2024 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/920170946220
-    id: ebay:920170946220 · key: 3n8tvk
-- no sales yet | $229.95 | 2023 Royal Australian Mint AC/DC 50c 50th Anniversary Silver Antique Coin | ebay | read as: coin 2023 50c silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/116501874218
-    id: ebay:116501874218 · key: 1uiak7t
-- no sales yet | $180.6 | 2023 Australia Antique Silver 50c Coin 50th Anniversary of AC/DC , Ready To Post | ebay | read as: coin 2023 50c silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/134756266847
-    id: ebay:134756266847 · key: 1jr3pvh
-- no sales yet | $255.8 | 2023 50th ANNIV. AC/DC - 2 COIN PAIR - ANTIQUE FINISH SILVER 50 CENT & UNC 50C | ebay | read as: coin 2023 50c silver unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/134769350885
-    id: ebay:134769350885 · key: gvdzo4
-- no sales yet | $167.96 | Royal Australian Mint 2023 AC/DC 50th Anniversary 50c Silver Antique 0.999 | ebay | read as: coin 2023 50c silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/138021513576
-    id: ebay:138021513576 · key: bqj1h9
-- no sales yet | $183.95 | 2023 AC/DC 50th Anniversary 50c cent Silver Antiqued Boxed Coin | ebay | read as: coin 2023 50c silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/146794158984
-    id: ebay:146794158984 · key: uucmjm
-- no sales yet | $312.9 | 2023 Royal Australian Mint AC/DC 50c 50th Anniversary Silver Antique Coin | ebay | read as: coin 2023 50c silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/166370915209
-    id: ebay:166370915209 · key: 1uiak7t
-- no sales yet | $219.95 | 2023 AUSTRALIA 50TH ANNIVERSARY OF AC/DC 50c CENTS SILVER ANTIQUE COIN IN CASE | ebay | read as: coin 2023 50c silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/186110030008
-    id: ebay:186110030008 · key: qlpb9r
-- no sales yet | $172.95 | 2023 Australia AC/DC 50th Anniversary 50c cent Silver Antiqued Boxed Coin | ebay | read as: coin 2023 50c silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/188124986718
-    id: ebay:188124986718 · key: cyftcg
-- no sales yet | $215 | 2023 - 50th Anniversary of AC/DC Antique 50c Silver coin - Mintage only 5000 | ebay | read as: coin 2023 50c silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/205683893766
-    id: ebay:205683893766 · key: 19adzep
-- no sales yet | $181.95 | 2023 AC/DC 50th Anniversary - 50c Silver Antique | ebay | read as: coin 2023 50c silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/235240818021
-    id: ebay:235240818021 · key: 3z44em
-- no sales yet | $184.98 | 2023 50c 50th Anniversary of AC/DC Silver Antiqued Coin by Royal Australian Mint | ebay | read as: coin 2023 50c silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/235300418255
-    id: ebay:235300418255 · key: 1w11cbz
-- no sales yet | $190 | Australia 2023 AC/DC ACDC 50c Silver Antique Coin 50th Anniversary | ebay | read as: coin 2023 50c silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/256251788177
-    id: ebay:256251788177 · key: 1bpie7z
-- no sales yet | $211.98 | 2023 50c AC/DC 50th Anniversary Silver Antiqued Coin | ebay | read as: coin 2023 50c silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/256305528318
-    id: ebay:256305528318 · key: jk3o6y
-- no sales yet | $211.98 | 2023 50c Fifty Cents AC/DC 50th Anniversary Silver Antiqued Coin | ebay | read as: coin 2023 50c silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/256667548381
-    id: ebay:256667548381 · key: 1vqcd0r
-- no sales yet | $205.6 | 2023 Australia AC/DC 50th Anniversary 50c cent Silver Antiqued Boxed Coin . | ebay | read as: coin 2023 50c silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/266442817627
-    id: ebay:266442817627 · key: 1180in6
-- no sales yet | $275.3 | 2023 Australia AC/DC 50th Anniversary 50c cent Silver Antiqued Boxed Coin | ebay | read as: coin 2023 50c silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336501018771
-    id: ebay:336501018771 · key: cyftcg
-- no sales yet | $217.85 | 2023 50 Years of AC/DC Silver Antique Coin - 50c Fifty Cent Antique Silver Coin | ebay | read as: coin 2023 50c silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/375874378496
-    id: ebay:375874378496 · key: 1h287in
-- no sales yet | $237.5 | 2023 50c 50th Anniversary of AC/DC Silver Antique Coin in Case from RAM | ebay | read as: coin 2023 50c silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/386411175816
-    id: ebay:386411175816 · key: 6f3qje
-- no sales yet | $199.71 | 2023 Royal Australian Mint AC/DC 50c 50th Anniversary Silver Antique Coin | ebay | read as: coin 2023 50c silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/398406515836
-    id: ebay:398406515836 · key: 1uiak7t
-- no sales yet | $173.26 | Australia 2023 AC/DC ACDC 50c Silver Antique Coin 50th Anniversary | ebay | read as: coin 2023 50c silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/960081071606
-    id: ebay:960081071606 · key: 1bpie7z
-- no sales yet | $40.99 | 2022 50 Cent Platinum Jubilee of HM Queen Elizabeth II 50c Uncirculated RAM-Rare | ebay | read as: coin 2022 50c platinum unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117363989625
-    id: ebay:117363989625 · key: 1n1lqb6
-- no sales yet | $47.65 | 2022 Australia QE II PLATINUM JUBILEE 50c Cents Uncirculated Coin in Card | ebay | read as: coin 2022 50c platinum unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127885865907
-    id: ebay:127885865907 · key: kwz9ip
-- no sales yet | $88.34 | New 2022 RAMINT UNC 50c Platinum Jubilee Coin | ebay | read as: coin 2022 50c platinum unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127900380553
-    id: ebay:127900380553 · key: fx1egn
-- no sales yet | $75.9 | 2022 50c Platinum Jubilee Elizabeth II Coin in Card | ebay | read as: coin 2022 50c platinum | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128141903385
-    id: ebay:128141903385 · key: 5z6ndp
-- no sales yet | $165.9 | 2022 50c Queen’s Platinum Jubilee Melbourne ANDA Money Expo PNC | ebay | read as: pnc 2022 50c platinum | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128141903418
-    id: ebay:128141903418 · key: 1j0rztv
-- no sales yet | $129 | 2022 Australia Queen Elizabeth II Platinum Jubilee 50c Coin PCGS MS69 | ebay | read as: coin 2022 50c platinum unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128270150780
-    id: ebay:128270150780 · key: 197yb4i
-- no sales yet | $275 | 2022 Australia Elizabeth II Platinum Jubilee 50c Coin PCGS MS70 | ebay | read as: coin 2022 50c platinum unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128270485585
-    id: ebay:128270485585 · key: c0mw5e
-- no sales yet | $42 | AUSTRALIA 2022 50c CENT QUEEN ELIZABETH II PLATINUM JUBILEE UNC COIN | ebay | read as: coin 2022 50c platinum unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137330729468
-    id: ebay:137330729468 · key: tyo9gu
-- no sales yet | $47 | 2022 50c Platinum Jubilee of HM Queen Elizabeth II Uncirculated Coin | ebay | read as: coin 2022 50c platinum unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147648790893
-    id: ebay:147648790893 · key: pgrqlp
-- no sales yet | $229 | 2022 Australia Queen Elizabeth II Platinum Jubilee 50c Coin PCGS MS70 | ebay | read as: coin 2022 50c platinum unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168566240351
-    id: ebay:168566240351 · key: 1qmkc64
-- no sales yet | $53.48 | 2022 50c CENT QUEEN ELIZABETH II PLATINUM JUBILEE UNC COIN CARDED | ebay | read as: coin 2022 50c platinum unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/178152559955
-    id: ebay:178152559955 · key: bx50fv
-- no sales yet | $73.25 | 2022 50c Platinum Jubilee - Carded Mintage: 70,000 | ebay | read as: coin 2022 50c platinum | AI: not read | price not confirmed | https://www.ebay.com.au/itm/189054227488
-    id: ebay:189054227488 · key: y4uor
-- no sales yet | $309.6 | AUSTRALIA 2022 50c CENTS QUEEN ELIZABETH II PLATINUM JUBILEE PROOF SILVER COIN | ebay | read as: coin 2022 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198471331654
-    id: ebay:198471331654 · key: 1p8psv6
-- no sales yet | $42.95 | 2022 50c 50 Cent Platinum Jubilee RAM Coin in 2x2 Holder - Unc | ebay | read as: coin 2022 50c platinum unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206457085203
-    id: ebay:206457085203 · key: vq1w6f
-- no sales yet | $43.94 | AUSTRALIA 2022 50c CENT QUEEN ELIZABETH II PLATINUM JUBILEE UNC COIN ON CARD | ebay | read as: coin 2022 50c platinum unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227355383523
-    id: ebay:227355383523 · key: 1g08gkr
-- no sales yet | $61.96 | 2022 PNC QEII Platinum Jubilee 50c UNC coin and $3.50 stamp Australia Ltd Issue | ebay | read as: pnc 2022 50c platinum unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227357849388
-    id: ebay:227357849388 · key: 14z10je
-- no sales yet | $45.95 | 2022 50c Platinum Jubilee of her Majesty QEII Carded Coin | ebay | read as: coin 2022 50c platinum | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227395386693
-    id: ebay:227395386693 · key: 128adny
-- no sales yet | $38.19 | 2022 Platinum Jubilee of HM Queen Elizabeth II - 50c Uncirculated Coin | ebay | read as: coin 2022 50c platinum unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227466053728
-    id: ebay:227466053728 · key: d5iwye
-- no sales yet | $32.91 | 2022 Platinum Jubilee QEII Uncirculated 50c Coin | ebay | read as: coin 2022 50c platinum unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227506832204
-    id: ebay:227506832204 · key: q25m61
-- no sales yet | $210.5 | 2022 Queen Elizabeth II Platinum Jubilee 50c Silver Proof Coin No.5412 | ebay | read as: coin 2022 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227556272363
-    id: ebay:227556272363 · key: 1b87m8q
-- no sales yet | $210.5 | 2022 Queen Elizabeth II Platinum Jubilee 50c Silver Proof Coin No.5424 | ebay | read as: coin 2022 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227556272513
-    id: ebay:227556272513 · key: kn7x77
-- no sales yet | $32.2 | 2022 50c PLATINUM Jubilee of Her Majesty Queen Elizabeth- 50c UNC Coin on Card | ebay | read as: coin 2022 50c platinum unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237164124132
-    id: ebay:237164124132 · key: 1k25uvf
-- no sales yet | $35.68 | 2022 50 Cent Platinum Jubilee of HM Queen Elizabeth II 50c Uncirculated RAM | ebay | read as: coin 2022 50c platinum unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257841411949
-    id: ebay:257841411949 · key: to5o4r
-- no sales yet | $27.25 | 4x Australia 2022 50c Platinum Jubilee Queen Elizabeth II CuNi Coin/Card Unc | ebay | read as: coin 2022 50c platinum unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257921408558
-    id: ebay:257921408558 · key: 1r0tj80
-- no sales yet | $77.86 | 2026 50c HM Queen Centenary & 2022 50c Queen Elizabeth Jubilee Coin UNC Card | ebay | read as: coin 2026 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267696071111
-    id: ebay:267696071111 · key: q6ste2
-- no sales yet | $29.99 | 2022 Platinum Jubilee 50c Uncirculated RAM Coin on Card | ebay | read as: coin 2022 50c platinum unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267795045601
-    id: ebay:267795045601 · key: 1273rnu
-- no sales yet | $225 | 2022 Queen Elizabeth II Platinum Jubilee 50c Silver Proof Coin | ebay | read as: coin 2022 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267815096472
-    id: ebay:267815096472 · key: nta8kv
-- no sales yet | $26.85 | 2022 Platinum Jubilee of HM Queen Elizabeth II - 50c Uncirculated Coin | ebay | read as: coin 2022 50c platinum unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267827956869
-    id: ebay:267827956869 · key: d5iwye
-- no sales yet | $40.8 | AUSTRALIA 2022 50c CENT QUEEN ELIZABETH II PLATINUM JUBILEE UNC COIN ON CARD | ebay | read as: coin 2022 50c platinum unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/278084035833
-    id: ebay:278084035833 · key: 1g08gkr
-- no sales yet | $35 | 2022 50 Cent Platinum Jubilee of HM Queen Elizabeth II 50c Uncirculated RAM | ebay | read as: coin 2022 50c platinum unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/278424637468
-    id: ebay:278424637468 · key: to5o4r
-- no sales yet | $56.99 | 2022 50c Platinum Jubilee of HM Queen Elizabeth II CuNi Coin | ebay | read as: coin 2022 50c platinum | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287550409849
-    id: ebay:287550409849 · key: u44xv9
-- no sales yet | $75.2 | RARE Australia 2022 The Queen’s Platinum Jubilee Stamp & RAM 50c UNC Coin PNC. | ebay | read as: pnc 2022 50c platinum unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287820925569
-    id: ebay:287820925569 · key: j7rbaj
-- no sales yet | $60 | PLATINUM Jubilee 2022 50c carded | ebay | read as: coin 2022 50c platinum | AI: not read | price not confirmed | https://www.ebay.com.au/itm/318623999482
-    id: ebay:318623999482 · key: lvkc88
-- no sales yet | $34.95 | 2022 50 Cent Platinum Jubilee Coin - Frosted Uncirculated - comes in 2x2 | ebay | read as: coin 2022 50c platinum unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/318701889729
-    id: ebay:318701889729 · key: jt2f5b
-- no sales yet | $187.82 | 2022 Queen Elizabeth II Platinum Jubilee 50c Silver Proof Coin | ebay | read as: coin 2022 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327451969085
-    id: ebay:327451969085 · key: nta8kv
-- no sales yet | $300 | AUSTRALIA 2022 50c CENTS QUEEN ELIZABETH II PLATINUM JUBILEE PROOF SILVER COIN | ebay | read as: coin 2022 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/358861180674
-    id: ebay:358861180674 · key: 1p8psv6
-- no sales yet | $35.46 | Royal Australian Mint 2022 50c Platinum Jubilee CuNi Multi-colour UNC | ebay | read as: coin 2022 50c platinum unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366907326243
-    id: ebay:366907326243 · key: 12wv015
-- no sales yet | $48.26 | AUSTRALIA 2022 50c CENT QUEEN ELIZABETH II PLATINUM JUBILEE UNC COIN ON CARD | ebay | read as: coin 2022 50c platinum unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377627444098
-    id: ebay:377627444098 · key: 1g08gkr
-- no sales yet | $373 | 2022 50c QEII Platinum Jubilee Silver Proof coin | ebay | read as: coin 2022 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377649533638
-    id: ebay:377649533638 · key: 8nm2uz
-- no sales yet | $130.9 | 2022 50c Platinum Jubilee Uncirculated Coin – Queen Elizabeth II | ebay | read as: coin 2022 50c platinum unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/398102535058
-    id: ebay:398102535058 · key: afltwi
-- no sales yet | $19.9 | 2022 50c Silver Jubilee Uncirculated Coin Queen Elizabeth II RAM | ebay | read as: coin 2022 50c silver unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/398102577446
-    id: ebay:398102577446 · key: 3gg5si
-- no sales yet | $40.63 | 2022 Platinum Jubilee of HM Queen Elizabeth II - 50c Uncirculated Coin | ebay | read as: coin 2022 50c platinum unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/398130465219
-    id: ebay:398130465219 · key: d5iwye
-- no sales yet | $59 | Australia 2022 Platinum Jubilee 50c Uncirculated in Original Card | ebay | read as: coin 2022 50c platinum unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800130501046
-    id: ebay:800130501046 · key: 1m7hd54
-- no sales yet | $56.66 | 2022 50c Platinum Jubilee of Her Majesty QEII Uncirculated Carded Coin | ebay | read as: coin 2022 50c platinum unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800569006555
-    id: ebay:800569006555 · key: 3rz9oj
-- no sales yet | $38.32 | AUSTRALIA 2022 50c CENT QUEEN ELIZABETH II PLATINUM JUBILEE UNC COIN ON CARD | ebay | read as: coin 2022 50c platinum unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900061175146
-    id: ebay:900061175146 · key: 1g08gkr
-- no sales yet | $67.26 | 2022 QE II Platinum Jubilee - RAM 50c PNC Rare! ✅Free Shipping ✅Free Gift | ebay | read as: pnc 2022 50c platinum | AI: not read | price not confirmed | https://www.ebay.com.au/itm/920145162350
-    id: ebay:920145162350 · key: 1jz59lo
-- no sales yet | $220 | 2022 RAM 50c Queen Elizabeth II Platinum Jubilee Fine Silver Proof Coin | ebay | read as: coin 2022 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/920278150215
-    id: ebay:920278150215 · key: 10566zp
-- no sales yet | $95 | Australia 2022 50c Coin Christmas Beetles Colorized PCGS MS69 #0895 | ebay | read as: coin 2022 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/115851787163
-    id: ebay:115851787163 · key: 1ntjy9i
-- no sales yet | $162.1 | 2022 Colour Fine Silver Proof 50c XMAS Beetle Coins 1/5000 Mint Great GIFT Idea! | ebay | read as: coin 2022 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/116199810949
-    id: ebay:116199810949 · key: 75ubu2
-- no sales yet | $149.6 | 2022 RAM 50c Christmas Beetle Fine Silver Coloured Proof Coin - Box & COA - New! | ebay | read as: coin 2022 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117283779002
-    id: ebay:117283779002 · key: 1bijbec
-- no sales yet | $140 | 2022 RAM 50c Christmas Beetle Uncirculated Coin XMAS Decoration 5 coin set | ebay | read as: set 2022 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127805446022
-    id: ebay:127805446022 · key: a9wpxf
-- no sales yet | $120.26 | 2022 SILVER PROOF 50c CENTS CHRISTMAS BEETLE DECORATIVE COIN | ebay | read as: coin 2022 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128049908701
-    id: ebay:128049908701 · key: 1268vth
-- no sales yet | $147.4 | 2022 Australia 50c Christmas Decoration Beetle - SET of 5 coins | ebay | read as: set 2022 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/134274623819
-    id: ebay:134274623819 · key: px3c33
-- no sales yet | $114.96 | Royal Australian Mint 2022 Christmas Beetle 50c 0.999 Silver Proof Colour | ebay | read as: coin 2022 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137906990236
-    id: ebay:137906990236 · key: 7hy0fd
-- no sales yet | $229.7 | 2022 50c CENTS CHRISTMAS BEETLE DECORATIVE SILVER PROOF COIN IN STOCK NOW | ebay | read as: coin 2022 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/155276424745
-    id: ebay:155276424745 · key: hvpke6
-- no sales yet | $174.6 | 2022 Australian Christmas Beetle 50c Colored coin Set + PNC *6 COINS* | ebay | read as: pnc 2022 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/155741367937
-    id: ebay:155741367937 · key: 1w0mxf3
-- no sales yet | $175 | 2022 Australia Decoration Christmas Beetle 50c Silver Proof - QUEEN's EFFIGY | ebay | read as: coin 2022 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/156400615154
-    id: ebay:156400615154 · key: 14pjekg
-- no sales yet | $145.9 | 2022 Australia 50c Christmas Decoration Beetle - SET of 5 coins | ebay | read as: set 2022 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/165720813601
-    id: ebay:165720813601 · key: px3c33
-- no sales yet | $49.95 | 2022 Australia 50c Christmas Decoration Beetle - Red decoration | ebay | read as: coin 2022 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/165795163569
-    id: ebay:165795163569 · key: jzznlw
-- no sales yet | $34.95 | 2022 Australia Decoration Christmas Beetle 50c Coin - PNC Stamp & Coin Cover | ebay | read as: pnc 2022 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/165837978165
-    id: ebay:165837978165 · key: qexy88
-- no sales yet | $424.95 | 2022 Australia 50c Christmas Decoration Beetles PCGS Graded MS70 | ebay | read as: coin 2022 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/166094827532
-    id: ebay:166094827532 · key: x3fp7u
-- no sales yet | $124.95 | 2022 Australia 50c Christmas Decoration Beetles PCGS Graded MS69 | ebay | read as: coin 2022 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/166098205493
-    id: ebay:166098205493 · key: 1uhngo0
-- no sales yet | $224.95 | 2022 Australia 50c Christmas Decoration Beetle - SET of 5 coins | ebay | read as: set 2022 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/166823502778
-    id: ebay:166823502778 · key: px3c33
-- no sales yet | $159 | RAM 2022 Christmas Fifty Cent Christmas Beetle 50c Silver Proof Coin - NMIB | ebay | read as: coin 2022 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/175437537356
-    id: ebay:175437537356 · key: 14zje4l
-- no sales yet | $37.9 | 2022 50c Australia Decoration 'Christmas Beetle' PNC | ebay | read as: pnc 2022 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/175502339290
-    id: ebay:175502339290 · key: 1e1gy9p
-- no sales yet | $43.1 | 2022 PNC CHRISTMAS COLOURED BEETLE 50c COIN UNC | ebay | read as: pnc 2022 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/204609148655
-    id: ebay:204609148655 · key: 1ch9adv
-- no sales yet | $185 | 2022 50c CENTS CHRISTMAS BEETLE DECORATIVE SILVER PROOF COIN IN STOCK NOW | ebay | read as: coin 2022 50c silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/225180116496
-    id: ebay:225180116496 · key: hvpke6
-- no sales yet | $29.9 | 2022 Australia Decoration Christmas Beetle 50c Coin - PNC Stamp & Coin Cover | ebay | read as: pnc 2022 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/225233160909
-    id: ebay:225233160909 · key: qexy88
 
-## Last 3 days by source (458 steps)
-- 55 shops: every step worked, 46644 kept
+## Last 3 days by source (468 steps)
+- 56 shops: every step worked, 46634 kept
+- shop Smits Stamps & Coins: 0/2 worked, 0 kept
+    2× Error: smitsstampsandcoinswa.com.au: couldn't read this site (no product feed or sitemap, and no pages could be opened)
 - shop Cockatoo Coins: 0/1 worked, 0 kept
     1× Error: cockatoocoins.com.au: couldn't read this site (no product feed or sitemap, and no pages could be opened)
 - shop Adelaide Exchange: 0/2 worked, 0 kept
@@ -1037,17 +1047,43 @@ shops: 7/7 worked, 3431 kept
     1× Error: 403 from https://the-coin-chest.com/ (the site asked for a bot check – try again later)
 - shop Colonial Coins & Medals: 0/1 worked, 0 kept
     1× Error: coinmedalshop.com.au: couldn't read this site (no product feed or sitemap, and no pages could be opened)
-- shop Smits Stamps & Coins: 0/1 worked, 0 kept
-    1× Error: smitsstampsandcoinswa.com.au: couldn't read this site (no product feed or sitemap, and no pages could be opened)
-- ebay_sold_sweep: 41/44 worked, 1662 kept
+- ebay_sold_sweep: 38/41 worked, 1573 kept
     3× eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
-- ebay_active: 213/215 worked, 5204 kept
+- ebay_active: 228/230 worked, 5053 kept
     1× Error: eBay keeps sending its error page (it limits how fast one visitor can search) – pausing eBay for 30 minutes, until <time>
     1× Error: eBay sent its "Error Page | eBay" page, even in the browser (too many searches too quickly)
 - facebook: 1/1 worked, 24 kept
 - ebay_sold: 1/1 worked, 166 kept
 
 ## Log, newest first (last 150 steps)
+2026-12-30T10:12:41Z | ebay_active | 2016 50c Holden HK Monaro | 17
+2026-12-30T10:12:38Z | shop | Swan Bullion | 39
+2026-12-30T10:12:17Z | ebay_active | 2016 50c Holden FB | 9
+2026-12-30T10:12:17Z | shop | Direct Coins | 127
+2026-12-30T10:12:07Z | shop | Mint Coin Shop | 114
+2026-12-30T10:11:55Z | ebay_active | 2016 50c Holden EH | 6
+2026-12-30T10:11:48Z | shop | Bullionmark | 1
+2026-12-30T10:11:43Z | shop | John Platts Stamps & Coins | 2
+2026-12-30T10:11:37Z | ebay_active | 2016 50c Holden FC | 12
+2026-12-30T10:10:25Z | ebay_active | 2016 50c Holden FE | 13
+2026-12-30T10:10:16Z | ebay_active | 2016 50c Holden FJ | 22
+2026-12-30T10:10:05Z | ebay_active | 2016 50c Holden FX | 21
+2026-12-30T10:09:56Z | ebay_active | 2016 $1 Convict Love Tokens Remember antique | 0
+2026-12-30T10:09:46Z | ebay_active | 2016 $1 Convict Love Tokens Gaol Bird | 0 | 2 found, none kept (not coins, or no price)
+2026-12-30T10:09:38Z | ebay_active | 2015 $1 NRL Premiership S mintmark | 0
+2026-12-30T10:09:26Z | ebay_active | 2015 $1 NRL Premiership | 2
+2026-12-30T10:09:18Z | ebay_active | 2015 $1 AFL Premiership Custodians Game | 2
+2026-12-30T10:09:08Z | ebay_active | 2015 50c Longest Reigning Monarch | 16
+2026-12-30T10:08:56Z | ebay_active | 2015 50c Birth Princess Charlotte | 1
+2026-12-30T10:08:46Z | ebay_active | 2015 20c Netball World Cup | 33
+2026-12-30T10:08:37Z | ebay_active | 2015 $1 ANZAC Animals Sandy Horse | 0
+2026-12-30T10:08:28Z | ebay_active | 2015 $1 ANZAC Animals Murphy Donkey | 0
+2026-12-30T10:08:17Z | ebay_active | 2018 50c WWI Western Front Battles Amiens | 0
+2026-12-30T10:08:07Z | ebay_active | 2018 50c WWI Western Front Battles Villers-Bretonneux | 0
+2026-12-30T10:07:58Z | ebay_active | 2017 50c WWI Western Front Battles Passchendaele | 0
+2026-12-30T10:07:47Z | ebay_active | 2017 50c WWI Western Front Battles Bullecourt | 0
+2026-12-30T10:07:44Z | shop | Smits Stamps & Coins | 0 | Error: smitsstampsandcoinswa.com.au: couldn't read this site (no product feed or sitemap, and no pages could be opened)
+2026-12-30T10:07:44Z | shop | I.S. Wright | 0
 2026-12-30T06:13:00Z | ebay_active | 2016 50c WWI Western Front Battles Fromelles | 0
 2026-12-30T06:12:44Z | ebay_active | 2016 50c WWI Western Front Battles Pozi | 0
 2026-12-30T06:12:22Z | ebay_active | 2016 50c ANZAC Vietnam War | 6
@@ -1170,31 +1206,3 @@ shops: 7/7 worked, 3431 kept
 2026-12-29T18:14:38Z | ebay_sold_sweep | Coins, notes & bullion “australia note polymer” · page 1 | 145 | 150 on the page, 8 new, 2 matched a catalogue coin · reached sales already stored (before 2026-12-25)
 2026-12-29T18:13:55Z | ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 1 | 107 | 177 on the page, 101 new, 5 matched a catalogue coin · reached sales already stored (before 2026-12-25)
 2026-12-29T18:13:19Z | shop | Sterling & Currency | 1
-2026-12-29T18:13:17Z | shop | KJC Bullion | 25
-2026-12-29T18:13:17Z | shop | John Platts Stamps & Coins | 0
-2026-12-29T18:13:01Z | ebay_sold_sweep | Mint & proof sets “australian” · page 1 | 129 | 146 on the page, 10 new, 22 matched a catalogue coin · reached sales already stored (before 2026-12-25)
-2026-12-29T18:12:02Z | shop | Guardian Gold | 43
-2026-12-29T18:12:02Z | shop | ABC Bullion | 0
-2026-12-29T18:12:02Z | ebay_sold_sweep | Mint & proof sets “australia” · page 1 | 140 | 162 on the page, 13 new, 28 matched a catalogue coin · reached sales already stored (before 2026-12-25)
-2026-12-29T14:15:11Z | shop | WA Coins | 333
-2026-12-29T14:15:06Z | ebay_active | 2021 20c AC Logo | 2
-2026-12-29T14:15:03Z | shop | The Perth Mint | 0
-2026-12-29T14:14:53Z | ebay_active | 2015 20c ICC Cricket World Cup | 24
-2026-12-29T14:14:43Z | shop | The Coin Company | 1
-2026-12-29T14:14:43Z | ebay_active | 2013 20c Banknotes Pounds | 19
-2026-12-29T14:14:31Z | ebay_active | 2013 shilling Banknotes Shillings | 0 | 3 found, none kept (not coins, or no price)
-2026-12-29T14:14:20Z | ebay_active | 2013 20c Mining Wheel | 0
-2026-12-29T14:14:10Z | ebay_active | 2012 20c Fields Wheat | 23
-2026-12-29T14:14:07Z | shop | Imperial Numismatics | 39
-2026-12-29T14:13:54Z | ebay_active | 2011 20c Riding Back Wool | 1
-2026-12-29T14:13:53Z | shop | Coins & Collectables Victoria | 96
-2026-12-29T14:13:39Z | ebay_active | 2010 20c Burke Wills Expedition | 10
-2026-12-29T14:13:36Z | shop | Vintage Coins & Banknotes | 23
-2026-12-29T14:13:25Z | shop | John Platts Stamps & Coins | 0
-2026-12-29T14:13:24Z | ebay_active | 2006 50c Dame Edna Everage | 9
-2026-12-29T14:12:06Z | ebay_sold_sweep | Australian decimal coins $250+ · page 4 | 25 | 26 on the page, 0 new, 6 matched a catalogue coin · eBay repeated the last page (end of results)
-2026-12-29T14:11:40Z | shop | Southern Cross Coins | 227
-2026-12-29T14:11:13Z | ebay_sold_sweep | Australian decimal coins $250+ · page 3 | 25 | 26 on the page, 1 new, 6 matched a catalogue coin
-2026-12-29T14:10:13Z | shop | Cockatoo Coins | 0 | Error: cockatoocoins.com.au: couldn't read this site (no product feed or sitemap, and no pages could be opened)
-2026-12-29T14:10:13Z | shop | Guy Stuff | 44
-2026-12-29T14:10:13Z | ebay_sold_sweep | Australian decimal coins $250+ · page 2 | 15 | 15 on the page, 3 new, 3 matched a catalogue coin
