@@ -1,53 +1,54 @@
 # Coin Hound 2.89 refresh report
-Written 2027-01-02T10:16:59Z (2 Jan, 9:16 pm Sydney) · refresh slice started 2027-01-02T10:09:31Z, took 448 s
-Totals: {"ebay_active":518,"shops":4851,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":0,"claude_removed":0,"alerts":0,"sold_prices":"1194 coins, 5029 sales"}
-Time taken (seconds): searching 364 · pricing 5 · reading pages 15 · checks and alerts 39
-Stored: 21333 live · 23669 sold
+Written 2027-01-02T14:15:59Z (3 Jan, 1:15 am Sydney) · refresh slice started 2027-01-02T14:07:55Z, took 484 s
+Totals: {"ebay_sold_sweep":100,"shops":1929,"ebay_active":185,"pages_read":0,"removed_after_reading":0,"ended":0,"claude_checked":0,"claude_removed":0,"alerts":0}
+Time taken (seconds): searching 432 · pricing 4 · reading pages 8 · checks and alerts 34
+Stored: 20934 live · 23679 sold
 Sources on: ebay_sold, ebay_active, ebay_auctions, gumtree, facebook, cashconverters, shops, auction_houses, lloyds
 eBay: not paused
 Database: started 2026-12-17T12:03:00.388Z · settings put back from the phone's other storage on 2026-12-17T12:03:00.385Z · 10906 sold prices put back from the backup on 2026-12-17T13:10:08.393Z · backups: sold prices 23592 on 2027-01-01T18:17:10.190Z, settings 2026-12-28T18:16:27.685Z · storage kept when the phone is low on space: no (Android may still clear it)
-Your own work: copy outside the database from 2027-01-02T10:16:34.651Z (wants, want_notified, linked_owned, 1 hidden) · list from Coin Collection sent 2026-12-31T17:56:55 · space: app uses 72 MB, room left for it 10,240 MB (2027-01-02T10:16:34.723Z)
+Your own work: copy outside the database from 2027-01-02T14:15:53.462Z (wants, want_notified, linked_owned, 1 hidden) · list from Coin Collection sent 2026-12-31T17:56:55 · space: app uses 50 MB, room left for it 10,240 MB (2027-01-02T14:15:53.585Z)
 eBay developer keys: none (reading eBay's pages)
 Quick checks: every 30 min · last none yet
-Sold sweep (eBay sold listings, 240 a page): backfill finished 2026-12-18T20:03:22Z; pass 6 finished 2027-01-01T23:12:59Z · 334 pages read · 35,229 sales found, 4,800 new, 2,510 matched a catalogue coin · last error 2026-12-30T18:07:36Z: Australian decimal coins $0–$1 · page 1: couldn't read eBay's results page, even in the browser (it was titled "25+ Australian Decimal Coins for sale | Updated Dec 2026")
-Searching every coin you need: 1139 of 1929 done (started 2026-12-17T12:14:14.668Z)
+Sold sweep (eBay sold listings, 240 a page): backfill finished 2026-12-18T20:03:22Z; pass 7: 2 of 19 searches done, 17 left · 338 pages read · 35,329 sales found, 4,811 new, 2,538 matched a catalogue coin · last error 2026-12-30T18:07:36Z: Australian decimal coins $0–$1 · page 1: couldn't read eBay's results page, even in the browser (it was titled "25+ Australian Decimal Coins for sale | Updated Dec 2026")
+Searching every coin you need: 1149 of 1929 done (started 2026-12-17T12:14:14.668Z)
 Past-sales scan (gap-filler: coins with under 3 sales after the sold sweep): 1 of 3099 searches done, 2 sales found (started 2026-12-18T20:03:27.879Z)
 Linked collection: 2073 wanted, 807 owned, catalogue 3429 · from the online list (made 2027-01-01T10:17:16)
 Sold prices shared with the collection app: 1194 coins, 5029 matched sales (703 coins with a confident price), last checked 2027-01-02T10:16:53.020Z
 eBay sales from the collection app: 8271 sales in its file (saved 2026-12-28T07:32:15.869Z), 8169 added
 Stored from: live listings first found from 2026-12-17 · sold records first found from 2026-12-17, sold dates from 2022-03-14 · 5 sales restored from the shared file
 Updates run: cleanup_noncoin_v13: {"at":"2026-12-17T12:03:00Z","removed":0} · bag_mint_letter_v1: {"at":"2026-12-17T12:03:00Z","listings":0} · no_demo_v1: {"at":"2026-12-17T12:03:00Z"} · shops_v2: {"at":"2026-12-17T12:03:00Z"} · shops_v3: {"at":"2026-12-21T10:08:08Z","back_to_plain":3} · alerts_not_owned_v1: {"at":"2026-12-22T23:44:45Z","rules":2} · scheduled_once: true
-Sold prices backup (logs/coinhound-sold.json read back): 4992 sales in it (saved 2027-01-02T02:15:05.095Z), 6 added, checked 2027-01-02T10:16:16.121Z
-Claude's checks: last applied 2027-01-02T10:16:11Z (file from 2027-01-01T20:13:16Z) – 0 applied, 0 removed, 0 corrected, 0 verified
+Sold prices backup (logs/coinhound-sold.json read back): 5029 sales in it (saved 2027-01-02T10:16:37.665Z), 6 added, checked 2027-01-02T14:15:32.391Z
+Claude's checks: last applied 2027-01-02T14:15:28Z (file from 2027-01-01T20:13:16Z) – 0 applied, 0 removed, 0 corrected, 0 verified
 
 ## Sold sweep
-Sold sweep (eBay sold listings, 240 a page): backfill finished 2026-12-18T20:03:22Z; pass 6 finished 2027-01-01T23:12:59Z · 334 pages read · 35,229 sales found, 4,800 new, 2,510 matched a catalogue coin · last error 2026-12-30T18:07:36Z: Australian decimal coins $0–$1 · page 1: couldn't read eBay's results page, even in the browser (it was titled "25+ Australian Decimal Coins for sale | Updated Dec 2026")
+Sold sweep (eBay sold listings, 240 a page): backfill finished 2026-12-18T20:03:22Z; pass 7: 2 of 19 searches done, 17 left · 338 pages read · 35,329 sales found, 4,811 new, 2,538 matched a catalogue coin · last error 2026-12-30T18:07:36Z: Australian decimal coins $0–$1 · page 1: couldn't read eBay's results page, even in the browser (it was titled "25+ Australian Decimal Coins for sale | Updated Dec 2026")
 Fast backfill (charging and on Wi-Fi, app open): not running · last 2026-12-18T12:08:12Z · stopped: backing off · 10 pages this session
 Sales matched to catalogue coins (all sold prices, last 365 days): 1194 of 2880 catalogue coins have matched sales (5029 sales); 626 have 3 or more, 703 a confident price
-- Australian decimal coins $0–$1: ? results · 2 pages · 58 sales, 14 new, 9 matched (16%) · eBay repeated the last page (end of results) · newest sale 2026-12-30
-- Australian decimal coins $1–$2: ? results · 2 pages · 56 sales, 2 new, 11 matched (20%) · eBay repeated the last page (end of results) · newest sale 2026-12-31
-- Australian decimal coins $2–$3: ? results · 2 pages · 46 sales, 0 new, 10 matched (22%) · eBay repeated the last page (end of results) · newest sale 2026-12-31
-- Australian decimal coins $3–$5: ? results · 3 pages · 107 sales, 10 new, 30 matched (28%) · eBay repeated the last page (end of results) · newest sale 2026-12-31
-- Australian decimal coins $5–$7.50: ? results · 2 pages · 79 sales, 24 new, 7 matched (9%) · eBay repeated the last page (end of results) · newest sale 2026-12-31
-- Australian decimal coins $7.50–$10: ? results · 2 pages · 75 sales, 0 new, 5 matched (7%) · eBay repeated the last page (end of results) · newest sale 2026-12-31
-- Australian decimal coins $10–$15: ? results · 4 pages · 137 sales, 3 new, 8 matched (6%) · eBay repeated the last page (end of results) · newest sale 2026-12-31
-- Australian decimal coins $15–$20: ? results · 2 pages · 64 sales, 7 new, 4 matched (6%) · eBay repeated the last page (end of results) · newest sale 2026-12-31
-- Australian decimal coins $20–$30: ? results · 2 pages · 61 sales, 2 new, 4 matched (7%) · eBay repeated the last page (end of results) · newest sale 2026-12-31
-- Australian decimal coins $30–$50: ? results · 3 pages · 106 sales, 12 new, 10 matched (9%) · eBay repeated the last page (end of results) · newest sale 2027-01-01
-- Australian decimal coins $50–$100: ? results · 2 pages · 47 sales, 7 new, 2 matched (4%) · eBay repeated the last page (end of results) · newest sale 2027-01-01
-- Australian decimal coins $100–$250: ? results · 3 pages · 89 sales, 8 new, 14 matched (16%) · eBay repeated the last page (end of results) · newest sale 2027-01-01
-- Australian decimal coins $250+: ? results · 4 pages · 138 sales, 1 new, 25 matched (18%) · eBay repeated the last page (end of results) · newest sale 2027-01-01
-- Mint & proof sets “australia”: 934 results · 1 pages · 165 sales, 27 new, 33 matched (20%) · reached sales already stored (before 2026-12-28) · newest sale 2027-01-02
-- Mint & proof sets “australian”: ? results · 1 pages · 157 sales, 21 new, 26 matched (17%) · reached sales already stored (before 2026-12-28) · newest sale 2027-01-01
-- Coins, notes & bullion “australian banknote”: ? results · 2 pages · 370 sales, 120 new, 3 matched (1%) · reached sales already stored (before 2026-12-29) · newest sale 2027-01-02
-- Coins, notes & bullion “australia note polymer”: 880 results · 1 pages · 160 sales, 0 new, 1 matched (1%) · reached sales already stored (before 2026-12-28) · newest sale 2027-01-02
-- Coins, notes & bullion “perth mint”: ? results · 1 pages · 162 sales, 64 new, 3 matched (2%) · reached sales already stored (before 2026-12-29) · newest sale 2027-01-02
-- Coins, notes & bullion “australian bullion”: ? results · 1 pages · 172 sales, 39 new, 7 matched (4%) · reached sales already stored (before 2026-12-29) · newest sale 2027-01-02
+- Australian decimal coins $0–$1: ? results · 2 pages · 50 sales, 11 new, 14 matched (28%) · eBay repeated the last page (end of results) · newest sale 2027-01-02
+- Australian decimal coins $1–$2: ? results · 2 pages · 50 sales, 0 new, 14 matched (28%) · eBay repeated the last page (end of results) · newest sale 2027-01-02
+- Australian decimal coins $2–$3: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1 · newest sale 2026-12-31
+- Australian decimal coins $3–$5: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1 · newest sale 2026-12-31
+- Australian decimal coins $5–$7.50: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1 · newest sale 2026-12-31
+- Australian decimal coins $7.50–$10: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1 · newest sale 2026-12-31
+- Australian decimal coins $10–$15: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1 · newest sale 2026-12-31
+- Australian decimal coins $15–$20: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1 · newest sale 2026-12-31
+- Australian decimal coins $20–$30: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1 · newest sale 2026-12-31
+- Australian decimal coins $30–$50: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1 · newest sale 2027-01-01
+- Australian decimal coins $50–$100: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1 · newest sale 2027-01-01
+- Australian decimal coins $100–$250: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1 · newest sale 2027-01-01
+- Australian decimal coins $250+: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1 · newest sale 2027-01-01
+- Mint & proof sets “australia”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1 · newest sale 2027-01-02
+- Mint & proof sets “australian”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1 · newest sale 2027-01-01
+- Coins, notes & bullion “australian banknote”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1 · newest sale 2027-01-02
+- Coins, notes & bullion “australia note polymer”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1 · newest sale 2027-01-02
+- Coins, notes & bullion “perth mint”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1 · newest sale 2027-01-02
+- Coins, notes & bullion “australian bullion”: ? results · 0 pages · 0 sales, 0 new, 0 matched (0%) · next page 1 · newest sale 2027-01-02
 Categories eBay offered on these pages: Cyber Coins and Banknotes (3424)
 
-## This refresh: 30 steps, 0 with problems
-shops: 10/10 worked, 4851 kept
-ebay_active: 20/20 worked, 518 kept
+## This refresh: 31 steps, 0 with problems
+ebay_active: 10/10 worked, 185 kept
+shops: 17/17 worked, 1929 kept
+ebay_sold_sweep: 4/4 worked, 100 kept
 
 ## Shops: 79 on · 53 working · 9 read but nothing found · 10 no online shop · 2 failing · 0 website gone · 5 not read yet
 - Colonial Coins & Medals (coinmedalshop.com.au): FAILING 1× – Error: coinmedalshop.com.au: couldn't read this site (no product feed or sitemap, and no pages could be opened) · last tried 2027-01-02T02:11:57Z
@@ -65,9 +66,9 @@ ebay_active: 20/20 worked, 518 kept
       page: /?page_id=686 32703ch · h1 “Contact Information” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×7 menu-item-type-post_type×7 menu-item-object-page×7 nav-item×7 menu-item-623×1 menu-item-home×1 · last tried 2026-12-30T06:08:56Z · last worked 2026-12-30T06:08:56Z
 - Cockatoo Coins (cockatoocoins.com.au): not read yet · last tried 2026-12-31T22:12:03Z · waiting for its turn to be browsed since 2027-01-02T06:16:40Z
 - Coins Australia (coinsaustralia.com.au): ok – 0 kept of 1 found, read through its site map, page by page (3 pages) · 1 priced products found, none kept (not Australian coins, or filtered out) · moved to https://www.coinsaustralia.com.au · last tried 2026-12-31T22:12:42Z · last worked 2026-12-31T22:12:42Z · waiting for its turn to be browsed since 2027-01-02T06:17:29Z
-- Guardian Gold (guardian-gold.com.au): ok – 43 kept of 67 found, read through browsing its pages in the hidden browser (4 pages) · read in the hidden browser · last tried 2027-01-01T06:09:47Z · last worked 2027-01-01T06:09:47Z · waiting for its turn to be browsed since 2027-01-01T10:13:17Z
-- Guy Stuff (guystuff.com.au): ok – 35 kept of 46 found, read through browsing its pages in the hidden browser (4 pages) · read in the hidden browser · last tried 2027-01-01T06:09:40Z · last worked 2027-01-01T06:09:40Z · waiting for its turn to be browsed since 2027-01-01T10:13:17Z
-- Heritage Numismatics (heritagenumismatics.com.au): ok – 25 kept of 55 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · last tried 2027-01-01T14:14:28Z · last worked 2027-01-01T14:14:28Z
+- Guardian Gold (guardian-gold.com.au): ok – 43 kept of 66 found, read through browsing its pages in the hidden browser (4 pages) · read in the hidden browser · last tried 2027-01-02T14:09:18Z · last worked 2027-01-02T14:09:18Z
+- Guy Stuff (guystuff.com.au): ok – 29 kept of 40 found, read through browsing its pages in the hidden browser (3 pages) · read in the hidden browser · last tried 2027-01-02T14:09:10Z · last worked 2027-01-02T14:09:10Z
+- Heritage Numismatics (heritagenumismatics.com.au): ok – 25 kept of 55 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · last tried 2027-01-02T14:13:13Z · last worked 2027-01-02T14:13:13Z
 - I.S. Wright (iswright.com.au): NO ONLINE SHOP – 0 kept of 0 found, read through browsing its pages (3 pages) · no online shop found: 3 pages, no "Add to cart" and no prices – checked again weekly · moved to https://www.iswright.com.au
       page: / 16412ch · h1 “” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0
       page: /?post_type=product 16412ch · h1 “” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0
@@ -75,7 +76,7 @@ ebay_active: 20/20 worked, 518 kept
 - Newcastle Coins (newcastlecoins.com.au): ok – 0 kept of 60 found, read through browsing its pages (40 pages) · 60 priced products found, none kept (not Australian coins, or filtered out) · last tried 2027-01-02T10:11:26Z · last worked 2027-01-02T10:11:26Z
 - Online Coins & Collectables (onlinecoinsandcollectables.com.au): ok – 360 kept of 4372 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · moved to https://www.onlinecoinsandcollectables.com.au · last tried 2027-01-01T18:16:10Z · last worked 2027-01-01T18:16:10Z
 - Prospect Stamps & Coins (prospectstampsandcoins.com.au): ok – 75 kept of 113 found, read through browsing its pages in the hidden browser (8 pages) · read in the hidden browser · last tried 2027-01-01T14:11:21Z · last worked 2027-01-01T14:11:21Z · waiting for its turn to be browsed since 2027-01-01T18:14:19Z
-- Sydney Coins & Jewellery (sydneycoins.com.au): ok – 114 kept of 149 found, read through its Shopify product feed · last tried 2027-01-01T14:14:31Z · last worked 2027-01-01T14:14:31Z
+- Sydney Coins & Jewellery (sydneycoins.com.au): ok – 114 kept of 149 found, read through its Shopify product feed · last tried 2027-01-02T14:12:41Z · last worked 2027-01-02T14:12:41Z
 - Town Hall Coins (townhallcoins.com): ok – 1778 kept of 2362 found, read through its Shopify product feed · last tried 2027-01-02T06:17:27Z · last worked 2027-01-02T06:17:27Z
 - Wynyard Coin Centre (wynyardcoins.com.au): ok – 2066 kept of 4697 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 5 left out until their page is read · last tried 2027-01-02T06:20:40Z · last worked 2027-01-02T06:20:40Z
 - John Platts Stamps & Coins (jpsnc.com.au): NOTHING FOUND – 0 kept of 0 found, read through its site map, page by page (1 pages) · read 1 pages but found no priced products · moved to https://www.jpsnc.com.au · read in the hidden browser · last tried 2027-01-02T06:16:08Z · last worked 2027-01-02T06:16:08Z · waiting for its turn to be browsed since 2027-01-02T10:11:17Z
@@ -98,11 +99,11 @@ ebay_active: 20/20 worked, 518 kept
 - The Coin & Stamp Place (thestampplace.com): ok – 145 kept of 265 found, read through its WooCommerce product feed · last tried 2027-01-02T06:17:40Z · last worked 2027-01-02T06:17:40Z
 - Bulk Bullion (bulkbullion.com.au): ok – 42 kept of 91 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · last tried 2027-01-02T06:18:12Z · last worked 2027-01-02T06:18:12Z
 - Downies (www.downies.com): ok – 1123 kept of 2564 found, read through its Shopify product feed · last tried 2027-01-02T10:13:33Z · last worked 2027-01-02T10:13:33Z
-- Max Stern & Co (maxstern.com.au): ok – 0 kept of 24 found, read through its site map, page by page (24 pages) · 24 priced products found, none kept (not Australian coins, or filtered out) · moved to https://www.maxstern.com.au · last tried 2027-01-01T10:13:12Z · last worked 2027-01-01T10:13:12Z
+- Max Stern & Co (maxstern.com.au): ok – 0 kept of 18 found, read through its site map, page by page (18 pages) · 18 priced products found, none kept (not Australian coins, or filtered out) · moved to https://www.maxstern.com.au · last tried 2027-01-02T14:12:50Z · last worked 2027-01-02T14:12:50Z
 - Melbourne Coins & Collectables (melbournecoinco.com): ok – 35 kept of 857 found, read through its Shopify product feed · last tried 2027-01-02T06:18:25Z · last worked 2027-01-02T06:18:25Z
 - Mint Coin Shop (mintcoinshop.com.au): ok – 112 kept of 235 found, read through its Shopify product feed · last tried 2027-01-02T10:11:54Z · last worked 2027-01-02T10:11:54Z
-- Southern Cross Coins (southerncrosscoins.com.au): ok – 227 kept of 333 found, read through its WooCommerce product feed · last tried 2027-01-01T06:12:30Z · last worked 2027-01-01T06:12:30Z
-- Coin City (coincity.com.au): ok – 956 kept of 1290 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · last tried 2027-01-01T06:12:15Z · last worked 2027-01-01T06:12:15Z
+- Southern Cross Coins (southerncrosscoins.com.au): ok – 226 kept of 333 found, read through its WooCommerce product feed · last tried 2027-01-02T14:10:49Z · last worked 2027-01-02T14:10:49Z
+- Coin City (coincity.com.au): ok – 954 kept of 1290 found, read through its Shopify product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · last tried 2027-01-02T14:10:27Z · last worked 2027-01-02T14:10:27Z
 - Direct Coins (directcoins.com.au): ok – 133 kept of 314 found, read through its Shopify product feed · last tried 2027-01-02T10:14:53Z · last worked 2027-01-02T10:14:53Z
 - Mint Coins (mintcoins.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages (10 pages) · read 10 pages but found no priced products
       page: / 130172ch · h1 “” · $ amounts 1 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×15 menu-item-type-post_type×15 menu-item-object-page×15 hfe-menu-item×15 e-grid×10 menu-item-home×3
@@ -116,8 +117,8 @@ ebay_active: 20/20 worked, 518 kept
       page: /contact-us/ 84747ch · h1 “” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×15 menu-item-type-post_type×15 menu-item-object-page×15 hfe-menu-item×15 e-grid×3 menu-item-home×3
       page: /jewellery/ 104971ch · h1 “” · $ amounts 1 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×15 menu-item-type-post_type×15 menu-item-object-page×15 hfe-menu-item×15 e-grid×3 menu-item-home×3 · last tried 2026-12-31T14:09:06Z · last worked 2026-12-31T14:09:06Z · waiting for its turn to be browsed since 2027-01-01T10:13:28Z
 - Swan Bullion (swanbullion.com): ok – 42 kept of 142 found, read through its WooCommerce product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · last tried 2027-01-02T10:15:12Z · last worked 2027-01-02T10:15:12Z
-- The Coin Company (thecoincompany.com.au): NOTHING FOUND – 0 kept of 0 found, read through its site map, page by page (5 pages) · read 5 pages but found no priced products · last tried 2027-01-01T06:13:13Z · last worked 2027-01-01T06:13:13Z
-- The Perth Mint (www.perthmint.com): ok – 1 kept of 1 found, read through its site map, page by page (7 pages) · last tried 2027-01-01T06:13:13Z · last worked 2027-01-01T06:13:13Z
+- The Coin Company (thecoincompany.com.au): ok – 2 kept of 3 found, read through its site map, page by page (20 pages) · last tried 2027-01-02T14:12:27Z · last worked 2027-01-02T14:12:27Z
+- The Perth Mint (www.perthmint.com): ok – 1 kept of 1 found, read through its site map, page by page (7 pages) · last tried 2027-01-01T06:13:13Z · last worked 2027-01-01T06:13:13Z · waiting for its turn to be browsed since 2027-01-02T14:10:44Z
 - Royal Australian Mint eShop (eshop.ramint.gov.au): NO ONLINE SHOP – 0 kept of 0 found, read through browsing its pages in the hidden browser (8 pages) · no online shop found: 8 pages, no "Add to cart" and no prices – checked again weekly · read in the hidden browser
       page: / 714ch · h1 “” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0
       page: /shop/ 721ch · h1 “” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0
@@ -153,9 +154,9 @@ ebay_active: 20/20 worked, 518 kept
       page: /catalogsearch/result/?q=coin: hidden browser: this refresh's pages are used up – more next refresh · last tried 2027-01-02T06:16:05Z · last worked 2027-01-02T06:16:05Z · waiting for its turn to be browsed since 2027-01-02T10:11:16Z
 - Sterling & Currency (www.sterlingcurrency.com.au): ok – 0 kept of 10 found, read through its site map, page by page (20 pages) · 10 priced products found, none kept (not Australian coins, or filtered out) · last tried 2027-01-01T18:14:55Z · last worked 2027-01-01T18:14:55Z
 - Vintage Coins & Banknotes (vintagecoinsandbanknotes.com.au): ok – 23 kept of 612 found, read through its Shopify product feed · moved to https://www.vintagecoinsandnotes.com.au · last tried 2027-01-02T10:14:53Z · last worked 2027-01-02T10:14:53Z
-- Coins & Collectables Victoria (coinsandcollectables.com.au): ok – 96 kept of 264 found, read through its Shopify product feed · 1 stand-in price replaced from the product page · moved to https://collectablesemporium.au · last tried 2027-01-01T06:11:53Z · last worked 2027-01-01T06:11:53Z
-- Imperial Numismatics (imperialnumismatics.com.au): ok – 39 kept of 480 found, read through its WooCommerce product feed · last tried 2027-01-01T06:13:00Z · last worked 2027-01-01T06:13:00Z
-- WA Coins (wacoins.com.au): ok – 333 kept of 677 found, read through its WooCommerce product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · moved to https://www.wacoins.com.au · last tried 2027-01-01T10:14:40Z · last worked 2027-01-01T10:14:40Z
+- Coins & Collectables Victoria (coinsandcollectables.com.au): ok – 96 kept of 264 found, read through its Shopify product feed · 1 stand-in price replaced from the product page · moved to https://collectablesemporium.au · last tried 2027-01-02T14:09:58Z · last worked 2027-01-02T14:09:58Z
+- Imperial Numismatics (imperialnumismatics.com.au): ok – 39 kept of 480 found, read through its WooCommerce product feed · last tried 2027-01-02T14:10:44Z · last worked 2027-01-02T14:10:44Z
+- WA Coins (wacoins.com.au): ok – 333 kept of 677 found, read through its WooCommerce product feed · 0 stand-in prices replaced from the product page, 1 left out until their page is read · moved to https://www.wacoins.com.au · last tried 2027-01-02T14:12:27Z · last worked 2027-01-02T14:12:27Z
 - Smits Stamps & Coins (smitsstampsandcoinswa.com.au): not read yet · last tried 2027-01-01T18:14:20Z
 - Rainbow Rarities (rainbowrarities.com): NO ONLINE SHOP – 0 kept of 0 found, read through browsing its pages in the hidden browser (8 pages) · no online shop found: 8 pages, no "Add to cart" and no prices – checked again weekly · read in the hidden browser
       page: / 10751ch · h1 “” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0
@@ -189,7 +190,7 @@ ebay_active: 20/20 worked, 518 kept
       page: /Coin/2511NBL2845 6909ch · h1 “Denarius of Julia Maesa” · $ amounts 1 · price elements 0 · buy buttons 1 · cards read 0
       page: /Coin/2510CV19 6770ch · h1 “Dupondius of Severus Alexander” · $ amounts 1 · price elements 0 · buy buttons 1 · cards read 0
       page: /Coin/2607BAN01i 6869ch · h1 “Denarius of Severus Alexander” · $ amounts 1 · price elements 0 · buy buttons 1 · cards read 0
-      page: /Coin/2607BAN01j 6810ch · h1 “Sestertius of Severus Alexander” · $ amounts 1 · price elements 0 · buy buttons 1 · cards read 0 · last tried 2027-01-01T10:11:07Z · last worked 2027-01-01T10:11:07Z
+      page: /Coin/2607BAN01j 6810ch · h1 “Sestertius of Severus Alexander” · $ amounts 1 · price elements 0 · buy buttons 1 · cards read 0 · last tried 2027-01-01T10:11:07Z · last worked 2027-01-01T10:11:07Z · waiting for its turn to be browsed since 2027-01-02T14:10:49Z
 - Walter Holt (Old Money) (oldmoney.com.au): NOTHING FOUND – 0 kept of 0 found, read through browsing its pages (8 pages) · read 8 pages but found no priced products
       page: / 9674ch · h1 “” · $ amounts 2 · price elements 0 · buy buttons 0 · cards read 0
       page: /?post_type=product 9674ch · h1 “” · $ amounts 2 · price elements 0 · buy buttons 0 · cards read 0
@@ -222,17 +223,17 @@ ebay_active: 20/20 worked, 518 kept
       page: /catalogsearch/result/?q=coin: hidden browser: this refresh's pages are used up – more next refresh
       page: /search?q=coin: hidden browser: this refresh's pages are used up – more next refresh
       page: /?s=coin&post_type=product: hidden browser: this refresh's pages are used up – more next refresh · last tried 2026-12-30T18:08:39Z · last worked 2026-12-30T18:08:39Z
-- KJC Bullion (www.kjc-gold-silver-bullion.com.au): ok – 0 kept of 10 found, read through its site map, page by page (10 pages) · 10 priced products found, none kept (not Australian coins, or filtered out) · last tried 2027-01-01T14:14:59Z · last worked 2027-01-01T14:14:59Z
+- KJC Bullion (www.kjc-gold-silver-bullion.com.au): ok – 0 kept of 1 found, read through its site map, page by page (1 pages) · 1 priced products found, none kept (not Australian coins, or filtered out) · last tried 2027-01-02T14:13:02Z · last worked 2027-01-02T14:13:02Z
 - Queensland Mint (qmint.com): ok – 3 kept of 3 found, read through its site map, page by page (22 pages) · 0 stand-in prices replaced from the product page, 2 left out until their page is read · moved to https://queenslandmint.com · last tried 2027-01-02T06:20:06Z · last worked 2027-01-02T06:20:06Z
 - ABC Bullion (www.abcbullion.com.au): ok – 0 kept of 12 found, read through browsing its pages in the hidden browser (8 pages) · 12 priced products found, none kept (not Australian coins, or filtered out) · read in the hidden browser · last tried 2027-01-01T10:10:57Z · last worked 2027-01-01T10:10:57Z · waiting for its turn to be browsed since 2027-01-01T14:13:54Z
-- Bullion Now (bullionnow.com.au): ok – 1 kept of 3 found, read through its site map, page by page (4 pages) · last tried 2027-01-01T14:15:01Z · last worked 2027-01-01T14:15:01Z
-- Gold Stackers (goldstackers.com.au): ok – 26 kept of 65 found, read through its WooCommerce product feed · moved to https://www.goldstackers.com.au · last tried 2027-01-01T10:14:01Z · last worked 2027-01-01T10:14:01Z
-- Bullionmark (bullionmark.com.au): NOTHING FOUND – 0 kept of 0 found, read through its site map, page by page (1 pages) · read 1 pages but found no priced products · read in the hidden browser · last tried 2027-01-02T06:16:14Z · last worked 2027-01-02T06:16:14Z · waiting for its turn to be browsed since 2027-01-02T10:11:26Z
+- Bullion Now (bullionnow.com.au): NOTHING FOUND – 0 kept of 0 found, read through its site map, page by page (2 pages) · read 2 pages but found no priced products · last tried 2027-01-02T14:13:05Z · last worked 2027-01-02T14:13:05Z
+- Gold Stackers (goldstackers.com.au): ok – 26 kept of 65 found, read through its WooCommerce product feed · moved to https://www.goldstackers.com.au · last tried 2027-01-02T14:11:06Z · last worked 2027-01-02T14:11:06Z
+- Bullionmark (bullionmark.com.au): NOTHING FOUND – 0 kept of 0 found, read through its site map, page by page (1 pages) · read 1 pages but found no priced products · read in the hidden browser · last tried 2027-01-02T14:09:41Z · last worked 2027-01-02T14:09:41Z
 - Imperial Bullion (imperialbullion.com.au): ok – 0 kept of 1 found, read through its site map, page by page (2 pages) · 1 priced products found, none kept (not Australian coins, or filtered out) · last tried 2027-01-01T18:15:34Z · last worked 2027-01-01T18:15:34Z
-- Gold Bullion Australia (goldbullionaustralia.com.au): ok – 19 kept of 69 found, read through its WooCommerce product feed · moved to https://www.goldbullionaustralia.com.au · last tried 2027-01-01T14:14:35Z · last worked 2027-01-01T14:14:35Z
+- Gold Bullion Australia (goldbullionaustralia.com.au): ok – 19 kept of 69 found, read through its WooCommerce product feed · moved to https://www.goldbullionaustralia.com.au · last tried 2027-01-01T14:14:35Z · last worked 2027-01-01T14:14:35Z · waiting for its turn to be browsed since 2027-01-02T14:12:41Z
 - City Gold Bullion (citygoldbullion.com.au): NOTHING FOUND – 0 kept of 0 found, read through its site map, page by page (1 pages) · read 1 pages but found no priced products · last tried 2027-01-01T18:15:34Z · last worked 2027-01-01T18:15:34Z
-- As Good As Gold (asgoodasgold.com.au): ok – 24 kept of 84 found, read through its Shopify product feed · last tried 2027-01-01T10:14:13Z · last worked 2027-01-01T10:14:13Z
-- Great Southland Bullion (greatsouthlandbullion.com.au): ok – 24 kept of 33 found, read through its WooCommerce product feed · moved to https://greatsouthlandbullion.au · last tried 2027-01-01T10:14:31Z · last worked 2027-01-01T10:14:31Z
+- As Good As Gold (asgoodasgold.com.au): ok – 24 kept of 84 found, read through its Shopify product feed · last tried 2027-01-02T14:11:18Z · last worked 2027-01-02T14:11:18Z
+- Great Southland Bullion (greatsouthlandbullion.com.au): ok – 24 kept of 33 found, read through its WooCommerce product feed · moved to https://greatsouthlandbullion.au · last tried 2027-01-01T10:14:31Z · last worked 2027-01-01T10:14:31Z · waiting for its turn to be browsed since 2027-01-02T14:11:19Z
 - Bradford Coins (bradfordcoins.com.au): NO ONLINE SHOP – 0 kept of 0 found, read through browsing its pages in the hidden browser (8 pages) · no online shop found: 8 pages, no "Add to cart" and no prices – checked again weekly · read in the hidden browser
       page: / 7541ch · h1 “Bradford Coins” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0
       page: /shop/ 790ch · h1 “Server Error” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0
@@ -244,7 +245,7 @@ ebay_active: 20/20 worked, 518 kept
       page: /catalogsearch/result/?q=coin 790ch · h1 “Server Error” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0
       page: /search?q=coin: hidden browser: this refresh's pages are used up – more next refresh
       page: /?s=coin&post_type=product: hidden browser: this refresh's pages are used up – more next refresh · last tried 2027-01-01T02:08:28Z · last worked 2027-01-01T02:08:28Z
-- Australian Bullion Company (www.australianbullioncompany.com.au): ok – 18 kept of 62 found, read through its WooCommerce product feed · last tried 2027-01-01T10:14:31Z · last worked 2027-01-01T10:14:31Z
+- Australian Bullion Company (www.australianbullioncompany.com.au): ok – 18 kept of 62 found, read through its WooCommerce product feed · last tried 2027-01-02T14:11:40Z · last worked 2027-01-02T14:11:40Z
 - Bullion Money (bullionmoney.com.au): ok – 64 kept of 84 found, read through its WooCommerce product feed · last tried 2027-01-01T18:15:11Z · last worked 2027-01-01T18:15:11Z
 - Ceylon Exchange (ceylonexchange.com.au): NO ONLINE SHOP – 0 kept of 0 found, read through browsing its pages (29 pages) · no online shop found: 29 pages, no "Add to cart" and no prices – checked again weekly
       page: / 52902ch · h1 “Ceylon Exchange” · $ amounts 0 · price elements 0 · buy buttons 0 · cards read 0 · classes menu-item×15 menu-item-type-post_type×12 menu-item-object-page×12 has-post-thumbnail×8 menu-item-has-children×3 menu-item-type-custom×2
@@ -346,14 +347,14 @@ ebay_active: 20/20 worked, 518 kept
 - 24% under | $4.5 vs usual $5.95, 3 sales, low | 2025 Aussie Big Things 2 - $1 Uncirculated Coin on Card – The Big Rocking Horse | shop:Australian Specialty Coins | read as: coin 2025 $1 unc | AI: not read | page/description: {"denom":"$1","finish":"unc"} | price not confirmed | https://www.australianspecialtycoins.com.au/products/2025-aussie-big-things-2-1-uncirculated-coin-on-card-the-big-rocking-horse
     id: shop:australianspecialtycoins.com.au:51140962255012 · key: p5aeeg
     description read: 2025 Aussie Big Things 2 $1 AlBr Uncirculated – The Big Rocking Horse. The Big Rocking Horse, which is part of a larger complex incorporating a toy factory, a café and souvenir shop and wildlife park attracts hundreds of thousands of visitors every year.. Coin finish: Uncirculated. Metal: AlBr. Denomination: $1. Diameter: 25mm. Category: Uncirculated Coins.
-- 24% under | $73.27 vs usual $96.1, 10 sales, high | 1 oz Silver Kangaroo Coin 2026 | shop:Guardian Gold | read as: bullion 2026 1oz silver | AI: bullion_coin silver 1 (1) 2026 Perth Mint 1oz silver Kangaroo | price not confirmed | https://guardian-gold.com.au/product/1oz-silver-kangaroo-coin-2026/
+- 24% under | $73.28 vs usual $96.1, 10 sales, high | 1 oz Silver Kangaroo Coin 2026 | shop:Guardian Gold | read as: bullion 2026 1oz silver | AI: bullion_coin silver 1 (1) 2026 Perth Mint 1oz silver Kangaroo | price not confirmed | https://guardian-gold.com.au/product/1oz-silver-kangaroo-coin-2026/
     id: shop:guardian-gold.com.au:bbaaff0f7b9d896d · key: d4ufnh · Claude: verified 2026-12-21
 - 23% under | $179.5 vs usual $233.24, 2 sales, low | 2015 Perth Mint Series II Lunar Year of the Goat 1oz Silver Coin | ebay | read as: bullion 2015 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801040848389
     id: ebay:801040848389 · key: wwnsc1
 - 23% under | $205 vs usual $265, 5 sales, medium | Perth Mint Australian Emu 2026 1oz Silver Coloured Coin | shop:My Collectables | read as: bullion 2026 1oz silver | AI: not read | page/description: {"metal":"silver","metal_by":"purity","weight_oz":1} | price not confirmed | https://www.mycollectables.com.au/products/perth-mint-australian-emu-2026-1oz-silver-coloured-coin
     id: shop:mycollectables.com.au:48312692605126 · key: wrhz5n
     description read: Struck from 1oz of 99.99% pure silver, this limited coloured coin featuring an iconic Emu is a superb addition to your precious metal nest egg.. 99.99% pure silver. Special ‘P125’ anniversary mintmark. Australian legal tender. Category: NEW ARRIVALS, 1 oz Silver COINS, bullion coins, christening gift, Coin, coins for gift, coins sale, collectors coin shop, GIFT IDEAS, NEW ARRIVALS, PERTH MINT, Perth Mint Australian Emu 2026 1oz Silver Coloured Coin, perth mint coins, perth mint coins for sale, silver coins.
-- 23% under | $76.77 vs usual $99, 11 sales, high | 1 oz Perth Mint Silver Kookaburra Coin 2026 | shop:Guardian Gold | read as: bullion 2026 1oz silver | AI: bullion_coin silver 1 (1) 2026 Perth Mint 1oz silver Kookaburra | price not confirmed | https://guardian-gold.com.au/product/1oz-perth-mint-silver-kookaburra-coin-2026/
+- 22% under | $76.78 vs usual $99, 11 sales, high | 1 oz Perth Mint Silver Kookaburra Coin 2026 | shop:Guardian Gold | read as: bullion 2026 1oz silver | AI: bullion_coin silver 1 (1) 2026 Perth Mint 1oz silver Kookaburra | price not confirmed | https://guardian-gold.com.au/product/1oz-perth-mint-silver-kookaburra-coin-2026/
     id: shop:guardian-gold.com.au:e81b0536784db501 · key: x4odvl · Claude: verified 2026-12-21
 - 22% under | $803.5 vs usual $1024.7, 2 sales, low | 10oz ABC Bullion Silver Cast Bar | shop:Bullion Money | read as: bar 10oz silver | AI: bar silver 10 (1) 10oz ABC Bullion Silver Cast Bar | page/description: {"metal":"silver","metal_by":"purity","weight_oz":10} | price not confirmed | https://bullionmoney.com.au/product/10-oz-abc-bullion-silver-bar/
     id: shop:bullionmoney.com.au:666 · key: sbgl45 · Claude: verified 2026-12-29
@@ -379,7 +380,7 @@ ebay_active: 20/20 worked, 518 kept
 - 18% under | $4.95 vs usual $6.03, 2 sales, low | 2020 $2 COIN - YELLOW TOKYO OLYMPIC GAMES - STRIVING - CIRCULATED | shop:All Aussie Coins | read as: coin 2020 $2 circulated | AI: not read | page/description: {"year":2020,"denom":"$2"} | price not confirmed | https://www.allaussiecoins.com/products/2020-2-coin-yellow-tokyo-olympic-games-striving
     id: shop:allaussiecoins.com:48058994000024 · key: 1svca2n
     description read: Pair it with related issues or use it to fill a gap in your year-date coin album.. Year: 2020. Denomination: $2. Condition note: This coin has been in circulation and may show handling marks and wear, including wear to any coloured areas. It is not offered as an uncirculated or proof coin..
-- 18% under | $83.27 vs usual $101.4, 7 sales, medium | 1 oz Perth Mint Silver Lunar Goat Coin 2027 | shop:Guardian Gold | read as: bullion 2027 1oz silver | AI: bullion_coin silver 1 (1) 2027 Perth Mint Lunar Goat 1oz silver | price not confirmed | https://guardian-gold.com.au/product/1oz-silver-lunar-goat-coin-2027/
+- 18% under | $83.28 vs usual $101.4, 7 sales, medium | 1 oz Perth Mint Silver Lunar Goat Coin 2027 | shop:Guardian Gold | read as: bullion 2027 1oz silver | AI: bullion_coin silver 1 (1) 2027 Perth Mint Lunar Goat 1oz silver | price not confirmed | https://guardian-gold.com.au/product/1oz-silver-lunar-goat-coin-2027/
     id: shop:guardian-gold.com.au:2a6f845073569088 · key: 1thitdw · Claude: verified 2026-12-21
 - 18% under | $81.5 vs usual $99, 11 sales, high | 1oz Perth Mint Kookaburra Silver Coin – 2026 | shop:Gold Bullion Australia | read as: bullion 2026 1oz silver | AI: bullion_coin silver 1 (1) 2026 Perth Mint Kookaburra 1oz silver bullion | page/description: {"metal":"silver","metal_by":"label","weight_oz":1} | price not confirmed | https://www.goldbullionaustralia.com.au/product/1oz-perth-mint-kookaburra-silver-coin-2026/
     id: shop:goldbullionaustralia.com.au:76274 · key: 1t5jwpm · Claude: verified 2026-12-22
@@ -633,7 +634,7 @@ ebay_active: 20/20 worked, 518 kept
     description read: Composition: Bronze. Year: 2021. Fineness: 0.93. Region of Origin: Australia. Country of Origin: Australia. Item specifics Coin Type Decimal Composition Bronze Year 2021 Era 2000s Materials sourced from Australia Fineness 0.93 Region of Origin Australia Colour BN Country of Origin Australia Collection: Free local pickup over 100 km from <private>. See details Item description from the seller Australia 2021 RSPCA 150 Years Dog $1 Coloured UNC Coin Carded RAM $1 Coin Metal: Aluminium Bronze Diameter: 25.00 mm Weight: 9.00 g Australia 2021 RSPCA 150 Years Dog $1 Coloured UNC Coin Carded RAM $1 Coin Metal: Aluminium Bronze Diameter: 25.00 mm Weig
 - 2% under | $38.2 vs usual $39, 10 sales, high | 2012 50 cent Diamond Jubilee QEII RAM Carded UNC 50c | ebay | read as: coin 2012 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168738103638
     id: ebay:168738103638 · key: 4lnf6q
-- 2% under | $963.1 vs usual $983.6, 2 sales, low | 5g Perth Mint Kangaroo Gold Minted Bar | shop:Australian Bullion Company | read as: bar 0.1608oz gold | AI: bar gold 0.1608 (1) Perth Mint 5g Kangaroo gold minted bar | page/description: {"metal":"gold","metal_by":"label","weight_oz":0.1608} | price not confirmed | https://www.australianbullioncompany.com.au/product/5g-perth-mint-kangaroo-gold-minted-bar/
+- 2% under | $963.2 vs usual $983.6, 2 sales, low | 5g Perth Mint Kangaroo Gold Minted Bar | shop:Australian Bullion Company | read as: bar 0.1608oz gold | AI: bar gold 0.1608 (1) Perth Mint 5g Kangaroo gold minted bar | page/description: {"metal":"gold","metal_by":"label","weight_oz":0.1608} | price not confirmed | https://www.australianbullioncompany.com.au/product/5g-perth-mint-kangaroo-gold-minted-bar/
     id: shop:www.australianbullioncompany.com.au:3119652 · key: 196rpxj · Claude: verified 2026-11-23
     description read: The 5g Perth Mint Kangaroo Gold Minted Bar contains 5 grams of 99.99% pure investment-grade gold, offering investors a practical way to add physical gold from one of the world’s most recognised precious metals refiners.. Manufactured by The Perth Mint, this precision minted gold bar features a premium finish and is supplied in tamper-evident packaging for added security and authenticity. The 5g denomination is well suited to investors building a physical gold holding progressively while benefiting from the global recognition of The Perth Mint.. Why Invest in the 5g Perth Mint Kangaroo Gold Minted Bar?▾ 99.99% pure investment-grade gold. Contains 5g (0.1608 Troy Ounces) of fine gold. 5g Perth
 - 2% under | $119.79 vs usual $122, 2 sales, low | 2026 Perth Mint Sovereign 1/4oz Silver Proof Coin | shop:CoinGems | read as: coin 2026 sovereign 0.25oz silver proof | AI: not read | page/description: {"metal":"silver","metal_by":"purity"} | price not confirmed | https://www.coingems.com/products/2026-perth-mint-sovereign-1-4oz-silver-proof-coin
@@ -661,6 +662,293 @@ ebay_active: 20/20 worked, 518 kept
 ## Needs checking: 0 listings held back as too cheap to be real
 
 ## 250 most recent listings (newest first)
+- no sales yet | $39.95 | AUSTRALIAN: 2011 $1 AIR SERIES KOOKABURRA COLOURED COIN ON CARD #M1602 | ebay | read as: coin 2011 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/115648513763
+    id: ebay:115648513763 · key: 1b23xzg
+- no sales yet | $37.95 | AUSTRALIAN: 2011 $1 AIR SERIES KOOKABURRA COLOURED COIN ON CARD #M913 | ebay | read as: coin 2011 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/116273148448
+    id: ebay:116273148448 · key: rbwb0o
+- no sales yet | $179.99 | 2011 Australian Kookaburra 1oz Silver $1 One Dollar Coin in Original Capsule UNC | ebay | read as: coin 2011 $1 1oz silver unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128153458311
+    id: ebay:128153458311 · key: 4l46hc
+- 73% over | $229 vs usual $132.59, 2 sales, low | 2011 Australian Kookaburra 1oz 999 Silver - Perth Mint - Coin in Capsule Only | ebay | read as: bullion 2011 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/134121172806
+    id: ebay:134121172806 · key: o71j8i
+- no sales yet | $38.5 | 2011 Australia Air Series - Kookaburra - RAM - Colour Pad Printed $1 Coin - | ebay | read as: coin 2011 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/134591572616
+    id: ebay:134591572616 · key: 1ffawsg
+- no sales yet | $86.92 | 5 x 2011 Australian Kookaburra 1oz 999 Silver Bullion Coins Perth Mint Capsules | ebay | read as: bullion 2011 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/138033584911
+    id: ebay:138033584911 · key: 1clj2kr
+- no sales yet | $39.7 | 2011 $1 KOOKABURRA AIR SERIES | ebay | read as: coin 2011 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/144712758335
+    id: ebay:144712758335 · key: 1o6uj0a
+- no sales yet | $1105 | 1 Troy Oz 999 Silver Perth Mint 2011 Kookaburra Australia Bullion Coin & Capsule | ebay | read as: bullion 2011 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/158084741438
+    id: ebay:158084741438 · key: 1a4rp3u
+- no sales yet | $32.1 | 2011 - $1 Coin - Non Circulating Coins - Air Series - Kookaburra | ebay | read as: coin 2011 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168462399443
+    id: ebay:168462399443 · key: 3ly41t
+- no sales yet | $141.67 | Perth Mint 2011 Australian Kookaburra $1 1oz .999 Silver Coin Uncertified | ebay | read as: coin 2011 $1 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168642058742
+    id: ebay:168642058742 · key: 4vh5qf
+- no sales yet | $114.96 | Royal Australian Mint - 2011 Air Series 4x $1 Coin Set | ebay | read as: set 2011 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168812964347
+    id: ebay:168812964347 · key: 6awqz6
+- no sales yet | $99 | 2011 $1 Kookaburra Air Series unc coloured coin from RAM Mintmaster collection | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168912113608
+    id: ebay:168912113608 · key: oxhuci
+- no sales yet | $18.45 | 2011 $1 1 Dollar Air Series Kookaburra RAM Coin in 2 x2 Holder - Unc FREE POST | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/178245329908
+    id: ebay:178245329908 · key: 1ww7m2k
+- no sales yet | $41.5 | 2011 Air Series Kookaburra Uncirculated Pad Printed $1 Colour Coin Issued by RAM | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/196301403220
+    id: ebay:196301403220 · key: 15ilztp
+- no sales yet | $19.23 | 2011 $1 1 Dollar Air Series Kookaburra RAM Coin in 2 x2 Holder - Unc | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198242071370
+    id: ebay:198242071370 · key: p1ybo0
+- no sales yet | $225.99 | 2011 $1 Kookaburra 1oz Silver Coin in Australian Baby Series Packaging | ebay | read as: coin 2011 $1 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/204546492955
+    id: ebay:204546492955 · key: 13id8em
+- no sales yet | $40.45 | 2011 $1 Air Series Kookaburra 1 Dollar Coloured Coin on RAM Card - Unc | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/205176957090
+    id: ebay:205176957090 · key: bu54b1
+- no sales yet | $129.95 | 1 Troy Oz 999 Silver Perth Mint 2011 Kookaburra Australia Bullion Coin & Capsule | ebay | read as: bullion 2011 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206437485234
+    id: ebay:206437485234 · key: 1a4rp3u
+- no sales yet | $49.24 | 2011 - Air Series Kookaburra 1 Dollar Coloured Coin on RAM Card - Unc | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206545340235
+    id: ebay:206545340235 · key: 1bs9ym3
+- no sales yet | $40.25 | 2011 $1 Air Series Kookaburra Coloured Printed Uncirculated Coin | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/225556405873
+    id: ebay:225556405873 · key: ij0h43
+- no sales yet | $13210.7 | Perth Mint Kookaburra 2011 1 Kilo Silver Coin 1kg | ebay | read as: bullion 2011 32.1507oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227181507856
+    id: ebay:227181507856 · key: 1e384u6
+- no sales yet | $202.5 | 2013 Kookaburra High Relief 1oz Silver Proof | ebay | read as: bullion 2013 1oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227234052140
+    id: ebay:227234052140 · key: prs6cy
+- no sales yet | $103.26 | Perth Mint Australia 2011 Kookaburra $1 1oz .999 Silver Coin | ebay | read as: coin 2011 $1 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227667749134
+    id: ebay:227667749134 · key: 10twe2h
+- 151% over | $52.7 vs usual $21, 2 sales, low | 2011 Air Series - Kookaburra, One Dollar $1 Pad Printed Coin RAM | ebay | read as: coin 2011 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/255662262923
+    id: ebay:255662262923 · key: 1gvvvtd
+- no sales yet | $199 | 2011 $1 Australian KOOKABURRA 1oz 999 Silver Coin. In original capsule ex rolls | ebay | read as: roll 2011 $1 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/264491567412
+    id: ebay:264491567412 · key: 5r1x40
+- no sales yet | $126.95 | 2011 Perth Mint $1 Australian Kookaburra - 1oz .999 Silver Coin In Capsule | ebay | read as: coin 2011 $1 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267884423559
+    id: ebay:267884423559 · key: woelve
+- 63% over | $215.66 vs usual $132.59, 2 sales, low | 2011 Australian Kookaburra 1oz 999 Silver Bullion - Perth Mint Coin In Capsule | ebay | read as: bullion 2011 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287136649499
+    id: ebay:287136649499 · key: yd0lt0
+- no sales yet | $204 | Perth Mint 2011-2012 Australian Kookaburra 1oz 0.999 Silver Coins (2oz total) | ebay | read as: bullion 2012 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287824765929
+    id: ebay:287824765929 · key: 34o371
+- no sales yet | $40 | 2011 AIR SERIES KOOKABURRA $1 UNC RAM COIN CARD - FREE AU POST | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/315395549214
+    id: ebay:315395549214 · key: foebva
+- no sales yet | $41 | 2011 AUSTRALIA $1 AIR SERIES KOOKABURRA COLOURED COIN ON CARD. | ebay | read as: coin 2011 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336351120970
+    id: ebay:336351120970 · key: 1hgd697
+- no sales yet | $147.26 | 2011 Australian Kookaburra 1 Oz .999 Fine Silver Coin (Encapsulated) | ebay | read as: bullion 2011 1oz silver circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336920210017
+    id: ebay:336920210017 · key: ussf33
+- no sales yet | $40.76 | Royal Australian Mint 2011 Kookaburra Air Series $1 Frosted Uncirculated coin | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336930819120
+    id: ebay:336930819120 · key: fwe4uc
+- no sales yet | $42.8 | 2011 "Air Series Kookaburra" frosted uncirculated coloured $1 specimen coin/card | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/364585336829
+    id: ebay:364585336829 · key: t6aan9
+- 134% over | $310.85 vs usual $132.59, 2 sales, low | Perth Mint 2011 Kookaburra 1oz Silver Coin | ebay | read as: bullion 2011 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366574432823
+    id: ebay:366574432823 · key: 1sg8z2p
+- 21% over | $159.95 vs usual $132.59, 2 sales, low | 1 Oz 999 Silver Perth Mint 2011 Kookaburra Australia Bullion Coin & Capsule | ebay | read as: bullion 2011 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366650332932
+    id: ebay:366650332932 · key: 10f2580
+- no sales yet | $701.85 | Perth Mint Australian Kookaburra 2011 1oz Silver Coloured Coin in Capsule | ebay | read as: bullion 2011 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366818544477
+    id: ebay:366818544477 · key: 1lq44nc
+- no sales yet | $49 | 2011 RAM $1 Kookaburra Coloured Coin Uncirculated in Original Card | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/389768457248
+    id: ebay:389768457248 · key: zozg5k
+- no sales yet | $230 | 2011 Australian Kookaburra 1oz 999 Silver Bullion-Perth Mint-Coin in Capsule | ebay | read as: bullion 2011 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/406778694513
+    id: ebay:406778694513 · key: 12nbmnj
+- no sales yet | $32.03 | 2011 UNC 1.00 Air Series - Kookaburra | ebay | read as: coin 2011 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800736653267
+    id: ebay:800736653267 · key: jw983z
+- no sales yet | $152.09 | 2011 Australian Kookaburra $1 – 1 oz .999 Silver | ebay | read as: coin 2011 $1 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801028830439
+    id: ebay:801028830439 · key: t6k4mi
+- no sales yet | $42.55 | 2011 $1 Kookaburra from the Air Series Printed Coin RAM | ebay | read as: coin 2011 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840076218067
+    id: ebay:840076218067 · key: 1atcmz4
+- no sales yet | $130.86 | Perth Mint Australian Kookaburra $1 1oz .999 Silver Business Coin Uncert 2011 | ebay | read as: coin 2011 $1 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840127377909
+    id: ebay:840127377909 · key: 1j34e9y
+- no sales yet | $20.44 | Royal Australian Mint 2011 Australia $1 Kookaburra Air Series Pad Printed Unc | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840251708889
+    id: ebay:840251708889 · key: h450ao
+- no sales yet | $42.95 | AUSTRALIA: 2011 $1 AIR SERIES GREY-HEADED FLYING FOX COIN ON CARD. | ebay | read as: coin 2011 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/115285524896
+    id: ebay:115285524896 · key: 13x9y6a
+- no sales yet | $42.95 | AUSTRALIA: 2011 $1 AIR SERIES GREY-HEADED FLYING FOX COIN ON CARD. M1601 | ebay | read as: coin 2011 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/116797769600
+    id: ebay:116797769600 · key: fum7it
+- no sales yet | $40.76 | 2011 AIR SERIES GREY HEADED FLYING FOX $1 UNC RAM COIN CARD - FREE AU POST | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/138003871795
+    id: ebay:138003871795 · key: ku0x4v
+- no sales yet | $40.7 | 2011 Air Series Grey Headed Flying Fox $1 Coloured coin Frost Unc | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168908328607
+    id: ebay:168908328607 · key: 1hwhcrp
+- no sales yet | $18.45 | 2011 $1 1 Dollar Air Series Flying Fox Coin in 2 x2 Holder - Unc FREE POSTAGE | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/178245332636
+    id: ebay:178245332636 · key: 19d0uqa
+- no sales yet | $19.23 | 2011 $1 1 Dollar Air Series Flying Fox Coin in 2 x2 Holder - Unc | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206179564907
+    id: ebay:206179564907 · key: l9ogd3
+- no sales yet | $19.23 | 2011 $1 1 Dollar Air Series Flying Fox RAM Coin in 2 x2 Holder - Unc | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206179569379
+    id: ebay:206179569379 · key: crky7v
+- no sales yet | $37.49 | 2011 Air Series: $1.00 coloured RAM Grey-Headed Flying Fox UNC coin carded. | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298681623203
+    id: ebay:298681623203 · key: 1psdqnh
+- no sales yet | $49.94 | 2011 $1 UNC Air Series Grey-Headed Flying-Fox Coin on Card | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/335121385606
+    id: ebay:335121385606 · key: iiljj9
+- no sales yet | $54 | 2011 RAM $1 Flying Fox Coloured Coin Uncirculated in Original Card | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/389768477790
+    id: ebay:389768477790 · key: a7wd83
+- no sales yet | $43.95 | 2011 $1 Air Series coloured coin - Grey-headed Flying-fox | ebay | read as: coin 2011 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/389901309428
+    id: ebay:389901309428 · key: 1dtm3jw
+- no sales yet | $42.7 | 2011 Air Series Grey Headed Flying Fox One Dollar $1 Coloured coin Frost Unc | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/404415073464
+    id: ebay:404415073464 · key: 3k44qr
+- no sales yet | $42 | 2011 Royal Australian Mint $1 Flying Fox Coloured Coin – Air Series – UNC | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800846577363
+    id: ebay:800846577363 · key: 1njdeqa
+- no sales yet | $44.5 | AUSTRALIAN: 2011 $1 AIR SERIES CRIMSON ROSELLA COLORED UNC COIN ON CARD #M4157 | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117483836518
+    id: ebay:117483836518 · key: 1gyd899
+- no sales yet | $42.8 | 2011 "Air Series Crimson Rosella" uncirculated $1 frosted coloured specimen coin | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/155895155605
+    id: ebay:155895155605 · key: kdkg2s
+- no sales yet | $43.8 | 2011 Crimson Rosella Parrot $1 Air Series Coloured One Dollar Coin Unc RAM Mint | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/176353851365
+    id: ebay:176353851365 · key: 1a88vac
+- no sales yet | $31.9 | 2011 $1 Crimson Rosella Pad Printed Uncirculated Coin | Air Series | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/178309703344
+    id: ebay:178309703344 · key: 18e3alr
+- no sales yet | $40.45 | 2011 $1 Air Series Crimson Rosella 1 Dollar Coloured Coin on RAM Card - Unc | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/196904811670
+    id: ebay:196904811670 · key: tovzjd
+- no sales yet | $41.5 | 2011 Air Series Crimson Rosella Unc Pad Printed $1 Colour Coin Issued by RAM | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/204701458437
+    id: ebay:204701458437 · key: qb2dje
+- no sales yet | $19.23 | 2011 $1 1 Dollar Air Series Crimson Rosella RAM Coin in 2 x2 Holder - Unc | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206179563800
+    id: ebay:206179563800 · key: 1tt9z0i
+- no sales yet | $49.24 | 2011 Crimson Rosella Parrot $1 Air Series Coloured One Dollar Coin Unc RAM Mint | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206545323781
+    id: ebay:206545323781 · key: 1a88vac
+- no sales yet | $44 | 2011 $1 Air Series - Crimson Rosella - Coloured Uncirculated Coin | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287636858973
+    id: ebay:287636858973 · key: k4jkw5
+- no sales yet | $42.62 | 2011 CRIMSON ROSELLA $1 COIN AIR SERIES PICTURED UNCIRCULATED CONDITION SEALED | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/326926959402
+    id: ebay:326926959402 · key: 1qzd6a3
+- no sales yet | $33.45 | Australian 2011 Air Series - Crimson Rosella carded $1 coloured coin by RAM | ebay | read as: coin 2011 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327226351894
+    id: ebay:327226351894 · key: 1ug95d1
+- no sales yet | $56.98 | 2011 $1 UNC Air Series Crimson Rosella Coin on Card | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/335121377031
+    id: ebay:335121377031 · key: rt3j9a
+- no sales yet | $49 | 2011 RAM $1 Crimson Rosella Coloured Coin Uncirculated in Original Card | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/389768295925
+    id: ebay:389768295925 · key: hwcc6u
+- no sales yet | $37.53 | 2011 Royal Australian Mint $1 Crimson Rosella Coloured Coin – Air Series – UNC | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800736702836
+    id: ebay:800736702836 · key: a95l1b
+- no sales yet | $34.55 | 2011 $1 Crimson Rosella from the Air Series Printed Coin RAM | ebay | read as: coin 2011 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840076218066
+    id: ebay:840076218066 · key: 10api26
+- no sales yet | $47.95 | AUSTRALIAN 2011 $1 AIR SERIES CAIRNS BIRDWING BUTTERFLY COLOURED COIN #M1617 | ebay | read as: coin 2011 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117483825732
+    id: ebay:117483825732 · key: 1oa64cx
+- no sales yet | $30.16 | 2011 $1 Cairns Birdwing Butterfly Coloured Uncirculated Coin on Card | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/138003870370
+    id: ebay:138003870370 · key: fi7fqb
+- no sales yet | $43.7 | 2011 $1 Air Series Cairns Birdwing Butterfly frosted unc coin on RAM card | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168908334119
+    id: ebay:168908334119 · key: l05vh7
+- no sales yet | $19.23 | 2011 $1 1 Dollar Air Series Cairns Birdwing Butterfly Coin in 2 x2 Holder - Unc | ebay | read as: coin 2011 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206179562677
+    id: ebay:206179562677 · key: 1fipwpu
+- no sales yet | $56 | 2011 1 Cairns Birdwing Butterfly Air Series Carded Coin - Mintage: 17,502 | ebay | read as: coin 2011 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840008706439
+    id: ebay:840008706439 · key: pnidbd
+- no sales yet | $2292 | Australian Lunar Series III 2027 Year of the Goat 1/4oz Gold Proof Coin | shop:The Coin Company | read as: bullion 2027 0.25oz gold proof | AI: not read | price not confirmed | https://thecoincompany.com.au/australian-lunar-series-iii-2027-year-of-the-goat-1-4oz-gold-proof-coin/
+    id: shop:thecoincompany.com.au:5a6ea10e785982d4 · key: cku14i
+    description read: The%20Coin%20Company%20is%20proud%20to%20present%20the%20Australian%20Lunar%20Series%20III%202027%20Year%20of%20the%20Goat%201%2F4oz%20Gold%20Proof%20Coin%20by%20The%20Perth%20Mint.%26nbsp%3B%20%26nbsp%3B%20%26nbsp%3B%20%26nbsp%3B%20%26nbsp%3B%20%26nbsp%3B%20%26nbsp%3B%20%26nbsp%3B%20%26nbsp%3B%20%2
+- no sales yet | $220 | Australian Lunar Series III 2027 Year of the Goat 1oz Silver Proof High Relief Coin | shop:The Coin Company | read as: bullion 2027 1oz silver proof | AI: not read | price not confirmed | https://thecoincompany.com.au/australian-lunar-series-iii-2027-year-of-the-goat-1oz-silver-proof-high-relief-coin/
+    id: shop:thecoincompany.com.au:c291dce77a4f3108 · key: v6qlf5
+    description read: The%20Coin%20Company%20is%20proud%20to%20present%20the%20Australian%20Lunar%20Series%20III%202027%20Year%20of%20the%20Goat%201oz%20Silver%20Proof%20High%20Relief%20Coin%20by%20The%20Perth%20Mint.%26nbsp%3B%0AThe%20Perth%20Mint%20is%20pleased%20to%20present%20a%20beautifully%20crafted%201oz%20silver%
+- no sales yet | $39.5 | AUSTRALIAN: 2010 $1 CELEBRATE AUSTRALIA - SHARK BAY COLOURED COIN ON CARD #M3324 | ebay | read as: coin 2010 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/116518641093
+    id: ebay:116518641093 · key: ds38qj
+- no sales yet | $28.7 | Celebrate Australia 2010 Shark Bay Dugong 1 Dollar Coin | ebay | read as: coin 2010 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/116705465354
+    id: ebay:116705465354 · key: 1v5rl7k
+- no sales yet | $55.43 | 2010 UNC Coloured $1 Shark Bay Coin in 2x2 Coin Holder- Beautiful Coin | ebay | read as: coin 2010 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/167320419584
+    id: ebay:167320419584 · key: uvvnaz
+- no sales yet | $43 | Shark Bay World Heritage Celebrate Australia 2010 $1 (Ab2573162/U2) | ebay | read as: coin 2010 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257715690911
+    id: ebay:257715690911 · key: m7iafs
+- no sales yet | $29.95 | 2010 Celebrate Australia World Heritage Sites $1 Coin - Shark Bay | ebay | read as: coin 2010 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/361970636776
+    id: ebay:361970636776 · key: 1b2he4o
+- no sales yet | $32.7 | 2010 Celebrate Australia SHARK BAY - WORLD HERITAGE SITE $1 uncirc coloured coin | ebay | read as: coin 2010 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366403713900
+    id: ebay:366403713900 · key: 43rl0k
+- no sales yet | $32.9 | 2010 Celebrate Australia - Shark Bay - $1 coin ....d | ebay | read as: coin 2010 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/395458234007
+    id: ebay:395458234007 · key: 1m8ne2c
+- no sales yet | $50.5 | One Dollar $1 Coloured Coin Celebrate 2010 SHARK BAY World Heritage site Dugong | ebay | read as: coin 2010 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/404691481648
+    id: ebay:404691481648 · key: xxfcs5
+- no sales yet | $39.5 | 2010 Celebrate Australia - Heard & McDonald Islands - $1 Al/Br - Perth Mint - | ebay | read as: coin 2010 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/134686007484
+    id: ebay:134686007484 · key: 5pzsgx
+- no sales yet | $32.7 | 2010 Celebrate Australia HEARD & MCDONALD ISLANDS W.H.S. $1 uncirc coloured coin | ebay | read as: coin 2010 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/156403942388
+    id: ebay:156403942388 · key: 9y4cmk
+- no sales yet | $32.9 | 2010 Celebrate Australia - Heard Island & McDonald Island - $1 coin ....d | ebay | read as: coin 2010 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/166812242457
+    id: ebay:166812242457 · key: 14yqhqr
+- no sales yet | $55.65 | 2010 UNC $1 Heard McDonald Islands 'P' MM In 2x2 Holder- Only 11215 Minted | ebay | read as: coin 2010 $1 P mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168099378799
+    id: ebay:168099378799 · key: t6ki24
+- no sales yet | $50.5 | One Dollar $1 Coloured Coin Celebrate 2010 HEARD & MCDONALD ISLANDS PENGUINS | ebay | read as: coin 2010 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/266575237839
+    id: ebay:266575237839 · key: 141nymt
+- no sales yet | $28.7 | CELEBRATE AUSTRALIA - 2010 $1 UNC COLOURED COIN - HEARD & MCDONALD ISLANDS | ebay | read as: coin 2010 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267822309286
+    id: ebay:267822309286 · key: 1o2o4fc
+- no sales yet | $58.25 | 2010 UNC $1 Heard McDonald Islands 'P' MM In 2x2 Holder- Only 11215 Minted | ebay | read as: coin 2010 $1 P mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/318682384527
+    id: ebay:318682384527 · key: t6ki24
+- no sales yet | $39.95 | 2010 Celebrate Australia World Heritage $1 Coin Heard Island & McDonald Islands | ebay | read as: coin 2010 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/361970645222
+    id: ebay:361970645222 · key: brhtzt
+- no sales yet | $56.66 | 2010 UNC $1 Heard McDonald Islands 'P' MM In 2x2 Holder- Only 11215 Minted | ebay | read as: coin 2010 $1 P mintmark unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/860271017374
+    id: ebay:860271017374 · key: t6ki24
+- no sales yet | $52.95 | AUSTRALIAN 2009 $1 LAND SERIES FRILLED LIZARD COLOURED COIN ON CARD | ebay | read as: coin 2009 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/116518143276
+    id: ebay:116518143276 · key: kz83uo
+- no sales yet | $229.7 | 2008-2009 Land Series $1 Coin Set 6 Coloured Coins On Cards Frosted Uncirculated | ebay | read as: set 2008 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/125672154902
+    id: ebay:125672154902 · key: 1tvu10k
+- no sales yet | $34.04 | Royal Australian Mint 2009 Australia $1 Land Series Frilled Lizard Pad Printed | ebay | read as: coin 2009 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137700592711
+    id: ebay:137700592711 · key: 198fym5
+- no sales yet | $99 | 2009 $1 Frilled Neck Lizard Land Series unc coloured coin from RAM Mintmaster co | ebay | read as: coin 2009 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168912136070
+    id: ebay:168912136070 · key: ky59is
+- no sales yet | $194.46 | RARE 2009 $1 Frilled Lizard Frosted Coloured Coin LOW Mintage 2690 LAND SERIES | ebay | read as: coin 2009 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/175480138696
+    id: ebay:175480138696 · key: 3kdttw
+- no sales yet | $50.3 | 2009 $1 Land Series Frilled Lizard Coloured Printed Uncirculated Coin | ebay | read as: coin 2009 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/225556330297
+    id: ebay:225556330297 · key: x29jbu
+- no sales yet | $35 | 2009 LAND SERIES ROCK WALLABY COLOURED $1 UNC RAM COIN CARD - FREE AU POST | ebay | read as: coin 2009 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/256524798313
+    id: ebay:256524798313 · key: btt0vr
+- no sales yet | $41.45 | 2009 Land Series Frilled Lizard $1 Coloured Coin UNC | ebay | read as: coin 2009 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/256895412156
+    id: ebay:256895412156 · key: 1gspb3h
+- no sales yet | $30.85 | 2009 Land Series Frilled Lizard $1 Coloured Coin UNC | ebay | read as: coin 2009 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267823287705
+    id: ebay:267823287705 · key: 1gspb3h
+- no sales yet | $44 | 2009 $1 Land Series - Frilled Lizard - Coloured Uncirculated Coin | ebay | read as: coin 2009 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287636859397
+    id: ebay:287636859397 · key: ajb0m2
+- no sales yet | $39.4 | 2009 Land Series ~ Frilled Lizard ~ One Dollar $1 Coin Coloured Frosted Unc | ebay | read as: coin 2009 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/406731093916
+    id: ebay:406731093916 · key: 19m16kw
+- no sales yet | $50 | 2009 Australia Land Series Frilled Lizard Coloured $1 carded coin | ebay | read as: coin 2009 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407471501700
+    id: ebay:407471501700 · key: bqau8i
+- no sales yet | $44.75 | Royal Australian Mint 2009 Australia $1 Land Series Frilled Lizard Pad Printed | ebay | read as: coin 2009 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800781593319
+    id: ebay:800781593319 · key: 198fym5
+- no sales yet | $31.5 | 2009 BILBY LAND SERIES COLOURED $1 ONE DOLLAR UNC.CARDED COIN RAM MINT AUSTRALIA | ebay | read as: coin 2009 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128170850015
+    id: ebay:128170850015 · key: 1k410ri
+- no sales yet | $39.99 | Australia 2009 Land Series Bilby 1 Dollar Coloured Coin Card UNC | ebay | read as: coin 2009 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/157211046192
+    id: ebay:157211046192 · key: s7nh7
+- no sales yet | $99 | 2009 $1 Bilby Land Series unc coloured coin from RAM Mintmaster collection | ebay | read as: coin 2009 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168912140519
+    id: ebay:168912140519 · key: 3sttsl
+- no sales yet | $39.5 | 2009 Land Series Bilby Uncirculated Pad Printed $1 Colour Coin Issued by RAM | ebay | read as: coin 2009 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/196301405483
+    id: ebay:196301405483 · key: 1fdxhpa
+- no sales yet | $35.45 | 2009 $1 Land series Bilby 1 Dollar Coin on RAM Card - Unc | ebay | read as: coin 2009 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/197910054111
+    id: ebay:197910054111 · key: o22pv9
+- no sales yet | $37.99 | 2009 Land Series - Bilby, $1 Coloured Printed Coin, | ebay | read as: coin 2009 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206247181667
+    id: ebay:206247181667 · key: 39hx44
+- no sales yet | $35.25 | 2009 $1 Land Series Bilby Coloured Printed Uncirculated Coin | ebay | read as: coin 2009 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/225556327089
+    id: ebay:225556327089 · key: 3do25w
+- no sales yet | $36.49 | 2009 $1 Land Series Bilby Coloured Printed Uncirculated Coin RAM | ebay | read as: coin 2009 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/256691332145
+    id: ebay:256691332145 · key: qla5hg
+- no sales yet | $29.26 | Bilby $1 2009 Land Series RAM Uncirculated | ebay | read as: coin 2009 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/278046015897
+    id: ebay:278046015897 · key: pdq7hg
+- no sales yet | $44 | 2009 $1 Land Series - Bilby - Coloured Uncirculated Coin | ebay | read as: coin 2009 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287636859405
+    id: ebay:287636859405 · key: 1tjusi
+- no sales yet | $33.44 | 2009 BILBY $1 COIN LAND SERIES PICTURED UNCIRCULATED CONDITION COIN SEALED | ebay | read as: coin 2009 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/297874270006
+    id: ebay:297874270006 · key: m820sx
+- no sales yet | $48 | 2009 $1 DOLLAR BILBY UNC PROOF COIN IN LAND SERIES RAM ISSUE CARD | ebay | read as: coin 2009 $1 proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/314339573405
+    id: ebay:314339573405 · key: 1p5xpwg
+- no sales yet | $33.49 | 2009 AUSTRALIA $1 DOLLAR BILBY UNC COIN IN LAND SERIES RAM ISSUE CARD. | ebay | read as: coin 2009 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/335096684714
+    id: ebay:335096684714 · key: g7tdo6
+- no sales yet | $33.9 | 2009 UNC $1 LAND SERIES BILBY COIN ON CARD | ebay | read as: coin 2009 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/335121373199
+    id: ebay:335121373199 · key: 1ud0139
+- no sales yet | $38.26 | 2009 Royal Australian Mint $1 Land Series - Bilby Coloured Uncirculated Coin | ebay | read as: coin 2009 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377657331218
+    id: ebay:377657331218 · key: 3yp1tk
+- no sales yet | $36.27 | 2009 $1 Land Series - Bilby - Coloured Uncirculated Coin | ebay | read as: coin 2009 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800781605739
+    id: ebay:800781605739 · key: 1tjusi
+- no sales yet | $37.95 | AUSTRALIA: 2008 $1 LAND SERIES WOMBAT COLOURED PRINTED COIN ON CARD #M1626 | ebay | read as: coin 2008 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/116216377295
+    id: ebay:116216377295 · key: 1dfy42a
+- no sales yet | $39.5 | 2008 Land Series Wombat Uncirculated Pad Printed $1 Colour Coin Issued by RAM | ebay | read as: coin 2008 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/196301180266
+    id: ebay:196301180266 · key: jva1f9
+- no sales yet | $35.45 | 2008 $1 Land Series Wombat 1 Dollar Coin on RAM Card - Unc | ebay | read as: coin 2008 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/205162723131
+    id: ebay:205162723131 · key: hbrwpy
+- no sales yet | $35.25 | 2008 $1 Land Series Wombat Coloured Printed Uncirculated Coin | ebay | read as: coin 2008 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/225556385271
+    id: ebay:225556385271 · key: 117sc5x
+- no sales yet | $34.95 | 2008 Australia Land Series - Wombat, $1 UNC Coloured Carded Coin - RAM | ebay | read as: coin 2008 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/311596663143
+    id: ebay:311596663143 · key: 14ww4q3
+- no sales yet | $58.7 | 2008 AUSTRALIA LAND SERIES WOMBAT $1 ONE DOLLAR COLOUR PAD PRINTED CARDED COIN | ebay | read as: coin 2008 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/326340108978
+    id: ebay:326340108978 · key: iz7v2t
+- no sales yet | $32.9 | 2008 UNC $1 LAND SERIES WOMBAT COIN ON CARD | ebay | read as: coin 2008 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/335121373203
+    id: ebay:335121373203 · key: 1phq4xk
+- no sales yet | $39.75 | 2008 $1 Land Series Wombat Coloured Printed Uncirculated Coin RAM | ebay | read as: coin 2008 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/387066989033
+    id: ebay:387066989033 · key: sif6zx
+- no sales yet | $42.5 | 2008 $1 Land Series - Wombat Colour Printed Coin | ebay | read as: coin 2008 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/387742752075
+    id: ebay:387742752075 · key: 142gei
+- no sales yet | $39.5 | 2008 Land Series Rock Wallaby Uncirculated Pad Printed $1 Colour Coin Issued RAM | ebay | read as: coin 2008 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/196301181325
+    id: ebay:196301181325 · key: 1n5ogt5
+- no sales yet | $35.25 | 2008 $1 Land Series Rock Wallaby Coloured Printed Uncirculated Coin | ebay | read as: coin 2008 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/225556394225
+    id: ebay:225556394225 · key: 14wk0pk
+- no sales yet | $31.9 | $1 2008 Land Series - Rock Wallaby Al/Bronze UNC | ebay | read as: coin 2008 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/233493718093
+    id: ebay:233493718093 · key: 1mydf6
+- no sales yet | $41.45 | Rock Wallaby Land Series $1 Pad Printed Coin Uncirculated Royal Australian Mint | ebay | read as: coin $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/256691325665
+    id: ebay:256691325665 · key: vbmigp
+- no sales yet | $58.7 | 2008 AUS LAND SERIES ROCK WALLABY $1 ONE DOLLAR COLOUR PAD PRINTED CARDED COIN | ebay | read as: coin 2008 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/326340114545
+    id: ebay:326340114545 · key: txjqap
+- no sales yet | $39.98 | 2008 UNC $1 LAND SERIES ROCK WALLABY COIN ON CARD | ebay | read as: coin 2008 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/335121385619
+    id: ebay:335121385619 · key: byo6ml
+- no sales yet | $33.95 | 2008 Land Series - Rock Wallaby, $1 UNC Coloured Carded Coin RAM | ebay | read as: coin 2008 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/361538711149
+    id: ebay:361538711149 · key: 18iuyzb
+- no sales yet | $33.4 | 2008 Rock Wallaby Land series One Dollar $1 Coin Coloured RAM Frosted Unc | ebay | read as: coin 2008 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/404994971350
+    id: ebay:404994971350 · key: pgqcyo
+- no sales yet | $100 | 2026 $2 Dawn Service Premium Coloured Circulating RAM Mint Roll | shop:Coin City | read as: roll 2026 $2 unc | AI: not read | page/description: {"denom":"$2","finish":"unc"} | price not confirmed | https://coincity.com.au/products/2026-2-dawn-service-premium-coloured-circulating-ram-mint-roll
+    id: shop:coincity.com.au:51543304470849 · key: 5ieiza
+    description read: Each year on 25 April, vast numbers of Australians mark Anzac Day by attending a dawn service.. An evocative way to commemorate the sacrifices of those who have served their country, dawn services are held throughout Australia, as well as at some key commemorative sites overseas - such as Gallipoli, where the original Anzacs landed in 1915.. This reflects the enduring place that the dawn service holds in our collective consciousness.. Presented in a Mint-branded wrapping, these premium coin rolls offer collectors the chance to own the coins in uncirculated condition.. Each coin roll consists of 25 coin in uncirculated condition.. Each coin is issued as Australian Legal Tender.. Denomination 
 - no sales yet | $118.95 | 0.5g Gold Bullion Secondary Market | shop:Swan Bullion | read as: coin gold | AI: not read | price not confirmed | https://swanbullion.com/product/0-5g-gold-bullion-secondary-market/
     id: shop:swanbullion.com:128036 · key: 1kvi501
     description read: 0.5g Gold Bullion – Secondary Market. Assorted 0.5g gold coins or bars provided from the secondary market. At minimum, the bars or coins on offer will be 0.5g of gold and of 99.9% purity. Secondary bullion refers to precious metal products, like gold, silver and platinum bars or coins, that have been previously owned and are back on the market for resale. However, the intrinsic value of secondary bullion is primarily based on its precious metal content rather than its condition or appearance.. Varied Condition: The condition can range from like-new to used, but this doesn’t impact the value, as it is still based on the metal content.. Cost-Effectiveness: Secondary bullion is often priced low
@@ -731,7 +1019,7 @@ ebay_active: 20/20 worked, 518 kept
     id: ebay:227650381103 · key: 1ak6vsy
 - no sales yet | $33.4 | 2008 Land Series ~ koala ~ One Dollar $1 Coin Coloured Frosted Uncirulated | ebay | read as: coin 2008 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267485408970
     id: ebay:267485408970 · key: tvgb05
-- no sales yet | $32.21 | Rock Wallaby $1 2008 Land Series RAM Uncirculated | ebay | read as: coin 2008 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/278045926127
+- no sales yet | $21 | Rock Wallaby $1 2008 Land Series RAM Uncirculated | ebay | read as: coin 2008 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/278045926127
     id: ebay:278045926127 · key: 154hvzc
 - no sales yet | $34.4 | 2008 Australia Land Series Wombat $1 One Dollar Pad Printed Coin UNC On Card | ebay | read as: coin 2008 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/278186878619
     id: ebay:278186878619 · key: 1j7apgf
@@ -887,295 +1175,11 @@ ebay_active: 20/20 worked, 518 kept
     id: ebay:227207938573 · key: kszhcf
 - no sales yet | $97.95 | 🔥 2026 ANDA MELBOURNE Lunar Year of the Horse 50c PNC Limited #195 of 750 | ebay | read as: pnc 2026 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227207939244
     id: ebay:227207939244 · key: baqd2y
-- no sales yet | $97.95 | 🔥 2026 ANDA MELBOURNE Lunar Year of the Horse 50c PNC Limited #114 of 750 | ebay | read as: pnc 2026 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227207939703
-    id: ebay:227207939703 · key: 1jutow7
-- no sales yet | $97.95 | 🔥 2026 ANDA MELBOURNE Lunar Year of the Horse 50c PNC Limited #115 of 750 | ebay | read as: pnc 2026 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227207940004
-    id: ebay:227207940004 · key: z02eaa
-- no sales yet | $214.99 | 2026 50c Year of the Horse 1/2oz Silver Proof Coin Perth Mint | ebay | read as: coin 2026 50c 0.5oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/236500408252
-    id: ebay:236500408252 · key: 1g1a2rv
-- no sales yet | $259.99 | 2026 50c Year of the Horse 1/2oz Silver Coloured Proof Coin Perth Mint | ebay | read as: coin 2026 50c 0.5oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/236544204885
-    id: ebay:236544204885 · key: ruuoxo
-- no sales yet | $29.95 | 💥Clearance Sales 2026 50c Happy Lunar New Year of the Horse PNC Greeting Card | ebay | read as: pnc 2026 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/277663358306
-    id: ebay:277663358306 · key: ho4mnt
-- no sales yet | $32.95 | Australia: 2026 50c Lunar Year of the horse KCIII Tetra Decagon UNC Coin In Card | ebay | read as: coin 2026 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/277753334960
-    id: ebay:277753334960 · key: wvyf1l
-- no sales yet | $120 | 2026 50c Christmas Island Lunar New Year – Year of the Horse 888 Privy Mark PNC | ebay | read as: pnc 2026 50c PNC mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287073608076
-    id: ebay:287073608076 · key: 19fwali
-- no sales yet | $53.5 | 2026 Lunar Horse. 50c on card and 2x $1 on card. No outer packet on $1 set | ebay | read as: set 2026 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287158851033
-    id: ebay:287158851033 · key: 1m3jtt8
-- no sales yet | $44.2 | 2026 50c Christmas Island Lunar New Year –Year of the Horse Coin & Greeting Card | ebay | read as: coin 2026 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287560598719
-    id: ebay:287560598719 · key: ggi2vk
-- no sales yet | $29.95 | Australia: 2026 50c Lunar Year of the horse KCIII Tetra Decagon UNC Coin In Card | ebay | read as: coin 2026 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287732942072
-    id: ebay:287732942072 · key: wvyf1l
-- no sales yet | $107 | 2026 ANDA MONEY EXPO MELBOURNE Lunar Year of the Horse 50c PNC Limited 749/750 | ebay | read as: pnc 2026 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298651919155
-    id: ebay:298651919155 · key: 8jy6oa
-- no sales yet | $29.95 | 2026 50c Lunar Year of the Horse Tetra-decagon Unc Coin - RAM KCIII | ebay | read as: coin 2026 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/317243149321
-    id: ebay:317243149321 · key: 1aragmu
-- no sales yet | $163.85 | 2026 Year Of The Horse Limited Edition Very Rare 888 Only 50c Coin Privy Mark | ebay | read as: coin 2026 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/317739491074
-    id: ebay:317739491074 · key: 14z1ho7
-- no sales yet | $167.26 | 2026 Australia Post Lunar Year of the Horse 888 Privy Mark 50c PNC #029/888 | ebay | read as: pnc 2026 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/327520512951
-    id: ebay:327520512951 · key: i5oxfw
-- no sales yet | $190 | 2026 50c Lunar Year of the Horse 1/2oz Silver Bullion Coin in Capsule | ebay | read as: coin 2026 50c 0.5oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336420008118
-    id: ebay:336420008118 · key: 1ddsbqd
-- no sales yet | $75.95 | 2026 ANDA Melbourne Overprint PNC 50c Lunar Horse #525/750 | ebay | read as: pnc 2026 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366221596043
-    id: ebay:366221596043 · key: ex5d1z
-- no sales yet | $25.94 | 2026 Royal Australian Mint Tetra-Decagon 50c Coin - Year of the Horse | ebay | read as: coin 2026 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366732723171
-    id: ebay:366732723171 · key: 8yedaw
-- no sales yet | $91.5 | 2026 50c ANDA MONEY EXPO MELBOURNE Lunar Year of the Horse PNC Limited 750 No.22 | ebay | read as: pnc 2026 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377475947535
-    id: ebay:377475947535 · key: ekb5s8
-- no sales yet | $134.9 | 2026 ANDA MONEY EXPO MELBOURNE Lunar Year of the Horse 2026 50c PNC Limited | ebay | read as: pnc 2026 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/389602027381
-    id: ebay:389602027381 · key: 1k2r93d
-- no sales yet | $167.48 | 2026 50c Cents Lunar Year of the Horse 1/2oz Silver Coloured BU Coin In Capsule | ebay | read as: coin 2026 50c 0.5oz silver unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/389981878991
-    id: ebay:389981878991 · key: 1mfnv6v
-- no sales yet | $35.68 | Year Of the Horse 2026 50c (Tetradecagon) | ebay | read as: coin 2026 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/397877208107
-    id: ebay:397877208107 · key: oyxgmv
-- no sales yet | $163.26 | 2026 Lunar Year of The Horse 1/2oz Silver Coloured 50c Cents BU Coin In Capsule | ebay | read as: coin 2026 50c 0.5oz silver unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/398398721382
-    id: ebay:398398721382 · key: 1wfdlx7
-- no sales yet | $31.83 | Royal Australian Mint 2026 50c Tetradecagon Uncirculated Coin Year of the Horse | ebay | read as: coin 2026 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800959481673
-    id: ebay:800959481673 · key: 2vhxh3
-- no sales yet | $59.14 | 2026 50c LUNAR YEAR OF THE HORSE 🐴 ANDA Money Expo Melbourne PNC Limited 750 🔥 | ebay | read as: pnc 2026 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840129922786
-    id: ebay:840129922786 · key: nirbnu
-- no sales yet | $42.5 | 2026 Royal Australian Mint Tetra-Decagon 50c Coin - Year of the Horse | ebay | read as: coin 2026 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/920089963394
-    id: ebay:920089963394 · key: 8yedaw
-- no sales yet | $59.84 | 2026 Lunar New Year Year of the Horse 50c Coin & Stamp Card Limited #330/888 | ebay | read as: coin 2026 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/940199821830
-    id: ebay:940199821830 · key: 5m15qm
-- no sales yet | $109 | 2026 Australia Tooth Fairy Colorized $2 Coin PCGS MS68 | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128105760441
-    id: ebay:128105760441 · key: 6ipm4r
-- no sales yet | $175 | 2026 Australia Tooth Fairy Colorized $2 Coin PCGS MS69 | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128105762502
-    id: ebay:128105762502 · key: 1av5t1s
-- no sales yet | $7.81 | Glow Tooth - Fairy 2026 ✨ Magic Night Coin ✨ 2D - Commemorative 40mm Coin. | ebay | read as: coin 2026 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137821598061
-    id: ebay:137821598061 · key: azlg0w
-- no sales yet | $7.81 | Tooth - Fairy 2026 ✨ Blessing Night ✨ 2D - Commemorative 40mm Coin. | ebay | read as: coin 2026 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137875401832
-    id: ebay:137875401832 · key: q4z796
-- no sales yet | $7.81 | Tooth - Fairy 2026 ✨ Treasure Chest ✨ 2D - Commemorative 37mm Coin. | ebay | read as: coin 2026 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137881137345
-    id: ebay:137881137345 · key: jrniwz
-- no sales yet | $7.81 | Tooth - Fairy 2026 ✨ Starlight Fairy Dance ✨ 2D - Commemorative 40mm Coin. | ebay | read as: coin 2026 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137891102668
-    id: ebay:137891102668 · key: 8ftfut
-- no sales yet | $7.81 | Tooth - Fairy 2026 ✨ Golden Wish✨ 2D - Commemorative 40mm Coin. | ebay | read as: coin 2026 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137904307345
-    id: ebay:137904307345 · key: z5s0xp
-- no sales yet | $7.81 | Tooth - Fairy 2026 ✨ Little Tooth Treasure ✨ 2D - Commemorative 40mm Coin. | ebay | read as: coin 2026 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137904317869
-    id: ebay:137904317869 · key: 565qw8
-- no sales yet | $44.99 | 2026 Tooth Fairy Coin Carded Two Dollar $2 Coloured Coin Royal Australian Mint | ebay | read as: coin 2026 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/147682204073
-    id: ebay:147682204073 · key: 1vdv053
-- no sales yet | $36.99 | 2026 Tooth Fairy $2 Coin Coloured UNC Carded Royal Australian Mint Rare | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/178560857701
-    id: ebay:178560857701 · key: yibf7w
-- no sales yet | $67.9 | 2026 $2 Tooth Fairy Kit | ebay | read as: coin 2026 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/188906090306
-    id: ebay:188906090306 · key: uc5irk
-- no sales yet | $50.25 | 2026 2 UNC Coloured Carded Tooth Fairy Coin | ebay | read as: coin 2026 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/189054240026
-    id: ebay:189054240026 · key: 17ylzs3
-- no sales yet | $40.76 | Royal Australian Mint 2026 Tooth Fairy $2 Decimal Coin Uncirculated AlBr | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198787246717
-    id: ebay:198787246717 · key: 12uimhh
-- no sales yet | $166.6 | 2026 Australia Tooth Fairy Colorized $2 Coin PCGS MS69 | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198807221493
-    id: ebay:198807221493 · key: 1av5t1s
-- no sales yet | $35.46 | 2026 Australia $2 Tooth Fairy Uncirculated Coloured Coin Royal Australian Mint | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198869030063
-    id: ebay:198869030063 · key: 11benf6
-- no sales yet | $40.76 | 2026 Tooth Fairy $2 Coin Uncirculated Carded | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206532748238
-    id: ebay:206532748238 · key: 647lmf
-- no sales yet | $60.06 | 2026 Coloured $2 Tooth Fairy kit. Unc Coin In Card + toothbrush + tin box | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/227682457021
-    id: ebay:227682457021 · key: ir3j19
-- no sales yet | $195 | Australia 2026 Tooth Fairy $2 Coloured Coin PCGS MS69 #0160 | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237040118713
-    id: ebay:237040118713 · key: 1ctod1u
-- no sales yet | $195 | Australia 2026 Tooth Fairy $2 Coloured Coin PCGS MS69 #0167 | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237040118946
-    id: ebay:237040118946 · key: 132skv7
-- no sales yet | $51.98 | 2026 $2 Tooth Fairy Kit RARE RELEASE EDITION | ebay | read as: coin 2026 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237067310267
-    id: ebay:237067310267 · key: he8ch3
-- no sales yet | $34.62 | 2026 $2 RAM Tooth Fairy Coloured UNC Coin Carded (First Coloured Series) | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237129633999
-    id: ebay:237129633999 · key: d1cggu
-- no sales yet | $226.26 | Royal Australian Mint 2021-2026 Australia $2 Tooth Fairy Coin Set UNC AlBr | ebay | read as: set 2021 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257753979056
-    id: ebay:257753979056 · key: 1pjdim5
-- no sales yet | $48.25 | 2026 $2 Coin In Card Tooth Fairy Kit W/ Toothbrush Full Kit RAM | ebay | read as: coin 2026 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257801346572
-    id: ebay:257801346572 · key: 1g4i2dl
-- no sales yet | $130.5 | 2026 Australia Tooth Fairy Colorized $2 Coin PCGS MS69. | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257861391678
-    id: ebay:257861391678 · key: 10htjsi
-- no sales yet | $195 | Australia 2026 Tooth Fairy $2 Coloured Coin PCGS MS69 #0156 | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267771781269
-    id: ebay:267771781269 · key: 1wemmin
-- no sales yet | $195 | Australia 2026 Tooth Fairy $2 Coloured Coin PCGS MS69 #0161 | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267771781326
-    id: ebay:267771781326 · key: 8ggqj9
-- no sales yet | $195 | Australia 2026 Tooth Fairy $2 Coloured Coin PCGS MS69 #0165 | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267771781417
-    id: ebay:267771781417 · key: u28ill
-- no sales yet | $42.88 | 2026 $2 Coloured Tooth Fairy Carded Coin | ebay | read as: coin 2026 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267827052327
-    id: ebay:267827052327 · key: 1kqd5qz
-- no sales yet | $36.19 | Royal Australian Mint 2026 Australia $2 Tooth Fairy Coloured AlBr Uncirculated | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267842251566
-    id: ebay:267842251566 · key: u57dts
-- no sales yet | $40.76 | 2026 Tooth Fairy $2 Coloured Uncirculated Coin Card RAM Australia UNC | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/287500545452
-    id: ebay:287500545452 · key: ic92b
-- no sales yet | $32 | 2026 Australia Tooth Fairy $2 Uncirculated Coin - Carded | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307295007867
-    id: ebay:307295007867 · key: 14d7x4o
-- no sales yet | $42.27 | Royal Australian Mint 2026 Australia $2 Tooth Fairy Coloured AlBr UNC | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336760795867
-    id: ebay:336760795867 · key: fo4zpv
-- no sales yet | $195 | Australia 2026 Tooth Fairy $2 Coloured Coin PCGS MS69 #0168 | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336770529463
-    id: ebay:336770529463 · key: 6atq3u
-- no sales yet | $125 | Australia 2026 Tooth Fairy $2 Coloured Coin PCGS MS68 #0169 | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336770529474
-    id: ebay:336770529474 · key: 1wk3b1a
-- no sales yet | $42.95 | 2026 $ 2 Two Dollar Australian Coloured Uncirculated Tooth Fairy Carded Coin | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/336936062251
-    id: ebay:336936062251 · key: 1idkemw
-- no sales yet | $58.25 | 2026 $2 Tooth Fairy Kit | ebay | read as: coin 2026 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377508245403
-    id: ebay:377508245403 · key: uc5irk
-- no sales yet | $168.25 | 2026 Australia Tooth Fairy Colorized $2 Coin PCGS MS69 | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377584469769
-    id: ebay:377584469769 · key: 1av5t1s
-- no sales yet | $50 | 2026 Tooth Fairy RAM $2 Coin Card | ebay | read as: coin 2026 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407357136791
-    id: ebay:407357136791 · key: 6x3t7z
-- no sales yet | $67.26 | Royal Australian Mint 2026 Tooth Fairy $2 Decimal Coin Coloured Unc Card | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800786695697
-    id: ebay:800786695697 · key: 9qhnka
-- no sales yet | $45.5 | 2026 $2 Tooth Fairy Kit Coloured Coin | ebay | read as: coin 2026 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840126537248
-    id: ebay:840126537248 · key: 1bl18oa
-- no sales yet | $358.6 | 2021-2026 $2 Tooth Fairy series (6 coin-set) | ebay | read as: set 2021 $2 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840158189638
-    id: ebay:840158189638 · key: mh8bn2
-- no sales yet | $187.55 | 2026 Australia $2 Tooth Fairy Multi-colour AlBr Decimal Coin PCGS MS69 | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840266832774
-    id: ebay:840266832774 · key: bkkbc5
-- no sales yet | $40.76 | Australia 2026 $2 Tooth Fairy Multi-colour Coloured Uncirculated Coin | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/860220540529
-    id: ebay:860220540529 · key: bvmi5
-- no sales yet | $28.95 | 2026 $2 Tooth Fairy – Coloured Uncirculated Coin on Card | ebay | read as: coin 2026 $2 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/860263407153
-    id: ebay:860263407153 · key: 175y42h
-- 27% over | $55.95 vs usual $43.99, 2 sales, low | 2024 $1 The Perth Mint 125th Anniversary PNC Limited Edition 1435 of 2024 | ebay | read as: pnc 2024 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/226439572885
-    id: ebay:226439572885 · key: y831g7
-- 15% over | $50.55 vs usual $43.99, 2 sales, low | 2024 $1 PNC 125th ANNIVERSARY OF THE PERTH MINT Limited Edition No. 0497/2024 | ebay | read as: pnc 2024 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/277927240839
-    id: ebay:277927240839 · key: 1xrbf0i
-- no sales yet | $199 | 2024 Australia 125th Anniversary of the Perth Mint 1oz 9999 Silver $1 Coin | ebay | read as: coin 2024 $1 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/3<private>7161793
-    id: ebay:3<private>7161793 · key: 1ow9m37
-- 192% over | $415.49 vs usual $142.5, 2 sales, low | Perth Mint 2024 125th Anniversary 1 oz Silver Proof Coin | ebay | read as: bullion 2024 1oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366309853824
-    id: ebay:366309853824 · key: 1dfo8f0
-- no sales yet | $360.6 | Centenary of Royal Australian Air Force 2021 50c Coloured Uncirculated 11 coin c | ebay | read as: coin 2021 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/165131167692
-    id: ebay:165131167692 · key: 8rp8ys
-- no sales yet | $230 | 2021 RAM 50c 2021 Centenary of Royal Australian Air Force 11-Coins Collection | ebay | read as: set 2021 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198883090297
-    id: ebay:198883090297 · key: lyzm4
-- no sales yet | $34.95 | 2021 50 Cent 50c A Century of Air Power Force Australian RAM Coin on Card - Unc | ebay | read as: coin 2021 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206782397172
-    id: ebay:206782397172 · key: 12u2qnu
-- no sales yet | $46.5 | 2016 Fifty Cent UNC Coin 'Australia At War - MALAYAN EMERGENCY' | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/127311562392
-    id: ebay:127311562392 · key: 1tcp091
-- no sales yet | $49 | 2016 Australia at War Malayan Emergency RAM 50c Carded Coin UNC | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/135529619597
-    id: ebay:135529619597 · key: 1mkd2u1
-- no sales yet | $57.5 | 2016 AUSTRALIA AT WAR MALAYAN EMERGENCY 50c RAM COIN ON CARD - NEW UNCIRCULATED | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/166568231645
-    id: ebay:166568231645 · key: 1g4udaj
-- no sales yet | $39.95 | 2016 Australia at War Series RAM 50 cent UNC Coin " Malayan Emergency " UNC | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/167494799233
-    id: ebay:167494799233 · key: sxr4i2
-- no sales yet | $54.5 | 2016 Australia at War Malayan Emergency Uncirculated 50c Coin Card Issued by RAM | ebay | read as: coin 2016 50c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/196523599775
-    id: ebay:196523599775 · key: x33mix
-- no sales yet | $45 | 2016 Australia 50 Cents Australia at War Malayan Emergency Coin on card | ebay | read as: coin 2016 50c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840268742973
-    id: ebay:840268742973 · key: 9f07d9
-- no sales yet | $354.8 | 2016 Perth Mint 1/2oz Framed Monkey Coin Chinese edition | ebay | read as: coin 2016 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117019025183
-    id: ebay:117019025183 · key: 11a56mi
-- no sales yet | $164 | 2016 Year of the Monkey 1/2oz Coloured Silver Proof Coin Perth Mint Box COA | ebay | read as: bullion 2016 0.5oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117476148207
-    id: ebay:117476148207 · key: 1aw854z
-- no sales yet | $52.95 | AUSTRALIAN: 2016 $1 LUNAR SERIES YEAR OF THE MONKEY COIN ON CARD #M1086 | ebay | read as: coin 2016 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117483784819
-    id: ebay:117483784819 · key: y6tttr
-- no sales yet | $1350 | 2016 Australia Lunar Monkey Opal $1 Silver 1 oz Prooflike Plate No 1414 of 5000 | ebay | read as: coin 2016 $1 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117585614217
-    id: ebay:117585614217 · key: 7sccrf
-- no sales yet | $30.45 | 2016 AUSTRALIA CHINESE NEW YEAR PNC - MONKEY - COLOURED $1 COIN & TWO STAMPS | ebay | read as: pnc 2016 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128009773212
-    id: ebay:128009773212 · key: 5lfoel
-- no sales yet | $175 | 2016 Lunar Series 2 1oz Silver Coloured Monkey Coin PM (mintage 23,661) 🙈 🇦🇺 | ebay | read as: bullion 2016 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/128269283395
-    id: ebay:128269283395 · key: 1bti63f
-- no sales yet | $103.95 | 2016 Australia Year of the Monkey 1/2oz Silver Perth Mint Coin from a Roll | ebay | read as: roll 2016 0.5oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/136923801356
-    id: ebay:136923801356 · key: 1198hkg
-- no sales yet | $32.5 | 2016 Year of the Monkey $1 First Day of Issue PNC | ebay | read as: pnc 2016 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/137326423014
-    id: ebay:137326423014 · key: 1sa9iie
-- no sales yet | $182.21 | 2016 Perth Mint Lunar Monkey 1 oz Silver Coin Series 2 | ebay | read as: bullion 2016 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/158267136533
-    id: ebay:158267136533 · key: 1i4mz4r
-- no sales yet | $749.55 | 2016 Australia Lunar Series – Year of the Monkey 1/10oz Gold Proof Coin EXC RAM | ebay | read as: bullion 2016 0.1oz gold proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168706947838
-    id: ebay:168706947838 · key: 1ne3yin
-- no sales yet | $32.5 | Royal Australian Mint 2016 Australia $1 Year of the Monkey Lunar Series Unc Coin | ebay | read as: coin 2016 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/168858310809
-    id: ebay:168858310809 · key: 1vbz9zu
-- no sales yet | $209 | 1/2ox SILVER PROOF COIN YEAR OF THE MONKEY PERTH MINT | ebay | read as: coin silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/177961384818
-    id: ebay:177961384818 · key: u8hyyp
-- no sales yet | $243.26 | 2016 Perth Mint Monkey King 1oz .999 Silver Coloured Coin $1 | ebay | read as: coin 2016 $1 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/188734123108
-    id: ebay:188734123108 · key: ewrog
-- no sales yet | $45.99 | 2016 $1 Uncirculated Coin: Lunar Series -Year of the Monkey+Red Envelope-Rare As | ebay | read as: coin 2016 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198479325261
-    id: ebay:198479325261 · key: 17vt9m4
-- no sales yet | $193.4 | Perth Mint 2016 Lunar Year of the Monkey $1 1oz Silver 0.9999 with lion privyy | ebay | read as: coin 2016 $1 1oz silver Y mintmark | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198862391044
-    id: ebay:198862391044 · key: 14vsqkw
-- no sales yet | $159.98 | 2016 $1 Year of the Monkey Fine Silver Proof Coin by Royal Australian Mint | ebay | read as: coin 2016 $1 silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206734932858
-    id: ebay:206734932858 · key: 37ibah
-- no sales yet | $244.9 | Perth Mint Lunar Year of the Monkey 2016 1oz .9999 Silver Proof Coin | ebay | read as: bullion 2016 1oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206785796947
-    id: ebay:206785796947 · key: 1me3sb7
-- no sales yet | $51.36 | 2016 $1 UNC YEAR OF THE MONKEY COIN ON CARD and in envelope | ebay | read as: coin 2016 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/236750307096
-    id: ebay:236750307096 · key: 1ycz2qd
-- no sales yet | $2218 | Perth Mint 2016 Australian Opal Lunar Year of Monkey 1oz Silver Proof Coin | ebay | read as: bullion 2016 1oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237123322054
-    id: ebay:237123322054 · key: wreoxo
-- 8% over | $339.99 vs usual $315.98, 2 sales, low | 2016 $1 YEAR OF THE MONKEY 1OZ SILVER GILDED COIN | ebay | read as: coin 2016 $1 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/237232412539
-    id: ebay:237232412539 · key: 1pze0i4
-- no sales yet | $115.89 | 2016 Lunar Monkey - 1/2 Oz 99.9% Silver Coin (Declared Mintage 233,615). | ebay | read as: bullion 2016 0.5oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257403450438
-    id: ebay:257403450438 · key: h55fsb
-- no sales yet | $52 | 2016 $1 Year of the Monkey Lunar Series | ebay | read as: coin 2016 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257589474015
-    id: ebay:257589474015 · key: khjbe8
-- no sales yet | $361.98 | 2016 $1 Year of the Monkey 1oz Silver Gilded Coin by Perth Mint | ebay | read as: coin 2016 $1 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257875686384
-    id: ebay:257875686384 · key: py70fq
-- no sales yet | $262 | 1/2 oz Silver Perth Mint Baby Monkey Proof Coin 2016 | ebay | read as: bullion 2016 0.5oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267572194215
-    id: ebay:267572194215 · key: 171kwst
-- no sales yet | $191.7 | 1/2 oz Silver Perth Mint Baby Monkey Proof Coin 2016 | ebay | read as: bullion 2016 0.5oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/267864855244
-    id: ebay:267864855244 · key: 171kwst
-- no sales yet | $45.55 | 2016 $1 UNC YEAR OF THE MONKEY COIN ON CARD and in envelope | ebay | read as: coin 2016 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/277830090388
-    id: ebay:277830090388 · key: 1ycz2qd
-- no sales yet | $310.7 | 🥇2016 Perth Mint🥇Lunar Year the Monkey King Coloured 1 oz Silver 0.999 Coin | ebay | read as: bullion 2016 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/298308150861
-    id: ebay:298308150861 · key: 1x3j3dp
-- no sales yet | $49 | 2016 $1 One Dollar Year Of The MONKEY Uncirculated Coin | LUNAR SERIES RAM MINT | ebay | read as: coin 2016 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/307346084884
-    id: ebay:307346084884 · key: i94kpy
-- no sales yet | $50.95 | 2016 $1 Year of the Monkey Lunar Series | ebay | read as: coin 2016 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/326959346243
-    id: ebay:326959346243 · key: khjbe8
-- no sales yet | $300.44 | Perth Mint 2016 1oz .9999 Silver BU Coin - Australian Kookaburra (Monkey Privy) | ebay | read as: bullion 2016 1oz silver unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366500919442
-    id: ebay:366500919442 · key: 1dcw1m2
-- no sales yet | $258.26 | Perth Mint Lunar II Year of the Monkey 2016 1oz .9999 Silver Proof Coin | ebay | read as: bullion 2016 1oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/366697508467
-    id: ebay:366697508467 · key: 1yowu2t
-- no sales yet | $191.5 | 2016 SUPBERB 1oz .999 Silver KOOKABURRA with Monkey Privy Mark QEII E $1 Coin | ebay | read as: coin 2016 $1 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/377705719783
-    id: ebay:377705719783 · key: ooupv1
-- no sales yet | $258.26 | 2016 $1 Year of the Monkey 1oz Silver Proof High Relief Coin in secured capsule. | ebay | read as: coin 2016 $1 1oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/397580767167
-    id: ebay:397580767167 · key: 1hu46b9
-- no sales yet | $1000 | 2016 Lunar Series II Year of the Monkey 1oz Silver 4 Coin Typeset Box COA | ebay | read as: bullion 2016 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407108539629
-    id: ebay:407108539629 · key: 1p7nt2d
-- no sales yet | $299 | 2016 Year of the Monkey 1oz Coloured Silver Proof Coin Perth Mint Box COA | ebay | read as: bullion 2016 1oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407209371136
-    id: ebay:407209371136 · key: ygxnlm
-- no sales yet | $858.6 | 2016 Year of the Monkey Coloured 1/10oz Gold Proof Coin – Perth Mint | ebay | read as: bullion 2016 0.1oz gold proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/407355026139
-    id: ebay:407355026139 · key: 1ngiqq
-- no sales yet | $179.5 | 2016 Perth Mint Series II Lunar Year of the Monkey 1oz Silver Coin | ebay | read as: bullion 2016 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800481248788
-    id: ebay:800481248788 · key: 1pcx6bi
-- no sales yet | $98.5 | 2016 Perth Mint Series II Lunar Year of the Monkey 1/2oz Silver Coin | ebay | read as: bullion 2016 0.5oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/800482182437
-    id: ebay:800482182437 · key: hs80r
-- no sales yet | $376 | 2016 Australia GILDED Silver Lunar Year of the Monkey NGC MS 70 1oz Coin ER GILT | ebay | read as: bullion 2016 1oz silver unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801062930149
-    id: ebay:801062930149 · key: 1n9n5gh
-- no sales yet | $143.26 | Perth Mint 2016 Year of the Monkey with Lion Privy 1oz .999 Silver Coin. | ebay | read as: bullion 2016 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/801107847113
-    id: ebay:801107847113 · key: dr44uw
-- no sales yet | $247.46 | Perth Mint 2016 Australia Lunar Monkey Colourised $1 1oz .999 Silver Coin | ebay | read as: coin 2016 $1 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/820420132995
-    id: ebay:820420132995 · key: 1wteugr
-- no sales yet | $183.26 | Perth Mint 2016 Year of the Monkey WITH LION PRIVY MARK $1 1oz 0.999 Silver. | ebay | read as: coin 2016 $1 1oz silver | AI: not read | price not confirmed | https://www.ebay.com.au/itm/820495312919
-    id: ebay:820495312919 · key: 1seuknb
-- no sales yet | $207.26 | Perth Mint 2016 Kookaburra With Monkey Privy $1 1oz 0.999 Fine Silver Coin | ebay | read as: coin 2016 $1 1oz silver circulated | AI: not read | price not confirmed | https://www.ebay.com.au/itm/820503448578
-    id: ebay:820503448578 · key: 1xklx93
-- no sales yet | $284.56 | The Perth Mint 2016 Year of the Monkey 1oz 0.999 Silver Proof Coin | ebay | read as: bullion 2016 1oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/840188744340
-    id: ebay:840188744340 · key: fzhv9x
-- no sales yet | $252.76 | 2016 Year of the Monkey 1 oz Silver Proof Coin Perth Mint Box COA | ebay | read as: bullion 2016 1oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/860227388306
-    id: ebay:860227388306 · key: 5j6iuf
-- no sales yet | $36 | AUSTRALIAN PNC: 2016 $1 YEAR OF THE MONKEY COIN First day issue | ebay | read as: pnc 2016 $1 | AI: not read | price not confirmed | https://www.ebay.com.au/itm/880113996028
-    id: ebay:880113996028 · key: 132ri7w
-- no sales yet | $30.16 | Australia 2016 $1 Lunar Series Year of the Monkey UNC Coin-Note: Has A Crease | ebay | read as: coin 2016 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/880211087834
-    id: ebay:880211087834 · key: yd8duo
-- no sales yet | $888.7 | 2016 Perth Mint Year of the Monkey 1oz Silver Proof Opal Coin Light Up Box No CO | ebay | read as: bullion 2016 1oz silver proof | AI: not read | price not confirmed | https://www.ebay.com.au/itm/900203099504
-    id: ebay:900203099504 · key: m18ctg
-- no sales yet | $30 | 2016 Australia Year Of The Monkey Lunar Series $1 Uncirculated Coin RAM | ebay | read as: coin 2016 $1 unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/920192988289
-    id: ebay:920192988289 · key: h88j3q
-- no sales yet | $25 | 2015 800th Anniversary Of Magna Carta 20c Coin PNC | ebay | read as: pnc 2015 20c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/117233687158
-    id: ebay:117233687158 · key: 2unqhm
-- no sales yet | $29.95 | 2015 Magna Carta 800th Anniversary First Day of Issue 20c PNC - RAM | ebay | read as: pnc 2015 20c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/135328381191
-    id: ebay:135328381191 · key: msl0y1
-- 213% over | $25 vs usual $8, 2 sales, low | 2015 800th anniversary of Magna Carta RAM 20c UNC coin carded. | ebay | read as: coin 2015 20c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/167356141530
-    id: ebay:167356141530 · key: 1mfwln6
-- 249% over | $27.95 vs usual $8, 2 sales, low | 2015 20c 20 Cent 800th Anniversary of the Magna Carta RAM Coin on Card - Unc | ebay | read as: coin 2015 20c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/198068044207
-    id: ebay:198068044207 · key: ototng
-- no sales yet | $38.45 | 2015 20c 800th Anniversary of Magna Carta Coin & Stamp - Pnc | ebay | read as: pnc 2015 20c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/205372479957
-    id: ebay:205372479957 · key: 2yvxhe
-- 218% over | $25.45 vs usual $8, 2 sales, low | 2015 RAM 800th Anniversary Magna Carta 1215 2015 20 Cent 20c Coin in 2x2 - Unc | ebay | read as: coin 2015 20c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206119621899
-    id: ebay:206119621899 · key: cfch3z
-- no sales yet | $9.59 | 7x Australian 20c Carded - 2015 Magna Carta , 100 Years of ANZAC + 25 cent UNC | ebay | read as: coin 2015 25c unc | AI: not read | price not confirmed | https://www.ebay.com.au/itm/206474313350
-    id: ebay:206474313350 · key: 10o1ncf
-- no sales yet | $35.98 | 2015 20c 800TH ANNIVERSARY OF MAGNA CARTA COIN ON CARD | ebay | read as: coin 2015 20c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/235300410964
-    id: ebay:235300410964 · key: 1166rou
-- no sales yet | $96.15 | 2015 20c '800th Anniversary of Magna Carta' PNC | ebay | read as: pnc 2015 20c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/256082144819
-    id: ebay:256082144819 · key: 1ci90sf
-- no sales yet | $25.61 | 2015 800th Anniversary of Magna Carta 20c PNC | ebay | read as: pnc 2015 20c | AI: not read | price not confirmed | https://www.ebay.com.au/itm/257351774717
-    id: ebay:257351774717 · key: 19v3kmv
 
-## Last 3 days by source (486 steps)
-- 67 shops: every step worked, 38474 kept
-- shop Colonial Coins & Medals: 0/2 worked, 0 kept
-    2× Error: coinmedalshop.com.au: couldn't read this site (no product feed or sitemap, and no pages could be opened)
+## Last 3 days by source (477 steps)
+- 66 shops: every step worked, 38727 kept
+- shop Colonial Coins & Medals: 0/1 worked, 0 kept
+    1× Error: coinmedalshop.com.au: couldn't read this site (no product feed or sitemap, and no pages could be opened)
 - shop Royal Bullion: 0/2 worked, 0 kept
     2× Error: royalbullion.com.au: couldn't read this site (no product feed or sitemap, and no pages could be opened)
 - shop Smits Stamps & Coins: 0/1 worked, 0 kept
@@ -1190,13 +1194,43 @@ ebay_active: 20/20 worked, 518 kept
     1× Error: cockatoocoins.com.au: couldn't read this site (no product feed or sitemap, and no pages could be opened)
 - shop SA Gold Traders: 0/1 worked, 0 kept
     1× Error: sagoldtraders.com.au: couldn't read this site (no product feed or sitemap, and no pages could be opened)
-- ebay_sold_sweep: 40/41 worked, 1966 kept
+- ebay_sold_sweep: 44/45 worked, 2066 kept
     1× couldn't read eBay's results page, even in the browser (it was titled "25+ Australian Decimal Coins for sale | Updated Dec 2026")
-- ebay_active: 251/251 worked, 5508 kept
+- ebay_active: 235/235 worked, 5094 kept
 - collection: 1/1 worked, 0 kept
-- ebay_sold: 1/1 worked, 41 kept
 
 ## Log, newest first (last 150 steps)
+2027-01-02T14:13:01Z | ebay_active | 2011 $1 Kookaburra | 47
+2027-01-02T14:12:52Z | ebay_active | 2011 $1 Flying Fox | 13
+2027-01-02T14:12:50Z | shop | Bullion Now | 0
+2027-01-02T14:12:50Z | shop | KJC Bullion | 0
+2027-01-02T14:12:42Z | ebay_active | 2011 $1 Crimson Rosella | 15
+2027-01-02T14:12:29Z | ebay_active | 2011 $1 Cairns Birdwing Butterfly | 5
+2027-01-02T14:12:27Z | shop | Heritage Numismatics | 25
+2027-01-02T14:12:27Z | shop | Sydney Coins & Jewellery | 114
+2027-01-02T14:12:14Z | ebay_active | 2010 $1 Shark Bay | 8
+2027-01-02T14:12:04Z | ebay_active | 2010 $1 Heard Island McDonald Islands | 9
+2027-01-02T14:11:53Z | ebay_active | 2009 $1 Land | 32
+2027-01-02T14:11:42Z | ebay_active | 2009 $1 Land Bilby | 17
+2027-01-02T14:11:40Z | shop | WA Coins | 333
+2027-01-02T14:11:29Z | ebay_active | 2008 $1 Land Wombat | 21
+2027-01-02T14:11:29Z | shop | Australian Bullion Company | 18
+2027-01-02T14:11:19Z | ebay_active | 2008 $1 Land Rock Wallaby | 18
+2027-01-02T14:11:06Z | shop | As Good As Gold | 24
+2027-01-02T14:10:59Z | shop | Gold Stackers | 26
+2027-01-02T14:10:49Z | shop | Max Stern & Co | 0
+2027-01-02T14:10:27Z | shop | The Coin Company | 2
+2027-01-02T14:10:27Z | ebay_sold_sweep | Australian decimal coins $1–$2 · page 2 | 25 | 25 on the page, 0 new, 7 matched a catalogue coin · eBay repeated the last page (end of results)
+2027-01-02T14:10:06Z | shop | Imperial Numismatics | 39
+2027-01-02T14:09:58Z | shop | Southern Cross Coins | 226
+2027-01-02T14:09:41Z | shop | Coin City | 954
+2027-01-02T14:09:41Z | shop | Coins & Collectables Victoria | 96
+2027-01-02T14:09:39Z | ebay_sold_sweep | Australian decimal coins $1–$2 · page 1 | 25 | 25 on the page, 0 new, 7 matched a catalogue coin
+2027-01-02T14:09:35Z | shop | Bullionmark | 0
+2027-01-02T14:08:50Z | ebay_sold_sweep | Australian decimal coins $0–$1 · page 2 | 25 | 25 on the page, 0 new, 7 matched a catalogue coin · eBay repeated the last page (end of results)
+2027-01-02T14:08:01Z | shop | Guardian Gold | 43
+2027-01-02T14:08:01Z | shop | Guy Stuff | 29
+2027-01-02T14:08:01Z | ebay_sold_sweep | Australian decimal coins $0–$1 · page 1 | 25 | 25 on the page, 11 new, 7 matched a catalogue coin
 2027-01-02T10:14:37Z | shop | Swan Bullion | 42
 2027-01-02T10:14:37Z | shop | Vintage Coins & Banknotes | 23
 2027-01-02T10:14:37Z | ebay_active | 2008 $1 Land Koala | 20
@@ -1316,34 +1350,3 @@ ebay_active: 20/20 worked, 518 kept
 2027-01-01T23:14:35Z | ebay_active | 2009 $1 Steve Irwin | 12
 2027-01-01T23:13:20Z | shop | John Platts Stamps & Coins | 0
 2027-01-01T23:13:16Z | ebay_active | 2008 50c Scouts | 35
-2027-01-01T23:13:02Z | ebay_active | 2008 50c Cup | 15
-2027-01-01T23:12:52Z | shop | Bullionmark | 0
-2027-01-01T23:12:43Z | ebay_sold_sweep | Coins, notes & bullion “australian bullion” · page 1 | 144 | 172 on the page, 39 new, 7 matched a catalogue coin · reached sales already stored (before 2026-12-29)
-2027-01-01T23:11:45Z | ebay_sold_sweep | Coins, notes & bullion “perth mint” · page 1 | 143 | 162 on the page, 64 new, 3 matched a catalogue coin · reached sales already stored (before 2026-12-29)
-2027-01-01T23:10:51Z | shop | The Coin Collection | 1
-2027-01-01T23:10:51Z | ebay_sold_sweep | Coins, notes & bullion “australia note polymer” · page 1 | 152 | 160 on the page, 0 new, 1 matched a catalogue coin · reached sales already stored (before 2026-12-28)
-2027-01-01T20:18:41Z | ebay_active | 2008 50c Cup | 15
-2027-01-01T18:15:22Z | shop | Online Coins & Collectables | 360
-2027-01-01T18:15:19Z | shop | City Gold Bullion | 0
-2027-01-01T18:15:12Z | shop | Imperial Bullion | 0
-2027-01-01T18:15:11Z | ebay_active | 2008 $1 Rat | 63
-2027-01-01T18:14:56Z | ebay_active | 2008 $1 World Youth Day | 62
-2027-01-01T18:14:55Z | shop | Bullion Money | 64
-2027-01-01T18:14:37Z | ebay_active | 2008 $1 Rugby League | 58
-2027-01-01T18:14:22Z | ebay_active | 2008 $1 Mary MacKillop | 54
-2027-01-01T18:14:20Z | shop | John Platts Stamps & Coins | 4
-2027-01-01T18:14:20Z | shop | Bullionmark | 0
-2027-01-01T18:14:11Z | ebay_active | 2007 50c Wedding Prince Philip | 2
-2027-01-01T18:14:01Z | ebay_active | 2007 20c Surf Lifesaver | 25
-2027-01-01T18:13:47Z | ebay_active | 2007 $1 Pig | 63
-2027-01-01T18:13:34Z | ebay_active | 2007 $1 Ashes | 64
-2027-01-01T18:12:54Z | shop | Sterling & Currency | 0
-2027-01-01T18:12:45Z | ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 2 | 113 | 182 on the page, 14 new, 3 matched a catalogue coin · reached sales already stored (before 2026-12-29)
-2027-01-01T18:11:58Z | ebay_sold_sweep | Coins, notes & bullion “australian banknote” · page 1 | 128 | 188 on the page, 106 new, 0 matched a catalogue coin
-2027-01-01T18:11:13Z | ebay_sold_sweep | Mint & proof sets “australian” · page 1 | 140 | 157 on the page, 21 new, 26 matched a catalogue coin · reached sales already stored (before 2026-12-28)
-2027-01-01T18:10:22Z | shop | Smits Stamps & Coins | 0 | Error: smitsstampsandcoinswa.com.au: couldn't read this site (no product feed or sitemap, and no pages could be opened)
-2027-01-01T18:10:22Z | ebay_sold_sweep | Mint & proof sets “australia” · page 1 | 140 | 165 on the page, 27 new, 33 matched a catalogue coin · reached sales already stored (before 2026-12-28)
-2027-01-01T18:10:22Z | shop | The Coin Chest | 0 | Error: 403 from https://the-coin-chest.com/ (the site asked for a bot check – try again later)
-2027-01-01T14:14:51Z | ebay_active | 2007 $1 Peacekeeping | 64
-2027-01-01T14:14:42Z | ebay_active | 2009 $1 Kangaroo Ken Done cupro-nickel | 4
-2027-01-01T14:14:31Z | shop | Bullion Now | 1
